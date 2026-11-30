@@ -1,0 +1,314 @@
+{
+  "tarea_id": "2026-11-peso-real-tres-fuerzas",
+  "evaluaciones": [
+    {
+      "iteracion": 1,
+      "version_tarea": 1,
+      "fecha": "2026-11-30T23:00:31Z",
+      "modelo": "claude-opus-5-5",
+      "version_prompt": "1.3",
+      "version_rubrica": "4.0",
+      "corridas": [
+        {
+          "n": 1,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Hay una necesidad editorial real y no se entrega ninguna regla ni modelo. La mención de que falta el total orienta, pero no da el procedimiento, así que corresponde 2.",
+                "cita": "deben preparar un gráfico que muestre el peso de cada una de las tres fuerzas entre quienes votaron en Canarias"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe el método. Admite varias representaciones y bases (porcentaje sobre el total, comparación entre fuerzas, rango de incertidumbre) y no hay instrucciones posteriores que encaucen.",
+                "cita": "¿Cómo mostrarían, con honestidad, el peso de cada fuerza y cuánta confianza tienen en lo que muestran?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige estimar el total a partir del 0,59 %, decidir la base del porcentaje, considerar el redondeo y elegir qué mostrar, o solicitar información.",
+                "cita": "El texto no dice cuántas personas votaron en total."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Preparar un gráfico de resultados electorales ante lecturas encontradas del público es una práctica periodística real y plausible.",
+                "cita": "Ustedes son el equipo de datos del diario"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Las cifras provienen de una noticia y constituyen el núcleo de la tarea, junto con la remisión a resultados oficiales.",
+                "cita": "El diario informa que Drago obtuvo 7.298 votos en toda Canarias, lo que es un 0,59 % de los votos en Canarias."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona decisiones (base de votos válidos, qué comparar) y es necesario para interpretar el gráfico y juzgar su honestidad y confianza.",
+                "cita": "porque algunos lectores creen que los votos de UPC son poca cosa y otros que son muchísimos"
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a comprender los datos y simplificar (base, redondeo), modelar proporcionalmente, calcular y volver a la situación para interpretar el peso y juzgar la confianza; ninguna fase viene hecha.",
+                "cita": "¿Cómo mostrarían, con honestidad, el peso de cada fuerza y cuánta confianza tienen en lo que muestran?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "Existe evidencia independiente accesible (el total oficial) para contrastar la estimación del total y los porcentajes derivados.",
+                "cita": "donde figura el total de votos válidos de Canarias en estas generales"
+              },
+              "nivel": {
+                "puntaje": 1,
+                "justificacion": "El núcleo matemático (proporcionalidad y porcentajes) corresponde a P/S1 y queda bajo lo esperable en S2. El contexto electoral canario puede ser poco significativo para el grupo. Hay duda con 2, porque el análisis de confianza por redondeo se acerca a la sensibilidad informal de S2; se elige el menor.",
+                "cita": "Drago obtuvo 7.298 votos en toda Canarias, un 0,59 % de los votos en Canarias."
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Se puede entrar con una simple regla de tres. Admite soluciones más sofisticadas: intervalos por redondeo del 0,59 %, comparación de bases y discusión de escalas en el gráfico.",
+                "cita": "cuánta confianza tienen en lo que muestran"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Permite comparar gráficos y bases entre grupos y abre preguntas sobre representaciones engañosas, incertidumbre y el contraste con el dato oficial.",
+                "cita": "¿Cómo mostrarían, con honestidad, el peso de cada fuerza"
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "La información está disponible o puede solicitarse sin revelar el cálculo. Sin embargo, el ícono sugiere de antemano la forma de representación (barras de solo tres fuerzas), una decisión que la pregunta deja a los estudiantes; es sobreorientación parcial. Hay duda con 2; se elige el menor.",
+                "cita": "Ícono de un gráfico de barras con tres barras de distinta altura, sin números ni etiquetas."
+              }
+            },
+            "total": 22,
+            "mejoras": [
+              {
+                "criterio": "nivel",
+                "mejora_minima": "Pedir que el grupo cuantifique cómo varía el total estimado y cada porcentaje según el redondeo del 0,59 % y la base elegida (válidos vs. emitidos), presentando ese rango en el gráfico. Así la demanda se ajusta a la sensibilidad informal esperable en S2."
+              },
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Reemplazar el ícono del gráfico de barras de tres barras por una imagen neutra (por ejemplo, la portada de la noticia), para no sugerir el tipo de representación."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011ChZwYUnBdYSjAqEJGPL8m",
+            "fecha": "2026-11-30T22:59:14+00:00",
+            "intentos": 1,
+            "costo_usd": 0.083446,
+            "avisos": []
+          }
+        },
+        {
+          "n": 2,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 1,
+                "justificacion": "Hay una necesidad real: el equipo de datos debe mostrar con honestidad el peso de cada fuerza, y no se entrega ninguna regla ni modelo. Pero la tarea pone el porcentaje de Drago junto al aviso de que falta el total, y eso insinúa con fuerza la estructura (reconstruir el total a partir del 0,59 % y luego calcular las proporciones). Dudé entre 1 y 2 y elegí el menor.",
+                "cita": "lo que es un 0,59 % de los votos en Canarias. [...] El texto no dice cuántas personas votaron en total."
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe el procedimiento. Admite varios caminos defendibles: el tipo de gráfico, la base del porcentaje, si se muestran votos absolutos o porcentajes y cómo se expresa la incertidumbre.",
+                "cita": "¿Cómo mostrarían, con honestidad, el peso de cada fuerza y cuánta confianza tienen en lo que muestran?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige decidir sobre qué base se calculó el porcentaje (votos válidos o emitidos) y tratar el redondeo del 0,59 %. También exige decidir cómo graficar con honestidad y si se pide información adicional.",
+                "cita": "Si el grupo prefiere otra base, debe declararla y explicar qué cambia."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Se trata de resultados electorales reales y de una tarea periodística plausible: graficar el peso de fuerzas minoritarias ante lectores con percepciones opuestas.",
+                "cita": "Ustedes son el equipo de datos del diario y deben preparar un gráfico que muestre el peso de cada una de las tres fuerzas"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos provienen de una noticia y de la página oficial del Ministerio del Interior. Son el núcleo de la tarea y no fueron creados para enseñar.",
+                "cita": "El diario informa que Drago obtuvo 7.298 votos en toda Canarias, lo que es un 0,59 % de los votos en Canarias."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto determina la decisión sobre la base del porcentaje y sobre la honestidad del gráfico. También es necesario para interpretar el peso de cada fuerza frente a las percepciones de los lectores.",
+                "cita": "porque algunos lectores creen que los votos de UPC son poca cosa y otros que son muchísimos."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Para responder hay que comprender la situación, suponer la base, matematizar mediante proporciones, calcular, interpretar en un gráfico y juzgar la confianza. Validar contra el dato oficial también es posible. Ninguna fase queda hecha por el enunciado.",
+                "cita": "¿Cómo mostrarían, con honestidad, el peso de cada fuerza y cuánta confianza tienen en lo que muestran?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "Existe evidencia independiente, el total oficial de votos válidos, que se muestra después de que el grupo estima y permite contrastar el modelo.",
+                "cita": "Remisión a la página oficial de resultados electorales del Ministerio del Interior, donde figura el total de votos válidos de Canarias"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto y el lenguaje son comprensibles para secundaria. El núcleo de proporciones es sencillo, pero analizar la confianza (redondeo del 0,59 %, base alternativa) corresponde al análisis de qué pasa si y a la sensibilidad informal que MAR03 espera en S2.",
+                "cita": "cuánta confianza tienen en lo que muestran"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es bajo: se puede empezar graficando votos absolutos o con una regla de tres. El techo es alto: intervalos por el redondeo, comparación de bases y discusión sobre escalas honestas.",
+                "cita": "deben preparar un gráfico que muestre el peso de cada una de las tres fuerzas entre quienes votaron en Canarias"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "La tarea abre preguntas sobre la honestidad gráfica, la elección de la base y la incertidumbre. También permite comparar los gráficos de distintos grupos y sus estimaciones con el dato oficial.",
+                "cita": "algunos lectores creen que los votos de UPC son poca cosa y otros que son muchísimos."
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "La información necesaria está en el enunciado o puede solicitarse (R2, R3). El total oficial se muestra recién tras la estimación, y la aclaración de la base deja la elección abierta, así que nada revela el modelo.",
+                "cita": "Pueden pedir información adicional."
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "genuino",
+                "mejora_minima": "Eliminar la oración «El texto no dice cuántas personas votaron en total», para que el grupo descubra por sí mismo que necesita estimar el total y que puede hacerlo a partir del porcentaje de Drago."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011ChZwbHx9aF5UkdWz8Uz8C",
+            "fecha": "2026-11-30T22:59:53+00:00",
+            "intentos": 1,
+            "costo_usd": 0.087466,
+            "avisos": [
+              "cita_no_literal:genuino"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad real, mostrar con honestidad el peso de cada fuerza, sin entregar fórmula ni modelo. La frase «El texto no dice cuántas personas votaron en total» orienta hacia el total, pero no da el procedimiento de cálculo ni de representación.",
+                "cita": "deben preparar un gráfico que muestre el peso de cada una de las tres fuerzas entre quienes votaron en Canarias"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "Admite varios caminos defendibles: votos absolutos o porcentajes, distintas bases, tipo de gráfico, manejo de la incertidumbre, pedir o no datos. La pregunta no prescribe el procedimiento.",
+                "cita": "¿Cómo mostrarían, con honestidad, el peso de cada fuerza y cuánta confianza tienen en lo que muestran?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Hay que estimar el total a partir del 0,59 %, elegir la base del porcentaje, considerar el redondeo, decidir si se solicita información y elegir la representación. Son decisiones de modelación sustantivas.",
+                "cita": "El texto no dice cuántas personas votaron en total."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Comunicar resultados electorales reales en un gráfico es una labor que existe en los medios. La disputa entre lectores sobre el peso de UPC es plausible.",
+                "cita": "Ustedes son el equipo de datos del diario"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Las cifras de la noticia electoral son el núcleo de la tarea, y la remisión a la página oficial del Ministerio del Interior añade un recurso auténtico. Ninguno de los dos fue creado para enseñar.",
+                "cita": "El diario informa que Drago obtuvo 7.298 votos en toda Canarias, lo que es un 0,59 % de los votos en Canarias."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona decisiones como la base del porcentaje, la honestidad del gráfico y la escala. También es necesario para interpretar qué significa «peso» ante los lectores y para validar con el resultado oficial.",
+                "cita": "algunos lectores creen que los votos de UPC son poca cosa y otros que son muchísimos"
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Resolver obliga a comprender la base del porcentaje, simplificar con supuestos, matematizar la proporción y la incertidumbre por redondeo, calcular, interpretar en un gráfico y juzgar la confianza. El enunciado no deja hecha ninguna fase.",
+                "cita": "¿Cómo mostrarían, con honestidad, el peso de cada fuerza y cuánta confianza tienen en lo que muestran?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "Existe evidencia independiente, el total oficial, que no se usa en la construcción. Se muestra después de la estimación, lo que permite contrastar el modelo.",
+                "cita": "Remisión a la página oficial de resultados electorales del Ministerio del Interior, donde figura el total de votos válidos de Canarias"
+              },
+              "nivel": {
+                "puntaje": 1,
+                "justificacion": "El contexto y el lenguaje son comprensibles para S2. Sin embargo, el núcleo matemático (proporcionalidad inversa del porcentaje) corresponde a herramientas de P/S1. Dudo entre 1 y 2 porque el análisis de confianza puede acercarlo a la sensibilidad informal de S2, pero el enunciado no lo exige con más fuerza, así que asigno el menor.",
+                "cita": "Drago obtuvo 7.298 votos en toda Canarias, lo que es un 0,59 % de los votos en Canarias."
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es accesible: un gráfico con los votos absolutos o una división simple. El techo es alto: intervalos por redondeo del 0,59 %, comparación de bases (válidos, emitidos, censo) y crítica de representaciones engañosas.",
+                "cita": "¿Cómo mostrarían, con honestidad, el peso de cada fuerza y cuánta confianza tienen en lo que muestran?"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Las decisiones sobre la base y la representación abren comparaciones entre soluciones y preguntas sobre los límites del dato redondeado y sobre la honestidad gráfica.",
+                "cita": "Si el grupo prefiere otra base, debe declararla y explicar qué cambia."
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "La información es suficiente y obtenible a solicitud, pero el ícono sugiere de antemano un gráfico de barras de tres categorías y orienta en parte la decisión de representación, que es parte del modelo. Dudo entre 1 y 2 y asigno el menor.",
+                "cita": "Ícono de un gráfico de barras con tres barras de distinta altura, sin números ni etiquetas."
+              }
+            },
+            "total": 22,
+            "mejoras": [
+              {
+                "criterio": "nivel",
+                "mejora_minima": "Pedir explícitamente que el gráfico incluya el rango de valores posibles del total y de cada porcentaje según el redondeo del 0,59 % y según la base elegida, para exigir el análisis de sensibilidad esperable en S2."
+              },
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Reemplazar el ícono de gráfico de barras por una imagen neutra (por ejemplo, el recorte de la noticia) para que la elección del tipo de gráfico quede en manos del grupo."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011ChZwe7xCy9SeKXeP89ju8",
+            "fecha": "2026-11-30T23:00:31+00:00",
+            "intentos": 1,
+            "costo_usd": 0.087026,
+            "avisos": []
+          }
+        }
+      ],
+      "totales": [
+        22,
+        23,
+        22
+      ],
+      "rango_total": 1,
+      "rango_inestable": 4,
+      "evaluacion_inestable": false,
+      "mediana": {
+        "regla": "mediana por criterio (n par: mediana inferior)",
+        "total": 22,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 2,
+          "nivel": 1,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 1
+        },
+        "corrida_fuente": {
+          "genuino": 1,
+          "abierta": 1,
+          "decisiones": 1,
+          "realismo": 1,
+          "autenticidad": 1,
+          "contexto": 1,
+          "ciclo": 1,
+          "validacion": 1,
+          "nivel": 1,
+          "autodiferenciacion": 1,
+          "fecundidad": 1,
+          "recursos": 1
+        }
+      }
+    }
+  ]
+}

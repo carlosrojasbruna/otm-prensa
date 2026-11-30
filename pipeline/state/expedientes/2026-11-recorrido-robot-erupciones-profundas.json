@@ -1,0 +1,513 @@
+{
+  "tarea_id": "2026-11-recorrido-robot-erupciones-profundas",
+  "estado": "archivada",
+  "iteraciones": 1,
+  "artefactos": {
+    "tarea": {
+      "id": "2026-11-recorrido-robot-erupciones-profundas",
+      "titulo": "¿A qué profundidad conviene mandar al robot para encontrar más erupciones submarinas?",
+      "estado": "archivada",
+      "version": 1,
+      "fecha": "2026-11-30",
+      "noticia": {
+        "noticia_id": "2026-11-27-dw-un-robot-baja-a-6-000",
+        "medio": "Deutsche Welle (español)",
+        "titulo": "Un robot baja a 6.000 metros y halla erupciones explosivas que la ciencia daba por imposibles",
+        "fecha": "2026-11-27",
+        "url": "https://www.dw.com/es/un-robot-baja-a-6-000-metros-y-halla-erupciones-explosivas-que-la-ciencia-daba-por-imposibles/a-80080956?maca=spa-rss-sp-cyt-1012-rdf",
+        "resumen_propio": "Un equipo científico usó un vehículo submarino controlado a distancia para explorar una gran fosa oceánica y extraer rocas de sus paredes. Entre las muestras hallaron depósitos de origen volcánico explosivo a profundidades donde se creía improbable que ocurriera. Los autores proponen un fluido en estado supercrítico como posible explicación y sugieren que podría estar formándose una nueva zona de hundimiento de placas, aunque falta confirmarlo.",
+        "cifras_usadas": [
+          {
+            "valor": "6.148",
+            "unidad": "metros",
+            "que_es": "profundidad a la que se halló el flujo piroclástico, la erupción explosiva más profunda documentada",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 22"
+            }
+          },
+          {
+            "valor": "6.500",
+            "unidad": "metros",
+            "que_es": "profundidad máxima hasta la que puede descender el robot",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 23"
+            }
+          },
+          {
+            "valor": 300,
+            "unidad": "kilómetros",
+            "que_es": "distancia aproximada recorrida durante las inmersiones",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 24"
+            }
+          },
+          {
+            "valor": "6.100",
+            "unidad": "metros",
+            "que_es": "profundidad aproximada a la que se encontraron las rocas piroclásticas en las paredes de la fosa",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 27"
+            }
+          }
+        ]
+      },
+      "nivel_principal": "U",
+      "variantes": {
+        "abajo": "S",
+        "arriba": null
+      },
+      "area": "ciencia_tecnologia",
+      "contenidos_matematicos": [
+        "optimización con restricciones",
+        "probabilidad de detección (modelo tipo Poisson)",
+        "actualización bayesiana",
+        "análisis de sensibilidad"
+      ],
+      "tiempo_estimado": "2 sesiones de 90 min",
+      "estudiante": {
+        "enunciado_es": "En una expedición, un robot controlado a distancia recorrió unos 300 kilómetros bajo el agua en una gran fosa oceánica y recogió rocas de sus paredes. A unos 6.100 metros de profundidad encontró depósitos de una erupción explosiva, algo que la ciencia consideraba improbable a esa profundidad. El robot puede bajar como máximo hasta 6.500 metros. El equipo quiere volver con un recorrido total parecido, pero no puede revisar toda la pared, así que debe decidir a qué profundidades dirigirlo. ¿Cómo repartirían el recorrido entre profundidades para tener la mayor oportunidad de hallar nuevos depósitos explosivos, y qué tan seguros estarían de su plan? Pueden pedir información adicional.",
+        "foto_descripcion": "Dibujo de la pared de una fosa oceánica dividida en franjas horizontales de profundidad, con la trayectoria de un robot submarino que recorre algunas de ellas.",
+        "recursos_a_solicitud": [
+          {
+            "id": "R2",
+            "que_es": "Cómo observa el robot, información que el grupo puede solicitar",
+            "contenido": "Supuesto del escenario: en cada recorrido el robot revisa una franja de pared a ambos lados de su trayectoria; el ancho de esa franja depende de sus cámaras y de la visibilidad, y el grupo decide qué valor usar.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P2-RM",
+            "fuente": "supuesto del escenario"
+          },
+          {
+            "id": "R3",
+            "que_es": "Maniobra del robot, información que el grupo puede solicitar",
+            "contenido": "Supuesto del escenario: el robot puede mantener una profundidad casi constante durante un tramo y cambiar de franja entre tramos, sin gastar recorrido de manera significativa; no puede estar en dos franjas a la vez.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P2-RM",
+            "fuente": "supuesto del escenario"
+          },
+          {
+            "id": "R4",
+            "que_es": "Conocimiento geológico incierto, información que el grupo puede solicitar",
+            "contenido": "Supuesto del escenario: los depósitos de una erupción suelen quedar en una capa o nivel de la pared, pero en esta fosa no se sabe cuán gruesa o extensa es esa capa ni si hay otras.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P3-MM",
+            "fuente": "supuesto del escenario"
+          },
+          {
+            "id": "R5",
+            "que_es": "Dato del hallazgo para contrastar el modelo después de construirlo",
+            "contenido": "El flujo piroclástico documentado como la erupción explosiva más profunda se encontró a 6.148 metros de profundidad.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P6-VAL",
+            "fuente": "noticia, párrafo 22"
+          }
+        ]
+      },
+      "variantes_detalle": {
+        "abajo": {
+          "tramo": "S2",
+          "cambios": "Se entrega al grupo una división de la pared en franjas y una ponderación cualitativa de cuáles son más probables; la pregunta pide comparar dos repartos concretos y decir cuál conviene, sin exigir optimización ni actualización de información. El contexto no cambia."
+        },
+        "arriba": null
+      },
+      "recursos_de_entrada": [
+        {
+          "id": "R1",
+          "que_es": "Datos iniciales de la situación, ya escritos en el enunciado",
+          "contenido": "El robot recorrió unos 300 kilómetros durante las inmersiones; las rocas piroclásticas se hallaron a unos 6.100 metros en las paredes de la fosa; el robot puede descender hasta 6.500 metros.",
+          "disponibilidad": "de_entrada",
+          "fase": "P1-MRS",
+          "fuente": "noticia, párrafos 23, 24 y 27"
+        }
+      ],
+      "mapa_ciclo": {
+        "P1-MRS": {
+          "decision": "Entender que el recurso escaso es el recorrido total y que la incógnita es dónde buscar, no cuánto recorrer.",
+          "evidencia": "El grupo explica con sus palabras qué se decide, con qué restricción y qué significa tener éxito.",
+          "bloqueo_probable": "B12"
+        },
+        "P2-RM": {
+          "decision": "Fijar franjas de profundidad, ancho de observación, dónde puede estar una capa de depósitos y qué se considera hallazgo.",
+          "evidencia": "Esquema de franjas y lista de supuestos con justificación, incluyendo qué información pidieron.",
+          "bloqueo_probable": "B23"
+        },
+        "P3-MM": {
+          "decision": "Asignar probabilidad a priori de presencia por franja y una probabilidad de detección que crece con el recorrido en esa franja, con rendimientos decrecientes.",
+          "evidencia": "Expresión de la probabilidad esperada de hallazgo en función del reparto del recorrido y la restricción de suma.",
+          "bloqueo_probable": "B34"
+        },
+        "P4-WM": {
+          "decision": "Comparar repartos (todo en una franja, uniforme, proporcional a la probabilidad, óptimo con multiplicador de Lagrange o búsqueda numérica).",
+          "evidencia": "Tabla o hoja de cálculo con el reparto y la probabilidad esperada de cada plan.",
+          "bloqueo_probable": "B45"
+        },
+        "P5-INT": {
+          "decision": "Traducir el reparto óptimo a un plan de expedición y decir cuánto mejora frente a los otros repartos.",
+          "evidencia": "Frase con el plan en kilómetros por franja y la mejora respecto de la alternativa ingenua.",
+          "bloqueo_probable": "B56"
+        },
+        "P6-VAL": {
+          "decision": "Contrastar la distribución a priori con el dato del flujo más profundo y probar la sensibilidad a los supuestos sobre la capa y el ancho de observación.",
+          "evidencia": "Comprobación de si el modelo asignaba probabilidad razonable en torno a ese dato, y repartos recalculados con otros supuestos.",
+          "bloqueo_probable": "B56"
+        },
+        "P7-EXP": {
+          "decision": "Presentar el plan, su incertidumbre y cómo se actualizaría con lo que se halle durante la expedición.",
+          "evidencia": "Informe o exposición con el modelo, el plan, la sensibilidad y los límites.",
+          "bloqueo_probable": "B67"
+        }
+      },
+      "task_space": {
+        "required_assumptions": [
+          "Se definen franjas de profundidad accesibles entre el nivel del hallazgo y el límite del robot (por ejemplo, cuatro franjas de similar espesor).",
+          "Existe a lo sumo una capa con depósitos nuevos accesible; el grupo asigna probabilidades a priori por franja, concentradas cerca del nivel del hallazgo.",
+          "La probabilidad de detectar un depósito presente en una franja crece con el recorrido en ella según un modelo tipo Poisson: 1 − exp(−λ·d), con λ estimado a partir del ancho de observación.",
+          "El recorrido total disponible es del orden del de la expedición anterior y el cambio de franja no gasta recorrido relevante.",
+          "Los recorridos en distintas franjas son independientes entre sí."
+        ],
+        "reference_solution": {
+          "steps": "Ejemplo con supuestos del grupo: cuatro franjas de 100 m entre 6.100 y 6.500 m con probabilidades a priori de presencia (condicionadas a que exista un depósito accesible) w = 0,50; 0,25; 0,15 y 0,10, y λ = 0,01 por km. Con recorrido d_i en cada franja y suma de d_i igual a 300 km, la probabilidad esperada de hallazgo es Σ w_i·(1 − e^(−λ·d_i)). Óptimo (Lagrange): w_i·λ·e^(−λ·d_i) = μ en todas las franjas activas, de donde d_i = (1/λ)·ln(w_i/m) con m = μ/λ ≈ 0,098; resulta d ≈ 163, 93, 42 y 2 km y probabilidad esperada ≈ 0,61. Comparaciones: todo el recorrido en la primera franja da ≈ 0,48; reparto uniforme (75 km por franja) ≈ 0,53; reparto proporcional a w (150, 75, 45 y 30 km) ≈ 0,60. Sensibilidad: variar λ y w cambia el reparto óptimo pero conserva el patrón de concentrar la mayor parte en la franja más probable sin descartar las otras. Contraste: el dato del flujo a 6.148 m debe caer en una franja con probabilidad a priori alta; si el modelo lo dejara fuera, hay que ensanchar la capa. Versión adaptativa: tras cada tramo se actualiza w con la regla de Bayes (si no se halló nada en la franja i, su peso baja).",
+          "result": "Conviene concentrar la mayor parte del recorrido (alrededor de la mitad a las tres cuartas partes) en las franjas cercanas al nivel donde ya se hallaron depósitos, pero reservando recorrido para las demás por rendimientos decrecientes; en el ejemplo, unos 163, 93, 42 y 2 km, con probabilidad esperada de hallazgo cerca de 0,61, claramente mayor que concentrar todo en un solo nivel (0,48).",
+          "acceptable_range": "Probabilidad esperada entre 0,5 y 0,65 según los supuestos del grupo; el reparto óptimo cambia con λ y los pesos a priori, pero un plan que concentra todo en una franja o reparte por igual sin considerar la probabilidad a priori queda por debajo del óptimo."
+        },
+        "routes": [
+          {
+            "id": "R1",
+            "nombre": "Reparto uniforme entre franjas",
+            "nivel": "S2",
+            "modelo": "Dividir el recorrido en partes iguales entre las franjas accesibles y calcular la probabilidad de detección con un modelo exponencial.",
+            "resultado": "Probabilidad esperada cercana a 0,53 en el ejemplo; sirve de referencia sin usar información previa."
+          },
+          {
+            "id": "R2",
+            "nombre": "Reparto proporcional a la probabilidad a priori",
+            "nivel": "S2",
+            "modelo": "Asignar recorrido a cada franja proporcional a su peso a priori y evaluar la probabilidad esperada.",
+            "resultado": "Recorridos de 150, 75, 45 y 30 km; probabilidad esperada cercana a 0,60."
+          },
+          {
+            "id": "R3",
+            "nombre": "Optimización con multiplicador de Lagrange",
+            "nivel": "U",
+            "modelo": "Maximizar Σ w_i·(1 − e^(−λ·d_i)) con Σ d_i = 300 km y d_i ≥ 0; igualar la ganancia marginal entre franjas activas.",
+            "resultado": "Recorridos de aproximadamente 163, 93, 42 y 2 km; probabilidad esperada cercana a 0,61."
+          },
+          {
+            "id": "R4",
+            "nombre": "Búsqueda adaptativa bayesiana",
+            "nivel": "U",
+            "modelo": "Dividir el recorrido en tramos y actualizar con la regla de Bayes los pesos de cada franja tras cada resultado; comparar con el plan fijo.",
+            "resultado": "Plan por etapas con mayor probabilidad esperada que el plan fijo (valor de la información) y regla de decisión explícita."
+          }
+        ],
+        "modelo_inadecuado": {
+          "id": "R5",
+          "por_que_falla": "Dirigir todo el recorrido a la profundidad donde ya se halló un depósito. Falla porque supone retornos lineales (el recorrido adicional en la misma franja rinde igual que el primero), ignora que la probabilidad de detección satura, no considera que la ubicación exacta de la capa es incierta y deja sin explorar franjas con probabilidad no despreciable."
+        },
+        "validation_evidence": "Dato del flujo piroclástico más profundo documentado, a 6.148 metros, entregado solo después de modelar: el modelo debería asignarle probabilidad alta en alguna franja; si queda fuera, hay que revisar la anchura de la capa o los pesos a priori.",
+        "agent_visibility": {
+          "students": [
+            "enunciado_es",
+            "foto_descripcion",
+            "recursos_a_solicitud"
+          ],
+          "coder": [
+            "enunciado_es",
+            "task_space"
+          ],
+          "guide": [
+            "all"
+          ]
+        }
+      },
+      "rubrica_rub01": {
+        "total": 23,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 1,
+          "nivel": 2,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 2
+        }
+      },
+      "rubrica_rub02": {
+        "P": null,
+        "S": null,
+        "U": null
+      },
+      "modelo_y_prompt": {
+        "diseñador": "claude-sonnet-5-5",
+        "version_prompt": "1.1",
+        "version_rubrica": "4.0"
+      }
+    },
+    "noticia": {
+      "id": "2026-11-27-dw-un-robot-baja-a-6-000",
+      "medio_id": "dw",
+      "medio": "Deutsche Welle (español)",
+      "idioma": "es",
+      "titulo": "Un robot baja a 6.000 metros y halla erupciones explosivas que la ciencia daba por imposibles",
+      "fecha": "2026-11-27",
+      "url": "https://www.dw.com/es/un-robot-baja-a-6-000-metros-y-halla-erupciones-explosivas-que-la-ciencia-daba-por-imposibles/a-80080956?maca=spa-rss-sp-cyt-1012-rdf",
+      "area": "ciencia_tecnologia",
+      "resumen_propio": "Un equipo científico usó un vehículo submarino controlado a distancia para explorar una gran fosa oceánica y extraer rocas de sus paredes. Entre las muestras hallaron depósitos de origen volcánico explosivo a profundidades donde se creía improbable que ocurriera. Los autores proponen un fluido en estado supercrítico como posible explicación y sugieren que podría estar formándose una nueva zona de hundimiento de placas, aunque falta confirmarlo.",
+      "cifras": [
+        {
+          "valor": "6.148",
+          "unidad": "metros",
+          "que_es": "profundidad a la que se halló el flujo piroclástico, la erupción explosiva más profunda documentada",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 22"
+          }
+        },
+        {
+          "valor": "11.000",
+          "unidad": "metros",
+          "que_es": "profundidad aproximada del punto más hondo de la fosa (Challenger Deep) bajo el nivel del mar",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 22"
+          }
+        },
+        {
+          "valor": "6.500",
+          "unidad": "metros",
+          "que_es": "profundidad máxima hasta la que puede descender el robot",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 23"
+          }
+        },
+        {
+          "valor": 300,
+          "unidad": "kilómetros",
+          "que_es": "distancia aproximada recorrida durante las inmersiones",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 24"
+          }
+        },
+        {
+          "valor": "6.100",
+          "unidad": "metros",
+          "que_es": "profundidad aproximada a la que se encontraron las rocas piroclásticas en las paredes de la fosa",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 27"
+          }
+        },
+        {
+          "valor": 592,
+          "unidad": "atmósferas",
+          "que_es": "presión del agua a esa profundidad, según Live Science",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 29"
+          }
+        },
+        {
+          "valor": "79 d. C.",
+          "unidad": "año",
+          "que_es": "año de la erupción que sepultó Pompeya, usada como episodio de comparación",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 30"
+          }
+        }
+      ],
+      "recuperada_en": "2026-11-30T22:38:59Z",
+      "filtro": {
+        "version_rubrica": "4.0",
+        "puntajes": {
+          "genuino": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "validacion": 2
+        },
+        "total": 10,
+        "pasa": true,
+        "justificacion": "Noticia muy modelable: pregunta abierta sobre erupciones a gran profundidad, varias cifras reales utilizables y una hipótesis verificable con nuevas mediciones. Algunas cifras son aproximadas y deben tratarse con cuidado."
+      }
+    },
+    "evaluacion": {
+      "tarea_id": "2026-11-recorrido-robot-erupciones-profundas",
+      "fecha": "2026-11-30T23:12:41Z",
+      "rub01": {
+        "version_rubrica": "4.0",
+        "criterios": {
+          "genuino": {
+            "puntaje": 2,
+            "justificacion": "La situación plantea una necesidad real de planificación (dónde buscar con recorrido limitado) y no entrega ninguna regla de asignación ni modelo de detección listo para aplicar.",
+            "cita": "¿Cómo repartirían el recorrido entre profundidades para tener la mayor oportunidad de hallar nuevos depósitos explosivos, y qué tan seguros estarían de su plan?"
+          },
+          "abierta": {
+            "puntaje": 2,
+            "justificacion": "Caben varios modelos defendibles: concentrar el esfuerzo cerca de 6.100 m, repartirlo según una distribución supuesta o usar una asignación tipo teoría de búsqueda. Ninguna instrucción posterior prescribe el procedimiento.",
+            "cita": "debe decidir a qué profundidades dirigirlo"
+          },
+          "decisiones": {
+            "puntaje": 2,
+            "justificacion": "Resolver exige solicitar información y formular supuestos sustantivos: ancho de barrido, grosor y número de capas, distribución de probabilidad de los depósitos y uso del límite de 6.500 m.",
+            "cita": "el ancho de esa franja depende de sus cámaras y de la visibilidad, y el grupo decide qué valor usar"
+          },
+          "realismo": {
+            "puntaje": 2,
+            "justificacion": "La planificación de inmersiones de un vehículo submarino tras un hallazgo científico es una situación que existe fuera de la escuela.",
+            "cita": "En una expedición, un robot controlado a distancia recorrió unos 300 kilómetros bajo el agua en una gran fosa oceánica y recogió rocas de sus …"
+          },
+          "autenticidad": {
+            "puntaje": 2,
+            "justificacion": "El tema y los datos (expedición real, profundidad del hallazgo, límite operativo del robot) provienen de un hecho científico documentado y son el núcleo de la tarea. Los supuestos R2–R4 complementan ese núcleo, pero no lo reemplazan.",
+            "cita": "El flujo piroclástico documentado como la erupción explosiva más profunda se encontró a 6.148 metros de profundidad."
+          },
+          "contexto": {
+            "puntaje": 2,
+            "justificacion": "El contexto condiciona el modelo (profundidad máxima, hallazgo a 6.100 m, recorrido limitado, capas de espesor incierto). También es necesario para interpretar el plan y juzgar qué tan seguro es.",
+            "cita": "El robot puede bajar como máximo hasta 6.500 metros."
+          },
+          "ciclo": {
+            "puntaje": 2,
+            "justificacion": "Responder obliga a recorrer todas las fases: comprender la búsqueda, simplificar (franjas, capas, barrido), matematizar en términos de probabilidad y optimización, calcular, interpretar el reparto y juzgar su confiabilidad. Ninguna fase queda hecha por el enunciado.",
+            "cita": "¿Cómo repartirían el recorrido entre profundidades para tener la mayor oportunidad de hallar nuevos depósitos explosivos, y qué tan seguros estarían de su plan?"
+          },
+          "validacion": {
+            "puntaje": 1,
+            "justificacion": "El único dato de contraste prácticamente coincide con los «unos 6.100 metros» ya usados para construir el modelo, así que solo permite una comprobación de plausibilidad. Dudé si simular escenarios alternativos bastaba para el 2, pero eso es consistencia interna y no evidencia independiente.",
+            "cita": "El flujo piroclástico documentado como la erupción explosiva más profunda se encontró a 6.148 metros de profundidad."
+          },
+          "nivel": {
+            "puntaje": 2,
+            "justificacion": "El contexto es comprensible para el nivel U. La demanda (probabilidad y optimización con restricciones de recorrido y profundidad) corresponde a las herramientas esperables en 1°–2° año universitario.",
+            "cita": "para tener la mayor oportunidad de hallar nuevos depósitos explosivos"
+          },
+          "autodiferenciacion": {
+            "puntaje": 2,
+            "justificacion": "Hay entrada elemental: repartir proporcionalmente o concentrar cerca del hallazgo. La propia tarea admite soluciones mucho más sofisticadas, como distribuciones a priori, funciones de detección, asignación óptima y análisis de sensibilidad al grosor de la capa.",
+            "cita": "¿Cómo repartirían el recorrido entre profundidades"
+          },
+          "fecundidad": {
+            "puntaje": 2,
+            "justificacion": "Las decisiones sobre capas y certeza abren preguntas nuevas: varias capas, búsqueda adaptativa entre inmersiones o el valor de explorar frente a explotar. También permiten comparar planes y sus límites.",
+            "cita": "pero en esta fosa no se sabe cuán gruesa o extensa es esa capa ni si hay otras"
+          },
+          "recursos": {
+            "puntaje": 2,
+            "justificacion": "La información necesaria se solicita (R2–R4) o se supone. Los recursos dejan al grupo los valores clave y no revelan el modelo de asignación ni la regla de solución.",
+            "cita": "Pueden pedir información adicional."
+          }
+        },
+        "total": 23,
+        "mejoras": [
+          {
+            "criterio": "validacion",
+            "mejora_minima": "Ofrecer a solicitud un dato no usado en la construcción del modelo. Por ejemplo, las profundidades de todas las rocas recogidas en los 300 km, indicando en cuáles hubo material piroclástico y en cuáles no, o el resultado de otra inmersión, para contrastar contra él el reparto propuesto."
+          }
+        ]
+      },
+      "reproducibilidad": {
+        "agentes": {
+          "disenador": {
+            "modelo": "claude-sonnet-5-5",
+            "version_modelo": "claude-sonnet-5-5",
+            "costo_usd": 0.238072,
+            "version_prompt": "1.1"
+          },
+          "evaluador": {
+            "modelo": "claude-opus-5-5",
+            "version_modelo": "claude-opus-5-5",
+            "costo_usd": 0.27101,
+            "version_prompt": "1.3"
+          },
+          "filtro": {
+            "modelo": "claude-haiku-5-5",
+            "version_modelo": "claude-haiku-5-5",
+            "costo_usd": 0.000399,
+            "version_prompt": "1.0"
+          }
+        },
+        "version_prompt": {
+          "disenador": "1.1",
+          "evaluador": "1.3",
+          "filtro": "1.0"
+        },
+        "version_rubrica": "4.0",
+        "version_MAR03": "1.0",
+        "version_MED01": "1.5",
+        "diseno_simulador": null,
+        "fecha": "2026-11-30T23:12:41Z",
+        "costo_usd": 0.509481
+      }
+    }
+  },
+  "historial": [
+    {
+      "fecha": "2026-11-30T23:08:59+00:00",
+      "de": null,
+      "a": "borrador"
+    },
+    {
+      "fecha": "2026-11-30T23:12:41+00:00",
+      "de": "borrador",
+      "a": "evaluada",
+      "iteracion": 1,
+      "rub01_total": 23
+    },
+    {
+      "fecha": "2026-11-30T23:12:41+00:00",
+      "de": "evaluada",
+      "a": "archivada",
+      "motivo": "candidato no elegido: RUB01 23/24 frente a 24/24 de 2026-11-presion-fosa-robot-submarino (2 candidatos por noticia; se sigue con el mejor)"
+    }
+  ],
+  "marcas": {
+    "ciclo_id": "ciclo_20261130T223859418357Z",
+    "noticia_id": "2026-11-27-dw-un-robot-baja-a-6-000",
+    "nivel_objetivo": "U",
+    "agentes": {
+      "disenador": {
+        "modelo": "claude-sonnet-5-5",
+        "versiones_modelo": [
+          "claude-sonnet-5-5"
+        ],
+        "costo_usd": 0.238072,
+        "llamadas": 1
+      },
+      "filtro": {
+        "modelo": "claude-haiku-5-5",
+        "versiones_modelo": [
+          "claude-haiku-5-5"
+        ],
+        "costo_usd": 0.000399,
+        "llamadas": 1
+      },
+      "evaluador": {
+        "modelo": "claude-opus-5-5",
+        "versiones_modelo": [
+          "claude-opus-5-5"
+        ],
+        "costo_usd": 0.27101,
+        "llamadas": 3
+      }
+    },
+    "costos_compartidos": [
+      "disenador",
+      "filtro"
+    ],
+    "version_MAR03": "1.0",
+    "evaluacion_inestable": false,
+    "evaluacion_rango_total": 1,
+    "evaluacion_corridas": "pipeline/state/trabajo/2026-11-recorrido-robot-erupciones-profundas/evaluacion_corridas.json"
+  }
+}

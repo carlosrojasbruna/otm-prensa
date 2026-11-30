@@ -1,0 +1,313 @@
+{
+  "tarea_id": "2026-11-recorrido-robot-erupciones-profundas",
+  "evaluaciones": [
+    {
+      "iteracion": 1,
+      "version_tarea": 1,
+      "fecha": "2026-11-30T23:12:41Z",
+      "modelo": "claude-opus-5-5",
+      "version_prompt": "1.3",
+      "version_rubrica": "4.0",
+      "corridas": [
+        {
+          "n": 1,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La situación plantea una necesidad real de planificación (dónde buscar con recorrido limitado) y no entrega ninguna regla de asignación ni modelo de detección listo para aplicar.",
+                "cita": "¿Cómo repartirían el recorrido entre profundidades para tener la mayor oportunidad de hallar nuevos depósitos explosivos, y qué tan seguros estarían de su plan?"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "Caben varios modelos defendibles: concentrar el esfuerzo cerca de 6.100 m, repartirlo según una distribución supuesta o usar una asignación tipo teoría de búsqueda. Ninguna instrucción posterior prescribe el procedimiento.",
+                "cita": "debe decidir a qué profundidades dirigirlo"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige solicitar información y formular supuestos sustantivos: ancho de barrido, grosor y número de capas, distribución de probabilidad de los depósitos y uso del límite de 6.500 m.",
+                "cita": "el ancho de esa franja depende de sus cámaras y de la visibilidad, y el grupo decide qué valor usar"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "La planificación de inmersiones de un vehículo submarino tras un hallazgo científico es una situación que existe fuera de la escuela.",
+                "cita": "En una expedición, un robot controlado a distancia recorrió unos 300 kilómetros bajo el agua en una gran fosa oceánica y recogió rocas de sus …"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "El tema y los datos (expedición real, profundidad del hallazgo, límite operativo del robot) provienen de un hecho científico documentado y son el núcleo de la tarea. Los supuestos R2–R4 complementan ese núcleo, pero no lo reemplazan.",
+                "cita": "El flujo piroclástico documentado como la erupción explosiva más profunda se encontró a 6.148 metros de profundidad."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona el modelo (profundidad máxima, hallazgo a 6.100 m, recorrido limitado, capas de espesor incierto). También es necesario para interpretar el plan y juzgar qué tan seguro es.",
+                "cita": "El robot puede bajar como máximo hasta 6.500 metros."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a recorrer todas las fases: comprender la búsqueda, simplificar (franjas, capas, barrido), matematizar en términos de probabilidad y optimización, calcular, interpretar el reparto y juzgar su confiabilidad. Ninguna fase queda hecha por el enunciado.",
+                "cita": "¿Cómo repartirían el recorrido entre profundidades para tener la mayor oportunidad de hallar nuevos depósitos explosivos, y qué tan seguros estarían de su plan?"
+              },
+              "validacion": {
+                "puntaje": 1,
+                "justificacion": "El único dato de contraste prácticamente coincide con los «unos 6.100 metros» ya usados para construir el modelo, así que solo permite una comprobación de plausibilidad. Dudé si simular escenarios alternativos bastaba para el 2, pero eso es consistencia interna y no evidencia independiente.",
+                "cita": "El flujo piroclástico documentado como la erupción explosiva más profunda se encontró a 6.148 metros de profundidad."
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto es comprensible para el nivel U. La demanda (probabilidad y optimización con restricciones de recorrido y profundidad) corresponde a las herramientas esperables en 1°–2° año universitario.",
+                "cita": "para tener la mayor oportunidad de hallar nuevos depósitos explosivos"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Hay entrada elemental: repartir proporcionalmente o concentrar cerca del hallazgo. La propia tarea admite soluciones mucho más sofisticadas, como distribuciones a priori, funciones de detección, asignación óptima y análisis de sensibilidad al grosor de la capa.",
+                "cita": "¿Cómo repartirían el recorrido entre profundidades"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Las decisiones sobre capas y certeza abren preguntas nuevas: varias capas, búsqueda adaptativa entre inmersiones o el valor de explorar frente a explotar. También permiten comparar planes y sus límites.",
+                "cita": "pero en esta fosa no se sabe cuán gruesa o extensa es esa capa ni si hay otras"
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "La información es solicitable y obtenible, pero la imagen entrega de antemano la discretización en franjas y la idea de recorrer solo algunas, lo que constituye una sobreorientación parcial hacia la estructura del modelo.",
+                "cita": "Dibujo de la pared de una fosa oceánica dividida en franjas horizontales de profundidad, con la trayectoria de un robot submarino que recorre algunas de …"
+              }
+            },
+            "total": 22,
+            "mejoras": [
+              {
+                "criterio": "validacion",
+                "mejora_minima": "Ofrecer a solicitud un dato no usado en la construcción del modelo. Por ejemplo, las profundidades de todas las rocas recogidas en los 300 km, indicando en cuáles hubo material piroclástico y en cuáles no, o el resultado de otra inmersión, para contrastar contra él el reparto propuesto."
+              },
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Reemplazar la imagen por un dibujo de la pared de la fosa sin franjas predefinidas ni trayectoria, para que el grupo decida por sí mismo cómo discretizar las profundidades."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011ChZxTuGZ3bKCyv51yvRBW",
+            "fecha": "2026-11-30T23:11:25+00:00",
+            "intentos": 1,
+            "costo_usd": 0.09701,
+            "avisos": [
+              "cita_recortada_25:realismo",
+              "cita_recortada_25:recursos"
+            ]
+          }
+        },
+        {
+          "n": 2,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La tarea plantea una necesidad real de planificación de una búsqueda. No entrega ninguna regla ni modelo de asignación del recorrido.",
+                "cita": "no puede revisar toda la pared, así que debe decidir a qué profundidades dirigirlo"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe el procedimiento. Admite varios modelos defendibles: reparto uniforme, concentración cerca de 6.100 m, modelos probabilísticos o de búsqueda óptima.",
+                "cita": "¿Cómo repartirían el recorrido entre profundidades para tener la mayor oportunidad de hallar nuevos depósitos explosivos, y qué tan seguros estarían de su plan?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige varias cosas: suponer el ancho de detección, decidir una distribución de probabilidad de los depósitos por profundidad, discretizar la pared y solicitar información.",
+                "cita": "el ancho de esa franja depende de sus cámaras y de la visibilidad, y el grupo decide qué valor usar"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Se trata de una expedición real. Planificar una nueva inmersión con un recorrido limitado es una decisión plausible fuera de la escuela.",
+                "cita": "un robot controlado a distancia recorrió unos 300 kilómetros bajo el agua en una gran fosa oceánica y recogió rocas de sus paredes"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "El tema y los datos de la expedición real (recorrido, profundidad del hallazgo, límite del robot) son el núcleo de la tarea. Están integrados como presupuesto, información previa y restricción.",
+                "cita": "El flujo piroclástico documentado como la erupción explosiva más profunda se encontró a 6.148 metros de profundidad."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona las decisiones de modelación: la cota máxima, el hallazgo a 6.100 m y los depósitos en capas. También es necesario para juzgar qué tan seguro es el plan.",
+                "cita": "El robot puede bajar como máximo hasta 6.500 metros."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a recorrer el ciclo completo: comprender la búsqueda, simplificar en franjas y supuestos, matematizar como optimización probabilística, calcular y volver a interpretar la confianza del plan. Ninguna fase queda hecha por el enunciado.",
+                "cita": "¿Cómo repartirían el recorrido entre profundidades para tener la mayor oportunidad de hallar nuevos depósitos explosivos, y qué tan seguros estarían de su plan?"
+              },
+              "validacion": {
+                "puntaje": 1,
+                "justificacion": "El dato de 6.148 m es esencialmente una precisión del mismo hallazgo de 6.100 m usado para construir el modelo. Por eso solo permite una comprobación de consistencia y no un contraste independiente del plan de búsqueda. Hay duda razonable con el 2, ya que existen datos públicos de otros depósitos profundos, pero la tarea no los apunta, así que se asigna el menor.",
+                "cita": "R5 (Dato del hallazgo para contrastar el modelo después de construirlo)"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "Optimización con restricciones bajo incertidumbre probabilística corresponde a las herramientas esperables del nivel U. El contexto y el lenguaje son comprensibles.",
+                "cita": "para tener la mayor oportunidad de hallar nuevos depósitos explosivos, y qué tan seguros estarían de su plan"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Hay un piso accesible: repartir uniformemente o concentrar cerca del hallazgo con argumentos simples. El techo es alto: funciones de detección, búsqueda bayesiana y análisis de sensibilidad al grosor de la capa.",
+                "cita": "¿Cómo repartirían el recorrido entre profundidades"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "La incertidumbre geológica abre comparaciones entre planes, escenarios con varias capas y discusión de los límites del modelo, más allá de la respuesta inicial.",
+                "cita": "en esta fosa no se sabe cuán gruesa o extensa es esa capa ni si hay otras"
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "La información necesaria se solicita (R2–R4) o se supone. Los recursos dejan al grupo los valores clave y no revelan el modelo de asignación ni la regla de solución.",
+                "cita": "Pueden pedir información adicional."
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "validacion",
+                "mejora_minima": "Agregar a R5, o como recurso a solicitud, la profundidad de otros depósitos piroclásticos submarinos documentados en esta u otras fosas (o el resultado de una inmersión posterior), para contrastar la distribución supuesta con evidencia no usada al construir el plan."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011ChZxX8RuzVJaj3bkgipLv",
+            "fecha": "2026-11-30T23:11:59+00:00",
+            "intentos": 1,
+            "costo_usd": 0.07993,
+            "avisos": []
+          }
+        },
+        {
+          "n": 3,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La situación plantea una necesidad real de planificación: decidir dónde buscar con un recorrido limitado. No entrega ninguna regla ni modelo de asignación del esfuerzo de búsqueda.",
+                "cita": "no puede revisar toda la pared, así que debe decidir a qué profundidades dirigirlo"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe método. Admite varios modelos defendibles: reparto uniforme, concentración cerca de 6.100 m, distribuciones a priori distintas u optimización probabilística.",
+                "cita": "¿Cómo repartirían el recorrido entre profundidades para tener la mayor oportunidad de hallar nuevos depósitos explosivos, y qué tan seguros estarían de su plan?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver obliga a suponer el ancho de barrido, la distribución probable de los depósitos y el grosor de la capa. También obliga a delimitar la pared y a solicitar información, lo que constituye decisiones de modelación sustantivas.",
+                "cita": "el ancho de esa franja depende de sus cámaras y de la visibilidad, y el grupo decide qué valor usar"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Planificar dónde enviar un vehículo submarino en una nueva expedición científica es una situación real y plausible fuera de la escuela.",
+                "cita": "En una expedición, un robot controlado a distancia recorrió unos 300 kilómetros bajo el agua en una gran fosa oceánica y recogió rocas de sus …"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "El tema y los datos provienen de una expedición y un hallazgo científico reales, y son el núcleo de la tarea: el presupuesto de recorrido, el límite de profundidad y la profundidad del hallazgo condicionan el modelo. Los supuestos R2 a R4 son de escenario, pero no desplazan ese núcleo auténtico.",
+                "cita": "El flujo piroclástico documentado como la erupción explosiva más profunda se encontró a 6.148 metros de profundidad."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto restringe el dominio de búsqueda y el presupuesto de recorrido, e informa la distribución a priori. También es necesario para interpretar qué tan confiable es el plan, por lo que no puede abandonarse.",
+                "cita": "El robot puede bajar como máximo hasta 6.500 metros."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder exige recorrer todas las fases de forma no trivial: comprender la situación geológica y técnica, simplificar en franjas y supuestos, matematizar como problema de búsqueda u optimización, calcular, interpretar el reparto y juzgar su confiabilidad.",
+                "cita": "¿Cómo repartirían el recorrido entre profundidades para tener la mayor oportunidad de hallar nuevos depósitos explosivos, y qué tan seguros estarían de su plan?"
+              },
+              "validacion": {
+                "puntaje": 1,
+                "justificacion": "El dato de 6.148 m corresponde al mismo hallazgo de unos 6.100 m ya usado para construir el modelo. Solo permite una comprobación de consistencia o plausibilidad, no un contraste con evidencia independiente sobre dónde aparecen nuevos depósitos.",
+                "cita": "R5 (Dato del hallazgo para contrastar el modelo después de construirlo)"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto y el lenguaje son comprensibles para el nivel U. La demanda de probabilidad y optimización con restricciones corresponde a las herramientas esperables en MAR03 para U.",
+                "cita": "para tener la mayor oportunidad de hallar nuevos depósitos explosivos"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Hay entrada elemental posible, como repartir por intuición alrededor de 6.100 m o de forma uniforme. La tarea admite además soluciones mucho más sofisticadas: búsqueda bayesiana, funciones de detección y análisis de sensibilidad a la incertidumbre geológica.",
+                "cita": "pero en esta fosa no se sabe cuán gruesa o extensa es esa capa ni si hay otras"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Los distintos supuestos sobre la capa y el ancho de barrido generan planes comparables. Abren preguntas sobre los límites del modelo, la existencia de otras capas y la sensibilidad del reparto.",
+                "cita": "y qué tan seguros estarían de su plan?"
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "La información necesaria se entrega en el enunciado o puede solicitarse (R2 a R4) o estimarse. Los recursos fijan condiciones del escenario sin revelar la regla de reparto, y el grupo decide los valores clave.",
+                "cita": "Pueden pedir información adicional."
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "validacion",
+                "mejora_minima": "Agregar como recurso a solicitud, para usar después de construir el modelo, datos no usados en la construcción: por ejemplo, las profundidades de otras muestras volcánicas recogidas a lo largo del recorrido o de hallazgos explosivos profundos en otras fosas. Así el reparto propuesto podría contrastarse con evidencia independiente."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011ChZxZg4yvDnrzTLzVNW75",
+            "fecha": "2026-11-30T23:12:41+00:00",
+            "intentos": 1,
+            "costo_usd": 0.09407,
+            "avisos": [
+              "cita_recortada_25:realismo"
+            ]
+          }
+        }
+      ],
+      "totales": [
+        22,
+        23,
+        23
+      ],
+      "rango_total": 1,
+      "rango_inestable": 4,
+      "evaluacion_inestable": false,
+      "mediana": {
+        "regla": "mediana por criterio (n par: mediana inferior)",
+        "total": 23,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 1,
+          "nivel": 2,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 2
+        },
+        "corrida_fuente": {
+          "genuino": 1,
+          "abierta": 1,
+          "decisiones": 1,
+          "realismo": 1,
+          "autenticidad": 1,
+          "contexto": 1,
+          "ciclo": 1,
+          "validacion": 1,
+          "nivel": 1,
+          "autodiferenciacion": 1,
+          "fecundidad": 1,
+          "recursos": 2
+        }
+      }
+    }
+  ]
+}

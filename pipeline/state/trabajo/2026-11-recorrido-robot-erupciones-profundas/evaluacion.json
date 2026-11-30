@@ -1,0 +1,109 @@
+{
+  "tarea_id": "2026-11-recorrido-robot-erupciones-profundas",
+  "fecha": "2026-11-30T23:12:41Z",
+  "rub01": {
+    "version_rubrica": "4.0",
+    "criterios": {
+      "genuino": {
+        "puntaje": 2,
+        "justificacion": "La situación plantea una necesidad real de planificación (dónde buscar con recorrido limitado) y no entrega ninguna regla de asignación ni modelo de detección listo para aplicar.",
+        "cita": "¿Cómo repartirían el recorrido entre profundidades para tener la mayor oportunidad de hallar nuevos depósitos explosivos, y qué tan seguros estarían de su plan?"
+      },
+      "abierta": {
+        "puntaje": 2,
+        "justificacion": "Caben varios modelos defendibles: concentrar el esfuerzo cerca de 6.100 m, repartirlo según una distribución supuesta o usar una asignación tipo teoría de búsqueda. Ninguna instrucción posterior prescribe el procedimiento.",
+        "cita": "debe decidir a qué profundidades dirigirlo"
+      },
+      "decisiones": {
+        "puntaje": 2,
+        "justificacion": "Resolver exige solicitar información y formular supuestos sustantivos: ancho de barrido, grosor y número de capas, distribución de probabilidad de los depósitos y uso del límite de 6.500 m.",
+        "cita": "el ancho de esa franja depende de sus cámaras y de la visibilidad, y el grupo decide qué valor usar"
+      },
+      "realismo": {
+        "puntaje": 2,
+        "justificacion": "La planificación de inmersiones de un vehículo submarino tras un hallazgo científico es una situación que existe fuera de la escuela.",
+        "cita": "En una expedición, un robot controlado a distancia recorrió unos 300 kilómetros bajo el agua en una gran fosa oceánica y recogió rocas de sus …"
+      },
+      "autenticidad": {
+        "puntaje": 2,
+        "justificacion": "El tema y los datos (expedición real, profundidad del hallazgo, límite operativo del robot) provienen de un hecho científico documentado y son el núcleo de la tarea. Los supuestos R2–R4 complementan ese núcleo, pero no lo reemplazan.",
+        "cita": "El flujo piroclástico documentado como la erupción explosiva más profunda se encontró a 6.148 metros de profundidad."
+      },
+      "contexto": {
+        "puntaje": 2,
+        "justificacion": "El contexto condiciona el modelo (profundidad máxima, hallazgo a 6.100 m, recorrido limitado, capas de espesor incierto). También es necesario para interpretar el plan y juzgar qué tan seguro es.",
+        "cita": "El robot puede bajar como máximo hasta 6.500 metros."
+      },
+      "ciclo": {
+        "puntaje": 2,
+        "justificacion": "Responder obliga a recorrer todas las fases: comprender la búsqueda, simplificar (franjas, capas, barrido), matematizar en términos de probabilidad y optimización, calcular, interpretar el reparto y juzgar su confiabilidad. Ninguna fase queda hecha por el enunciado.",
+        "cita": "¿Cómo repartirían el recorrido entre profundidades para tener la mayor oportunidad de hallar nuevos depósitos explosivos, y qué tan seguros estarían de su plan?"
+      },
+      "validacion": {
+        "puntaje": 1,
+        "justificacion": "El único dato de contraste prácticamente coincide con los «unos 6.100 metros» ya usados para construir el modelo, así que solo permite una comprobación de plausibilidad. Dudé si simular escenarios alternativos bastaba para el 2, pero eso es consistencia interna y no evidencia independiente.",
+        "cita": "El flujo piroclástico documentado como la erupción explosiva más profunda se encontró a 6.148 metros de profundidad."
+      },
+      "nivel": {
+        "puntaje": 2,
+        "justificacion": "El contexto es comprensible para el nivel U. La demanda (probabilidad y optimización con restricciones de recorrido y profundidad) corresponde a las herramientas esperables en 1°–2° año universitario.",
+        "cita": "para tener la mayor oportunidad de hallar nuevos depósitos explosivos"
+      },
+      "autodiferenciacion": {
+        "puntaje": 2,
+        "justificacion": "Hay entrada elemental: repartir proporcionalmente o concentrar cerca del hallazgo. La propia tarea admite soluciones mucho más sofisticadas, como distribuciones a priori, funciones de detección, asignación óptima y análisis de sensibilidad al grosor de la capa.",
+        "cita": "¿Cómo repartirían el recorrido entre profundidades"
+      },
+      "fecundidad": {
+        "puntaje": 2,
+        "justificacion": "Las decisiones sobre capas y certeza abren preguntas nuevas: varias capas, búsqueda adaptativa entre inmersiones o el valor de explorar frente a explotar. También permiten comparar planes y sus límites.",
+        "cita": "pero en esta fosa no se sabe cuán gruesa o extensa es esa capa ni si hay otras"
+      },
+      "recursos": {
+        "puntaje": 2,
+        "justificacion": "La información necesaria se solicita (R2–R4) o se supone. Los recursos dejan al grupo los valores clave y no revelan el modelo de asignación ni la regla de solución.",
+        "cita": "Pueden pedir información adicional."
+      }
+    },
+    "total": 23,
+    "mejoras": [
+      {
+        "criterio": "validacion",
+        "mejora_minima": "Ofrecer a solicitud un dato no usado en la construcción del modelo. Por ejemplo, las profundidades de todas las rocas recogidas en los 300 km, indicando en cuáles hubo material piroclástico y en cuáles no, o el resultado de otra inmersión, para contrastar contra él el reparto propuesto."
+      }
+    ]
+  },
+  "reproducibilidad": {
+    "agentes": {
+      "disenador": {
+        "modelo": "claude-sonnet-5-5",
+        "version_modelo": "claude-sonnet-5-5",
+        "costo_usd": 0.238072,
+        "version_prompt": "1.1"
+      },
+      "evaluador": {
+        "modelo": "claude-opus-5-5",
+        "version_modelo": "claude-opus-5-5",
+        "costo_usd": 0.27101,
+        "version_prompt": "1.3"
+      },
+      "filtro": {
+        "modelo": "claude-haiku-5-5",
+        "version_modelo": "claude-haiku-5-5",
+        "costo_usd": 0.000399,
+        "version_prompt": "1.0"
+      }
+    },
+    "version_prompt": {
+      "disenador": "1.1",
+      "evaluador": "1.3",
+      "filtro": "1.0"
+    },
+    "version_rubrica": "4.0",
+    "version_MAR03": "1.0",
+    "version_MED01": "1.5",
+    "diseno_simulador": null,
+    "fecha": "2026-11-30T23:12:41Z",
+    "costo_usd": 0.509481
+  }
+}
