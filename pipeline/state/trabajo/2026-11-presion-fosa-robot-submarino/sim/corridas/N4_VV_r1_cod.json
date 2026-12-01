@@ -1,0 +1,86 @@
+{
+  "run": {
+    "id": "N4_VV_r1",
+    "nivel": "N4",
+    "composicion": "VV",
+    "rep": 1,
+    "estilos": [
+      "V",
+      "V"
+    ],
+    "empieza": 0
+  },
+  "modelo": "claude-opus-5-5",
+  "costo_usd": 0.043644,
+  "codificacion": {
+    "turnos": [
+      {
+        "n": 1,
+        "fase": "P2-RM",
+        "fase_secundaria": "P3-MM",
+        "eventos": [
+          "STRAT",
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 2,
+        "fase": "P4-WM",
+        "fase_secundaria": "EMK",
+        "eventos": [
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 3,
+        "fase": "P5-INT",
+        "fase_secundaria": "P6-VAL",
+        "eventos": [
+          "STRAT",
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 4,
+        "fase": "P6-VAL",
+        "fase_secundaria": "P4-WM",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 5,
+        "fase": "P7-EXP",
+        "fase_secundaria": "P6-VAL",
+        "eventos": []
+      },
+      {
+        "n": 6,
+        "fase": "P7-EXP",
+        "fase_secundaria": null,
+        "eventos": []
+      }
+    ],
+    "bloqueos": [],
+    "supuestos": [
+      "fosa como columna vertical de agua",
+      "densidad del agua constante",
+      "densidad 1025 kg/m³",
+      "gravedad 9,8 m/s²",
+      "presión atmosférica de 0,1 MPa que se suma",
+      "el agua se comprime y el modelo con densidad constante subestima",
+      "densidad media de 1040-1050 kg/m³ como variante",
+      "profundidad de 11.000 m ± 300 m"
+    ],
+    "modelo": "hidrostático lineal",
+    "validacion": true,
+    "respuesta_final": {
+      "texto": "A 11.000 m la presión sería de unos 110-114 MPa (≈1.100 atm), cerca de 1,7 veces los ~65 MPa del robot, es decir, un 70 % más. La estimación es razonable (±3-4 %, por la densidad y por la profundidad aproximada), pero faltan la profundidad exacta y el perfil de densidad, así que recomiendan diseñar con margen de seguridad."
+    },
+    "ruta_principal": "R2",
+    "rutas": [
+      "R2",
+      "R4"
+    ]
+  }
+}

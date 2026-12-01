@@ -1,0 +1,131 @@
+{
+  "run": {
+    "id": "N1_VV_r1",
+    "nivel": "N1",
+    "composicion": "VV",
+    "rep": 1,
+    "estilos": [
+      "V",
+      "V"
+    ],
+    "empieza": 0
+  },
+  "modelo": "claude-opus-5-5",
+  "costo_usd": 0.061136,
+  "codificacion": {
+    "turnos": [
+      {
+        "n": 1,
+        "fase": "P1-MRS",
+        "fase_secundaria": "P2-RM",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 2,
+        "fase": "P3-MM",
+        "fase_secundaria": "EMK",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 3,
+        "fase": "P4-WM",
+        "fase_secundaria": "EMK",
+        "eventos": [
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 4,
+        "fase": "P4-WM",
+        "fase_secundaria": null,
+        "eventos": [
+          "PREC"
+        ]
+      },
+      {
+        "n": 5,
+        "fase": "P5-INT",
+        "fase_secundaria": "P6-VAL",
+        "eventos": []
+      },
+      {
+        "n": 6,
+        "fase": "P4-WM",
+        "fase_secundaria": "EMK",
+        "eventos": [
+          "ASSUME",
+          "PREC"
+        ]
+      },
+      {
+        "n": 7,
+        "fase": "P6-VAL",
+        "fase_secundaria": "EMK",
+        "eventos": [
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 8,
+        "fase": "P6-VAL",
+        "fase_secundaria": null,
+        "eventos": []
+      },
+      {
+        "n": 9,
+        "fase": "P4-WM",
+        "fase_secundaria": "P6-VAL",
+        "eventos": [
+          "ASSUME",
+          "PREC"
+        ]
+      },
+      {
+        "n": 10,
+        "fase": "P6-VAL",
+        "fase_secundaria": "P4-WM",
+        "eventos": [
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 11,
+        "fase": "P7-EXP",
+        "fase_secundaria": null,
+        "eventos": [
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 12,
+        "fase": "P5-INT",
+        "fase_secundaria": null,
+        "eventos": []
+      }
+    ],
+    "bloqueos": [],
+    "supuestos": [
+      "densidad del agua 1000 kg/m³ (primer cálculo)",
+      "densidad del agua de mar 1025 kg/m³",
+      "gravedad 9,8 m/s²",
+      "una atmósfera por cada 10 m de profundidad",
+      "la densidad podría aumentar con la profundidad (no cuantificado)",
+      "densidad y gravedad iguales en ambas profundidades para la razón",
+      "profundidad del fondo incierta ±500 m"
+    ],
+    "modelo": "lineal (hidrostático)",
+    "validacion": true,
+    "respuesta_final": {
+      "texto": "La presión en el fondo de la fosa es de unos 110 millones de Pa (±5 millones), entre 1,6 y 1,8 veces la presión que soporta el robot en su límite (≈1,7). Supuestos declarados: densidad de 1025 kg/m³ y profundidad de 11.000 ± 500 m. Además, el par pide la densidad real a profundidad para ajustar la estimación. El par no suma la presión atmosférica ni define un margen de seguridad para la presión de diseño. Plantea la compresibilidad del agua solo de forma cualitativa y no recibe la medición de contraste."
+    },
+    "ruta_principal": "R2",
+    "rutas": [
+      "R2",
+      "R1"
+    ]
+  }
+}

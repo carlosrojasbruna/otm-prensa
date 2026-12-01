@@ -1,0 +1,101 @@
+{
+  "run": {
+    "id": "N3_AA_r1",
+    "nivel": "N3",
+    "composicion": "AA",
+    "rep": 1,
+    "estilos": [
+      "A",
+      "A"
+    ],
+    "empieza": 0
+  },
+  "modelo": "claude-opus-5-5",
+  "costo_usd": 0.049544,
+  "codificacion": {
+    "turnos": [
+      {
+        "n": 1,
+        "fase": "P3-MM",
+        "fase_secundaria": "P2-RM",
+        "eventos": [
+          "ASSUME",
+          "STRAT"
+        ]
+      },
+      {
+        "n": 2,
+        "fase": "P4-WM",
+        "fase_secundaria": "P2-RM",
+        "eventos": [
+          "ASSUME",
+          "STRAT"
+        ]
+      },
+      {
+        "n": 3,
+        "fase": "P4-WM",
+        "fase_secundaria": "P5-INT",
+        "eventos": [
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 4,
+        "fase": "P6-VAL",
+        "fase_secundaria": "EMK",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 5,
+        "fase": "P4-WM",
+        "fase_secundaria": "P6-VAL",
+        "eventos": [
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 6,
+        "fase": "P6-VAL",
+        "fase_secundaria": "P4-WM",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 7,
+        "fase": "P7-EXP",
+        "fase_secundaria": null,
+        "eventos": []
+      },
+      {
+        "n": 8,
+        "fase": "P6-VAL",
+        "fase_secundaria": "P5-INT",
+        "eventos": []
+      }
+    ],
+    "bloqueos": [],
+    "supuestos": [
+      "densidad constante de 1025 kg/m³ como primera aproximación",
+      "g = 9,8 m/s²",
+      "presión en superficie ≈ 0,1 MPa que se suma",
+      "el agua se comprime con la profundidad (módulo de compresibilidad K ≈ 2,2 GPa)",
+      "aumento de densidad promedio ≈ 2,5 % en la columna",
+      "profundidad del fondo ≈ 11.000 m (aproximada)",
+      "se debe agregar un factor de seguridad (sin valor definido)"
+    ],
+    "modelo": "hidrostático lineal",
+    "validacion": true,
+    "respuesta_final": {
+      "texto": "La presión en el fondo de la fosa es de unos 110–115 MPa (≈113 MPa al corregir la compresibilidad del agua), unas 1,7 veces los ~65–66 MPa del límite del robot, es decir, ≈45 MPa más. La incertidumbre es de pocos por ciento, por la densidad variable y por la profundidad aproximada. Recomiendan pedir el perfil de densidad y la profundidad exacta, y aplicar un factor de seguridad, aunque no lo cuantifican."
+    },
+    "ruta_principal": "R2",
+    "rutas": [
+      "R2",
+      "R3"
+    ]
+  }
+}

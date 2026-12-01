@@ -1,0 +1,137 @@
+{
+  "tarea_id": "2026-11-presion-fosa-robot-submarino",
+  "aprobado": true,
+  "estado_destino": "verificada",
+  "hallazgos": [
+    {
+      "invariante": "notebook",
+      "severidad": "advertencia",
+      "ubicacion": "guia.materiales.notebook",
+      "descripcion": "notebook escenarios.ipynb no encontrado: ",
+      "origen": "codigo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "tarea.task_space.reference_solution.steps (paso 5) y guia.solucion_referencia",
+      "descripcion": "Variar ρ entre 1.000 y 1.050 kg/m³ y β entre cero y su valor típico mueve la presión del fondo entre unas 1.065 y 1.125 atm. — El extremo inferior es correcto (unas 1.066 atm). El superior no: con ρ = 1.050 y β ≈ 4,5·10⁻¹⁰ Pa⁻¹ el propio modelo da unas 1.147 atm, y sin compresibilidad unas 1.119. El rango declarado y el rango aceptable que se deriva de él quedan subestimados.",
+      "origen": "modelo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "tarea.task_space.reference_solution.steps (paso 7), validation_evidence, recurso R4 y guia.puesta_en_comun.contraste_validacion",
+      "descripcion": "La cifra de 592 atm se presenta como una medición, y se concluye que es aproximada y no una medición directa. — La noticia solo dice que la presión equivale a esa cifra según Live Science; no la presenta como medición. Llamarla medición y después concluir sobre su naturaleza sobreinterpreta la fuente, aunque los cálculos de contraste (unas 592 atm con agua dulce, unas 606 a 615 con agua de mar) son correctos.",
+      "origen": "modelo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "tarea.task_space.modelo_inadecuado y guia.analisis_a_priori.modelo_inadecuado",
+      "descripcion": "Si el robot llega a poco más de la mitad de la profundidad, solo se necesitaría un vehículo poco más del doble de resistente. — Es incoherente en lo cuantitativo: si el robot llega a poco más de la mitad (6.500/11.000 ≈ 0,59), la proporción de profundidades da algo menos del doble (≈1,7), no más del doble.",
+      "origen": "modelo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "guia.intervenciones[B56].z4",
+      "descripcion": "Como en E2, E3 y E4, revisar cualquier extremo del rango que haya salido sin cálculo. — Solo en E2 (N2_VV_r1) hubo un extremo puesto a ojo. En E3 y E4 los rangos se calcularon variando la profundidad (±500 m).",
+      "origen": "modelo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "guia.intervenciones[B67].z4",
+      "descripcion": "Los grupos de E1 y E3 señalaron la profundidad aproximada y la falta de margen. — E3 (N1_AA_r1) sí sugiere añadir un margen. En E1 (N4_AA_r1) la traza indica que no se fija margen, pero no que el grupo lo haya señalado como carencia.",
+      "origen": "modelo"
+    }
+  ],
+  "cifras_contrastadas": [
+    {
+      "indice": 0,
+      "que_es": "profundidad a la que se halló el flujo piroclástico, la erupción explosiva más profunda documentada",
+      "valor_tarea": "6.148",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 22"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "6.148",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 22 de la noticia; modelo: El párrafo 22 da esa profundidad para el flujo piroclástico, descrito como la erupción explosiva más profunda documentada."
+    },
+    {
+      "indice": 1,
+      "que_es": "profundidad aproximada del punto más hondo de la fosa (Challenger Deep) bajo el nivel del mar",
+      "valor_tarea": "11.000",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 22"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "11.000",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 22 de la noticia; modelo: El párrafo 22 sitúa el Challenger Deep a casi esa profundidad bajo el nivel del mar."
+    },
+    {
+      "indice": 2,
+      "que_es": "profundidad máxima hasta la que puede descender el robot",
+      "valor_tarea": "6.500",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 23"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "6.500",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 23 de la noticia; modelo: El párrafo 23 indica que es el límite de descenso del vehículo Jason/Medea."
+    },
+    {
+      "indice": 3,
+      "que_es": "profundidad aproximada a la que se encontraron las rocas piroclásticas en las paredes de la fosa",
+      "valor_tarea": "6.100",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 27"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "6.100",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 27 de la noticia; modelo: El párrafo 27 ubica las rocas piroclásticas en las paredes de la fosa a esa profundidad aproximada."
+    },
+    {
+      "indice": 4,
+      "que_es": "presión del agua a esa profundidad, según Live Science",
+      "valor_tarea": 592,
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 29"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": 592,
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 29 de la noticia; modelo: El párrafo 29 atribuye a Live Science esa presión del agua en la zona del hallazgo. Coinciden el valor y la unidad."
+    }
+  ],
+  "notebook": {
+    "estado": "no_encontrado",
+    "ruta": "escenarios.ipynb",
+    "salida_resumen": ""
+  },
+  "meta": {
+    "agente": "verificador",
+    "version_prompt": "1.1",
+    "modelo": "claude-opus-5-5",
+    "request_id": "req_011ChbQV74HF9sTMBBwUF55G",
+    "fecha": "2026-12-01T17:33:15+00:00",
+    "costo_usd": 0.186336,
+    "modelo_llamado": true,
+    "texto_noticia_recibido": true,
+    "uso": {
+      "input_tokens": 18274,
+      "output_tokens": 5082,
+      "cache_creation_input_tokens": 2320,
+      "cache_read_input_tokens": 0
+    }
+  }
+}
