@@ -1,0 +1,304 @@
+{
+  "tarea_id": "2026-11-presion-fosa-robot-submarino",
+  "evaluaciones": [
+    {
+      "iteracion": 1,
+      "version_tarea": 1,
+      "fecha": "2026-11-30T23:10:41Z",
+      "modelo": "claude-opus-5-5",
+      "version_prompt": "1.3",
+      "version_rubrica": "4.0",
+      "corridas": [
+        {
+          "n": 1,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad real: una recomendación de ingeniería. No entrega fórmula ni modelo de presión; el grupo debe construirlo.",
+                "cita": "Otro equipo de ingeniería estudia si conviene construir un vehículo capaz de llegar al fondo de la fosa para buscar depósitos parecidos, y necesita una …"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe procedimiento. Admite varios modelos defendibles: densidad constante o variable, con o sin presión atmosférica, y distintos márgenes de seguridad.",
+                "cita": "¿Qué presión tendría que resistir ese vehículo, cuánto más exigente es esa condición que la del robot actual y qué tan confiable es su estimación?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige varias decisiones del grupo: suponer la densidad del agua y su variación, decidir el margen de diseño y solicitar información pertinente.",
+                "cita": "elegir cuál usar y con qué valor es decisión del grupo."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "La exploración de fosas con robots y el diseño de vehículos para mayor profundidad son situaciones reales y plausibles fuera de la escuela.",
+                "cita": "Un equipo científico exploró con un robot submarino una gran fosa oceánica y halló rastros de una erupción explosiva a 6.148 metros de profundidad"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "El hallazgo, los datos de profundidad y la medición de presión provienen de una noticia citada. Son el núcleo de la tarea y su evidencia de contraste.",
+                "cita": "Según Live Science, a la profundidad donde se hallaron las rocas piroclásticas en las paredes de la fosa, unos 6.100 metros, la presión del agua …"
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona el modelo: profundidades, propiedades del agua y margen de diseño. También es necesario para interpretar la comparación con el robot y formular la recomendación.",
+                "cita": "los vehículos submarinos de investigación se diseñan para resistir más que la presión máxima prevista; cuánto más es una decisión del equipo de ingeniería"
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Resolver obliga a comprender la situación, simplificar (densidad, presión superficial), matematizar la presión hidrostática y calcular. Luego hay que interpretar la comparación y validar la confiabilidad; ninguna fase la deja hecha el enunciado.",
+                "cita": "cuánto más exigente es esa condición que la del robot actual y qué tan confiable es su estimación?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "Existe un dato independiente (592 atm a unos 6.100 m), no usado en la construcción del modelo, contra el cual contrastarlo.",
+                "cita": "Medición de presión informada, para contrastar el modelo después de construirlo"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto es comprensible para estudiantes universitarios. La densidad variable (integración) y el análisis de confiabilidad o sensibilidad corresponden a herramientas y demandas esperables del nivel U.",
+                "cita": "El equipo puede tratarla como un valor único o como algo que cambia hacia el fondo"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Se puede entrar con un modelo de densidad constante. El techo es alto: densidad variable con la profundidad, compresibilidad, análisis de sensibilidad y factor de seguridad justificado.",
+                "cita": "Pueden pedir información adicional."
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Las decisiones sobre densidad y margen de diseño generan soluciones comparables entre grupos. También abren preguntas sobre límites del modelo y criterios de diseño.",
+                "cita": "cuánto más es una decisión del equipo de ingeniería y se discute caso a caso."
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "La información necesaria se entrega a solicitud o se obtiene con una búsqueda simple (densidad del agua de mar, gravedad). Los recursos dejan las elecciones al grupo sin revelar el modelo de presión.",
+                "cita": "Información sobre el agua de mar que el grupo puede solicitar"
+              }
+            },
+            "total": 24,
+            "mejoras": []
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011ChZxLQcBwea2TXWqUKUEN",
+            "fecha": "2026-11-30T23:09:30+00:00",
+            "intentos": 1,
+            "costo_usd": 0.070554,
+            "avisos": [
+              "cita_recortada_25:genuino",
+              "cita_recortada_25:autenticidad"
+            ]
+          }
+        },
+        {
+          "n": 2,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad real: una recomendación de ingeniería. No entrega la fórmula de presión hidrostática ni ningún modelo listo para aplicar.",
+                "cita": "Otro equipo de ingeniería estudia si conviene construir un vehículo capaz de llegar al fondo de la fosa para buscar depósitos parecidos, y necesita una …"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe el procedimiento. Admite varios modelos defendibles: densidad constante o variable con la profundidad, con o sin presión atmosférica, y distintos márgenes de diseño.",
+                "cita": "¿Qué presión tendría que resistir ese vehículo, cuánto más exigente es esa condición que la del robot actual y qué tan confiable es su estimación?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige solicitar información, elegir y estimar la densidad, decidir si incluir la presión atmosférica y fijar un margen de seguridad. Son decisiones sustantivas de modelación.",
+                "cita": "El equipo puede tratarla como un valor único o como algo que cambia hacia el fondo; elegir cuál usar y con qué valor es decisión …"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "La exploración de fosas con vehículos y la pregunta por la presión que deben resistir son situaciones reales de la ingeniería oceánica, no un encuadre forzado.",
+                "cita": "Un equipo científico exploró con un robot submarino una gran fosa oceánica y halló rastros de una erupción explosiva a 6.148 metros de profundidad"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "La tarea declara datos de una noticia real (profundidades, hallazgo, medición de presión citada) y los usa como núcleo y como evidencia de contraste. Esa integración es sustantiva.",
+                "cita": "Según Live Science, a la profundidad donde se hallaron las rocas piroclásticas en las paredes de la fosa, unos 6.100 metros, la presión del agua …"
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona la elección de la densidad y del margen de diseño. También es necesario para comparar con el robot actual y juzgar la confiabilidad de la recomendación.",
+                "cita": "los vehículos submarinos de investigación se diseñan para resistir más que la presión máxima prevista; cuánto más es una decisión del equipo de ingeniería"
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a comprender la situación, simplificar (densidad, supuestos), matematizar la presión con la profundidad, calcular, interpretar para la recomendación y validar su confiabilidad. El enunciado no deja ninguna fase hecha.",
+                "cita": "¿Qué presión tendría que resistir ese vehículo, cuánto más exigente es esa condición que la del robot actual y qué tan confiable es su estimación?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "Existe evidencia independiente, no usada en la construcción del modelo: el dato de 592 atm a 6.100 m. Además hay mediciones públicas de la presión en fondos de fosas.",
+                "cita": "R4 (Medición de presión informada, para contrastar el modelo después de construirlo)"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto y el lenguaje son comprensibles para U. Modelar la densidad variable (dp/dz = ρ(z)g, integración) y analizar la sensibilidad para juzgar la confiabilidad corresponde a herramientas de cálculo esperables en 1°–2° año. Hay una duda leve: el modelo mínimo de densidad constante es elemental, pero la pregunta por la confiabilidad exige una crítica del modelo propia del nivel.",
+                "cita": "su densidad depende de la temperatura, la salinidad y la profundidad"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es razonable: densidad constante o escalamiento proporcional. El techo es alto: densidad dependiente de profundidad, temperatura y salinidad, compresibilidad, análisis de sensibilidad y margen de diseño. Son soluciones correctas de distinta sofisticación.",
+                "cita": "El equipo puede tratarla como un valor único o como algo que cambia hacia el fondo"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Las distintas elecciones de densidad y de margen producen resultados comparables. El contraste con R4 abre la discusión de límites del modelo, y quedan abiertas preguntas sobre el diseño del vehículo y sobre otras fosas.",
+                "cita": "cuánto más es una decisión del equipo de ingeniería y se discute caso a caso"
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "La información necesaria (densidad del agua de mar, g, profundidades) está disponible a solicitud o se obtiene con una búsqueda simple a nivel U. R2 nombra de qué depende la densidad pero deja la elección al grupo, así que no revela el modelo.",
+                "cita": "Pueden pedir información adicional."
+              }
+            },
+            "total": 24,
+            "mejoras": []
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011ChZxNeXuA8TdhDzPu1Egz",
+            "fecha": "2026-11-30T23:10:08+00:00",
+            "intentos": 1,
+            "costo_usd": 0.088494,
+            "avisos": [
+              "cita_recortada_25:genuino",
+              "cita_recortada_25:decisiones",
+              "cita_recortada_25:autenticidad"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La situación plantea una necesidad real: decidir si se construye un vehículo. Ni el enunciado ni los recursos entregan la relación presión–profundidad ni un modelo listo para aplicar.",
+                "cita": "necesita una recomendación fundamentada. ¿Qué presión tendría que resistir ese vehículo"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe el procedimiento. Admite varios modelos defendibles: densidad constante o variable, con o sin presión atmosférica, y distintos márgenes de diseño.",
+                "cita": "El equipo puede tratarla como un valor único o como algo que cambia hacia el fondo; elegir cuál usar y con qué valor es decisión …"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver la tarea exige solicitar información, elegir el valor y el tipo de densidad y formular supuestos sobre el margen de seguridad. Son decisiones de modelación sustantivas.",
+                "cita": "Pueden pedir información adicional."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "La exploración de fosas y el diseño de vehículos para resistir presiones extremas son situaciones reales y plausibles fuera de la escuela.",
+                "cita": "halló rastros de una erupción explosiva a 6.148 metros de profundidad"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "El hallazgo y sus cifras provienen de una noticia citada y son el núcleo de la tarea. Se integran como datos de la situación y como evidencia para contrastar el modelo.",
+                "cita": "Según Live Science, a la profundidad donde se hallaron las rocas piroclásticas en las paredes de la fosa, unos 6.100 metros, la presión del agua …"
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona las decisiones: cómo varía el agua de mar y qué margen de diseño usar. También es necesario para interpretar la comparación con el robot y formular la recomendación.",
+                "cita": "los vehículos submarinos de investigación se diseñan para resistir más que la presión máxima prevista"
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Para responder hay que comprender la situación, simplificar el comportamiento del agua de mar, matematizar la presión con la profundidad, calcular, interpretar la comparación y juzgar la confiabilidad. Ninguna de esas fases viene hecha en el enunciado.",
+                "cita": "cuánto más exigente es esa condición que la del robot actual y qué tan confiable es su estimación?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "Se dispone de una medición informada independiente, no usada en la construcción del modelo, con la cual contrastar la estimación a una profundidad conocida.",
+                "cita": "unos 6.100 metros, la presión del agua es de 592 atmósferas."
+              },
+              "nivel": {
+                "puntaje": 1,
+                "justificacion": "El contexto es comprensible y pertinente para el nivel universitario. Sin embargo, la tarea puede resolverse por completo con una relación proporcional entre presión y profundidad, propia de secundaria. Las herramientas de nivel U (integrar una densidad variable, compresibilidad) quedan como opción y no como exigencia. Hay duda entre 1 y 2; se asigna el menor.",
+                "cita": "¿Qué presión tendría que resistir ese vehículo, cuánto más exigente es esa condición que la del robot actual"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es bajo: basta una densidad constante con operatoria. El techo es alto: se puede modelar la densidad en función de la profundidad, integrar, analizar la sensibilidad y justificar el margen de diseño.",
+                "cita": "El equipo puede tratarla como un valor único o como algo que cambia hacia el fondo"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Las decisiones abren preguntas nuevas: la discrepancia con las 592 atm, la comparación entre modelos de densidad, la elección del margen de seguridad y la conveniencia de construir el vehículo. Además permiten comparar soluciones.",
+                "cita": "cuánto más es una decisión del equipo de ingeniería y se discute caso a caso."
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "Los datos se entregan o pueden solicitarse, y los valores típicos de densidad y de g se obtienen con una búsqueda simple. Ningún recurso entrega la fórmula ni el factor de diseño.",
+                "cita": "disponible a solicitud del grupo"
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "nivel",
+                "mejora_minima": "Agregar a la pregunta de confiabilidad que comparen su estimación con densidad constante con una en que la densidad aumenta con la profundidad (por compresibilidad), y que cuantifiquen la diferencia a 11.000 m. Así el trabajo con un modelo continuo o integral pasa a ser parte necesaria de la respuesta."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011ChZxRTZBCMLokkGa8VZo4",
+            "fecha": "2026-11-30T23:10:41+00:00",
+            "intentos": 1,
+            "costo_usd": 0.075074,
+            "avisos": [
+              "cita_recortada_25:abierta",
+              "cita_recortada_25:autenticidad"
+            ]
+          }
+        }
+      ],
+      "totales": [
+        24,
+        24,
+        23
+      ],
+      "rango_total": 1,
+      "rango_inestable": 4,
+      "evaluacion_inestable": false,
+      "mediana": {
+        "regla": "mediana por criterio (n par: mediana inferior)",
+        "total": 24,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 2,
+          "nivel": 2,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 2
+        },
+        "corrida_fuente": {
+          "genuino": 1,
+          "abierta": 1,
+          "decisiones": 1,
+          "realismo": 1,
+          "autenticidad": 1,
+          "contexto": 1,
+          "ciclo": 1,
+          "validacion": 1,
+          "nivel": 1,
+          "autodiferenciacion": 1,
+          "fecundidad": 1,
+          "recursos": 1
+        }
+      }
+    }
+  ]
+}

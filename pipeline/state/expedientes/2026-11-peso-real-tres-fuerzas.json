@@ -1,0 +1,523 @@
+{
+  "tarea_id": "2026-11-peso-real-tres-fuerzas",
+  "estado": "archivada",
+  "iteraciones": 1,
+  "artefactos": {
+    "tarea": {
+      "id": "2026-11-peso-real-tres-fuerzas",
+      "titulo": "¿Cuántos canarios votaron y cuánto pesa cada fuerza?",
+      "estado": "archivada",
+      "version": 1,
+      "fecha": "2026-11-30",
+      "noticia": {
+        "noticia_id": "2026-11-30-eldiario-que-paso-con-la-izquierda-en",
+        "medio": "elDiario.es",
+        "titulo": "¿Qué pasó con la izquierda en Canarias? Las fuerzas que integran UPC pierden 76.239 votos y Drago se hunde",
+        "fecha": "2026-11-30",
+        "url": "https://www.eldiario.es/canariasahora/politica/paso-izquierda-canarias-fuerzas-integran-upc-pierden-76-239-votos-drago-hunde_1_13706437.html",
+        "resumen_propio": "Análisis de los malos resultados de la izquierda alternativa en Canarias en las generales. La coalición UPC, que agrupa a varias fuerzas, se quedó sin escaños pese a reunir decenas de miles de votos, y Drago apenas llegó a un medio punto. El texto compara los apoyos de Podemos, Sumar y Nueva Canarias entre 2019 y 2023, repasa la confusión de los votantes sobre las siglas y señala los municipios donde UPC tuvo más respaldo.",
+        "cifras_usadas": [
+          {
+            "valor": "77.357",
+            "unidad": "votos",
+            "que_es": "votos obtenidos por UPC en las elecciones generales",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 7"
+            }
+          },
+          {
+            "valor": "7.298",
+            "unidad": "votos",
+            "que_es": "votos obtenidos por Drago en toda Canarias",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 19"
+            }
+          },
+          {
+            "valor": "0,59 %",
+            "unidad": "porcentaje",
+            "que_es": "porcentaje de votos de Drago en Canarias",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 19"
+            }
+          },
+          {
+            "valor": "34.239",
+            "unidad": "votos",
+            "que_es": "votos obtenidos por Se Acabó La Fiesta en Canarias",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 19"
+            }
+          }
+        ]
+      },
+      "nivel_principal": "S",
+      "variantes": {
+        "abajo": "S",
+        "arriba": "U"
+      },
+      "area": "sociedad_datos",
+      "contenidos_matematicos": [
+        "proporcionalidad inversa",
+        "porcentajes",
+        "estimación e intervalos por redondeo",
+        "análisis de sensibilidad",
+        "representación gráfica"
+      ],
+      "tiempo_estimado": "2 sesiones de 90 min",
+      "estudiante": {
+        "enunciado_es": "El diario informa que Drago obtuvo 7.298 votos en toda Canarias, lo que es un 0,59 % de los votos en Canarias. Otra fuerza minoritaria, Se Acabó La Fiesta, obtuvo 34.239 votos, y la coalición UPC, 77.357 votos. El texto no dice cuántas personas votaron en total. Ustedes son el equipo de datos del diario y deben preparar un gráfico que muestre el peso de cada una de las tres fuerzas entre quienes votaron en Canarias, porque algunos lectores creen que los votos de UPC son poca cosa y otros que son muchísimos. ¿Cómo mostrarían, con honestidad, el peso de cada fuerza y cuánta confianza tienen en lo que muestran? Pueden pedir información adicional.",
+        "foto_descripcion": "Ícono de un gráfico de barras con tres barras de distinta altura, sin números ni etiquetas.",
+        "recursos_a_solicitud": [
+          {
+            "id": "R2",
+            "que_es": "Dato oficial para contrastar tras modelar",
+            "contenido": "Remisión a la página oficial de resultados electorales del Ministerio del Interior, donde figura el total de votos válidos de Canarias en estas generales; el docente muestra la página cuando el grupo ya tiene su estimación.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P6-VAL",
+            "fuente": "otra fuente: Ministerio del Interior de España, web de resultados electorales"
+          },
+          {
+            "id": "R3",
+            "que_es": "Aclaración sobre la base del porcentaje",
+            "contenido": "Supuesto del escenario: el porcentaje de Drago se calculó sobre los votos válidos en Canarias. Si el grupo prefiere otra base, debe declararla y explicar qué cambia.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P2-RM",
+            "fuente": "supuesto del escenario"
+          }
+        ]
+      },
+      "variantes_detalle": {
+        "abajo": {
+          "tramo": "S1",
+          "cambios": "Se entrega como dato oficial el total de votos válidos de Canarias y se pide calcular y comparar los porcentajes de las tres fuerzas, con una explicación de qué fuerza pesa más y cuántas veces más. Se elimina la reconstrucción del total y el análisis de incertidumbre. Mismo contexto."
+        },
+        "arriba": {
+          "tramo": "U",
+          "cambios": "Se exige formalizar la incertidumbre por redondeo del porcentaje como intervalo, propagarla a los porcentajes de las otras fuerzas, comparar con el total oficial y discutir críticamente la hipótesis sobre la base de cálculo del porcentaje. Mismo contexto."
+        }
+      },
+      "recursos_de_entrada": [
+        {
+          "id": "R1",
+          "que_es": "Datos iniciales del enunciado",
+          "contenido": "Drago obtuvo 7.298 votos en toda Canarias, un 0,59 % de los votos en Canarias. Se Acabó La Fiesta obtuvo 34.239 votos. UPC obtuvo 77.357 votos.",
+          "disponibilidad": "de_entrada",
+          "fase": "P1-MRS",
+          "fuente": "noticia, párrafo 19 y párrafo 7"
+        }
+      ],
+      "mapa_ciclo": {
+        "P1-MRS": {
+          "decision": "Entender que falta el total de votantes y que el porcentaje de una fuerza permite reconstruirlo.",
+          "evidencia": "El grupo escribe qué dato falta y qué dato del texto puede ayudar a obtenerlo.",
+          "bloqueo_probable": "B12"
+        },
+        "P2-RM": {
+          "decision": "Decidir sobre qué base se calculó el porcentaje, si el redondeo importa y si se usan solo las tres fuerzas como total.",
+          "evidencia": "Lista de supuestos del grupo (base de cálculo, tratamiento del redondeo, descarte de votos de otras listas).",
+          "bloqueo_probable": "B23"
+        },
+        "P3-MM": {
+          "decision": "Plantear la relación entre votos, porcentaje y total, y definir el peso de cada fuerza como razón.",
+          "evidencia": "Ecuación o regla de tres escrita con la incógnita claramente identificada.",
+          "bloqueo_probable": "B34"
+        },
+        "P4-WM": {
+          "decision": "Calcular el total estimado, los porcentajes de cada fuerza y un rango por redondeo.",
+          "evidencia": "Tabla con total estimado, porcentajes y cotas inferior y superior.",
+          "bloqueo_probable": "B45"
+        },
+        "P5-INT": {
+          "decision": "Interpretar los resultados como peso de cada fuerza y decidir qué cifra y qué rango mostrar al lector.",
+          "evidencia": "Frase para el pie del gráfico con el porcentaje redondeado y el margen de error declarado.",
+          "bloqueo_probable": "B56"
+        },
+        "P6-VAL": {
+          "decision": "Contrastar el total estimado con el dato oficial y revisar si cambia la conclusión.",
+          "evidencia": "Comparación escrita entre el total oficial y el rango estimado, con ajuste de supuestos si no coinciden.",
+          "bloqueo_probable": "B67"
+        },
+        "P7-EXP": {
+          "decision": "Diseñar el gráfico para los lectores y decidir cómo comunicar la incertidumbre.",
+          "evidencia": "Gráfico de barras con porcentajes y nota sobre el margen de confianza.",
+          "bloqueo_probable": null
+        }
+      },
+      "task_space": {
+        "required_assumptions": [
+          "El porcentaje de Drago está calculado sobre los votos válidos de Canarias.",
+          "El 0,59 % está redondeado a dos decimales, por lo que el total real puede variar dentro de un rango.",
+          "Las tres fuerzas compiten en la misma elección y sus votos se miden en la misma base de total.",
+          "Los votos de las demás listas, en blanco y nulos explican la diferencia entre las tres fuerzas y el total."
+        ],
+        "reference_solution": {
+          "steps": "1) Total estimado: 7.298 / 0,0059 ≈ 1.236.900 votos. 2) Porcentajes: UPC 77.357 / 1.236.900 ≈ 6,25 %; Se Acabó La Fiesta 34.239 / 1.236.900 ≈ 2,77 %; Drago 0,59 %. 3) Sensibilidad por redondeo: el porcentaje real está entre 0,585 % y 0,595 %, y el total entre 1.226.500 y 1.247.500 votos, aproximadamente. 4) Con ese rango: UPC entre 6,2 % y 6,3 %; Se Acabó La Fiesta entre 2,7 % y 2,8 %. 5) Alternativa por razón: UPC ≈ 10,6 veces los votos de Drago (77.357 / 7.298) y Se Acabó La Fiesta ≈ 4,7 veces. 6) Contraste con el total oficial de votos válidos. 7) Gráfico con porcentajes y rango.",
+          "result": "Total de votos válidos en Canarias del orden de 1,24 millones; UPC ≈ 6,25 % (unas 1 de cada 16 personas que votaron), Se Acabó La Fiesta ≈ 2,8 % y Drago 0,59 %.",
+          "acceptable_range": "Total entre 1,23 y 1,25 millones de votos; UPC entre 6,2 % y 6,3 %; Se Acabó La Fiesta entre 2,7 % y 2,8 %."
+        },
+        "routes": [
+          {
+            "id": "R1",
+            "nombre": "Regla de tres sobre el porcentaje conocido",
+            "nivel": "S1",
+            "modelo": "Total = votos de Drago / 0,0059; porcentaje de cada fuerza = sus votos / total.",
+            "resultado": "Total ≈ 1.236.900; UPC ≈ 6,25 %; Se Acabó La Fiesta ≈ 2,77 %."
+          },
+          {
+            "id": "R2",
+            "nombre": "Razón entre fuerzas sin estimar el total",
+            "nivel": "S1",
+            "modelo": "Peso de cada fuerza = 0,59 % × (votos de la fuerza / votos de Drago).",
+            "resultado": "UPC ≈ 6,25 %; Se Acabó La Fiesta ≈ 2,77 %."
+          },
+          {
+            "id": "R3",
+            "nombre": "Intervalo por redondeo",
+            "nivel": "S2",
+            "modelo": "Cotas del porcentaje de Drago (0,585 % a 0,595 %) propagadas al total y a los porcentajes de las otras fuerzas.",
+            "resultado": "Total entre 1.226.500 y 1.247.500; UPC entre 6,2 % y 6,3 %."
+          },
+          {
+            "id": "R4",
+            "nombre": "Representación pictográfica de uno de cada n votantes",
+            "nivel": "P",
+            "modelo": "Equivalencia 1 de cada n votantes = 100 / porcentaje, para comunicar a lectores no expertos.",
+            "resultado": "UPC ≈ 1 de cada 16; Se Acabó La Fiesta ≈ 1 de cada 36; Drago ≈ 1 de cada 170."
+          }
+        ],
+        "modelo_inadecuado": {
+          "id": "RX",
+          "por_que_falla": "Sumar solo los votos de las tres fuerzas (≈ 118.894) y usarlo como total da a UPC un 65 % del total. Ignora a todas las demás listas y contradice el 0,59 % de Drago, que implica un total mucho mayor."
+        },
+        "validation_evidence": "El total oficial de votos válidos de Canarias en estas generales, publicado por el Ministerio del Interior, que el grupo contrasta con su rango estimado después de modelar. No se usa para construir el modelo; si el total oficial cae fuera del rango, se revisa la base del porcentaje o la suposición sobre el redondeo.",
+        "agent_visibility": {
+          "students": [
+            "enunciado_es",
+            "foto_descripcion",
+            "recursos_a_solicitud"
+          ],
+          "coder": [
+            "enunciado_es",
+            "task_space"
+          ],
+          "guide": [
+            "all"
+          ]
+        }
+      },
+      "rubrica_rub01": {
+        "total": 22,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 2,
+          "nivel": 1,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 1
+        }
+      },
+      "rubrica_rub02": {
+        "P": null,
+        "S": null,
+        "U": null
+      },
+      "modelo_y_prompt": {
+        "diseñador": "claude-sonnet-5-5",
+        "version_prompt": "1.1",
+        "version_rubrica": "4.0"
+      },
+      "sub_tramo": "S2"
+    },
+    "noticia": {
+      "id": "2026-11-30-eldiario-que-paso-con-la-izquierda-en",
+      "medio_id": "eldiario",
+      "medio": "elDiario.es",
+      "idioma": "es",
+      "titulo": "¿Qué pasó con la izquierda en Canarias? Las fuerzas que integran UPC pierden 76.239 votos y Drago se hunde",
+      "fecha": "2026-11-30",
+      "url": "https://www.eldiario.es/canariasahora/politica/paso-izquierda-canarias-fuerzas-integran-upc-pierden-76-239-votos-drago-hunde_1_13706437.html",
+      "area": "sociedad_datos",
+      "resumen_propio": "Análisis de los malos resultados de la izquierda alternativa en Canarias en las generales. La coalición UPC, que agrupa a varias fuerzas, se quedó sin escaños pese a reunir decenas de miles de votos, y Drago apenas llegó a un medio punto. El texto compara los apoyos de Podemos, Sumar y Nueva Canarias entre 2019 y 2023, repasa la confusión de los votantes sobre las siglas y señala los municipios donde UPC tuvo más respaldo.",
+      "cifras": [
+        {
+          "valor": "77.357",
+          "unidad": "votos",
+          "que_es": "votos obtenidos por UPC en las elecciones generales",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 7"
+          }
+        },
+        {
+          "valor": "76.239",
+          "unidad": "votos",
+          "que_es": "votos perdidos por Sumar y Nueva Canarias entre 2023 y ahora",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 11"
+          }
+        },
+        {
+          "valor": "153.596",
+          "unidad": "votos",
+          "que_es": "votos sumados por Sumar y Nueva Canarias en 2023",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 11"
+          }
+        },
+        {
+          "valor": "124.289",
+          "unidad": "votos",
+          "que_es": "votos de Nueva Canarias en coalición con Coalición Canaria en noviembre de 2019",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 10"
+          }
+        },
+        {
+          "valor": "18.511",
+          "unidad": "votos",
+          "que_es": "votos de UPC en Las Palmas de Gran Canaria",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 14"
+          }
+        },
+        {
+          "valor": "7.463",
+          "unidad": "votos",
+          "que_es": "votos de UPC en La Laguna",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 15"
+          }
+        },
+        {
+          "valor": "7.298",
+          "unidad": "votos",
+          "que_es": "votos obtenidos por Drago en toda Canarias",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 19"
+          }
+        },
+        {
+          "valor": "0,59 %",
+          "unidad": "porcentaje",
+          "que_es": "porcentaje de votos de Drago en Canarias",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 19"
+          }
+        },
+        {
+          "valor": "34.239",
+          "unidad": "votos",
+          "que_es": "votos obtenidos por Se Acabó La Fiesta en Canarias",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 19"
+          }
+        }
+      ],
+      "recuperada_en": "2026-11-30T22:38:59Z",
+      "filtro": {
+        "version_rubrica": "4.0",
+        "puntajes": {
+          "genuino": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "validacion": 2
+        },
+        "total": 10,
+        "pasa": true,
+        "justificacion": "Noticia con una pregunta real sobre el declive electoral de la izquierda canaria, cifras de votos utilizables y datos oficiales para contrastar. Su potencial de modelamiento es alto, aunque exige seleccionar y depurar datos entre coaliciones cambiantes."
+      }
+    },
+    "evaluacion": {
+      "tarea_id": "2026-11-peso-real-tres-fuerzas",
+      "fecha": "2026-11-30T23:00:31Z",
+      "rub01": {
+        "version_rubrica": "4.0",
+        "criterios": {
+          "genuino": {
+            "puntaje": 2,
+            "justificacion": "Hay una necesidad editorial real y no se entrega ninguna regla ni modelo. La mención de que falta el total orienta, pero no da el procedimiento, así que corresponde 2.",
+            "cita": "deben preparar un gráfico que muestre el peso de cada una de las tres fuerzas entre quienes votaron en Canarias"
+          },
+          "abierta": {
+            "puntaje": 2,
+            "justificacion": "La pregunta no prescribe el método. Admite varias representaciones y bases (porcentaje sobre el total, comparación entre fuerzas, rango de incertidumbre) y no hay instrucciones posteriores que encaucen.",
+            "cita": "¿Cómo mostrarían, con honestidad, el peso de cada fuerza y cuánta confianza tienen en lo que muestran?"
+          },
+          "decisiones": {
+            "puntaje": 2,
+            "justificacion": "Resolver exige estimar el total a partir del 0,59 %, decidir la base del porcentaje, considerar el redondeo y elegir qué mostrar, o solicitar información.",
+            "cita": "El texto no dice cuántas personas votaron en total."
+          },
+          "realismo": {
+            "puntaje": 2,
+            "justificacion": "Preparar un gráfico de resultados electorales ante lecturas encontradas del público es una práctica periodística real y plausible.",
+            "cita": "Ustedes son el equipo de datos del diario"
+          },
+          "autenticidad": {
+            "puntaje": 2,
+            "justificacion": "Las cifras provienen de una noticia y constituyen el núcleo de la tarea, junto con la remisión a resultados oficiales.",
+            "cita": "El diario informa que Drago obtuvo 7.298 votos en toda Canarias, lo que es un 0,59 % de los votos en Canarias."
+          },
+          "contexto": {
+            "puntaje": 2,
+            "justificacion": "El contexto condiciona decisiones (base de votos válidos, qué comparar) y es necesario para interpretar el gráfico y juzgar su honestidad y confianza.",
+            "cita": "porque algunos lectores creen que los votos de UPC son poca cosa y otros que son muchísimos"
+          },
+          "ciclo": {
+            "puntaje": 2,
+            "justificacion": "Responder obliga a comprender los datos y simplificar (base, redondeo), modelar proporcionalmente, calcular y volver a la situación para interpretar el peso y juzgar la confianza; ninguna fase viene hecha.",
+            "cita": "¿Cómo mostrarían, con honestidad, el peso de cada fuerza y cuánta confianza tienen en lo que muestran?"
+          },
+          "validacion": {
+            "puntaje": 2,
+            "justificacion": "Existe evidencia independiente accesible (el total oficial) para contrastar la estimación del total y los porcentajes derivados.",
+            "cita": "donde figura el total de votos válidos de Canarias en estas generales"
+          },
+          "nivel": {
+            "puntaje": 1,
+            "justificacion": "El núcleo matemático (proporcionalidad y porcentajes) corresponde a P/S1 y queda bajo lo esperable en S2. El contexto electoral canario puede ser poco significativo para el grupo. Hay duda con 2, porque el análisis de confianza por redondeo se acerca a la sensibilidad informal de S2; se elige el menor.",
+            "cita": "Drago obtuvo 7.298 votos en toda Canarias, un 0,59 % de los votos en Canarias."
+          },
+          "autodiferenciacion": {
+            "puntaje": 2,
+            "justificacion": "Se puede entrar con una simple regla de tres. Admite soluciones más sofisticadas: intervalos por redondeo del 0,59 %, comparación de bases y discusión de escalas en el gráfico.",
+            "cita": "cuánta confianza tienen en lo que muestran"
+          },
+          "fecundidad": {
+            "puntaje": 2,
+            "justificacion": "Permite comparar gráficos y bases entre grupos y abre preguntas sobre representaciones engañosas, incertidumbre y el contraste con el dato oficial.",
+            "cita": "¿Cómo mostrarían, con honestidad, el peso de cada fuerza"
+          },
+          "recursos": {
+            "puntaje": 1,
+            "justificacion": "La información está disponible o puede solicitarse sin revelar el cálculo. Sin embargo, el ícono sugiere de antemano la forma de representación (barras de solo tres fuerzas), una decisión que la pregunta deja a los estudiantes; es sobreorientación parcial. Hay duda con 2; se elige el menor.",
+            "cita": "Ícono de un gráfico de barras con tres barras de distinta altura, sin números ni etiquetas."
+          }
+        },
+        "total": 22,
+        "mejoras": [
+          {
+            "criterio": "nivel",
+            "mejora_minima": "Pedir que el grupo cuantifique cómo varía el total estimado y cada porcentaje según el redondeo del 0,59 % y la base elegida (válidos vs. emitidos), presentando ese rango en el gráfico. Así la demanda se ajusta a la sensibilidad informal esperable en S2."
+          },
+          {
+            "criterio": "recursos",
+            "mejora_minima": "Reemplazar el ícono del gráfico de barras de tres barras por una imagen neutra (por ejemplo, la portada de la noticia), para no sugerir el tipo de representación."
+          }
+        ]
+      },
+      "reproducibilidad": {
+        "agentes": {
+          "disenador": {
+            "modelo": "claude-sonnet-5-5",
+            "version_modelo": "claude-sonnet-5-5",
+            "costo_usd": 0.352947,
+            "version_prompt": "1.1"
+          },
+          "evaluador": {
+            "modelo": "claude-opus-5-5",
+            "version_modelo": "claude-opus-5-5",
+            "costo_usd": 0.257938,
+            "version_prompt": "1.3"
+          },
+          "filtro": {
+            "modelo": "claude-haiku-5-5",
+            "version_modelo": "claude-haiku-5-5",
+            "costo_usd": 0.000398,
+            "version_prompt": "1.0"
+          }
+        },
+        "version_prompt": {
+          "disenador": "1.1",
+          "evaluador": "1.3",
+          "filtro": "1.0"
+        },
+        "version_rubrica": "4.0",
+        "version_MAR03": "1.0",
+        "version_MED01": "1.5",
+        "diseno_simulador": null,
+        "fecha": "2026-11-30T23:00:31Z",
+        "costo_usd": 0.611283
+      }
+    }
+  },
+  "historial": [
+    {
+      "fecha": "2026-11-30T22:56:48+00:00",
+      "de": null,
+      "a": "borrador"
+    },
+    {
+      "fecha": "2026-11-30T23:00:31+00:00",
+      "de": "borrador",
+      "a": "evaluada",
+      "iteracion": 1,
+      "rub01_total": 22
+    },
+    {
+      "fecha": "2026-11-30T23:00:31+00:00",
+      "de": "evaluada",
+      "a": "archivada",
+      "motivo": "candidato no elegido: RUB01 22/24 frente a 24/24 de 2026-11-cuanto-apoyo-perdio-la-izquierda (2 candidatos por noticia; se sigue con el mejor)"
+    }
+  ],
+  "marcas": {
+    "ciclo_id": "ciclo_20261130T223859418357Z",
+    "noticia_id": "2026-11-30-eldiario-que-paso-con-la-izquierda-en",
+    "nivel_objetivo": "S",
+    "agentes": {
+      "disenador": {
+        "modelo": "claude-sonnet-5-5",
+        "versiones_modelo": [
+          "claude-sonnet-5-5"
+        ],
+        "costo_usd": 0.352947,
+        "llamadas": 2
+      },
+      "filtro": {
+        "modelo": "claude-haiku-5-5",
+        "versiones_modelo": [
+          "claude-haiku-5-5"
+        ],
+        "costo_usd": 0.000398,
+        "llamadas": 1
+      },
+      "evaluador": {
+        "modelo": "claude-opus-5-5",
+        "versiones_modelo": [
+          "claude-opus-5-5"
+        ],
+        "costo_usd": 0.257938,
+        "llamadas": 3
+      }
+    },
+    "costos_compartidos": [
+      "disenador",
+      "filtro"
+    ],
+    "version_MAR03": "1.0",
+    "evaluacion_inestable": false,
+    "evaluacion_rango_total": 1,
+    "evaluacion_corridas": "pipeline/state/trabajo/2026-11-peso-real-tres-fuerzas/evaluacion_corridas.json"
+  }
+}
