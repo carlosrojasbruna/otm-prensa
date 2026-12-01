@@ -1,0 +1,204 @@
+{
+  "tarea_id": "2026-11-presion-fosa-robot-submarino",
+  "diseno": "diseno_otm",
+  "corridas": 6,
+  "modelo": "claude-sonnet-5-5",
+  "costo_usd": 0.6173,
+  "por_corrida": [
+    {
+      "id": "N1_VV_r1",
+      "perfil": {
+        "nivel_edad": "U",
+        "nivel": "N1",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P1-MRS",
+        "P3-MM",
+        "P4-WM",
+        "P5-INT",
+        "P4-WM",
+        "P6-VAL",
+        "P4-WM",
+        "P6-VAL",
+        "P7-EXP",
+        "P5-INT"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "densidad del agua 1000 kg/m³ (primer cálculo)",
+        "densidad del agua de mar 1025 kg/m³",
+        "gravedad 9,8 m/s²",
+        "una atmósfera por cada 10 m de profundidad",
+        "la densidad podría aumentar con la profundidad (no cuantificado)",
+        "densidad y gravedad iguales en ambas profundidades para la razón",
+        "profundidad del fondo incierta ±500 m"
+      ],
+      "modelo": "lineal (hidrostático)",
+      "respuesta_final": "La presión en el fondo de la fosa es de unos 110 millones de Pa (±5 millones), entre 1,6 y 1,8 veces la presión que soporta el robot en su límite (≈1,7). Supuestos declarados: densidad de 1025 kg/m³ y profundidad de 11.000 ± 500 m. Además, el par pide la densidad real a profundidad para ajustar la estimación. El par no suma la presión atmosférica ni define un margen de seguridad para la presión de diseño. Plantea la compresibilidad del agua solo de forma cualitativa y no recibe la medición de contraste.",
+      "validacion": true,
+      "archivo": "N1_VV_r1.json",
+      "costo_usd": 0.123636
+    },
+    {
+      "id": "N1_AA_r1",
+      "perfil": {
+        "nivel_edad": "U",
+        "nivel": "N1",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P3-MM",
+        "P2-RM",
+        "P4-WM",
+        "P5-INT",
+        "P6-VAL",
+        "P7-EXP",
+        "P6-VAL"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "densidad del agua de mar constante (1025 kg/m³)",
+        "g = 9,8 m/s²",
+        "presión atmosférica despreciable (0,1 MPa)",
+        "profundidad del fondo aproximada (11.000 ± 500 m)",
+        "la densidad aumenta con la profundidad (presión real algo mayor)"
+      ],
+      "modelo": "hidrostático lineal",
+      "respuesta_final": "El vehículo tendría que resistir unos 110 MPa (entre 105 y 116 MPa), calculados con P = ρ·g·h, ρ = 1025 kg/m³ y g = 9,8 m/s². Eso es unas 1,7 veces los 65 MPa del robot. La incertidumbre proviene sobre todo de la profundidad aproximada (±500 m, ±5 %); ρ y g la cambian menos del 1 %. La presión real sería algo mayor porque la densidad aumenta con la profundidad. Se sugiere agregar un margen de seguridad por encima de 116 MPa, sin cuantificarlo.",
+      "validacion": true,
+      "archivo": "N1_AA_r1.json",
+      "costo_usd": 0.113064
+    },
+    {
+      "id": "N2_VV_r1",
+      "perfil": {
+        "nivel_edad": "U",
+        "nivel": "N2",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P1-MRS",
+        "P2-RM",
+        "P4-WM",
+        "P6-VAL",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "presión aumenta parejo con la profundidad (1 atm cada 10 m)",
+        "se suma 1 atm de la superficie",
+        "el agua del fondo está más comprimida y pesa más (efecto cualitativo)",
+        "la profundidad de 11.000 m es aproximada"
+      ],
+      "modelo": "lineal",
+      "respuesta_final": "Unas 1100 atm en el fondo de la fosa, o algo más según cuánto se comprima el agua; cerca de 1,7 veces las ~650 atm del límite del robot; con el dato de densidad se afinaría la estimación.",
+      "validacion": true,
+      "archivo": "N2_VV_r1.json",
+      "costo_usd": 0.092348
+    },
+    {
+      "id": "N3_AA_r1",
+      "perfil": {
+        "nivel_edad": "U",
+        "nivel": "N3",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P3-MM",
+        "P4-WM",
+        "P6-VAL",
+        "P4-WM",
+        "P6-VAL",
+        "P7-EXP",
+        "P6-VAL"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "densidad constante de 1025 kg/m³ como primera aproximación",
+        "g = 9,8 m/s²",
+        "presión en superficie ≈ 0,1 MPa que se suma",
+        "el agua se comprime con la profundidad (módulo de compresibilidad K ≈ 2,2 GPa)",
+        "aumento de densidad promedio ≈ 2,5 % en la columna",
+        "profundidad del fondo ≈ 11.000 m (aproximada)",
+        "se debe agregar un factor de seguridad (sin valor definido)"
+      ],
+      "modelo": "hidrostático lineal",
+      "respuesta_final": "La presión en el fondo de la fosa es de unos 110–115 MPa (≈113 MPa al corregir la compresibilidad del agua), unas 1,7 veces los ~65–66 MPa del límite del robot, es decir, ≈45 MPa más. La incertidumbre es de pocos por ciento, por la densidad variable y por la profundidad aproximada. Recomiendan pedir el perfil de densidad y la profundidad exacta, y aplicar un factor de seguridad, aunque no lo cuantifican.",
+      "validacion": true,
+      "archivo": "N3_AA_r1.json",
+      "costo_usd": 0.094444
+    },
+    {
+      "id": "N4_VV_r1",
+      "perfil": {
+        "nivel_edad": "U",
+        "nivel": "N4",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P2-RM",
+        "P4-WM",
+        "P5-INT",
+        "P6-VAL",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "fosa como columna vertical de agua",
+        "densidad del agua constante",
+        "densidad 1025 kg/m³",
+        "gravedad 9,8 m/s²",
+        "presión atmosférica de 0,1 MPa que se suma",
+        "el agua se comprime y el modelo con densidad constante subestima",
+        "densidad media de 1040-1050 kg/m³ como variante",
+        "profundidad de 11.000 m ± 300 m"
+      ],
+      "modelo": "hidrostático lineal",
+      "respuesta_final": "A 11.000 m la presión sería de unos 110-114 MPa (≈1.100 atm), cerca de 1,7 veces los ~65 MPa del robot, es decir, un 70 % más. La estimación es razonable (±3-4 %, por la densidad y por la profundidad aproximada), pero faltan la profundidad exacta y el perfil de densidad, así que recomiendan diseñar con margen de seguridad.",
+      "validacion": true,
+      "archivo": "N4_VV_r1.json",
+      "costo_usd": 0.088244
+    },
+    {
+      "id": "N4_AA_r1",
+      "perfil": {
+        "nivel_edad": "U",
+        "nivel": "N4",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P3-MM",
+        "P4-WM",
+        "P6-VAL",
+        "P5-INT",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "presión atmosférica en superficie sumada a la del agua",
+        "densidad del agua de mar de 1025 kg/m³ en el modelo base",
+        "gravedad de 9,8 m/s² (con leve variación ignorada)",
+        "densidad aumenta con la presión según un módulo de compresibilidad de 2,2 GPa",
+        "densidad promedio corregida en un 2,5 %",
+        "incertidumbre de ±3-5 % por K variable, temperatura, salinidad y profundidad aproximada"
+      ],
+      "modelo": "hidrostático lineal con corrección por compresibilidad",
+      "respuesta_final": "Presión en el fondo ≈1,13·10⁸ Pa (≈1.120 atm, ±3-5 %), unas 1,7 veces los ≈6,6·10⁷ Pa del límite del robot; recomendación condicionada a pedir el perfil de densidad, más evidencia de depósitos bajo 6.500 m y los costos del vehículo. No se fija un margen de seguridad ni una presión de diseño.",
+      "validacion": true,
+      "archivo": "N4_AA_r1.json",
+      "costo_usd": 0.105516
+    }
+  ],
+  "agregado": {
+    "pct_bloqueo_por_transicion": {},
+    "modelos_observados": {
+      "lineal (hidrostático)": 1,
+      "hidrostático lineal": 3,
+      "lineal": 1,
+      "hidrostático lineal con corrección por compresibilidad": 1
+    },
+    "pct_validan": 1.0
+  },
+  "fecha": "2026-12-01T17:30:11Z"
+}
