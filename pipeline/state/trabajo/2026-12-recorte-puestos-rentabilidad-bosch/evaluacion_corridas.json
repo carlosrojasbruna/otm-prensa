@@ -1,0 +1,304 @@
+{
+  "tarea_id": "2026-12-recorte-puestos-rentabilidad-bosch",
+  "evaluaciones": [
+    {
+      "iteracion": 1,
+      "version_tarea": 1,
+      "fecha": "2026-12-07T23:15:31Z",
+      "modelo": "claude-opus-5-5",
+      "version_prompt": "1.3",
+      "version_rubrica": "4.0",
+      "corridas": [
+        {
+          "n": 1,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad real: evaluar si el plan basta. No entrega ninguna regla ni modelo para relacionar ahorros, ventas y márgenes.",
+                "cita": "¿Es razonable que este ajuste de costes sirva para recuperar la rentabilidad perdida? Elaboren una postura fundamentada."
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta admite varios caminos defendibles: comparar con la caída del beneficio del grupo o con la pérdida de margen de Movilidad, anualizar o no, considerar costos de indemnización. No prescribe ningún procedimiento.",
+                "cita": "Ustedes son analistas contratados por un sindicato de trabajadores. ¿Es razonable que este ajuste de costes sirva para recuperar la rentabilidad perdida?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Hay que decidir varias cosas: qué rentabilidad se busca recuperar (la del grupo o la de la división), cómo anualizar datos semestrales, en qué plazo llegan los ahorros y si se descuentan las indemnizaciones. También hay que seleccionar datos y solicitar información.",
+                "cita": "generar ahorros por 2.500 millones de euros"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Se trata de una situación empresarial real. Es plausible que un sindicato encargue el análisis de un plan de despidos.",
+                "cita": "Bosch, gran empresa alemana de tecnología, vendió 46.400 millones de euros en el primer semestre de este año"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos provienen de información noticiosa sobre resultados reales de la empresa y forman el núcleo de la tarea; no fueron fabricados para enseñar el contenido.",
+                "cita": "Su división de Movilidad facturó 27.800 millones de euros, con una caída de 0,5%, y su margen operativo bajó de 5,8% a 4,7%."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona las decisiones del modelo (gradualidad de los ahorros, costos del ajuste, plazo). También es necesario para juzgar qué significa «razonable» desde la perspectiva del sindicato.",
+                "cita": "el plan tiene costos iniciales por indemnizaciones que la empresa no ha detallado"
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a recorrer todas las fases: comprender los indicadores, simplificar (periodo, horizonte), matematizar la brecha de beneficio, calcular y volver al contexto para sostener y juzgar una postura. Ninguna fase viene resuelta en el enunciado.",
+                "cita": "¿Es razonable que este ajuste de costes sirva para recuperar la rentabilidad perdida? Elaboren una postura fundamentada."
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "Hay evidencia independiente accesible: los resultados posteriores de la empresa permiten contrastar si el margen efectivamente se recupera.",
+                "cita": "Bosch publica informes de resultados periódicos con ventas y beneficio operativo del grupo y de sus divisiones"
+              },
+              "nivel": {
+                "puntaje": 1,
+                "justificacion": "La matemática requerida (porcentajes, tasas, comparación de escenarios) está al alcance del nivel S. Sin embargo, «margen operativo» y «beneficio operativo» son términos financieros que no se definen y pueden dificultar la comprensión en el tramo inicial de S. Dudé entre 1 y 2; asigno el menor.",
+                "cita": "su margen operativo bajó de 5,8% a 4,7%"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es razonable: basta comparar los ahorros con la caída de 100 millones en el beneficio. El techo es alto: se puede anualizar, modelar la gradualidad de los ahorros, descontar indemnizaciones o analizar la sensibilidad a la división considerada.",
+                "cita": "Pueden pedir información adicional."
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Las decisiones abren preguntas nuevas: el ahorro implícito por puesto, el plazo de recuperación, si el ajuste es proporcional al problema. También permiten comparar posturas entre grupos y los límites de cada modelo.",
+                "cita": "eliminar 13.000 puestos de trabajo adicionales en los próximos años"
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "La información necesaria está en el enunciado o disponible a solicitud. Las aclaraciones aportan datos del escenario sin revelar cómo comparar ahorros y rentabilidad.",
+                "cita": "R5 (Aclaración sobre cómo se obtienen los ahorros), disponible a solicitud del grupo"
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "nivel",
+                "mejora_minima": "Agregar un recurso disponible a solicitud que defina brevemente «beneficio operativo» y «margen operativo» (beneficio operativo dividido por ventas), sin indicar cómo usarlos para responder."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011ChoDP6br2c4ApPWnnqJDV",
+            "fecha": "2026-12-07T23:14:31+00:00",
+            "intentos": 1,
+            "costo_usd": 0.071854,
+            "avisos": []
+          }
+        },
+        {
+          "n": 2,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La situación plantea una necesidad real: el sindicato debe juzgar si el plan basta. No se entrega ninguna regla ni modelo para comparar ahorros con la rentabilidad perdida.",
+                "cita": "¿Es razonable que este ajuste de costes sirva para recuperar la rentabilidad perdida? Elaboren una postura fundamentada."
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe procedimiento. Admite varios modelos defendibles: comparar con la caída del beneficio del grupo, con la caída del margen de Movilidad o con una proyección plurianual.",
+                "cita": "Ustedes son analistas contratados por un sindicato de trabajadores. ¿Es razonable que este ajuste de costes sirva para recuperar la rentabilidad perdida?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Hay que decidir qué significa «rentabilidad perdida» (grupo o Movilidad, margen o beneficio), anualizar datos semestrales y suponer el ritmo de los ahorros y los costos de indemnización. También hay que seleccionar datos y pedir aclaraciones.",
+                "cita": "generar ahorros por 2.500 millones de euros"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Se trata de un hecho empresarial real. Un análisis sindical del plan de ajuste es una práctica plausible fuera de la escuela.",
+                "cita": "Bosch, gran empresa alemana de tecnología, vendió 46.400 millones de euros en el primer semestre de este año"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos de resultados y del plan de ajuste provienen de información real de la empresa. Constituyen el núcleo de la tarea.",
+                "cita": "la empresa prevé eliminar 13.000 puestos de trabajo adicionales en los próximos años y generar ahorros por 2.500 millones de euros"
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona qué rentabilidad se considera, cómo se distribuyen los ahorros en el tiempo y cómo se interpreta la postura desde la perspectiva sindical. No puede abandonarse tras calcular.",
+                "cita": "Su división de Movilidad facturó 27.800 millones de euros, con una caída de 0,5%, y su margen operativo bajó de 5,8% a 4,7%."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a comprender los indicadores, simplificar (anualizar, elegir el referente), matematizar la brecha de beneficio, calcular y volver a la situación para juzgar la razonabilidad. Ninguna fase viene hecha.",
+                "cita": "¿Es razonable que este ajuste de costes sirva para recuperar la rentabilidad perdida? Elaboren una postura fundamentada."
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "Hay evidencia independiente accesible: los resultados posteriores permiten contrastar si el margen efectivamente se recupera.",
+                "cita": "Bosch publica informes de resultados periódicos con ventas y beneficio operativo del grupo y de sus divisiones"
+              },
+              "nivel": {
+                "puntaje": 1,
+                "justificacion": "La matemática requerida (porcentajes, tasas, comparación de cantidades) está al alcance de S. Sin embargo, términos financieros como «beneficio operativo» y «margen operativo» aparecen sin explicación y pueden ser poco comprensibles en el tramo inferior de S (13–15 años). Por esa duda entre 1 y 2 asigno el menor.",
+                "cita": "su beneficio operativo fue de 2.200 millones"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Hay un piso razonable: comparar 2.500 millones con la caída de 100 millones del beneficio, con operatoria básica. Hay un techo alto: proyección plurianual con ahorros graduales, indemnizaciones, conciliación entre datos de Movilidad y del grupo, y sensibilidad a las ventas.",
+                "cita": "Pueden pedir información adicional."
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Las soluciones abren preguntas nuevas: ahorro implícito por puesto eliminado, alternativas al recorte, si la caída se debe a costes o a ventas. También permiten comparar posturas y límites de los supuestos.",
+                "cita": "Ustedes son analistas contratados por un sindicato de trabajadores."
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "Los datos necesarios están en el enunciado y las aclaraciones se entregan solo a solicitud. Aclaran el escenario sin revelar cómo comparar ahorros con la rentabilidad perdida.",
+                "cita": "los ahorros se alcanzan de forma gradual a lo largo del plan y, una vez completado, se mantienen cada año"
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "nivel",
+                "mejora_minima": "Agregar como recurso a solicitud una breve definición de «beneficio operativo» y «margen operativo» (beneficio sobre ventas, en %). Alternativamente, declarar el sub-tramo S2."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011ChoDRGP229f6H57jqSpef",
+            "fecha": "2026-12-07T23:14:59+00:00",
+            "intentos": 1,
+            "costo_usd": 0.068434,
+            "avisos": []
+          }
+        },
+        {
+          "n": 3,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad real, que es juzgar si el plan alcanza, y no entrega ninguna regla ni modelo para comparar ahorros con rentabilidad perdida.",
+                "cita": "¿Es razonable que este ajuste de costes sirva para recuperar la rentabilidad perdida? Elaboren una postura fundamentada."
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "No prescribe procedimiento. Admite varios modelos defendibles: comparar con la caída del beneficio del grupo o con la del margen de Movilidad, anualizar o no, considerar indemnizaciones y plazos.",
+                "cita": "Elaboren una postura fundamentada. Pueden pedir información adicional."
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Hay que decidir qué es la «rentabilidad perdida» (grupo o Movilidad), si los ahorros son anuales o totales, cómo pasar de semestre a año y qué plazo suponer. Son supuestos y selecciones de datos sustantivos.",
+                "cita": "generar ahorros por 2.500 millones de euros"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Es una situación empresarial real. El rol de analistas de un sindicato es plausible y no se percibe forzado.",
+                "cita": "la empresa prevé eliminar 13.000 puestos de trabajo adicionales en los próximos años"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos financieros reales de la empresa y su plan de ajuste son el núcleo de la tarea. No fueron creados para enseñar contenido.",
+                "cita": "Bosch, gran empresa alemana de tecnología, vendió 46.400 millones de euros en el primer semestre de este año"
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona las decisiones: ahorros graduales, costos iniciales y diferencia entre grupo y división. También es necesario para interpretar qué significa «razonable» desde la postura del sindicato.",
+                "cita": "el plan tiene costos iniciales por indemnizaciones que la empresa no ha detallado"
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a comprender los indicadores, simplificar (periodo, alcance), matematizar la pérdida en euros, calcular y volver a la situación para juzgar la postura. Ninguna fase queda hecha por el enunciado.",
+                "cita": "¿Es razonable que este ajuste de costes sirva para recuperar la rentabilidad perdida?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "Existe evidencia independiente posterior y accesible para contrastar si el margen efectivamente se recupera.",
+                "cita": "Bosch publica informes de resultados periódicos con ventas y beneficio operativo del grupo y de sus divisiones"
+              },
+              "nivel": {
+                "puntaje": 1,
+                "justificacion": "La matemática (porcentajes, tasas, comparar escenarios) está al alcance de S. Sin embargo, vocabulario como «margen operativo» y «beneficio operativo» no se explica en ningún recurso y puede requerir ajustes menores para el tramo inferior de S. Por la duda entre 1 y 2 se asigna el menor.",
+                "cita": "su margen operativo bajó de 5,8% a 4,7%"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Hay un piso accesible: comparar 2.500 millones con la caída de 100 millones. El techo es alto: calcular la pérdida de margen en Movilidad, anualizar, incorporar gradualidad e indemnizaciones o analizar la sensibilidad al plazo.",
+                "cita": "Su división de Movilidad facturó 27.800 millones de euros, con una caída de 0,5%"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Los distintos modelos llevan a posturas comparables y abren preguntas: si el problema es de costos o de demanda, el costo por puesto, los plazos de recuperación y los límites del ajuste.",
+                "cita": "Ustedes son analistas contratados por un sindicato de trabajadores."
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "La información necesaria está en el enunciado o se entrega a solicitud. Las aclaraciones resuelven ambigüedades sin revelar cómo comparar ni qué cálculo hacer.",
+                "cita": "los ahorros se alcanzan de forma gradual a lo largo del plan y, una vez completado, se mantienen cada año"
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "nivel",
+                "mejora_minima": "Agregar un recurso a solicitud que explique en lenguaje cotidiano qué son «beneficio operativo» y «margen operativo» (lo que gana la empresa con su actividad y qué parte de cada euro vendido es ganancia), sin indicar cómo usarlos para responder."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011ChoDTMDnKwbZZ5R81YsUn",
+            "fecha": "2026-12-07T23:15:31+00:00",
+            "intentos": 1,
+            "costo_usd": 0.076354,
+            "avisos": []
+          }
+        }
+      ],
+      "totales": [
+        23,
+        23,
+        23
+      ],
+      "rango_total": 0,
+      "rango_inestable": 4,
+      "evaluacion_inestable": false,
+      "mediana": {
+        "regla": "mediana por criterio (n par: mediana inferior)",
+        "total": 23,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 2,
+          "nivel": 1,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 2
+        },
+        "corrida_fuente": {
+          "genuino": 1,
+          "abierta": 1,
+          "decisiones": 1,
+          "realismo": 1,
+          "autenticidad": 1,
+          "contexto": 1,
+          "ciclo": 1,
+          "validacion": 1,
+          "nivel": 1,
+          "autodiferenciacion": 1,
+          "fecundidad": 1,
+          "recursos": 1
+        }
+      }
+    }
+  ]
+}
