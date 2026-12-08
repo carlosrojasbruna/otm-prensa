@@ -2,7 +2,9 @@
 # v1.6: depuración (instrucción de Carlos, 2026-12-08). Nuevo campo `activo: false` en los medios sin acceso: siguen en la lista blanca y
 #       `verificar_medios` los sigue probando cada semana, pero el explorador no los recorre y no cuentan en el orden de desempate.
 #       Inactivos: Emol, CNN Chile, Canal 13 y Reuters (`sin_acceso` en las 7 verificaciones semanales del 2026-10-26 al 2026-12-07;
-#       ninguna noticia en ningún ciclo). Reactivar = versión nueva sin `activo: false`. Sin otros cambios respecto de v1.5.
+#       ninguna noticia en ningún ciclo) y BioBioChile (el feed de feedburner responde, pero quedó congelado: sus 20 ítems son del
+#       2026-11-11 en la lectura del 2026-12-08, y las únicas 3 noticias que aportó, en W48, son de esa fecha; falta una URL de feed vigente).
+#       Reactivar = versión nueva sin `activo: false`. Sin otros cambios respecto de v1.5.
 # v1.5: + NPR y CBS News (feeds aportados por Carlos el 2026-11-16; verificados ese día desde el entorno de Claude: RSS 2.0 con ítems del 2026-11-15; sin cuerpo en el feed → leer el enlace). Sin otros cambios respecto de v1.4.
 # v1.4: + Cooperativa, Diario Financiero, BioBioChile, France 24 (es), elDiario.es, The Guardian (lista aportada por Carlos; verificación desde el entorno de Claude donde fue posible). BBC World como sección de bbc.
 # v1.3: DW con sus feeds reales (patrón rss.dw.com/rdf/rss-sp-<sección>: `all` = todo DW en español, `cyt` = ciencia y tecnología), aportados por Carlos; Nature pasa a radar temático.
@@ -167,6 +169,9 @@ medios:
     areas: [economia]
     nota: "Fuente principal para el área economía; muchas cifras."
   - id: biobio
+    activo: false               # v1.6
+    inactivo_desde: "2026-12-08"
+    motivo_inactivo: "feed congelado: los 20 ítems son del 2026-11-11 (lectura del 2026-12-08); sin noticias desde W48. verificar_medios lo da por ok porque cuenta ítems, no fechas. Falta una URL de feed vigente."
     nombre: BioBioChile
     idioma: es
     pais: CL

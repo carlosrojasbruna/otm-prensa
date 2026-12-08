@@ -76,7 +76,7 @@ def test_med01_mas_alta_y_registrada():
 
 def test_med01_v16_sin_medios_pedidos_el_explorador_no_recorre_los_inactivos():
     inactivos = {m["id"] for m in ex.cargar_med01()["medios"] if m.get("activo") is False}
-    assert inactivos == {"emol", "cnnchile", "canal13", "reuters"}
+    assert inactivos == {"emol", "cnnchile", "canal13", "reuters", "biobio"}
     pedidas = []
 
     def leer(url):
@@ -233,3 +233,26 @@ def test_cita_titulo_abrevia_titulares_largos():
     largo = " ".join(f"p{i}" for i in range(34))
     c = cita_titulo(largo)
     assert c.endswith(" …") and len(c.split()) == 21
+
+
+# --------------------------------------------------------------- URLs con tildes (DW en español)
+def test_url_ascii_codifica_solo_lo_no_ascii():
+    u = "https://www.dw.com/es/imágenes-del-año/a-1?maca=spa-rss&q=ñ"
+    assert ex.url_ascii(u) == "https://www.dw.com/es/im%C3%A1genes-del-a%C3%B1o/a-1?maca=spa-rss&q=%C3%B1"
+    ya = "https://www.france24.com/es/ciencia-y-tecnolog%C3%ADas/x?a=1&b=2"
+    assert ex.url_ascii(ya) == ya and ex.url_ascii(ex.url_ascii(u)) == ex.url_ascii(u)
+
+
+def test_recolectar_entrega_la_url_codificada_y_el_cuerpo_se_puede_pedir():
+    feed = ("<rss><channel><item><title>Titular sintético con cifras</title>"
+            "<link>https://www.dw.com/es/imágenes-del-año/a-1</link>"
+            f"<pubDate>{AHORA.strftime('%a, %d %b %Y %H:%M:%S +0000')}</pubDate></item></channel></rss>")
+    c = ex.recolectar(_medio("dw"), 5, AHORA, lambda u: feed.encode())
+    assert c and c[0]["url"] == "https://www.dw.com/es/im%C3%A1genes-del-a%C3%B1o/a-1" and c[0]["url"].isascii()
+    pedidas = []
+
+    def leer(url):
+        pedidas.append(url)
+        return b"User-agent: *\nAllow: /\n" if url.endswith("/robots.txt") else "<p>Cuerpo sintético con 12 cifras.</p>".encode()
+
+    assert "12 cifras" in ex.bajar_cuerpo("https://www.dw.com/es/imágenes-del-año/a-1", leer=leer, cache={})

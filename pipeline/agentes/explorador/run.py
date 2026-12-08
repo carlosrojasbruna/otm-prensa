@@ -25,7 +25,7 @@ import urllib.error
 import urllib.request
 import urllib.robotparser
 import xml.etree.ElementTree as ET
-from urllib.parse import urlparse
+from urllib.parse import quote, urlsplit, urlunsplit, urlparse
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -177,8 +177,24 @@ def slug(s: str, n: int = 6) -> str:
 
 
 # ------------------------------------------------------------------ feeds
+def url_ascii(url: str) -> str:
+    """URL lista para pedir por HTTP: codifica en %XX los caracteres no ASCII de la ruta, la consulta y el
+    fragmento (los enlaces de DW en español traen tildes y eñes, y urllib falla con UnicodeEncodeError).
+    Una URL ya en ASCII vuelve igual; los %XX existentes no se tocan."""
+    if url.isascii():
+        return url
+    u = urlsplit(url)
+    try:
+        host = u.netloc if u.netloc.isascii() else u.netloc.encode("idna").decode("ascii")
+    except UnicodeError:
+        host = u.netloc
+    seguros = "%:@!$&'()*+,;=~-._"
+    return urlunsplit((u.scheme, host, quote(u.path, safe="/" + seguros), quote(u.query, safe="/?" + seguros),
+                       quote(u.fragment, safe="/?" + seguros)))
+
+
 def _get(url: str, timeout: int = 20) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    req = urllib.request.Request(url_ascii(url), headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=timeout) as r:  # noqa: S310 — URLs de MED01
         return r.read()
 
@@ -276,7 +292,7 @@ def robots_permite(url: str, leer=_get, cache: dict | None = None) -> bool:
         except Exception:  # noqa: BLE001
             cache[origen] = False
     rp = cache[origen]
-    return bool(rp) and rp.can_fetch("OTM-Prensa", url)
+    return bool(rp) and rp.can_fetch("OTM-Prensa", url_ascii(url))
 
 
 def bajar_cuerpo(url: str, leer=_get, cache: dict | None = None) -> str:
@@ -299,7 +315,7 @@ def es_google_news(url: str) -> bool:
 
 def _final_http(url: str) -> str | None:
     """Sigue redirecciones HTTP; devuelve la URL final o el enlace canónico incrustado en la página."""
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    req = urllib.request.Request(url_ascii(url), headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=20) as r:  # noqa: S310
         final = r.geturl()
         if not es_google_news(final):
@@ -414,8 +430,8 @@ def recolectar(medio: dict, max_n: int, ahora: datetime, leer=_get, resolver=res
                                   "motivo": "gnews: el medio original no está en MED01"})
                 continue
             it = {**it, "url": real}
-        cands.append({**it, "titulo": titulo, "medio_id": dest["id"], "medio": dest["nombre"],
-                      "idioma": dest["idioma"]})
+        cands.append({**it, "url": url_ascii(it["url"]), "titulo": titulo, "medio_id": dest["id"],
+                      "medio": dest["nombre"], "idioma": dest["idioma"]})
     return cands
 
 
