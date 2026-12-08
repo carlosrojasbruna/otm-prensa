@@ -1,4 +1,5 @@
-"""Explorador con MED01 (fuentes agregadas en v1.1; vigente v1.6), sin red: feeds y HTML sintéticos escritos por el equipo (invariante 3)."""
+"""Explorador con MED01 (fuentes agregadas en v1.1; vigente v1.7), sin red: feeds y HTML sintéticos escritos por el equipo (invariante 3)."""
+import re
 import base64
 import json
 import urllib.error
@@ -68,7 +69,7 @@ def _leer_con_robots(robots, pagina=PAGINA):
 
 
 def test_med01_mas_alta_y_registrada():
-    assert ex.cargar_med01()["version"] == "1.6"
+    assert ex.cargar_med01()["version"] == "1.7"
     ids = {m["id"] for m in ex.cargar_med01()["medios"]}
     assert {"latercera", "naturenews", "dw", "cnnchile"} <= ids
     assert _medio("cnnchile")["acceso"] == "gnews"
@@ -181,7 +182,7 @@ def test_robots_404_permite_y_se_lee_el_enlace_original():
 
     cli = ClienteFalso(CASO1["respuestas_modelo"])
     r = ex.explorar(["naturenews"], 3, cliente=cli, ahora=AHORA, leer=leer)
-    assert r["meta"]["n_aceptadas"] == 1 and r["meta"]["version_med01"] == "1.6"
+    assert r["meta"]["n_aceptadas"] == 1 and r["meta"]["version_med01"] == "1.7"
     n = r["noticias"][0]
     assert n["medio_id"] == "naturenews" and inv.validar_contra_esquema(n, "noticia")
     # la descripción del feed se ignora: el cuerpo vino de la página
@@ -256,3 +257,29 @@ def test_recolectar_entrega_la_url_codificada_y_el_cuerpo_se_puede_pedir():
         return b"User-agent: *\nAllow: /\n" if url.endswith("/robots.txt") else "<p>Cuerpo sintético con 12 cifras.</p>".encode()
 
     assert "12 cifras" in ex.bajar_cuerpo("https://www.dw.com/es/imágenes-del-año/a-1", leer=leer, cache={})
+
+
+# --------------------------------------------------------------- MED01 v1.7: fuentes nuevas
+def test_med01_v17_fuentes_nuevas_activas_y_con_id_valido_para_noticia():
+    nuevos = {"eldeportivo", "cooperativadeportes", "sinc", "infosalus", "efeverde"}
+    por_id = {m["id"]: m for m in ex.cargar_med01()["medios"]}
+    assert nuevos <= set(por_id)
+    for mid in nuevos:
+        m = por_id[mid]
+        assert m.get("activo", True) and m["acceso"] == "rss" and m["url"].startswith("https://") and m["areas"]
+        assert "secciones" not in m          # con `secciones` el explorador deja de leer la url principal
+        assert re.fullmatch(r"[a-z0-9]+", mid)   # el id de la noticia es AAAA-MM-DD-<medio>-<slug>: sin guiones bajos
+        assert inv.medio_en_lista_blanca(mid)
+    assert "eldeportivo" in ex.CUERPO_EN_FEED   # su página trae un bloque de estilos antes del texto
+
+
+def test_el_deportivo_usa_el_cuerpo_del_feed_y_no_baja_la_pagina():
+    cuerpo = "<p>" + ("El equipo sumó 27 puntos en 15 fechas y quedó a 4 del líder. " * 10) + "</p>"
+    c = {"medio_id": "eldeportivo", "medio": "La Tercera (El Deportivo)", "idioma": "es", "titulo": "Titular sintético",
+         "url": "https://www.latercera.com/el-deportivo/noticia/sintetica/", "fecha": AHORA, "cuerpo_html": cuerpo, "ids": []}
+
+    def bajar(url):
+        raise AssertionError("no debe bajar la página: el cuerpo viene en el feed")
+
+    r = ex.explorar_noticia(c, cliente=ClienteFalso([{"es_candidata": False, "motivo": "prueba"}]), ahora=AHORA, bajar=bajar)
+    assert r["descartada"].startswith("no candidata")

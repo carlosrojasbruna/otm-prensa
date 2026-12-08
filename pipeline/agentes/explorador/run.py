@@ -61,7 +61,7 @@ DOMINIOS = {
     "dw": ["dw.com"], "naturenews": ["nature.com"],
 }
 # MED01 v1.1: solo La Tercera trae el cuerpo completo en el feed; en el resto se lee el enlace original.
-CUERPO_EN_FEED = {"latercera"}
+CUERPO_EN_FEED = {"latercera", "eldeportivo"}   # MED01 v1.7: El Deportivo es La Tercera; su página trae un bloque de estilos antes del texto
 
 
 class ErrorLectura(Exception):
