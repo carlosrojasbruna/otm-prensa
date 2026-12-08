@@ -1,4 +1,4 @@
-"""Explorador con MED01 (fuentes agregadas en v1.1; vigente v1.5), sin red: feeds y HTML sintéticos escritos por el equipo (invariante 3)."""
+"""Explorador con MED01 (fuentes agregadas en v1.1; vigente v1.6), sin red: feeds y HTML sintéticos escritos por el equipo (invariante 3)."""
 import base64
 import json
 import urllib.error
@@ -68,10 +68,28 @@ def _leer_con_robots(robots, pagina=PAGINA):
 
 
 def test_med01_mas_alta_y_registrada():
-    assert ex.cargar_med01()["version"] == "1.5"
+    assert ex.cargar_med01()["version"] == "1.6"
     ids = {m["id"] for m in ex.cargar_med01()["medios"]}
     assert {"latercera", "naturenews", "dw", "cnnchile"} <= ids
     assert _medio("cnnchile")["acceso"] == "gnews"
+
+
+def test_med01_v16_sin_medios_pedidos_el_explorador_no_recorre_los_inactivos():
+    inactivos = {m["id"] for m in ex.cargar_med01()["medios"] if m.get("activo") is False}
+    assert inactivos == {"emol", "cnnchile", "canal13", "reuters"}
+    pedidas = []
+
+    def leer(url):
+        pedidas.append(url)
+        raise OSError("sin red en la prueba")
+
+    r = ex.explorar(None, 1, cliente=ClienteFalso([]), ahora=AHORA, leer=leer)
+    assert r["noticias"] == [] and pedidas
+    for mid in inactivos:                      # ninguna URL de un medio inactivo (ni su respaldo) se pide
+        assert not any(u == url for url, _ in ex.urls_de_medio(_medio(mid)) for u in pedidas)
+    pedidas.clear()
+    ex.explorar(["reuters"], 1, cliente=ClienteFalso([]), ahora=AHORA, leer=leer)
+    assert _medio("reuters")["url"] in pedidas   # pedido por id, un inactivo sí se puede probar
 
 
 def test_xml_truncado_descarta_ultimo_item_incompleto():
@@ -163,7 +181,7 @@ def test_robots_404_permite_y_se_lee_el_enlace_original():
 
     cli = ClienteFalso(CASO1["respuestas_modelo"])
     r = ex.explorar(["naturenews"], 3, cliente=cli, ahora=AHORA, leer=leer)
-    assert r["meta"]["n_aceptadas"] == 1 and r["meta"]["version_med01"] == "1.5"
+    assert r["meta"]["n_aceptadas"] == 1 and r["meta"]["version_med01"] == "1.6"
     n = r["noticias"][0]
     assert n["medio_id"] == "naturenews" and inv.validar_contra_esquema(n, "noticia")
     # la descripción del feed se ignora: el cuerpo vino de la página

@@ -137,14 +137,15 @@ MISMO_MEDIO = {"bbcmundo": "bbc"}
 
 
 def reglas_seleccion() -> dict:
-    """Cuotas y orden de medios de la MED01 vigente, para elegir entre las noticias que pasan el filtro."""
+    """Cuotas y orden de medios de la MED01 vigente, para elegir entre las noticias que pasan el filtro.
+    Los medios con `activo: false` (MED01 v1.6) no entran en el orden de desempate."""
     import yaml
 
     rutas = sorted((RAIZ / "insumos" / "medios").glob("MED01_*.yaml"), key=inv._version_de_archivo)
     med = yaml.safe_load(rutas[-1].read_text(encoding="utf-8"))
     return {"version_med01": str(med["version"]), "cuota_por_medio": med.get("cuota_por_medio"),
             "cuotas_por_area": dict(med.get("cuotas_por_area") or {}),
-            "medios": [m["id"] for m in med.get("medios", [])]}
+            "medios": [m["id"] for m in med.get("medios", []) if m.get("activo", True)]}
 
 
 def orden_de_seleccion(noticias: list[dict], medios: list[str], n_semana: int) -> list[dict]:

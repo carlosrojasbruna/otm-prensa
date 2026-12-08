@@ -596,6 +596,8 @@ def test_reglas_de_seleccion_salen_de_la_med01_vigente():
     r = C.reglas_seleccion()
     assert r["version_med01"] == C.version_med01() and r["cuota_por_medio"] == 1
     assert r["cuotas_por_area"]["economia"] == 1 and {"latercera", "npr", "cbsnews"} <= set(r["medios"])
+    # MED01 v1.6: los medios inactivos no entran en el orden de desempate
+    assert not {"emol", "cnnchile", "canal13", "reuters"} & set(r["medios"])
 
 
 def test_con_noticias_de_archivo_el_orden_no_cambia(rutas):

@@ -514,7 +514,8 @@ def explorar(medios_ids: list[str] | None = None, max_por_medio: int = 8, *, cli
     med = cargar_med01()
     if bajar is _AUTO:  # lectura del enlace original con el mismo `leer`, respetando robots.txt
         bajar = functools.partial(bajar_cuerpo, leer=leer, cache=None if leer is _get else {})
-    medios = [m for m in med["medios"] if not medios_ids or m["id"] in medios_ids]
+    # MED01 v1.6: sin `--medios` se recorren solo los medios activos; pedir un id explícito permite probar uno inactivo.
+    medios = [m for m in med["medios"] if (m["id"] in medios_ids if medios_ids else m.get("activo", True))]
     noticias, descartes, gasto = [], [], 0.0
     for m in medios:
         desc_rec: list = []
@@ -545,7 +546,7 @@ def explorar(medios_ids: list[str] | None = None, max_por_medio: int = 8, *, cli
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--medios", nargs="*", help="ids de MED01 (por defecto, todos)")
+    ap.add_argument("--medios", nargs="*", help="ids de MED01 (por defecto, todos los activos)")
     ap.add_argument("--max-por-medio", type=int, default=8)
     ap.add_argument("--tope-usd", type=float, default=1.0)
     ap.add_argument("--salida", type=Path)
