@@ -33,6 +33,15 @@ modelos:
 tope_semanal_usd: 35.0
 fraccion_detencion: 0.9
 
+# Selección de noticias en el tramo A (decisión de Carlos, 2026-12-10). Las cuotas por medio y por área viven en MED01.
+# Área de turno: uno de los cupos del ciclo se reserva para el área con menos tareas publicadas en el catálogo
+# (en empate, la que lleva más tiempo sin publicar) que tenga alguna noticia que pase el filtro. Se prueban hasta
+# `intentos` noticias de esa área; si ninguna llega a `evaluada`, el cupo vuelve al orden general por puntaje.
+seleccion:
+  area_de_turno:
+    activo: true
+    intentos: 2
+
 # Simulador externo (SIM01). No se modifica sim.py salvo llamar() (GOB01 §3).
 simulador:
   repo: "../../IDEA MODELAMIENTO/simulacion"   # relativo a la raíz de este repo

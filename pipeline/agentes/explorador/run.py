@@ -25,6 +25,7 @@ import urllib.error
 import urllib.request
 import urllib.robotparser
 import xml.etree.ElementTree as ET
+from itertools import zip_longest
 from urllib.parse import quote, urlsplit, urlunsplit, urlparse
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -61,7 +62,7 @@ DOMINIOS = {
     "dw": ["dw.com"], "naturenews": ["nature.com"],
 }
 # MED01 v1.1: solo La Tercera trae el cuerpo completo en el feed; en el resto se lee el enlace original.
-CUERPO_EN_FEED = {"latercera", "eldeportivo"}   # MED01 v1.7: El Deportivo es La Tercera; su página trae un bloque de estilos antes del texto
+CUERPO_EN_FEED = {"latercera", "eldeportivo"}   # MED01 v1.8: El Deportivo es La Tercera; su página trae un bloque de estilos antes del texto
 
 
 class ErrorLectura(Exception):
@@ -387,7 +388,7 @@ def recolectar(medio: dict, max_n: int, ahora: datetime, leer=_get, resolver=res
     med = med or cargar_med01()
     descartes = descartes if descartes is not None else []
     doi = _prefijo_doi(medio)
-    brutos: list[dict] = []
+    por_feed: list[list[dict]] = []
     vistos: set[str] = set()
     principal_ok = False
     for url, _area in urls_de_medio(medio):
@@ -401,6 +402,7 @@ def recolectar(medio: dict, max_n: int, ahora: datetime, leer=_get, resolver=res
             continue
         if not es_respaldo:
             principal_ok = principal_ok or bool(items)
+        del_feed: list[dict] = []
         for it in items:
             if it["url"] in vistos:
                 continue
@@ -410,8 +412,11 @@ def recolectar(medio: dict, max_n: int, ahora: datetime, leer=_get, resolver=res
             if doi and not any(doi in x for x in [it["url"], *it["ids"]]):
                 continue
             vistos.add(it["url"])
-            brutos.append(it)
-    brutos.sort(key=lambda c: c["fecha"], reverse=True)
+            del_feed.append(it)
+        por_feed.append(sorted(del_feed, key=lambda c: c["fecha"], reverse=True))
+    # Un medio con varios feeds (secciones y, desde MED01 v1.7, su feed general) reparte sus candidatas por turnos:
+    # la más reciente de cada feed, luego la segunda de cada uno, etc. Con un solo feed es el orden por fecha.
+    brutos = [it for ronda in zip_longest(*por_feed) for it in ronda if it is not None]
     cands: list[dict] = []
     for it in brutos:
         if len(cands) >= max_n:

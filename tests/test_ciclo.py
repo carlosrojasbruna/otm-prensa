@@ -583,15 +583,32 @@ def test_seleccion_una_cuota_se_consume_solo_con_una_tarea_lograda(rutas):
     assert res[ns[0]["id"]] != "evaluada" and res[ns[1]["id"]] == "evaluada"
 
 
-def test_orden_de_seleccion_desempata_rotando_el_medio_por_semana():
+def test_orden_de_medios_barajado_es_reproducible_y_nadie_repite_arriba():
+    medios = ["latercera", "ciper", "bbc", "bbcmundo", "dw", "naturenews", "cooperativa", "df", "france24",
+              "eldiario", "guardian", "npr", "cbsnews"]
+    semanas = [f"2026-W{k:02d}" for k in range(40, 54)] + [f"2027-W{k:02d}" for k in range(1, 27)]   # cruza el año (2026 tiene W53)
+    ordenes = [C.orden_de_medios(medios, w) for w in semanas]
+    assert all(sorted(o) == sorted(medios) for o in ordenes)
+    assert C.orden_de_medios(medios, "2026-W51") == C.orden_de_medios(list(reversed(medios)), "2026-W51")  # no depende de MED01
+    assert len({tuple(o) for o in ordenes}) == len(semanas)                 # cada semana, un orden distinto
+    for antes, ahora in zip(ordenes, ordenes[1:]):                          # nadie repite entre los 3 primeros
+        assert not set(antes[:3]) & set(ahora[:3])
+    primeros = {o[0] for o in ordenes}
+    assert len(primeros) >= 10                                              # el primer puesto se reparte entre los medios
+    # entre dos medios cualesquiera no gana siempre el mismo (con la rotación, el vecino de arriba ganaba casi siempre)
+    gana = sum(o.index("eldiario") < o.index("guardian") for o in ordenes)
+    assert 0.25 * len(ordenes) <= gana <= 0.75 * len(ordenes)
+    assert C.orden_de_medios(medios, "prueba") == C.orden_de_medios(medios, "prueba")   # semana no ISO: orden crudo estable
+
+
+def test_orden_de_seleccion_desempata_con_el_orden_barajado_de_la_semana():
     medios = ["latercera", "bbc", "npr"]
     ns = [noticia_de("latercera", "a", 8), noticia_de("bbc", "b", 8), noticia_de("npr", "c", 8),
           noticia_de("npr", "d", 9)]
-    ids = lambda semana: [n["medio_id"] for n in C.orden_de_seleccion(ns, medios, semana)]   # noqa: E731
-    assert ids(0) == ["npr", "latercera", "bbc", "npr"]        # el 9/10 primero; el resto, orden de MED01
-    assert ids(1) == ["npr", "bbc", "npr", "latercera"]        # una semana después parte el segundo medio
-    assert ids(2) == ["npr", "npr", "latercera", "bbc"]
-    assert ids(3) == ids(0)
+    for semana in ("2026-W50", "2026-W51", "2026-W52"):
+        ids = [n["medio_id"] for n in C.orden_de_seleccion(ns, medios, semana)]
+        assert ids[0] == "npr"                                  # el 9/10 siempre primero
+        assert ids[1:] == C.orden_de_medios(medios, semana)     # los empates, en el orden barajado de la semana
 
 
 def test_orden_de_seleccion_en_el_mismo_medio_prefiere_la_fecha_mas_reciente():
@@ -830,3 +847,81 @@ def test_no_se_cuenta_dos_veces_el_gasto_en_un_cierre_normal(rutas):
     c, reg = tramo_a(rutas, [rub(OK_23)] * 3)
     datos = json.loads(rutas.gasto_semanal.read_text(encoding="utf-8"))
     assert len(datos["semanas"][C.semana_iso()]["ciclos"]) == 1
+
+
+# =========================================================================== área de turno (cupo reservado por déficit)
+def _publicadas(**n):
+    base = {a: {"tareas": 5, "ultima": "2026-11-01"} for a in C.AREAS}
+    for a, v in n.items():
+        base[a] = {"tareas": v[0], "ultima": v[1]} if isinstance(v, tuple) else {"tareas": v, "ultima": "2026-11-01"}
+    return base
+
+
+def test_orden_por_deficit_menos_tareas_primero_y_en_empate_la_mas_antigua():
+    pub = _publicadas(transporte_ciudad=(0, None), salud=(1, "2026-11-24"), medio_ambiente=(1, "2026-10-20"),
+                      ciencia_tecnologia=(1, "2026-12-01"), deporte=(3, "2026-11-09"))
+    assert C.orden_por_deficit(pub)[:5] == ["transporte_ciudad", "medio_ambiente", "salud", "ciencia_tecnologia", "deporte"]
+
+
+def test_tareas_publicadas_por_area_cuenta_el_catalogo(tmp_path):
+    ruta = tmp_path / "catalogo.json"
+    ruta.write_text(json.dumps({"tareas": [{"area": "salud", "fecha_publicacion": "2026-11-24"},
+                                           {"area": "salud", "fecha_publicacion": "2026-10-01"},
+                                           {"area": "deporte", "fecha_publicacion": "2026-11-09"}]}), encoding="utf-8")
+    pub = C.tareas_publicadas_por_area(ruta)
+    assert pub["salud"] == {"tareas": 2, "ultima": "2026-11-24"} and pub["deporte"]["tareas"] == 1
+    assert pub["transporte_ciudad"] == {"tareas": 0, "ultima": None} and set(C.AREAS) <= set(pub)
+
+
+def test_area_de_turno_reserva_un_cupo_aunque_otras_tengan_mejor_puntaje(rutas):
+    reglas = dict(REGLAS, area_de_turno={"intentos": 2, "publicadas": _publicadas(deporte=0, salud=1)})
+    ns = [noticia_de("latercera", "a", 10, area="economia"), noticia_de("bbc", "b", 10, area="sociedad_datos"),
+          noticia_de("npr", "c", 7, area="deporte"), noticia_de("bbcmundo", "d", 9, area="medio_ambiente")]
+    reg = ciclo_con_seleccion(rutas, ns, 2, reglas=reglas).correr(max_tareas=2)
+    res = resultados(reg)
+    assert res[ns[2]["id"]] == "evaluada"                      # deporte, con 7/10, entra por el cupo de turno
+    assert sum(v == "evaluada" for v in res.values()) == 2      # el otro cupo sigue por puntaje
+    assert res[ns[3]["id"]].startswith("no procesada")
+    turno = reg["seleccion"]["area_de_turno"]
+    assert turno["area"] == "deporte" and turno["tarea_lograda"] and turno["intentos"] == 1
+    marcadas = [n for n in reg["noticias"] if n.get("cupo") == "area_de_turno"]
+    assert [n["noticia_id"] for n in marcadas] == [ns[2]["id"]] and marcadas[0]["puesto"] == 4
+
+
+def test_area_de_turno_salta_al_area_siguiente_si_la_mas_escasa_no_tiene_noticias(rutas):
+    reglas = dict(REGLAS, area_de_turno={"intentos": 2, "publicadas": _publicadas(transporte_ciudad=0, salud=1)})
+    ns = [noticia_de("latercera", "a", 10, area="economia"), noticia_de("npr", "c", 8, area="salud")]
+    reg = ciclo_con_seleccion(rutas, ns, 1, reglas=reglas).correr(max_tareas=1)
+    assert resultados(reg)[ns[1]["id"]] == "evaluada" and reg["seleccion"]["area_de_turno"]["area"] == "salud"
+    assert reg["seleccion"]["area_de_turno"]["orden_por_deficit"][:2] == ["transporte_ciudad", "salud"]
+
+
+def test_area_de_turno_no_toma_noticias_que_no_pasan_el_filtro(rutas):
+    reglas = dict(REGLAS, area_de_turno={"intentos": 2, "publicadas": _publicadas(deporte=0)})
+    ns = [noticia_de("latercera", "a", 9, area="economia"), noticia_de("npr", "c", 4, area="deporte")]
+    reg = ciclo_con_seleccion(rutas, ns, 1, reglas=reglas).correr(max_tareas=1)
+    res = resultados(reg)
+    assert res[ns[1]["id"]] == "no pasa el filtro (4/10)" and res[ns[0]["id"]] == "evaluada"
+    assert reg["seleccion"]["area_de_turno"]["area"] != "deporte"
+
+
+def test_area_de_turno_las_demas_del_area_compiten_en_su_puesto(rutas):
+    reglas = dict(REGLAS, area_de_turno={"intentos": 2, "publicadas": _publicadas(deporte=0)})
+    ns = [noticia_de("latercera", "a", 8, area="deporte"), noticia_de("bbc", "b", 7, area="deporte"),
+          noticia_de("npr", "c", 10, area="sociedad_datos")]
+    reg = ciclo_con_seleccion(rutas, ns, 2, reglas=reglas).correr(max_tareas=2)
+    res = resultados(reg)
+    assert res[ns[0]["id"]] == "evaluada" and res[ns[2]["id"]] == "evaluada"   # turno + el mejor puntaje
+    assert res[ns[1]["id"]].startswith("no procesada")                          # la segunda de deporte no desplaza al 10
+    assert reg["seleccion"]["area_de_turno"]["intentos"] == 1
+
+
+def test_sin_area_de_turno_en_las_reglas_la_seleccion_es_solo_por_puntaje(rutas):
+    ns = [noticia_de("latercera", "a", 10, area="economia"), noticia_de("npr", "c", 7, area="deporte")]
+    reg = ciclo_con_seleccion(rutas, ns, 1).correr(max_tareas=1)
+    assert resultados(reg)[ns[0]["id"]] == "evaluada" and "area_de_turno" not in reg["seleccion"]
+
+
+def test_reglas_de_seleccion_traen_el_area_de_turno_de_la_configuracion():
+    r = C.reglas_seleccion()
+    assert r["area_de_turno"]["intentos"] == 2 and set(C.AREAS) <= set(r["area_de_turno"]["publicadas"])

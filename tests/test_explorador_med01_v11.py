@@ -1,4 +1,5 @@
-"""Explorador con MED01 (fuentes agregadas en v1.1; vigente v1.7), sin red: feeds y HTML sintéticos escritos por el equipo (invariante 3)."""
+"""Explorador con MED01 (fuentes agregadas en v1.1; vigente v1.8), sin red: feeds y HTML sintéticos escritos por el equipo (invariante 3)."""
+
 import re
 import base64
 import json
@@ -69,7 +70,7 @@ def _leer_con_robots(robots, pagina=PAGINA):
 
 
 def test_med01_mas_alta_y_registrada():
-    assert ex.cargar_med01()["version"] == "1.7"
+    assert ex.cargar_med01()["version"] == "1.8"
     ids = {m["id"] for m in ex.cargar_med01()["medios"]}
     assert {"latercera", "naturenews", "dw", "cnnchile"} <= ids
     assert _medio("cnnchile")["acceso"] == "gnews"
@@ -182,7 +183,7 @@ def test_robots_404_permite_y_se_lee_el_enlace_original():
 
     cli = ClienteFalso(CASO1["respuestas_modelo"])
     r = ex.explorar(["naturenews"], 3, cliente=cli, ahora=AHORA, leer=leer)
-    assert r["meta"]["n_aceptadas"] == 1 and r["meta"]["version_med01"] == "1.7"
+    assert r["meta"]["n_aceptadas"] == 1 and r["meta"]["version_med01"] == "1.8"
     n = r["noticias"][0]
     assert n["medio_id"] == "naturenews" and inv.validar_contra_esquema(n, "noticia")
     # la descripción del feed se ignora: el cuerpo vino de la página
@@ -259,8 +260,42 @@ def test_recolectar_entrega_la_url_codificada_y_el_cuerpo_se_puede_pedir():
     assert "12 cifras" in ex.bajar_cuerpo("https://www.dw.com/es/imágenes-del-año/a-1", leer=leer, cache={})
 
 
-# --------------------------------------------------------------- MED01 v1.7: fuentes nuevas
-def test_med01_v17_fuentes_nuevas_activas_y_con_id_valido_para_noticia():
+# --------------------------------------------------------------- MED01 v1.7: Nature como fuente y feeds generales
+def test_med01_v17_nature_es_fuente_y_bbc_dw_guardian_leen_tambien_su_feed_general():
+    assert "rol" not in _medio("naturenews") and _medio("naturenews").get("activo", True)
+    for mid in ("bbc", "dw", "guardian"):
+        m = _medio(mid)
+        urls = [u for u, _ in ex.urls_de_medio(m)]
+        assert m["url"] in urls and len(urls) == len(m["secciones"]) >= 2      # el feed general va como una sección más
+        assert urls[-1] == m["url"]                                             # al final: las secciones temáticas primero
+
+
+def _feed(prefijo: str, horas: list[int]) -> bytes:
+    from datetime import timedelta
+    items = "".join(f"<item><title>Titular {prefijo}{k}</title><link>https://ejemplo.test/{prefijo}{k}</link>"
+                    f"<pubDate>{(AHORA - timedelta(hours=h)).strftime('%a, %d %b %Y %H:%M:%S +0000')}</pubDate></item>"
+                    for k, h in enumerate(horas, start=1))
+    return f"<rss><channel>{items}</channel></rss>".encode()
+
+
+def test_recolectar_reparte_las_candidatas_por_turnos_entre_los_feeds_del_medio():
+    medio = {"id": "bbc", "nombre": "BBC News", "idioma": "en", "url": "https://f.test/general",
+             "secciones": [{"area": "salud", "url": "https://f.test/salud"}, {"url": "https://f.test/general"}]}
+    feeds = {"https://f.test/salud": _feed("s", [30, 40, 50]),            # la sección publica menos y más antiguo
+             "https://f.test/general": _feed("g", [1, 2, 3, 4, 5])}      # el feed general, todo de las últimas horas
+    c = ex.recolectar(medio, 4, AHORA, lambda u: feeds[u])
+    assert [x["url"].rsplit("/", 1)[1] for x in c] == ["s1", "g1", "s2", "g2"]   # por fecha sola habrían sido g1..g4
+    c = ex.recolectar(medio, 8, AHORA, lambda u: feeds[u])
+    assert [x["url"].rsplit("/", 1)[1] for x in c] == ["s1", "g1", "s2", "g2", "s3", "g3", "g4", "g5"]
+
+
+def test_recolectar_con_un_solo_feed_sigue_el_orden_por_fecha():
+    medio = {"id": "npr", "nombre": "NPR", "idioma": "en", "url": "https://f.test/unico"}
+    c = ex.recolectar(medio, 3, AHORA, lambda u: _feed("u", [5, 1, 3]))
+    assert [x["url"].rsplit("/", 1)[1] for x in c] == ["u2", "u3", "u1"]
+
+# --------------------------------------------------------------- MED01 v1.8: fuentes nuevas
+def test_med01_v18_fuentes_nuevas_activas_y_con_id_valido_para_noticia():
     nuevos = {"eldeportivo", "cooperativadeportes", "sinc", "infosalus", "efeverde"}
     por_id = {m["id"]: m for m in ex.cargar_med01()["medios"]}
     assert nuevos <= set(por_id)

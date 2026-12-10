@@ -1,12 +1,19 @@
-# MED01 – Lista blanca de medios (v1.7, 2026-12-08; PROPUESTA: rige solo si Carlos aprueba el PR).
-# v1.7: + cinco fuentes en español para las áreas con menos oferta (deporte, salud) y para ciencia y medio ambiente, elegidas de los
+# MED01 – Lista blanca de medios (v1.8, 2026-12-10; PROPUESTA: rige solo si Carlos aprueba el PR).
+# v1.8: + cinco fuentes en español para las áreas con menos oferta (deporte, salud) y para ciencia y medio ambiente, elegidas de los
 #       catálogos de 120 y 300 feeds que aportó Carlos el 2026-12-08 y probadas ese día desde el entorno de Claude (feed, robots.txt
 #       y lectura del cuerpo de 4 artículos por fuente, con el código del explorador y sin modelo):
 #       La Tercera (El Deportivo), Radio Cooperativa (Deportes), Agencia SINC, Infosalus y EFE Verde.
-#       Las dos de deporte van como medios aparte y no como `secciones` porque, cuando un medio tiene `secciones`, el explorador lee
-#       solo las secciones y deja de leer la `url` principal; así cada una aporta sus propias 8 candidatas. A efectos de la cuota por
-#       medio cuentan como La Tercera y como Cooperativa (`MISMO_MEDIO` en pipeline/ciclo.py, igual que BBC Mundo con BBC).
-#       Falta la confirmación desde Actions (job `medios`). Sin otros cambios respecto de v1.6.
+#       Las dos de deporte van como medios aparte y no como `secciones` para que cada una aporte sus propias 8 candidatas. A efectos
+#       de la cuota por medio cuentan como La Tercera y como Cooperativa (`MISMO_MEDIO` en pipeline/ciclo.py, igual que BBC Mundo).
+#       Falta la confirmación desde Actions (job `medios`). Sin otros cambios respecto de v1.7.
+# v1.7: dos decisiones de Carlos del 2026-12-10.
+#       (1) Nature News pasa a ser fuente de tareas: se quita `rol: radar_tematico`. El campo no lo leía ni el explorador ni el ciclo,
+#           así que sus noticias ya se puntuaban (10 en W48–W50, dos con 10/10) sin que constara; el cuerpo se lee desde el enlace.
+#       (2) BBC, DW y The Guardian suman su feed general como una sección más (sin `area`). Con `secciones`, el explorador lee solo
+#           las secciones y no la `url` principal: hasta v1.6 The Guardian se leía solo por medio ambiente y ciencia, DW solo por
+#           ciencia y tecnología, y BBC solo por sus cuatro secciones. Desde esta versión el explorador reparte las candidatas de un
+#           medio por turnos entre sus feeds (la más reciente de cada uno), para que el feed general no desplace a las secciones.
+#       Sin otros cambios respecto de v1.6.
 # v1.6: depuración (instrucción de Carlos, 2026-12-08). Nuevo campo `activo: false` en los medios sin acceso: siguen en la lista blanca y
 #       `verificar_medios` los sigue probando cada semana, pero el explorador no los recorre y no cuentan en el orden de desempate.
 #       Inactivos: Emol, CNN Chile, Canal 13 y Reuters (`sin_acceso` en las 7 verificaciones semanales del 2026-10-26 al 2026-12-07;
@@ -26,7 +33,7 @@
 # `url_verificar: true` = la URL es la más probable pero el agente devops debe confirmarla; si falla, usar `respaldo`.
 # Reuters no publica RSS abierto desde 2020: se accede vía gnews (site:reuters.com) y el enlace lleva al artículo original.
 
-version: "1.7"
+version: "1.8"
 idiomas: [es, en]
 frecuencia: semanal
 noticias_por_ciclo: {candidatas: 30, seleccionadas: 3}
@@ -123,6 +130,7 @@ medios:
       - {area: ciencia_tecnologia, url: "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"}
       - {area: salud, url: "https://feeds.bbci.co.uk/news/health/rss.xml"}
       - {area: economia, url: "https://feeds.bbci.co.uk/news/business/rss.xml"}
+      - {url: "https://feeds.bbci.co.uk/news/rss.xml"}                       # v1.7: feed general (titulares)
     areas: [ciencia_tecnologia, medio_ambiente, salud, economia, deporte]
   - id: bbcmundo
     nombre: BBC Mundo
@@ -142,6 +150,7 @@ medios:
     url_verificar: false
     secciones:
       - {area: ciencia_tecnologia, url: "https://rss.dw.com/rdf/rss-sp-cyt"}
+      - {url: "https://rss.dw.com/rdf/rss-sp-all"}                           # v1.7: feed general (todo DW en español)
       # otras secciones: corporate.dw.com/es/rss/a-68793660 (patrón rss.dw.com/rdf/rss-sp-<sección>)
     verificacion: "2026-10-20: feeds `all` y `cyt` confirmados por Carlos desde la página oficial de DW; formato RDF. Las URLs xml/rss-es-* de v1.1 eran incorrectas y se eliminan"
     areas: [ciencia_tecnologia, medio_ambiente, salud, economia, sociedad_datos]
@@ -152,9 +161,8 @@ medios:
     acceso: rss
     url: "https://www.nature.com/nature.rss"
     url_verificar: false
-    rol: radar_tematico      # NO es fuente de tareas: bloquea la lectura automática del cuerpo y el feed trae solo resumen, así que no se pueden extraer cifras con localizador (invariante 4)
     filtro: "solo DOI con prefijo d41586 (periodismo)"
-    verificacion: "2026-10-20: feed operativo; lectura del cuerpo bloqueada (fase 3). Se usa solo para detectar temas; la tarea se construye desde otro medio de la lista que cubra el mismo tema"
+    verificacion: "2026-10-20: feed operativo; lectura del cuerpo bloqueada (fase 3). 2026-12-08 (entorno de Claude): el cuerpo se lee desde el enlace (3.900 y 7.900 caracteres en 2 muestras) y el feed trae 75 ítems de los últimos 5 días. v1.7 (decisión de Carlos, 2026-12-10): fuente de tareas; hasta v1.6 figuraba como radar temático"
     areas: [ciencia_tecnologia, salud, medio_ambiente]
 
   - id: cooperativa
@@ -216,6 +224,7 @@ medios:
     secciones:
       - {area: medio_ambiente, url: "https://www.theguardian.com/environment/rss"}
       - {area: ciencia_tecnologia, url: "https://www.theguardian.com/science/rss"}
+      - {url: "https://www.theguardian.com/world/rss"}                       # v1.7: feed general (mundo)
     verificacion: "2026-10-20: dominio bloqueado para el entorno de Claude; feeds públicos de larga data; alternativa con clave: Open Platform API (secret GUARDIAN_API_KEY)"
     areas: [sociedad_datos, medio_ambiente, ciencia_tecnologia, economia, deporte]
   - id: npr
