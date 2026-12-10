@@ -1,0 +1,91 @@
+{
+  "tarea_id": "2026-12-granjas-vedadas-activistas-kayak-v2",
+  "aprobado": true,
+  "estado_destino": "verificada",
+  "hallazgos": [
+    {
+      "invariante": "notebook",
+      "severidad": "advertencia",
+      "ubicacion": "guia.materiales.notebook",
+      "descripcion": "notebook escenarios.ipynb no encontrado: ",
+      "origen": "codigo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "tarea.recursos_de_entrada[R1]",
+      "descripcion": "no se pudo contrastar con el texto: el ciclo no entregó `texto_noticia`; la afirmación del recurso solo se juzgó contra título, resumen y cifras",
+      "origen": "codigo"
+    }
+  ],
+  "cifras_contrastadas": [
+    {
+      "indice": 0,
+      "que_es": "Número total de granjas piscícolas en Escocia",
+      "valor_tarea": 208,
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 97"
+      },
+      "metodo": "codigo",
+      "valor_fuente": 208,
+      "resultado": "coincide",
+      "nota": "valor igual al de la noticia"
+    },
+    {
+      "indice": 1,
+      "que_es": "Granjas de Mowi en Escocia de las que Staniford fue prohibido acceder tras la acción de 2024",
+      "valor_tarea": 46,
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 105"
+      },
+      "metodo": "codigo",
+      "valor_fuente": 46,
+      "resultado": "coincide",
+      "nota": "valor igual al de la noticia"
+    },
+    {
+      "indice": 2,
+      "que_es": "Sitios adicionales que Mowi busca incluir en la prohibición, comprados desde 2024",
+      "valor_tarea": 11,
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 113"
+      },
+      "metodo": "codigo",
+      "valor_fuente": 11,
+      "resultado": "coincide",
+      "nota": "valor igual al de la noticia"
+    },
+    {
+      "indice": 3,
+      "que_es": "Distancia de exclusión que Bakkafrost pide fijar alrededor de todas sus granjas",
+      "valor_tarea": "15 metres",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 109"
+      },
+      "metodo": "codigo",
+      "valor_fuente": "15 metres",
+      "resultado": "coincide",
+      "nota": "valor igual al de la noticia"
+    }
+  ],
+  "notebook": {
+    "estado": "no_encontrado",
+    "ruta": "escenarios.ipynb",
+    "salida_resumen": ""
+  },
+  "meta": {
+    "agente": "verificador",
+    "version_prompt": "1.1",
+    "modelo": null,
+    "request_id": null,
+    "fecha": "2026-12-10T12:13:22+00:00",
+    "costo_usd": 0.0,
+    "modelo_llamado": true,
+    "texto_noticia_recibido": false,
+    "uso": null
+  }
+}
