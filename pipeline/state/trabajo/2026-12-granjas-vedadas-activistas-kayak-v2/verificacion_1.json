@@ -1,0 +1,110 @@
+{
+  "tarea_id": "2026-12-granjas-vedadas-activistas-kayak-v2",
+  "aprobado": true,
+  "estado_destino": "verificada",
+  "hallazgos": [
+    {
+      "invariante": "notebook",
+      "severidad": "advertencia",
+      "ubicacion": "guia.materiales.notebook",
+      "descripcion": "notebook escenarios.ipynb no encontrado: ",
+      "origen": "codigo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "guia.escenarios[E3].que_aprende",
+      "descripcion": "Es el único grupo que propone una comprobación independiente con el cuerpo — La corrida N4_VV_r1 también propone probar la cámara a 15 pasos en la cancha. La afirmación solo vale si se limita a los escenarios elegidos.",
+      "origen": "modelo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "guia.escenarios[E3].que_aprende",
+      "descripcion": "El cierre de esta corrida corrige a qué granjas se aplica la distancia — La traza de N1_VV_r1 nunca aplica la distancia a las 208 granjas: lo hace solo a las de la otra empresa. No consta una corrección; sobreinterpreta la traza.",
+      "origen": "modelo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "guia.escenarios[E1].que_aprende",
+      "descripcion": "La validación de esta corrida se limita a pedir datos y una lista de granjas — La traza de N4_AA_r1 pide x, las granjas repetidas, si las 11 están en las 208 y el alcance de la cámara. No menciona una lista de granjas. Es una diferencia de detalle.",
+      "origen": "modelo"
+    }
+  ],
+  "cifras_contrastadas": [
+    {
+      "indice": 0,
+      "que_es": "Número total de granjas piscícolas en Escocia",
+      "valor_tarea": 208,
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 97"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": 208,
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 97 de la noticia; modelo: Total de granjas piscícolas de Escocia, igual valor y significado."
+    },
+    {
+      "indice": 1,
+      "que_es": "Granjas de Mowi en Escocia de las que Staniford fue prohibido acceder tras la acción de 2024",
+      "valor_tarea": 46,
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 105"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": 46,
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 105 de la noticia; modelo: Granjas de Mowi a las que Staniford no puede subir desde el fallo de 2024."
+    },
+    {
+      "indice": 2,
+      "que_es": "Sitios adicionales que Mowi busca incluir en la prohibición, comprados desde 2024",
+      "valor_tarea": 11,
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 113"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": 11,
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 113 de la noticia; modelo: Sitios adicionales comprados desde 2024 que Mowi pide incluir en la prohibición."
+    },
+    {
+      "indice": 3,
+      "que_es": "Distancia de exclusión que Bakkafrost pide fijar alrededor de todas sus granjas",
+      "valor_tarea": "15 metres",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 109"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "15 metres",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 109 de la noticia; modelo: Distancia que Bakkafrost pide alrededor de todas sus granjas. Mismo valor y unidad."
+    }
+  ],
+  "notebook": {
+    "estado": "no_encontrado",
+    "ruta": "escenarios.ipynb",
+    "salida_resumen": ""
+  },
+  "meta": {
+    "agente": "verificador",
+    "version_prompt": "1.1",
+    "modelo": "claude-opus-5-5",
+    "request_id": "req_011Cht2FWRpVGpskqeVRYxU7",
+    "fecha": "2026-12-10T12:11:20+00:00",
+    "costo_usd": 0.12016,
+    "modelo_llamado": true,
+    "texto_noticia_recibido": true,
+    "uso": {
+      "input_tokens": 16850,
+      "output_tokens": 2058,
+      "cache_creation_input_tokens": 2320,
+      "cache_read_input_tokens": 0
+    }
+  }
+}
