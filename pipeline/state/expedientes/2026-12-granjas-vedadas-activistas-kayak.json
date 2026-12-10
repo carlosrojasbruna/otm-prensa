@@ -420,20 +420,295 @@
             "version_modelo": "claude-haiku-5-5",
             "costo_usd": 0.000385,
             "version_prompt": "1.0"
+          },
+          "ilustrador": {
+            "modelo": "claude-sonnet-5-5",
+            "version_modelo": "claude-sonnet-5-5",
+            "costo_usd": 0.01062,
+            "version_prompt": "1.0"
+          },
+          "redactor": {
+            "modelo": "claude-sonnet-5-5",
+            "version_modelo": "claude-sonnet-5-5",
+            "costo_usd": 0.144785,
+            "version_prompt": "1.0"
+          },
+          "redactor_escenarios": {
+            "modelo": "claude-opus-5-5",
+            "version_modelo": "claude-opus-5-5",
+            "costo_usd": 0.171196,
+            "version_prompt": "1.0"
+          },
+          "simulador": {
+            "modelo": "claude-sonnet-5-5",
+            "version_modelo": "claude-sonnet-5-5",
+            "costo_usd": 0.438545,
+            "version_prompt": "PROMPTS.md"
+          },
+          "simulador_codificador": {
+            "modelo": "claude-opus-5-5",
+            "version_modelo": "claude-opus-5-5",
+            "costo_usd": 0.377648,
+            "version_prompt": "PROMPTS.md"
+          },
+          "verificador": {
+            "modelo": "claude-opus-5-5",
+            "version_modelo": "claude-opus-5-5",
+            "costo_usd": 0.113484,
+            "version_prompt": "1.1"
           }
         },
         "version_prompt": {
           "disenador": "1.1",
           "evaluador": "1.3",
-          "filtro": "1.0"
+          "filtro": "1.0",
+          "ilustrador": "1.0",
+          "redactor": "1.0",
+          "redactor_escenarios": "1.0",
+          "simulador": "PROMPTS.md",
+          "simulador_codificador": "PROMPTS.md",
+          "verificador": "1.1"
         },
         "version_rubrica": "4.0",
         "version_MAR03": "1.0",
         "version_MED01": "1.5",
-        "diseno_simulador": null,
-        "fecha": "2026-12-07T23:21:46Z",
-        "costo_usd": 0.505187
+        "diseno_simulador": "diseno_otm",
+        "fecha": "2026-12-10T06:42:04Z",
+        "costo_usd": 1.761465
       }
+    },
+    "trazas_resumen": {
+      "tarea_id": "2026-12-granjas-vedadas-activistas-kayak",
+      "diseno": "diseno_otm",
+      "corridas": 6,
+      "modelo": "claude-sonnet-5-5",
+      "costo_usd": 0.8161,
+      "por_corrida": [
+        {
+          "id": "N1_VV_r1",
+          "perfil": {
+            "nivel_edad": "P",
+            "nivel": "N1",
+            "estilo": "VV"
+          },
+          "ruta": [
+            "P1-MRS",
+            "P4-WM",
+            "P3-MM",
+            "P4-WM",
+            "P5-INT",
+            "P2-RM",
+            "P5-INT",
+            "P1-MRS",
+            "P5-INT",
+            "P2-RM",
+            "P6-VAL",
+            "P7-EXP"
+          ],
+          "bloqueos": [],
+          "supuestos": [
+            "los 11 sitios se suman a las 46 granjas",
+            "208 como total de granjas (denominador)",
+            "15 metros equivalen al largo de una sala de clases",
+            "la prohibición afecta solo a uno de los activistas",
+            "el 27 % es un mínimo si la otra empresa agrega exclusiones"
+          ],
+          "modelo": "proporcional (porcentaje)",
+          "respuesta_final": "Con lo de Mowi quedan prohibidas 57 de 208 granjas, como 27 %, casi 1 de cada 4, y serían más con los 15 metros. Piden información adicional: cuántas granjas tiene la otra empresa, el mapa, si el otro activista sí puede ir y cuánto demoran por granja.",
+          "validacion": true,
+          "archivo": "N1_VV_r1.json",
+          "costo_usd": 0.154912
+        },
+        {
+          "id": "N1_AA_r1",
+          "perfil": {
+            "nivel_edad": "P",
+            "nivel": "N1",
+            "estilo": "AA"
+          },
+          "ruta": [
+            "P3-MM",
+            "P4-WM",
+            "P3-MM",
+            "P4-WM",
+            "P5-INT",
+            "P2-RM",
+            "P6-VAL",
+            "P1-MRS",
+            "P7-EXP",
+            "P6-VAL"
+          ],
+          "bloqueos": [
+            {
+              "transicion": "B45",
+              "turnos": [
+                3,
+                4,
+                5
+              ],
+              "resolucion": "peer"
+            }
+          ],
+          "supuestos": [
+            "los 11 sitios nuevos se suman a las 46 granjas vedadas",
+            "el total de referencia son 208 granjas",
+            "no se pueden sumar granjas con metros"
+          ],
+          "modelo": "proporcional (porcentaje)",
+          "respuesta_final": "57 ÷ 208 = 0,274, o sea 27,4 %, pero falta saber lo de los 15 metros; con preguntas: 1) ¿cuántas granjas tiene la otra empresa?, 2) ¿15 metros es mucho o poco para un kayak?, 3) ¿cuántas granjas se pueden filmar desde lejos?, 4) ¿la prohibición es solo para uno de los dos activistas?",
+          "validacion": false,
+          "archivo": "N1_AA_r1.json",
+          "costo_usd": 0.12072
+        },
+        {
+          "id": "N2_VV_r1",
+          "perfil": {
+            "nivel_edad": "P",
+            "nivel": "N2",
+            "estilo": "VV"
+          },
+          "ruta": [
+            "P1-MRS",
+            "P4-WM",
+            "P1-MRS",
+            "P3-MM",
+            "P4-WM",
+            "P2-RM",
+            "P4-WM",
+            "P3-MM",
+            "P4-WM",
+            "P5-INT",
+            "P7-EXP",
+            "P6-VAL"
+          ],
+          "bloqueos": [],
+          "supuestos": [
+            "los 11 sitios se suman a las 46 granjas",
+            "total de 208 granjas como denominador",
+            "los 15 m se aplican a las 208 granjas",
+            "jaula circular de ejemplo de 30 m de ancho",
+            "jaula como una piscina grande",
+            "las 57 granjas vedadas valen solo para un activista"
+          ],
+          "modelo": "proporcional y geométrico",
+          "respuesta_final": "57 de 208 granjas (como 27%) quedan con prohibición total para un activista; las 208 tienen un anillo de exclusión de 15 m, y en una jaula de ejemplo de 30 m de ancho el anillo prohibido es 3 veces el área de la jaula. Falta pedir el tamaño real de la jaula y cuánto se ve con zoom; la jaula real podría cambiar el resultado.",
+          "validacion": true,
+          "archivo": "N2_VV_r1.json",
+          "costo_usd": 0.16542
+        },
+        {
+          "id": "N3_AA_r1",
+          "perfil": {
+            "nivel_edad": "P",
+            "nivel": "N3",
+            "estilo": "AA"
+          },
+          "ruta": [
+            "P3-MM",
+            "P2-RM",
+            "P3-MM",
+            "P2-RM",
+            "P3-MM",
+            "P2-RM",
+            "P5-INT",
+            "P6-VAL",
+            "P2-RM",
+            "P6-VAL",
+            "P7-EXP"
+          ],
+          "bloqueos": [],
+          "supuestos": [
+            "Los 11 sitios nuevos se suman a las 46 vedadas (57)",
+            "El denominador es el total de 208 granjas",
+            "Las granjas repetidas entre empresas no se cuentan dos veces",
+            "La prohibición podría valer solo para un activista",
+            "Umbral de 50% solo como referencia de 'mucho'",
+            "Si la distancia de filmación d es mayor que 15 m la regla casi no los frena"
+          ],
+          "modelo": "proporcional",
+          "respuesta_final": "Medimos el porcentaje de granjas con restricción, (57 + N − repetidas) ÷ 208 (hoy 27%), y comparamos la distancia de filmación d con 15 m. Pedimos N, repetidas, d, alcance de la cámara, tamaño de jaulas y si la prohibición es para uno o dos activistas.",
+          "validacion": true,
+          "archivo": "N3_AA_r1.json",
+          "costo_usd": 0.131328
+        },
+        {
+          "id": "N4_VV_r1",
+          "perfil": {
+            "nivel_edad": "P",
+            "nivel": "N4",
+            "estilo": "VV"
+          },
+          "ruta": [
+            "P3-MM",
+            "P1-MRS",
+            "P2-RM",
+            "P4-WM",
+            "P5-INT",
+            "P6-VAL",
+            "P2-RM",
+            "P6-VAL",
+            "P2-RM",
+            "P7-EXP"
+          ],
+          "bloqueos": [],
+          "supuestos": [
+            "las 11 granjas nuevas se suman a las 46 (57 vedadas)",
+            "total de 208 granjas como denominador",
+            "con zoom se puede filmar a 15 m",
+            "el otro activista puede ir a todas las granjas",
+            "las granjas podrían no valer igual si las vedadas están agrupadas en una costa"
+          ],
+          "modelo": "proporcional",
+          "respuesta_final": "Medimos qué porcentaje de las 208 granjas quedan prohibidas: 57 de 208, como 27 % para un activista (hoy 46 de 208, como 22 %), y si están juntas o repartidas en el mapa. Para los 15 metros pedimos cuántas granjas tiene la otra empresa, y comprobamos con el mapa y preguntándole a un activista si desde 15 m se filma bien.",
+          "validacion": true,
+          "archivo": "N4_VV_r1.json",
+          "costo_usd": 0.12208
+        },
+        {
+          "id": "N4_AA_r1",
+          "perfil": {
+            "nivel_edad": "P",
+            "nivel": "N4",
+            "estilo": "AA"
+          },
+          "ruta": [
+            "P4-WM",
+            "P5-INT",
+            "P1-MRS",
+            "P5-INT",
+            "P3-MM",
+            "P6-VAL",
+            "P7-EXP",
+            "P5-INT"
+          ],
+          "bloqueos": [],
+          "supuestos": [
+            "las 46 y las 11 granjas se suman (57 vedadas)",
+            "el total de referencia es 208 granjas",
+            "las x granjas de la otra empresa son distintas de las 57",
+            "15 metros no es prohibición total, por eso el porcentaje es un máximo",
+            "algunas granjas vedadas podrían estar cerca de otras visitables",
+            "si a 15 m no se puede filmar, esas granjas cuentan como vetadas"
+          ],
+          "modelo": "proporcional (porcentaje)",
+          "respuesta_final": "Miden el porcentaje máximo de granjas afectadas: (57 + x) ÷ 208 × 100, donde 57 = 46 + 11 granjas vedadas por Mowi (≈27 % si x = 0) y x es el número de granjas de la otra empresa, con x ≤ 151. Es un máximo porque 15 metros no es prohibición total. Lo comprueban pidiendo los datos, la distancia a la que se filma un pez enfermo y preguntando a un activista; si a 15 m no se puede filmar, esas x granjas cuentan como vetadas, y si se puede, como poco limitadas.",
+          "validacion": true,
+          "archivo": "N4_AA_r1.json",
+          "costo_usd": 0.121688
+        }
+      ],
+      "agregado": {
+        "pct_bloqueo_por_transicion": {
+          "B45": 0.17
+        },
+        "modelos_observados": {
+          "proporcional (porcentaje)": 3,
+          "proporcional y geométrico": 1,
+          "proporcional": 2
+        },
+        "pct_validan": 0.83
+      },
+      "fecha": "2026-12-10T06:39:40Z"
     }
   },
   "historial": [
@@ -448,6 +723,28 @@
       "a": "evaluada",
       "iteracion": 1,
       "rub01_total": 24
+    },
+    {
+      "fecha": "2026-12-10T06:37:39+00:00",
+      "de": "evaluada",
+      "a": "revisada",
+      "revisor": "Carlos Rojas Bruna"
+    },
+    {
+      "fecha": "2026-12-10T06:39:40+00:00",
+      "de": "revisada",
+      "a": "simulada"
+    },
+    {
+      "fecha": "2026-12-10T06:41:40+00:00",
+      "de": "simulada",
+      "a": "con_guia"
+    },
+    {
+      "fecha": "2026-12-10T06:42:04+00:00",
+      "de": "con_guia",
+      "a": "evaluada",
+      "motivo": "el verificador encontró hallazgos sobre la tarea: [semantica] tarea.estudiante.enunciado_es: La empresa Mowi consiguió que se le prohibiera a uno de ellos acercarse a 46 granjas de peces — Según los párrafos 105 y 113, la prohibición de Mowi es de subir a bordo de las instalaciones y no incluye zona de exclusión. 'Acercarse' contradice esa precisión y confunde la veda con la distancia, que es justo la distinción central de la tarea.; [semantica] tarea.recursos_de_entrada[R1]: el recurso contradice los párrafos citados de la noticia: El total de 208, los 11 sitios y los 15 m coinciden con la fuente. Pero el párrafo 113 aclara que la veda de Mowi es solo de abordar las granjas, sin zona de exclusión, y el recurso la describe como prohibición de acercarse."
     }
   ],
   "marcas": {
@@ -478,6 +775,54 @@
         ],
         "costo_usd": 0.22691,
         "llamadas": 3
+      },
+      "simulador": {
+        "modelo": "claude-sonnet-5-5",
+        "versiones_modelo": [
+          "claude-sonnet-5-5"
+        ],
+        "costo_usd": 0.438545,
+        "llamadas": 92
+      },
+      "simulador_codificador": {
+        "modelo": "claude-opus-5-5",
+        "versiones_modelo": [
+          "claude-opus-5-5"
+        ],
+        "costo_usd": 0.377648,
+        "llamadas": 6
+      },
+      "redactor": {
+        "modelo": "claude-sonnet-5-5",
+        "versiones_modelo": [
+          "claude-sonnet-5-5"
+        ],
+        "costo_usd": 0.144785,
+        "llamadas": 2
+      },
+      "redactor_escenarios": {
+        "modelo": "claude-opus-5-5",
+        "versiones_modelo": [
+          "claude-opus-5-5"
+        ],
+        "costo_usd": 0.171196,
+        "llamadas": 1
+      },
+      "ilustrador": {
+        "modelo": "claude-sonnet-5-5",
+        "versiones_modelo": [
+          "claude-sonnet-5-5"
+        ],
+        "costo_usd": 0.01062,
+        "llamadas": 1
+      },
+      "verificador": {
+        "modelo": "claude-opus-5-5",
+        "versiones_modelo": [
+          "claude-opus-5-5"
+        ],
+        "costo_usd": 0.113484,
+        "llamadas": 1
       }
     },
     "costos_compartidos": [
@@ -489,12 +834,34 @@
     "evaluacion_rango_total": 0,
     "evaluacion_corridas": "pipeline/state/trabajo/2026-12-granjas-vedadas-activistas-kayak/evaluacion_corridas.json",
     "preverificacion": {
-      "fecha": "2026-12-07T23:21:46Z",
+      "fecha": "2026-12-10T06:37:39Z",
       "version_tarea": 1,
       "aprobado": true,
       "criticos": [],
       "texto_noticia": true
     },
+    "simulador_manifiesto": {
+      "tarea_id": "2026-12-granjas-vedadas-activistas-kayak",
+      "version_tarea": 1,
+      "tramo": "P",
+      "backend": "api",
+      "diseno": "diseno_otm",
+      "corridas": 6,
+      "modelo_estudiantes": "claude-sonnet-5-5",
+      "modelo_codificador": "claude-opus-5-5",
+      "insumos_simulador": {
+        "INS08": "PERFILES.md",
+        "INS09": "PROMPTS.md"
+      },
+      "marco_niveles": "MAR03 v1.0 §3",
+      "fecha": "2026-12-10T06:37:39Z"
+    },
+    "dir_transcripciones": "pipeline/state/trabajo/2026-12-granjas-vedadas-activistas-kayak/sim/corridas",
+    "icono": "pipeline/state/trabajo/2026-12-granjas-vedadas-activistas-kayak/icono.svg",
+    "hallazgos_tarea": [
+      "[semantica] tarea.estudiante.enunciado_es: La empresa Mowi consiguió que se le prohibiera a uno de ellos acercarse a 46 granjas de peces — Según los párrafos 105 y 113, la prohibición de Mowi es de subir a bordo de las instalaciones y no incluye zona de exclusión. 'Acercarse' contradice esa precisión y confunde la veda con la distancia, que es justo la distinción central de la tarea.",
+      "[semantica] tarea.recursos_de_entrada[R1]: el recurso contradice los párrafos citados de la noticia: El total de 208, los 11 sitios y los 15 m coinciden con la fuente. Pero el párrafo 113 aclara que la veda de Mowi es solo de abordar las granjas, sin zona de exclusión, y el recurso la describe como prohibición de acercarse."
+    ],
     "pendiente": "revision_humana_1"
   }
 }

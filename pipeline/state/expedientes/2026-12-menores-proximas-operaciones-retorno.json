@@ -1,12 +1,12 @@
 {
   "tarea_id": "2026-12-menores-proximas-operaciones-retorno",
-  "estado": "evaluada",
+  "estado": "verificada",
   "iteraciones": 1,
   "artefactos": {
     "tarea": {
       "id": "2026-12-menores-proximas-operaciones-retorno",
       "titulo": "¿Cuántos menores habrá en las próximas operaciones?",
-      "estado": "evaluada",
+      "estado": "verificada",
       "version": 1,
       "fecha": "2026-12-07",
       "noticia": {
@@ -512,19 +512,684 @@
             "version_modelo": "claude-haiku-5-5",
             "costo_usd": 0.000415,
             "version_prompt": "1.0"
+          },
+          "ilustrador": {
+            "modelo": "claude-sonnet-5-5",
+            "version_modelo": "claude-sonnet-5-5",
+            "costo_usd": 0.013386,
+            "version_prompt": "1.0"
+          },
+          "redactor": {
+            "modelo": "claude-sonnet-5-5",
+            "version_modelo": "claude-sonnet-5-5",
+            "costo_usd": 0.137864,
+            "version_prompt": "1.0"
+          },
+          "redactor_escenarios": {
+            "modelo": "claude-opus-5-5",
+            "version_modelo": "claude-opus-5-5",
+            "costo_usd": 0.13427,
+            "version_prompt": "1.0"
+          },
+          "simulador": {
+            "modelo": "claude-sonnet-5-5",
+            "version_modelo": "claude-sonnet-5-5",
+            "costo_usd": 0.291341,
+            "version_prompt": "PROMPTS.md"
+          },
+          "simulador_codificador": {
+            "modelo": "claude-opus-5-5",
+            "version_modelo": "claude-opus-5-5",
+            "costo_usd": 0.30354,
+            "version_prompt": "PROMPTS.md"
+          },
+          "verificador": {
+            "modelo": "claude-opus-5-5",
+            "version_modelo": "claude-opus-5-5",
+            "costo_usd": 0.110412,
+            "version_prompt": "1.1"
           }
         },
         "version_prompt": {
           "disenador": "1.1",
           "evaluador": "1.3",
-          "filtro": "1.0"
+          "filtro": "1.0",
+          "ilustrador": "1.0",
+          "redactor": "1.0",
+          "redactor_escenarios": "1.0",
+          "simulador": "PROMPTS.md",
+          "simulador_codificador": "PROMPTS.md",
+          "verificador": "1.1"
         },
         "version_rubrica": "4.0",
         "version_MAR03": "1.0",
         "version_MED01": "1.5",
-        "diseno_simulador": null,
-        "fecha": "2026-12-07T23:27:34Z",
-        "costo_usd": 0.453726
+        "diseno_simulador": "diseno_otm",
+        "fecha": "2026-12-10T06:45:57Z",
+        "costo_usd": 1.444539
+      }
+    },
+    "trazas_resumen": {
+      "tarea_id": "2026-12-menores-proximas-operaciones-retorno",
+      "diseno": "diseno_otm",
+      "corridas": 6,
+      "modelo": "claude-sonnet-5-5",
+      "costo_usd": 0.5949,
+      "por_corrida": [
+        {
+          "id": "N1_VV_r1",
+          "perfil": {
+            "nivel_edad": "U",
+            "nivel": "N1",
+            "estilo": "VV"
+          },
+          "ruta": [
+            "P1-MRS",
+            "P4-WM",
+            "P2-RM",
+            "P4-WM",
+            "P6-VAL",
+            "P4-WM",
+            "P5-INT",
+            "P7-EXP",
+            "P1-MRS"
+          ],
+          "bloqueos": [],
+          "supuestos": [
+            "proporción de menores del lunes (33/1.450) aplicable a diciembre",
+            "en el mar la misma proporción que el lunes",
+            "en avión podría haber el doble de menores (más familias)",
+            "escenarios hipotéticos de 15 y 50 menores por operación",
+            "menores = los 33 niños y niñas adolescentes"
+          ],
+          "modelo": "proporcional",
+          "respuesta_final": "Prever entre 70 y 280 menores, contratando personal pensando en 280 para no quedarse cortos (valor central por regla de tres: unos 156). La estimación es poco confiable porque sale de una sola operación por mar con 33 menores; el 'doble' de menores en avión y los escenarios de 15 y 50 menores son supuestos propios. Piden datos de más operaciones, sobre todo aéreas, y señalan que los 33 son adolescentes, lo que podría requerir personal específico.",
+          "validacion": true,
+          "archivo": "N1_VV_r1.json",
+          "costo_usd": 0.117596
+        },
+        {
+          "id": "N1_AA_r1",
+          "perfil": {
+            "nivel_edad": "U",
+            "nivel": "N1",
+            "estilo": "AA"
+          },
+          "ruta": [
+            "P3-MM",
+            "P4-WM",
+            "P3-MM",
+            "P4-WM",
+            "P5-INT",
+            "P7-EXP"
+          ],
+          "bloqueos": [
+            {
+              "transicion": "B23",
+              "turnos": [
+                3,
+                4
+              ],
+              "resolucion": "peer"
+            }
+          ],
+          "supuestos": [
+            "la proporción de menores del lunes (2,28 %) se aplica a todo diciembre",
+            "mar y aire con la misma proporción de menores (por falta de datos del aire)",
+            "el lunes como muestra al azar",
+            "los 14 depósitos podrían ser distintos entre sí (el margen se quedaría corto)",
+            "total de diciembre de 6.803 personas"
+          ],
+          "modelo": "proporcional con intervalo binomial",
+          "respuesta_final": "Unos 155 menores (2,28 % de 6.803), con un rango de 103 a 207 según la fórmula del intervalo para una proporción (±52). La estimación es poco confiable, porque el lunes no fue necesariamente una muestra al azar (14 depósitos) y no hay datos de las operaciones por aire. Por eso conviene prever cerca de 207 menores y pedir datos de otras operaciones y de las de aire.",
+          "validacion": true,
+          "archivo": "N1_AA_r1.json",
+          "costo_usd": 0.090008
+        },
+        {
+          "id": "N2_VV_r1",
+          "perfil": {
+            "nivel_edad": "U",
+            "nivel": "N2",
+            "estilo": "VV"
+          },
+          "ruta": [
+            "P1-MRS",
+            "P4-WM",
+            "P6-VAL",
+            "P4-WM",
+            "P2-RM",
+            "P5-INT",
+            "P7-EXP"
+          ],
+          "bloqueos": [],
+          "supuestos": [
+            "menores = niños + niñas adolescentes (33)",
+            "proporción por mar igual a la del lunes (≈2,3%)",
+            "proporción por aire posiblemente distinta (más familias)",
+            "proporción aérea entre 2% y 6% (4% y 6% inventados)",
+            "volumen de diciembre según el plan: 1.500 por mar y 5.303 por aire",
+            "una sola operación da confianza baja"
+          ],
+          "modelo": "proporcional por estratos",
+          "respuesta_final": "Por mar unos 34 menores; por aire entre 106 y 318 suponiendo una proporción de 2% a 6% (4% y 6% son suposiciones, no datos); total entre 140 y 352 menores. Para contratar conviene pensar en el extremo alto, unos 350. La confianza es baja porque se basa en una sola operación, y piden datos de otras operaciones por mar y por aire para afinar.",
+          "validacion": true,
+          "archivo": "N2_VV_r1.json",
+          "costo_usd": 0.106992
+        },
+        {
+          "id": "N3_AA_r1",
+          "perfil": {
+            "nivel_edad": "U",
+            "nivel": "N3",
+            "estilo": "AA"
+          },
+          "ruta": [
+            "P4-WM",
+            "P6-VAL",
+            "P2-RM",
+            "P5-INT",
+            "P6-VAL",
+            "P7-EXP"
+          ],
+          "bloqueos": [],
+          "supuestos": [
+            "diciembre se parece al lunes (proporción constante)",
+            "personas independientes entre sí (para el error estándar)",
+            "la proporción del lunes solo vale para el tramo por mar",
+            "escenario: el aire se parece al mar (para obtener 155)"
+          ],
+          "modelo": "binomial (intervalo de wald)",
+          "respuesta_final": "Por mar, unos 34 menores, con un margen de ±12 como mínimo, que debería ser más ancho por la variabilidad entre los 14 depósitos. Por aire no se estima nada por falta de datos. Si el aire se pareciera al mar, el total sería de unos 155 ± 52 (también como mínimo). La confiabilidad es baja. Piden el número de menores por depósito y datos de otras operaciones, por mar y por aire.",
+          "validacion": true,
+          "archivo": "N3_AA_r1.json",
+          "costo_usd": 0.096088
+        },
+        {
+          "id": "N4_VV_r1",
+          "perfil": {
+            "nivel_edad": "U",
+            "nivel": "N4",
+            "estilo": "VV"
+          },
+          "ruta": [
+            "P1-MRS",
+            "P4-WM",
+            "P6-VAL",
+            "P4-WM",
+            "P7-EXP",
+            "P5-INT"
+          ],
+          "bloqueos": [],
+          "supuestos": [
+            "proporción de menores del lunes (33/1.450) aplicable a diciembre",
+            "la proporción del lunes vale para la parte por mar",
+            "la proporción por aire puede ser igual, el doble o el triple",
+            "en avión podría haber menos menores",
+            "variación por muestreo de una sola operación"
+          ],
+          "modelo": "proporcional con intervalo",
+          "respuesta_final": "Prever unos 155 menores, con un rango de 100 a 390; confianza baja porque es una sola operación por mar. Para contratar conviene apuntar a la parte alta del rango, y piden datos de vuelos anteriores.",
+          "validacion": true,
+          "archivo": "N4_VV_r1.json",
+          "costo_usd": 0.091148
+        },
+        {
+          "id": "N4_AA_r1",
+          "perfil": {
+            "nivel_edad": "U",
+            "nivel": "N4",
+            "estilo": "AA"
+          },
+          "ruta": [
+            "P4-WM",
+            "P6-VAL",
+            "P5-INT",
+            "P6-VAL",
+            "P7-EXP"
+          ],
+          "bloqueos": [],
+          "supuestos": [
+            "proporción del lunes (2,3 %) aplicable a diciembre",
+            "misma tasa de menores por aire que por mar",
+            "muestra aleatoria e independiente (para el IC, luego cuestionada)",
+            "dependencia por conglomerados (14 depósitos) que ensancha el margen",
+            "menores = adolescentes del desglose; posibles menores de 12 no contados",
+            "total de diciembre = 6.803"
+          ],
+          "modelo": "binomial",
+          "respuesta_final": "Unos 155 menores (2,3 % de 6.803), plausible entre 100 y 250; estimación poco confiable (una sola operación por mar, 14 depósitos como conglomerados, se supone la misma tasa por aire). Dimensionar pensando en unos 250 y pedir datos por depósito, por vía (mar/aire) y la definición de menor.",
+          "validacion": true,
+          "archivo": "N4_AA_r1.json",
+          "costo_usd": 0.093108
+        }
+      ],
+      "agregado": {
+        "pct_bloqueo_por_transicion": {
+          "B23": 0.17
+        },
+        "modelos_observados": {
+          "proporcional": 1,
+          "proporcional con intervalo binomial": 1,
+          "proporcional por estratos": 1,
+          "binomial (intervalo de wald)": 1,
+          "proporcional con intervalo": 1,
+          "binomial": 1
+        },
+        "pct_validan": 1.0
+      },
+      "fecha": "2026-12-10T06:43:35Z"
+    },
+    "guia": {
+      "tarea_id": "2026-12-menores-proximas-operaciones-retorno",
+      "version": 1,
+      "fecha": "2026-12-10",
+      "ficha": {
+        "titulo": "¿Cuántos menores habrá en las próximas operaciones?",
+        "noticia": {
+          "medio": "NPR",
+          "titulo": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+          "fecha": "2026-12-07",
+          "url": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears"
+        },
+        "nivel_principal": "U",
+        "variantes": [
+          "S"
+        ],
+        "contenidos": [
+          "inferencia sobre proporciones",
+          "distribución binomial",
+          "intervalos de confianza",
+          "estimación bayesiana",
+          "sobredispersión y sesgo de muestreo"
+        ],
+        "tiempo": "2 sesiones de 90 min",
+        "puntaje_rub01": 24,
+        "version": 1,
+        "fecha": "2026-12-10",
+        "cambios": ""
+      },
+      "meta": {
+        "que_observar": "Se quiere observar cómo el grupo pasa de una única operación a una previsión con margen para el plan de diciembre, y si declara los supuestos que sostienen esa extrapolación (diciembre parecido al lunes, mar y aire iguales o distintos, posibles menores más pequeños no contados, dependencia entre personas del mismo depósito). También se observa si reconoce que repetir el conteo absoluto del lunes es un modelo inadecuado porque ignora el tamaño del plan y no da margen.",
+        "contenido": "Inferencia sobre proporciones: estimación de una proporción a partir de la operación del lunes, distribución binomial (o beta-binomial), intervalos de confianza o creíbles, intervalo predictivo para el número de menores, y sobredispersión y sesgo de muestreo al extrapolar desde una sola operación.",
+        "subcompetencias": [
+          "Comprender la situación: distinguir qué se observó (una operación, solo adolescentes) de qué se debe predecir (el plan de diciembre) y exigir un número con margen.",
+          "Simplificar: decidir qué categorías cuentan como menores y si diciembre se parecerá al lunes, si mar y aire se tratan igual y qué hacer con posibles menores más pequeños no contados.",
+          "Matematizar: definir el número de menores como variable aleatoria con una proporción desconocida y elegir la distribución (binomial o beta-binomial).",
+          "Trabajar con el modelo: estimar la proporción, escalarla al total, construir un intervalo para la proporción y otro predictivo, y probar proporciones alternativas.",
+          "Interpretar: traducir el intervalo a una cifra de planificación de personal.",
+          "Validar: contrastar con el desglose de una operación posterior no usado para construir el modelo y discutir los sesgos de una sola operación.",
+          "Comunicar: presentar la recomendación con su margen, supuestos y límites."
+        ],
+        "meta_social": "Trabajo cooperativo en grupos pequeños que debaten y justifican oralmente cada supuesto antes de calcular, y que ejercen el papel de equipo asesor ante una organización de protección de la infancia.",
+        "evidencia": [
+          "Reformulación escrita del problema (P1-MRS): qué se estima, para qué población y con qué datos.",
+          "Lista de supuestos jerarquizados y registro de las preguntas hechas a la organización sobre R2, R3 y R4 (P2-RM).",
+          "Definición explícita de la variable, de la proporción y de la distribución elegida (P3-MM).",
+          "Cálculos con valor central, intervalo y tabla de sensibilidad con proporciones distintas para mar y aire (P4-WM).",
+          "Recomendación con una cifra de planificación y su justificación en palabras (P5-INT).",
+          "Contraste escrito entre la estimación y el desglose posterior, con revisión del modelo si queda fuera del intervalo (P6-VAL).",
+          "Informe breve con valor esperado, intervalo, supuestos y límites, y exposición oral en la puesta en común (P7-EXP)."
+        ]
+      },
+      "analisis_a_priori": {
+        "rutas": [
+          {
+            "id": "R1",
+            "nombre": "Regla de tres con la proporción del lunes",
+            "nivel": "S1",
+            "modelo": "Proporción 33/1.450 aplicada al total de 6.803."
+          },
+          {
+            "id": "R2",
+            "nombre": "Binomial con intervalo de confianza",
+            "nivel": "S2",
+            "modelo": "El número de menores sigue una binomial con n = 6.803 y proporción estimada; intervalo de confianza para la proporción (Wald o Wilson) y rango predictivo."
+          },
+          {
+            "id": "R3",
+            "nombre": "Estimación bayesiana beta-binomial",
+            "nivel": "U",
+            "modelo": "Previa Beta sobre la proporción, actualización con 33 de 1.450 y distribución predictiva beta-binomial para diciembre."
+          },
+          {
+            "id": "R4",
+            "nombre": "Modelo con sobredispersión y estratos mar/aire",
+            "nivel": "U",
+            "modelo": "Beta-binomial con correlación intra-depósito y proporciones distintas para mar y aire; sensibilidad a la proporción en la parte aérea."
+          }
+        ],
+        "modelo_inadecuado": {
+          "id": "RX",
+          "por_que_falla": "Repetir el conteo absoluto del lunes (33 adolescentes) como cifra para diciembre ignora que el plan de diciembre es unas 4,7 veces mayor que la operación del lunes; subestima la dotación necesaria y no entrega ningún margen de error."
+        },
+        "solucion_referencia": "1) Menores identificados en la operación del lunes: 26 + 7 = 33, es decir una proporción de 33/1.450 ≈ 0,0228 (2,28 %). 2) Escalar al plan: 6.803 × 0,0228 ≈ 155 menores esperados. 3) Intervalo de confianza del 95 % para la proporción (Wilson): aproximadamente 1,6 % a 3,2 %, lo que da unos 110 a 216 menores. 4) Con la proporción fija, la binomial da una desviación de unos 12 menores (rango aproximado 131–179); el intervalo anterior, que incluye la incertidumbre de la proporción, es más amplio. 5) Enfoque bayesiano con previa uniforme: posterior Beta(34, 1.418), media ≈ 0,0234, esperado ≈ 159 menores. 6) Por sobredispersión (depósitos distintos) el intervalo real es más ancho, y los menores más pequeños no contados lo desplazan hacia arriba. 7) Sensibilidad: si la proporción de mar y de aire difiere, el total cambia de forma lineal en la proporción de aire, que pesa más (5.303 de 6.803). Resultado: Prever en torno a 155 menores (adolescentes) para el plan de diciembre, con un margen razonable entre unos 110 y unos 216; para planificar personal conviene considerar el extremo alto del rango y un margen adicional por menores más pequeños no contados y por la dispersión entre depósitos.",
+        "rango_aceptable": "Valor central entre 150 y 160 menores; intervalo que debe cubrir al menos de 130 a 180 y puede llegar a unos 110–216 o más si el modelo incluye sobredispersión.",
+        "barreras_por_fase": [
+          {
+            "fase": "P1-MRS",
+            "barrera": "Bloqueo B12. Es probable que el grupo lea el enunciado como un cálculo directo con los números dados y no note que los datos describen solo una operación y solo a adolescentes, mientras que el plan de diciembre es mucho mayor. También puede pasar por alto que se piden un número y un margen, no una cifra exacta."
+          },
+          {
+            "fase": "P2-RM",
+            "barrera": "Bloqueo B23. Cuesta decidir qué se agrupa como menores y explicitar si diciembre se parecerá al lunes, si mar y aire se tratan igual y qué hacer con niños más pequeños no contados. Algunos grupos pueden adoptar el modelo inadecuado (repetir el conteo absoluto del lunes) sin declarar el supuesto implícito de que el volumen de diciembre no cambia las cifras. Otros pueden no pedir información adicional (R2, R3, R4) porque el enunciado parece completo."
+          },
+          {
+            "fase": "P3-MM",
+            "barrera": "Bloqueo B34. Pasar de «la proporción del lunes» a una variable aleatoria con proporción desconocida exige distinguir la proporción observada de la verdadera. Elegir entre binomial y beta-binomial supone decidir si las personas son independientes, y R3 dice que la composición puede cambiar entre depósitos sin ofrecer un desglose por depósito."
+          },
+          {
+            "fase": "P4-WM",
+            "barrera": "Bloqueo B45. Es probable confundir el intervalo para la proporción con el rango predictivo del número de menores, y tomar la variabilidad de la binomial con proporción fija como todo el margen de error. Una tabla de sensibilidad por mar y aire exige notar que la parte aérea pesa más en el total."
+          },
+          {
+            "fase": "P5-INT",
+            "barrera": "Bloqueo B56. Aun con un intervalo calculado, cuesta convertirlo en una cifra de dotación: decidir si se cubre el extremo alto, cuánto margen añadir por menores más pequeños no contados y por la dispersión entre depósitos, sin que el cálculo lo decida solo. Algunos grupos pueden quedarse con el valor central como si fuera una certeza."
+          },
+          {
+            "fase": "P6-VAL",
+            "barrera": "Bloqueo B67. La validación depende de un dato que no se usó para construir el modelo (R5) y que solo llega si se solicita. Es previsible que el grupo valide solo con la razonabilidad frente al tamaño del plan. Si el dato posterior cae fuera del intervalo, cuesta identificar cuál supuesto revisar: proporción constante, independencia o igualdad entre mar y aire."
+          }
+        ]
+      },
+      "organizacion": {
+        "momentos": [
+          {
+            "momento": "Comprensión y trabajo grupal (sesión 1: lanzamiento y modelo)",
+            "tiempo": "20 min de lanzamiento y 70 min de trabajo grupal",
+            "estudiantes": "Leen el enunciado y los datos de partida (R1) y reformulan por escrito qué se estima y con qué datos. Después listan y jerarquizan supuestos, deciden qué solicitar (R2, R3, R4) y definen la variable, la proporción y la distribución elegida.",
+            "docente": "Presenta la situación sin aludir a la solución y aclara que pueden pedir información adicional. Circula y diagnostica preguntando qué han hecho y qué supuesto están usando. No interviene aún con ayudas y no entrega la regla, el modelo ni el resultado. Entrega R2, R3 y R4 solo cuando las piden."
+          },
+          {
+            "momento": "Comprensión y trabajo grupal (sesión 2: cálculo e interpretación)",
+            "tiempo": "35 min",
+            "estudiantes": "Estiman la proporción, escalan al total del plan, construyen el intervalo y el rango predictivo, y prueban proporciones alternativas para mar y aire. Redactan una recomendación con una cifra de planificación.",
+            "docente": "Circula y diagnostica preguntando qué representa cada resultado y qué supuesto lo sostiene. Anota qué rutas aparecen (R1 a R4) y qué bloqueos se observan para ordenar la puesta en común. Si un grupo está trabado, primero indaga qué ha intentado y solo después da la ayuda mínima, sin revelar el modelo ni el resultado."
+          },
+          {
+            "momento": "Puesta en común",
+            "tiempo": "20 min",
+            "estudiantes": "Dos o tres grupos con rutas distintas exponen supuestos, modelo y recomendación. Comparan cómo trataron la diferencia entre el volumen del lunes y el del plan, y el margen de error.",
+            "docente": "Elige los grupos para mostrar la diversidad de rutas, incluido, si aparece, el modelo inadecuado de repetir el conteo del lunes. Pide que cada grupo justifique sus decisiones y que los demás las contrasten, sin declarar aún cuál es correcta."
+          },
+          {
+            "momento": "Validación y cierre",
+            "tiempo": "35 min",
+            "estudiantes": "Solicitan el contraste con una operación posterior (R5) y comparan el desglose con su intervalo. Revisan supuestos si queda fuera, discuten los sesgos de basarse en una sola operación y redactan el informe breve con valor esperado, intervalo, supuestos y límites.",
+            "docente": "Entrega el desglose posterior solo cuando lo piden, según lo decidido antes de la clase (ver uso_variantes). Guía el cierre con preguntas sobre qué supuesto revisar y qué advertencias incluir, y no entrega la solución de referencia."
+          }
+        ],
+        "agrupamiento": "Grupos de tres o cuatro estudiantes que trabajan las dos sesiones juntos, para que haya discusión de supuestos y verbalización de las decisiones antes de calcular.",
+        "roles": "Cada grupo rota entre portavoz (comunica decisiones y preguntas al docente y a la organización), registrador (anota supuestos, definiciones y cálculos) y escéptico (cuestiona cada supuesto y pregunta qué pasaría si fuera falso). Los roles se mantienen por fase y rotan al cambiar de sesión.",
+        "producciones": [
+          "Reformulación escrita del problema.",
+          "Lista de supuestos jerarquizados con las preguntas hechas a la organización.",
+          "Definición de la variable, de la proporción y de la distribución elegida.",
+          "Hoja de cálculos con valor central, intervalo, rango predictivo y tabla de sensibilidad para mar y aire.",
+          "Recomendación con la cifra de planificación y su justificación.",
+          "Contraste escrito con el desglose posterior.",
+          "Informe breve con valor esperado, intervalo, supuestos y límites, y exposición oral."
+        ],
+        "tecnologia": "Se permite calculadora, planilla o software estadístico solo en P4-WM (calcular proporciones, intervalos y la tabla de sensibilidad, o simular el número de menores) y para elaborar el informe en P7-EXP. No se usa para decidir qué se agrupa como menores, qué supuestos adoptar, qué distribución elegir ni cómo interpretar el intervalo: esas decisiones de P2-RM, P3-MM, P5-INT y P6-VAL quedan en manos del grupo."
+      },
+      "escenarios": [
+        {
+          "id": "E1",
+          "nombre": "ruta esperada",
+          "corridas": [
+            "N4_AA_r1"
+          ],
+          "perfil": "Tramo U (universitario), nivel N4, estilo AA.",
+          "ruta": [
+            "P4-WM",
+            "P6-VAL",
+            "P5-INT",
+            "P6-VAL",
+            "P7-EXP"
+          ],
+          "supuestos": [
+            "proporción del lunes (2,3 %) aplicable a diciembre",
+            "misma tasa de menores por aire que por mar",
+            "muestra aleatoria e independiente (para el IC, luego cuestionada)",
+            "dependencia por conglomerados (14 depósitos) que ensancha el margen",
+            "menores = adolescentes del desglose; posibles menores de 12 no contados",
+            "total de diciembre = 6.803"
+          ],
+          "modelo": "binomial",
+          "bloqueos": [],
+          "que_aprende": "El grupo construye el intervalo binomial y enseguida revisa su supuesto de independencia: los 14 depósitos funcionan como conglomerados, por eso el intervalo sirve de piso y no de techo. También declara que el valor central depende de suponer la misma tasa por aire y que los menores más pequeños podrían no estar contados. Al compararlo con los otros escenarios, el curso ve que validar no es solo calcular un margen, sino preguntarse qué supuestos lo sostienen y pedir los datos que lo pondrían a prueba (por depósito, por vía y la definición de menor).",
+          "extracto_dialogo": [
+            {
+              "hablante": "Fran",
+              "texto": "Con IC al 95%: EE = √(p(1−p)/n) = √(0,0228·0,977/1450) ≈ 0,0039, así que p = 0,0228 ± 1,96·0,0039 ≈ 0,015 a 0,030, o sea entre 103 y 207 menores en 6.803. Pero eso supone muestra aleatoria e independiente, y acá no: vienen de 14 depósitos y por mar, así que el margen real debería ser mayor."
+            },
+            {
+              "hablante": "Cami",
+              "texto": "Cierto, el IC binomial sirve de piso, no de techo, porque hay conglomerados: 14 depósitos, y los niños pueden concentrarse en unos pocos. Además, ¿te fijaste que \"todos ellos adolescentes\" puede dejar fuera a menores de 12 años? Habría que pedir la distribución por depósito y los datos de operaciones aéreas."
+            }
+          ]
+        },
+        {
+          "id": "E2",
+          "nombre": "estratos con proporciones supuestas",
+          "corridas": [
+            "N2_VV_r1"
+          ],
+          "perfil": "Tramo U (universitario), nivel N2, estilo VV.",
+          "ruta": [
+            "P1-MRS",
+            "P4-WM",
+            "P6-VAL",
+            "P4-WM",
+            "P2-RM",
+            "P5-INT",
+            "P7-EXP"
+          ],
+          "supuestos": [
+            "proporción por mar igual a la del lunes (≈2,3%)",
+            "proporción por aire posiblemente distinta (más familias)",
+            "proporción aérea entre 2% y 6% (4% y 6% inventados)",
+            "volumen de diciembre según el plan: 1.500 por mar y 5.303 por aire",
+            "una sola operación da confianza baja"
+          ],
+          "modelo": "proporcional por estratos",
+          "bloqueos": [],
+          "que_aprende": "Este grupo separa mar y aire y explora proporciones aéreas distintas, pero sin un modelo de la variabilidad de muestreo: el rango sale solo de porcentajes elegidos por ellos. Frente a E1, el curso distingue entre un margen que surge de un modelo probabilístico y uno que surge de escenarios de sensibilidad, y valora que el grupo declare por escrito qué proporciones son inventadas y no datos. Sirve para discutir que la parte aérea pesa más en el total y que esa es la mayor fuente de incertidumbre.",
+          "extracto_dialogo": [
+            {
+              "hablante": "Cami",
+              "texto": "Buena, pidamos datos de otras operaciones, y mientras tanto armemos un rango: por mar 1.500 × 0,023 ≈ 34 menores, y por aire probamos con 2%, 4% y 6% de 5.303 (≈ 106, 212, 318). ¿Te parece o me estoy pasando con los porcentajes?"
+            },
+            {
+              "hablante": "Fran",
+              "texto": "No te pasas, me gusta el rango, pero ¿de dónde sacamos el 4% y el 6%? Si los inventamos, mejor lo anotamos como suposición: [dibujo: dos barras, mar con 34 y aire con 106 a 318], o sea entre 140 y 352 en total."
+            },
+            {
+              "hablante": "Cami",
+              "texto": "Sí, el 4% y el 6% me los inventé para ver cómo cambiaba el total, así que los anotamos como suposición. Pidamos el porcentaje real de menores en otras operaciones por aire, para cambiarlos por datos."
+            }
+          ]
+        },
+        {
+          "id": "E3",
+          "nombre": "bloqueo en matematizar",
+          "corridas": [
+            "N1_AA_r1"
+          ],
+          "perfil": "Tramo U (universitario), nivel N1, estilo AA.",
+          "ruta": [
+            "P3-MM",
+            "P4-WM",
+            "P3-MM",
+            "P4-WM",
+            "P5-INT",
+            "P7-EXP"
+          ],
+          "supuestos": [
+            "la proporción de menores del lunes (2,28 %) se aplica a todo diciembre",
+            "mar y aire con la misma proporción de menores (por falta de datos del aire)",
+            "el lunes como muestra al azar",
+            "los 14 depósitos podrían ser distintos entre sí (el margen se quedaría corto)",
+            "total de diciembre de 6.803 personas"
+          ],
+          "modelo": "proporcional con intervalo binomial",
+          "bloqueos": [
+            {
+              "transicion": "B23",
+              "como_se_destrabo": "Se resolvió entre pares (peer). En los turnos 3 y 4 el grupo tiene el valor central pero no sabe qué fórmula usar para el margen de error; Fran propone pedir datos de otras operaciones para armar un rango y, a partir de esa idea, Cami sugiere en el turno siguiente la fórmula del intervalo para una proporción, que Fran calcula paso a paso declarando que supone que el lunes fue una muestra al azar."
+            }
+          ],
+          "que_aprende": "El grupo llega rápido a la regla de tres, pero se traba al convertir la pregunta por el margen en un modelo: no sabe qué fórmula corresponde. Al destrabarse elige el intervalo para una proporción y nombra el supuesto de muestra al azar que lo sostiene. Comparado con E1, el curso ve que el mismo intervalo puede quedar como resultado final o ser puesto en duda por la estructura de depósitos; y comparado con E2, que el margen puede venir de un modelo de muestreo o de escenarios.",
+          "extracto_dialogo": [
+            {
+              "hablante": "Cami",
+              "texto": "Mmm, tienes razón, pero no tenemos datos del aire, ¿no? Entonces podríamos usar el 2,28% igual: 0,0228 × 6.803 ≈ 155 menores, aunque no sé qué margen de error ponerle."
+            },
+            {
+              "hablante": "Fran",
+              "texto": "Sí, 0,0228 × 6.803 = 155,1, me da lo mismo. Para el margen de error no sé qué fórmula usar, ¿y si pedimos el porcentaje de menores en otras operaciones, para ver cuánto varía y armar un rango?"
+            },
+            {
+              "hablante": "Cami",
+              "texto": "Buena idea, pidamos eso, y también cuántos menores iban en las operaciones por aire. Mientras tanto, ¿podríamos sacar un margen con la fórmula de proporción, algo como p ± 1,96·√(p(1−p)/n), con p = 0,0228 y n = 1450?"
+            }
+          ]
+        },
+        {
+          "id": "E4",
+          "nombre": "validar antes de extrapolar",
+          "corridas": [
+            "N3_AA_r1"
+          ],
+          "perfil": "Tramo U (universitario), nivel N3, estilo AA.",
+          "ruta": [
+            "P4-WM",
+            "P6-VAL",
+            "P2-RM",
+            "P5-INT",
+            "P6-VAL",
+            "P7-EXP"
+          ],
+          "supuestos": [
+            "diciembre se parece al lunes (proporción constante)",
+            "personas independientes entre sí (para el error estándar)",
+            "la proporción del lunes solo vale para el tramo por mar",
+            "escenario: el aire se parece al mar (para obtener 155)"
+          ],
+          "modelo": "binomial (intervalo de wald)",
+          "bloqueos": [],
+          "que_aprende": "Tras validar, el grupo restringe el alcance del modelo: aplica la proporción del lunes solo al tramo por mar y deja la parte aérea sin estimar, presentando el total solo como un escenario condicionado. Además corrige a tiempo que su margen es un mínimo porque no incluye el efecto de los depósitos. Frente a E1 y E2, el curso discute la tensión entre negarse a extrapolar y entregar una cifra útil para contratar personal.",
+          "extracto_dialogo": [
+            {
+              "hablante": "Cami",
+              "texto": "Entonces por mar serían unos 34 ± 12 (más ancho por el efecto de los depósitos), y por aire no podemos estimar nada hasta tener datos; 155 solo sería un escenario si el aire se parece al mar. ¿Entregamos eso, pidiendo menores por depósito y datos de operaciones aéreas?"
+            },
+            {
+              "hablante": "Fran",
+              "texto": "Ojo, Cami: ±12 sale de 1.500·0,0039·1,96 ≈ 11,5, o sea es el margen sin corregir por depósitos, así que el real sería más ancho y sin datos por depósito no sé cuánto. Entreguemos así: por mar ~34 con margen mínimo ±12, por aire sin estimar, y pedimos datos por depósito y de otras operaciones."
+            }
+          ]
+        }
+      ],
+      "tabla_bloqueos": {
+        "B23": 0.17
+      },
+      "intervenciones": [
+        {
+          "bloqueo": "B23",
+          "z1_z2": "Antes de ayudar, pregunten: «¿Qué han hecho hasta ahora y qué número tienen?». Reconozcan que ya tienen un valor central a partir del desglose del lunes y pregunten qué les falta para responder la parte del margen de error.",
+          "z3": "Pídanles que escriban en una línea qué quieren estimar (el número de menores de diciembre) y qué en su cálculo podría cambiar si diciembre fuera otra operación distinta. Sugieran un dibujo con la operación del lunes y el plan de diciembre, separando mar y aire.",
+          "z4": "Pregunten: «Si diciembre fuera otra operación con las mismas características, ¿el número de menores saldría exactamente igual? ¿Qué cantidad es conocida y cuál desconocida? ¿Qué supuesto sobre cómo se eligió a las personas necesitan para dar un margen?». Así, como en E3, el grupo pasa de la regla de tres a pensar en un modelo de muestreo sin que el docente nombre la fórmula.",
+          "z5": "Ofrezcan el recurso R3 (las personas salieron de varios depósitos y la composición puede cambiar de uno a otro) y el R4 (el tipo de traslado podría relacionarse con quiénes son trasladados). Pídanles que decidan qué supuestos simplificadores aceptan y que busquen en sus apuntes un modelo para contar casos de «menor o no menor» y un procedimiento de intervalo que les sirva, justificando la elección. No escriban la fórmula ni el resultado."
+        },
+        {
+          "bloqueo": "B12",
+          "z1_z2": "Pregunten: «¿Cómo entendieron lo que se pide? ¿Qué datos tienen y de qué población hablan?». Escuchen antes de orientar.",
+          "z3": "Pidan que reformulen el problema con sus palabras: qué se estima, para qué población y con qué datos. Sugieran una tabla de dos columnas: lo que describe el desglose del lunes y lo que se planea para diciembre.",
+          "z4": "Pregunten: «¿A quiénes describe el desglose y a cuántas personas? ¿Y el plan de diciembre? ¿La organización necesita una cifra exacta o algo distinto?». Orienten hacia notar la diferencia de tamaño y de población sin dar el modelo.",
+          "z5": "Pidan que relean el enunciado y comparen el tamaño de la operación del lunes con el plan de diciembre (por mar y por aire), y que digan qué consecuencia tiene eso para usar el número del lunes tal cual. No les den la cifra de diciembre ni el método."
+        },
+        {
+          "bloqueo": "B34",
+          "z1_z2": "Pregunten: «¿Qué han escrito y qué cantidad han dejado fija?». Reconozcan lo avanzado en la simplificación y pidan que expliquen qué supuestos están usando.",
+          "z3": "Sugieran que escriban con una frase qué cantidad es la desconocida y qué cantidad es la que puede variar de una operación a otra. Un diagrama de personas que «son menores» o «no lo son» puede ayudar.",
+          "z4": "Pregunten: «¿Qué tipo de cantidad es el número de menores entre un total de personas? ¿Es lo mismo la proporción que el número? ¿Qué distribución conocen para contar casos de ese tipo?». No nombren la distribución.",
+          "z5": "Si siguen trabados, ofrezcan el recurso R3 (varios depósitos, sin desglose por depósito) y pidan que definan por escrito la variable, la proporción y la distribución que elijan, y qué supuesto de independencia hacen. Que decidan ellos; el docente no entrega el modelo."
+        },
+        {
+          "bloqueo": "B45",
+          "z1_z2": "Pregunten: «¿Qué cálculo han hecho y qué les dice?». Pidan que lean en voz alta qué es cada número de su procedimiento.",
+          "z3": "Sugieran que ordenen su trabajo en pasos: estimar la proporción, llevarla al total de diciembre, dar un margen y probar otras proporciones. Una tabla con lo que cambia en cada caso ayuda.",
+          "z4": "Pregunten: «¿Qué parte de su resultado cambia si la proporción por aire no fuera la del mar? ¿Cuál de los dos tramos pesa más en el total de diciembre? ¿El margen que calcularon incluye todas las fuentes de incertidumbre?».",
+          "z5": "Pidan que prueben varias proporciones alternativas para la parte aérea, anotadas claramente como supuestos y no como datos (como hizo el grupo de E2), y que registren el total en cada caso. Pueden pedir el recurso R4 sobre el tipo de traslado. No les indiquen qué proporciones usar ni el total."
+        },
+        {
+          "bloqueo": "B56",
+          "z1_z2": "Pregunten: «¿Qué cifra tienen y qué le dirían a la organización?». Escuchen si hablan solo del valor central o también del margen.",
+          "z3": "Sugieran que se pongan en el lugar de quien contrata personal y escriban en palabras qué pasaría si falta personal y qué pasaría si sobra.",
+          "z4": "Pregunten: «¿Por qué recomendarían esa cifra y no el valor central? ¿Cubrirían el extremo alto del rango? ¿Qué harían con la incertidumbre sobre menores más pequeños no contados?».",
+          "z5": "Ofrezcan el recurso R2 (el desglose solo identifica adolescentes; no se sabe si hubo menores más pequeños no contados) y pidan que decidan cómo cambia su recomendación y que la justifiquen en palabras. No les digan qué cifra planificar."
+        },
+        {
+          "bloqueo": "B67",
+          "z1_z2": "Pregunten: «¿Con qué han comparado su estimación hasta ahora y qué los hace confiar o dudar?».",
+          "z3": "Sugieran que escriban de antemano qué resultado observado los haría dudar de su modelo y qué supuestos revisarían primero.",
+          "z4": "Pregunten: «¿Qué dato tienen que no hayan usado para construir el modelo? ¿Qué sesgos puede tener basarse en una sola operación? ¿Es el mismo intervalo si las personas no son independientes entre sí?».",
+          "z5": "Ofrezcan el recurso R5 (desglose de una operación posterior de diciembre) y pidan que comparen el número observado de adolescentes, escalado al tamaño de esa operación, con su intervalo. Si queda fuera, que revisen sus supuestos de proporción constante, independencia e igualdad entre mar y aire. No entreguen el intervalo ni la conclusión."
+        }
+      ],
+      "puesta_en_comun": {
+        "seleccion_y_orden": [
+          "Primero E3 (estimación proporcional con intervalo binomial tras el bloqueo en matematizar). Razón: es la ruta más cercana a lo que muchos grupos harán y permite monitorear cómo pasaron del valor central a un margen; se anticipa el bloqueo B23 y no se parte por la ruta del docente.",
+          "Segundo E2 (estratos mar/aire con proporciones supuestas). Razón: seleccionar una solución cuyo margen viene de escenarios y no de un modelo de muestreo, para que el curso distinga ambos orígenes del rango y vea que la parte aérea pesa más en el total.",
+          "Tercero E1 (binomial con revisión del supuesto de independencia y los 14 depósitos). Razón: secuenciar desde lo simple a lo que cuestiona el intervalo; conecta con E3 mostrando que el mismo intervalo puede ser un piso y no un techo.",
+          "Cuarto E4 (validar antes de extrapolar, restringiendo el alcance al tramo por mar). Razón: conectar todas las soluciones con la tensión entre negarse a extrapolar y entregar una cifra útil para contratar personal; cierra con la validación como criterio de comparación."
+        ],
+        "preguntas": [
+          "¿Qué supuestos necesita cada grupo para pasar del lunes a diciembre y cuáles son datos y cuáles son decisiones suyas?",
+          "En E2, ¿qué proporciones aéreas fueron elegidas por los estudiantes y no medidas? ¿Cómo cambia el total según ellas?",
+          "En E1 y E3, ¿por qué el intervalo para una proporción puede quedarse corto cuando las personas vienen de 14 depósitos?",
+          "¿Es lo mismo un margen que viene de un modelo de muestreo que uno que viene de probar escenarios? ¿Cuál convence más y por qué?",
+          "¿Qué pasa con los menores más pequeños que el desglose no cuenta aparte? ¿Hacia dónde mueve eso la cifra de planificación?",
+          "En E4, ¿es razonable dejar sin estimar la parte aérea? ¿Qué le entregarían a la organización que debe contratar personal?",
+          "¿Por qué repetir el conteo absoluto del lunes como cifra para diciembre (modelo RX) no sirve aunque sea un dato real?",
+          "¿Qué modelo es más eficiente para la decisión de la organización y cuál es el costo de equivocarse por defecto o por exceso?"
+        ],
+        "contraste_validacion": "Usar la evidencia independiente descrita en la tarea: el desglose por sexo y edad de una operación posterior de diciembre (recurso R5), que no se utilizó para construir ningún modelo. Pidan a cada grupo que compare el número observado de adolescentes, escalado al tamaño de esa operación, con el intervalo que había predicho. Si cae dentro, discutan qué tan estrecho o ancho era el intervalo; si cae fuera, revisen los supuestos de proporción constante, de independencia entre personas y de igualdad entre mar y aire. Comparen cuáles de los escenarios E1 a E4 habrían resistido mejor y qué datos adicionales habrían mejorado la estimación. Mientras no se publique ese desglose, dejen la validación como un contraste pendiente y no inventen datos."
+      },
+      "variantes_y_continuidad": {
+        "uso_variantes": "Variante hacia abajo (S): conviene usarla si el grupo no maneja binomial ni intervalos de confianza, o si al circular se ve que la mayoría queda trabada en B34 o B45. Cambia así: se pide una sola estimación puntual del número de menores esperados, con un supuesto acordado en el grupo (diciembre se parecerá al lunes) y sin intervalos formales; la validación consiste en discutir si la cifra es razonable frente al tamaño del plan y en dar un rango intuitivo. Variante hacia arriba: no existe en esta tarea (es null), de modo que para grupos que avanzan rápido no hay una versión más exigente diseñada; se les puede pedir, dentro de la tarea misma, trabajar la ruta con sobredispersión y estratos mar/aire (R4) y sustentar la sensibilidad a la parte aérea del plan. Antes de la clase, el docente debe decidir cómo ofrecer R5: la tarea declara que ese desglose posterior existe como supuesto del escenario, pero no trae los datos. Debe prepararlos y declararlos como ficticios, o bien sustituir el contraste por una discusión sobre qué resultado contradiría el intervalo.",
+        "acostumbramiento": "Si el grupo nunca ha modelado, conviene una actividad previa breve, sin esta noticia, en la que estimen una proporción a partir de un conteo pequeño y justifiquen oralmente qué supuestos permiten extrapolar a un total mayor y cuánto confiarían en el resultado. Ayuda a instalar la idea de que se pide un número con margen y no una cifra exacta. Con este grupo, además, la tarea funciona mejor como iniciación en su variante hacia abajo (S). La versión de nivel U es parte de una secuencia sobre inferencia sobre proporciones, binomial e intervalos, y supone que esos contenidos ya fueron vistos; no sirve como diagnóstico inicial.",
+        "tarea_siguiente": null
+      },
+      "materiales": {
+        "tarea_pdf": "tarea.pdf",
+        "recursos_tarjetas": "recursos.pdf",
+        "notebook": "escenarios.ipynb",
+        "icono": "icono.svg"
+      },
+      "trazabilidad": {
+        "noticia_url": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
+        "diseno": {
+          "modelo": "claude-sonnet-5-5",
+          "version_prompt": "1.1"
+        },
+        "rub01_total": 24,
+        "revision_humana_1": {
+          "revisor": "Carlos Rojas Bruna",
+          "fecha": "2026-12-10"
+        },
+        "simulacion": {
+          "n_grupos": 6,
+          "diseno": "diseno_otm"
+        },
+        "revision_humana_2": null,
+        "commit": null
+      },
+      "modelo_y_prompt": {
+        "redactor": "claude-sonnet-5-5",
+        "redactor_escenarios": "claude-opus-5-5",
+        "version_prompt": "1.0"
       }
     }
   },
@@ -540,6 +1205,27 @@
       "a": "evaluada",
       "iteracion": 1,
       "rub01_total": 24
+    },
+    {
+      "fecha": "2026-12-10T06:42:04+00:00",
+      "de": "evaluada",
+      "a": "revisada",
+      "revisor": "Carlos Rojas Bruna"
+    },
+    {
+      "fecha": "2026-12-10T06:43:35+00:00",
+      "de": "revisada",
+      "a": "simulada"
+    },
+    {
+      "fecha": "2026-12-10T06:45:29+00:00",
+      "de": "simulada",
+      "a": "con_guia"
+    },
+    {
+      "fecha": "2026-12-10T06:45:57+00:00",
+      "de": "con_guia",
+      "a": "verificada"
     }
   ],
   "marcas": {
@@ -570,6 +1256,54 @@
         ],
         "costo_usd": 0.234862,
         "llamadas": 3
+      },
+      "simulador": {
+        "modelo": "claude-sonnet-5-5",
+        "versiones_modelo": [
+          "claude-sonnet-5-5"
+        ],
+        "costo_usd": 0.291341,
+        "llamadas": 56
+      },
+      "simulador_codificador": {
+        "modelo": "claude-opus-5-5",
+        "versiones_modelo": [
+          "claude-opus-5-5"
+        ],
+        "costo_usd": 0.30354,
+        "llamadas": 6
+      },
+      "redactor": {
+        "modelo": "claude-sonnet-5-5",
+        "versiones_modelo": [
+          "claude-sonnet-5-5"
+        ],
+        "costo_usd": 0.137864,
+        "llamadas": 2
+      },
+      "redactor_escenarios": {
+        "modelo": "claude-opus-5-5",
+        "versiones_modelo": [
+          "claude-opus-5-5"
+        ],
+        "costo_usd": 0.13427,
+        "llamadas": 1
+      },
+      "ilustrador": {
+        "modelo": "claude-sonnet-5-5",
+        "versiones_modelo": [
+          "claude-sonnet-5-5"
+        ],
+        "costo_usd": 0.013386,
+        "llamadas": 2
+      },
+      "verificador": {
+        "modelo": "claude-opus-5-5",
+        "versiones_modelo": [
+          "claude-opus-5-5"
+        ],
+        "costo_usd": 0.110412,
+        "llamadas": 1
       }
     },
     "costos_compartidos": [
@@ -581,12 +1315,35 @@
     "evaluacion_rango_total": 0,
     "evaluacion_corridas": "pipeline/state/trabajo/2026-12-menores-proximas-operaciones-retorno/evaluacion_corridas.json",
     "preverificacion": {
-      "fecha": "2026-12-07T23:27:34Z",
+      "fecha": "2026-12-10T06:42:04Z",
       "version_tarea": 1,
       "aprobado": true,
       "criticos": [],
       "texto_noticia": true
     },
-    "pendiente": "revision_humana_1"
+    "simulador_manifiesto": {
+      "tarea_id": "2026-12-menores-proximas-operaciones-retorno",
+      "version_tarea": 1,
+      "tramo": "U",
+      "backend": "api",
+      "diseno": "diseno_otm",
+      "corridas": 6,
+      "modelo_estudiantes": "claude-sonnet-5-5",
+      "modelo_codificador": "claude-opus-5-5",
+      "insumos_simulador": {
+        "INS08": "PERFILES.md",
+        "INS09": "PROMPTS.md"
+      },
+      "marco_niveles": "MAR03 v1.0 §3",
+      "fecha": "2026-12-10T06:42:04Z"
+    },
+    "dir_transcripciones": "pipeline/state/trabajo/2026-12-menores-proximas-operaciones-retorno/sim/corridas",
+    "icono": "pipeline/state/trabajo/2026-12-menores-proximas-operaciones-retorno/icono.svg",
+    "bibliotecario_dry_run": {
+      "ok": true,
+      "ruta": "tareas/2026-12/menores-proximas-operaciones-retorno/",
+      "rama": "tareas/semana-2026-W50"
+    },
+    "pendiente": "revision_humana_2"
   }
 }
