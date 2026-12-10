@@ -9,5 +9,7 @@
 # Invariante 3 con texto de noticias: OTM_TEXTOS_NOTICIAS=<carpeta fuera del repo con .txt> (opcional).
 RAIZ="$(git rev-parse --show-toplevel)" || exit 1
 PY="${PYTHON:-python3}"
-command -v "$PY" >/dev/null 2>&1 || PY=python
+# No basta con que el intérprete exista: en Windows `python3` suele ser el acceso directo a la Microsoft Store,
+# que está en el PATH pero solo imprime «Python was not found». Se comprueba que ejecuta de verdad.
+"$PY" -c "import sys" >/dev/null 2>&1 || PY=python
 exec "$PY" "$RAIZ/.claude/hooks/otm_hook.py" staged
