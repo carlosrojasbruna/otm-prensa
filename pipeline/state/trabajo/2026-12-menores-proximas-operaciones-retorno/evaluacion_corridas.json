@@ -1,0 +1,289 @@
+{
+  "tarea_id": "2026-12-menores-proximas-operaciones-retorno",
+  "evaluaciones": [
+    {
+      "iteracion": 1,
+      "version_tarea": 1,
+      "fecha": "2026-12-07T23:27:34Z",
+      "modelo": "claude-opus-5-5",
+      "version_prompt": "1.3",
+      "version_rubrica": "4.0",
+      "corridas": [
+        {
+          "n": 1,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad real de planificación: cuánto personal contratar. No entrega ninguna regla ni modelo; pedir un «margen de error» fija la forma de la respuesta, no el procedimiento.",
+                "cita": "La organización solo puede contratar personal para atender a un número limitado de menores y debe decidir cuántas personas contratar"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe método. Admite varios modelos defendibles: proporción simple, intervalo de confianza, escenarios por mar y aire, o enfoques bayesianos.",
+                "cita": "¿Cuántos menores deberían prever para diciembre y con qué margen de error? ¿Qué tan confiable es esa estimación?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige varios supuestos: si la operación del lunes es representativa, si importa el tipo de traslado o la definición de menor. También permite solicitar información adicional.",
+                "cita": "sabiendo que lo ocurrido en una sola operación puede no repetirse"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Las repatriaciones desde Malasia y la planificación de una ONG de infancia son situaciones claramente plausibles fuera de la escuela.",
+                "cita": "Una organización de protección de la infancia debe preparar equipos de acompañamiento para las repatriaciones de diciembre hacia Birmania."
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "El tema y las cifras de un hecho concreto son el núcleo de la tarea y no fueron creados para enseñar. La tarea no cita la fuente, pero el detalle de los datos identifica un componente extraescolar.",
+                "cita": "Malasia expulsó a 1.450 personas: 1.265 hombres, 152 mujeres, 26 niños y 7 niñas, todos ellos adolescentes, que salieron de 14 depósitos de detención"
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona decisiones de modelación: definición de menor, depósitos y tipo de traslado. También es necesario para interpretar el resultado en términos de contratación y para juzgar su confiabilidad.",
+                "cita": "el desglose publicado identifica solo a adolescentes como menores; no se sabe si entre las personas trasladadas había niños o niñas más pequeños"
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a comprender la situación, suponer representatividad, matematizar una proporción con incertidumbre y calcular. Luego hay que interpretar para la contratación y juzgar la confiabilidad; ninguna fase viene hecha.",
+                "cita": "¿Cuántos menores deberían prever para diciembre y con qué margen de error? ¿Qué tan confiable es esa estimación?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "Existe evidencia independiente accesible, un caso nuevo con datos posteriores, para contrastar la estimación.",
+                "cita": "una vez realizada una operación posterior de diciembre, la autoridad o un organismo de la ONU podría publicar su desglose por sexo y edad"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "Para el nivel U, estimar una proporción con incertidumbre y discutir el sesgo muestral usa probabilidad y estadística esperables. El contexto es comprensible y pertinente.",
+                "cita": "¿Cuántos menores deberían prever para diciembre y con qué margen de error?"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Hay un piso accesible: escalar la proporción 33/1.450 a 6.803. El techo es alto: intervalos de confianza, efectos de conglomerado por depósito, escenarios mar/aire y análisis de sensibilidad.",
+                "cita": "Para diciembre, las autoridades planeaban devolver a 6.803 personas: 1.500 por mar y 5.303 por aire."
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Los supuestos y resultados abren preguntas sobre representatividad, definiciones y límites de una sola muestra. También permiten comparar estimaciones entre grupos.",
+                "cita": "el tipo de traslado (mar o aire) podría relacionarse con quiénes son trasladados; no hay datos publicados que permitan comprobarlo"
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "Los datos están en el enunciado y la información adicional (R2–R5) se entrega a solicitud. Esa información señala incertidumbres del escenario sin revelar el modelo ni la forma de calcular el margen.",
+                "cita": "Pueden pedir información adicional."
+              }
+            },
+            "total": 24,
+            "mejoras": []
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011ChoEJ72sKRXeHyxtRCEXm",
+            "fecha": "2026-12-07T23:26:33+00:00",
+            "intentos": 1,
+            "costo_usd": 0.078074,
+            "avisos": []
+          }
+        },
+        {
+          "n": 2,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La situación plantea una necesidad real de planificación de personal. No entrega regla ni modelo: quien resuelve debe construir cómo pasar de una operación a la proyección de diciembre.",
+                "cita": "La organización solo puede contratar personal para atender a un número limitado de menores y debe decidir cuántas personas contratar"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe procedimiento. Admite varios modelos defendibles: proporción simple, intervalo binomial, escenarios por tipo de traslado o variabilidad entre depósitos.",
+                "cita": "¿Cuántos menores deberían prever para diciembre y con qué margen de error? ¿Qué tan confiable es esa estimación?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige suponer la representatividad de una sola operación, decidir si mar y aire se comportan igual y si hubo menores no contados, y solicitar información pertinente (R2–R4).",
+                "cita": "sabiendo que lo ocurrido en una sola operación puede no repetirse"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Las repatriaciones son un hecho real. La necesidad de una organización de prever personal de acompañamiento es claramente plausible fuera de la escuela.",
+                "cita": "En la operación por mar del lunes, Malasia expulsó a 1.450 personas"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos de una operación real de repatriación y del plan de diciembre son el núcleo de la tarea y no fueron creados para enseñar estimación. Hay una duda menor porque la tarea no nombra la fuente periodística, pero presenta las cifras como hechos ocurridos, no como un escenario hipotético.",
+                "cita": "1.265 hombres, 152 mujeres, 26 niños y 7 niñas, todos ellos adolescentes, que salieron de 14 depósitos de detención"
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona decisiones de modelación: mar frente a aire, depósitos y conteo solo de adolescentes. También es necesario para interpretar el margen y la confiabilidad frente a la decisión de contratación.",
+                "cita": "Para diciembre, las autoridades planeaban devolver a 6.803 personas: 1.500 por mar y 5.303 por aire."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a comprender la situación, simplificar (supuestos de representatividad), matematizar (proporción o modelo probabilístico), calcular, interpretar en términos de personal y juzgar la confiabilidad. Ninguna fase queda hecha.",
+                "cita": "¿Cuántos menores deberían prever para diciembre y con qué margen de error? ¿Qué tan confiable es esa estimación?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "Existe evidencia independiente accesible, un caso nuevo con datos publicados, para contrastar la estimación y su margen.",
+                "cita": "una vez realizada una operación posterior de diciembre, la autoridad o un organismo de la ONU podría publicar su desglose por sexo y edad"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "La estimación de proporciones con incertidumbre y el análisis de la confiabilidad usan probabilidad y estadística esperables en U según MAR03. El contexto es comprensible y pertinente para ese nivel.",
+                "cita": "¿Cuántos menores deberían prever para diciembre y con qué margen de error?"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es razonable: basta una regla de proporcionalidad con 33/1.450. El techo es alto, con intervalos binomiales, efecto de conglomerado por depósito, escenarios mar/aire y análisis de sensibilidad al subconteo.",
+                "cita": "Pueden pedir información adicional."
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Las decisiones abren preguntas sobre representatividad, diferencias por tipo de traslado y menores no contados. También permiten comparar modelos y sus límites frente a la decisión de contratación.",
+                "cita": "¿Qué tan confiable es esa estimación?"
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "Los datos imprescindibles están en el enunciado y la información adicional puede solicitarse. Los recursos describen limitaciones de los datos sin revelar el modelo ni el método de cálculo del margen.",
+                "cita": "no existe desglose por depósito"
+              }
+            },
+            "total": 24,
+            "mejoras": []
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011ChoELWMd8Zkx2nLPtvMcs",
+            "fecha": "2026-12-07T23:27:01+00:00",
+            "intentos": 1,
+            "costo_usd": 0.070014,
+            "avisos": []
+          }
+        },
+        {
+          "n": 3,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad práctica: dimensionar equipos de acompañamiento. No entrega ninguna regla ni modelo; quien resuelve debe construir la estimación desde los datos de una sola operación.",
+                "cita": "La organización solo puede contratar personal para atender a un número limitado de menores y debe decidir cuántas personas contratar"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe procedimiento. Admite varios modelos defendibles: proporción simple, intervalo binomial, escenarios por mar y aire, o ajustes por variación entre depósitos.",
+                "cita": "¿Cuántos menores deberían prever para diciembre y con qué margen de error? ¿Qué tan confiable es esa estimación?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige suponer si la proporción de menores es representativa y decidir cómo tratar la diferencia entre mar y aire, los depósitos y los menores no contados aparte. También permite solicitar información adicional.",
+                "cita": "sabiendo que lo ocurrido en una sola operación puede no repetirse"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Se trata de repatriaciones reales con cifras concretas. La necesidad de una organización de prever personal para menores es claramente plausible fuera de la escuela.",
+                "cita": "En la operación por mar del lunes, Malasia expulsó a 1.450 personas"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "El tema y los datos de la operación son extraescolares y constituyen el núcleo de la tarea. El enunciado no nombra la fuente periodística, pero los datos no parecen creados para enseñar el contenido.",
+                "cita": "Para diciembre, las autoridades planeaban devolver a 6.803 personas: 1.500 por mar y 5.303 por aire."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona las decisiones de modelación: mar frente a aire, depósitos y definición de menor. También es necesario para traducir la estimación en personal a contratar y para juzgar su confiabilidad.",
+                "cita": "el tipo de traslado (mar o aire) podría relacionarse con quiénes son trasladados; no hay datos publicados que permitan comprobarlo."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a recorrer todo el ciclo: comprender qué cuenta como menor, simplificar suponiendo representatividad, matematizar y estimar la incertidumbre, interpretar en términos de personal y juzgar la confiabilidad. El enunciado no deja ninguna fase hecha.",
+                "cita": "¿Cuántos menores deberían prever para diciembre y con qué margen de error?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "Existe evidencia independiente accesible: el desglose de una operación posterior, que es un caso nuevo no usado para construir el modelo.",
+                "cita": "un organismo de la ONU podría publicar su desglose por sexo y edad, y la organización lo recibiría para comparar con su estimación"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "Estimar una proporción con su incertidumbre y analizar escenarios requiere probabilidad y estadística propias del nivel U. El contexto y el lenguaje son comprensibles y pertinentes para universitarios.",
+                "cita": "¿Qué tan confiable es esa estimación?"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es accesible: una proporción simple (33/1.450 aplicada a 6.803). El techo es alto: intervalos de confianza, sobredispersión entre depósitos, escenarios mar/aire o corrección por menores no contados.",
+                "cita": "1.265 hombres, 152 mujeres, 26 niños y 7 niñas, todos ellos adolescentes"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Los supuestos sobre representatividad, tipo de traslado y definición de menor abren nuevas preguntas. También permiten comparar soluciones y discutir los límites del modelo.",
+                "cita": "el desglose publicado identifica solo a adolescentes como menores; no se sabe si entre las personas trasladadas había niños o niñas más pequeños"
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "Los datos necesarios están en el enunciado y los recursos R2 a R5 pueden solicitarse. Estos describen incertidumbres del escenario sin indicar el método ni la estructura de la solución.",
+                "cita": "Pueden pedir información adicional."
+              }
+            },
+            "total": 24,
+            "mejoras": []
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011ChoENYb8Ae8962g5ZdYCu",
+            "fecha": "2026-12-07T23:27:34+00:00",
+            "intentos": 1,
+            "costo_usd": 0.086774,
+            "avisos": []
+          }
+        }
+      ],
+      "totales": [
+        24,
+        24,
+        24
+      ],
+      "rango_total": 0,
+      "rango_inestable": 4,
+      "evaluacion_inestable": false,
+      "mediana": {
+        "regla": "mediana por criterio (n par: mediana inferior)",
+        "total": 24,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 2,
+          "nivel": 2,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 2
+        },
+        "corrida_fuente": {
+          "genuino": 1,
+          "abierta": 1,
+          "decisiones": 1,
+          "realismo": 1,
+          "autenticidad": 1,
+          "contexto": 1,
+          "ciclo": 1,
+          "validacion": 1,
+          "nivel": 1,
+          "autodiferenciacion": 1,
+          "fecundidad": 1,
+          "recursos": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "tarea_id": "2026-12-recorte-puestos-rentabilidad-bosch",
+  "fecha": "2026-12-07T23:15:31Z",
+  "rub01": {
+    "version_rubrica": "4.0",
+    "criterios": {
+      "genuino": {
+        "puntaje": 2,
+        "justificacion": "Plantea una necesidad real: evaluar si el plan basta. No entrega ninguna regla ni modelo para relacionar ahorros, ventas y márgenes.",
+        "cita": "¿Es razonable que este ajuste de costes sirva para recuperar la rentabilidad perdida? Elaboren una postura fundamentada."
+      },
+      "abierta": {
+        "puntaje": 2,
+        "justificacion": "La pregunta admite varios caminos defendibles: comparar con la caída del beneficio del grupo o con la pérdida de margen de Movilidad, anualizar o no, considerar costos de indemnización. No prescribe ningún procedimiento.",
+        "cita": "Ustedes son analistas contratados por un sindicato de trabajadores. ¿Es razonable que este ajuste de costes sirva para recuperar la rentabilidad perdida?"
+      },
+      "decisiones": {
+        "puntaje": 2,
+        "justificacion": "Hay que decidir varias cosas: qué rentabilidad se busca recuperar (la del grupo o la de la división), cómo anualizar datos semestrales, en qué plazo llegan los ahorros y si se descuentan las indemnizaciones. También hay que seleccionar datos y solicitar información.",
+        "cita": "generar ahorros por 2.500 millones de euros"
+      },
+      "realismo": {
+        "puntaje": 2,
+        "justificacion": "Se trata de una situación empresarial real. Es plausible que un sindicato encargue el análisis de un plan de despidos.",
+        "cita": "Bosch, gran empresa alemana de tecnología, vendió 46.400 millones de euros en el primer semestre de este año"
+      },
+      "autenticidad": {
+        "puntaje": 2,
+        "justificacion": "Los datos provienen de información noticiosa sobre resultados reales de la empresa y forman el núcleo de la tarea; no fueron fabricados para enseñar el contenido.",
+        "cita": "Su división de Movilidad facturó 27.800 millones de euros, con una caída de 0,5%, y su margen operativo bajó de 5,8% a 4,7%."
+      },
+      "contexto": {
+        "puntaje": 2,
+        "justificacion": "El contexto condiciona las decisiones del modelo (gradualidad de los ahorros, costos del ajuste, plazo). También es necesario para juzgar qué significa «razonable» desde la perspectiva del sindicato.",
+        "cita": "el plan tiene costos iniciales por indemnizaciones que la empresa no ha detallado"
+      },
+      "ciclo": {
+        "puntaje": 2,
+        "justificacion": "Responder obliga a recorrer todas las fases: comprender los indicadores, simplificar (periodo, horizonte), matematizar la brecha de beneficio, calcular y volver al contexto para sostener y juzgar una postura. Ninguna fase viene resuelta en el enunciado.",
+        "cita": "¿Es razonable que este ajuste de costes sirva para recuperar la rentabilidad perdida? Elaboren una postura fundamentada."
+      },
+      "validacion": {
+        "puntaje": 2,
+        "justificacion": "Hay evidencia independiente accesible: los resultados posteriores de la empresa permiten contrastar si el margen efectivamente se recupera.",
+        "cita": "Bosch publica informes de resultados periódicos con ventas y beneficio operativo del grupo y de sus divisiones"
+      },
+      "nivel": {
+        "puntaje": 1,
+        "justificacion": "La matemática requerida (porcentajes, tasas, comparación de escenarios) está al alcance del nivel S. Sin embargo, «margen operativo» y «beneficio operativo» son términos financieros que no se definen y pueden dificultar la comprensión en el tramo inicial de S. Dudé entre 1 y 2; asigno el menor.",
+        "cita": "su margen operativo bajó de 5,8% a 4,7%"
+      },
+      "autodiferenciacion": {
+        "puntaje": 2,
+        "justificacion": "El piso es razonable: basta comparar los ahorros con la caída de 100 millones en el beneficio. El techo es alto: se puede anualizar, modelar la gradualidad de los ahorros, descontar indemnizaciones o analizar la sensibilidad a la división considerada.",
+        "cita": "Pueden pedir información adicional."
+      },
+      "fecundidad": {
+        "puntaje": 2,
+        "justificacion": "Las decisiones abren preguntas nuevas: el ahorro implícito por puesto, el plazo de recuperación, si el ajuste es proporcional al problema. También permiten comparar posturas entre grupos y los límites de cada modelo.",
+        "cita": "eliminar 13.000 puestos de trabajo adicionales en los próximos años"
+      },
+      "recursos": {
+        "puntaje": 2,
+        "justificacion": "La información necesaria está en el enunciado o disponible a solicitud. Las aclaraciones aportan datos del escenario sin revelar cómo comparar ahorros y rentabilidad.",
+        "cita": "R5 (Aclaración sobre cómo se obtienen los ahorros), disponible a solicitud del grupo"
+      }
+    },
+    "total": 23,
+    "mejoras": [
+      {
+        "criterio": "nivel",
+        "mejora_minima": "Agregar un recurso disponible a solicitud que defina brevemente «beneficio operativo» y «margen operativo» (beneficio operativo dividido por ventas), sin indicar cómo usarlos para responder."
+      }
+    ]
+  },
+  "reproducibilidad": {
+    "agentes": {
+      "disenador": {
+        "modelo": "claude-sonnet-5-5",
+        "version_modelo": "claude-sonnet-5-5",
+        "costo_usd": 0.306055,
+        "version_prompt": "1.1"
+      },
+      "evaluador": {
+        "modelo": "claude-opus-5-5",
+        "version_modelo": "claude-opus-5-5",
+        "costo_usd": 0.216642,
+        "version_prompt": "1.3"
+      },
+      "filtro": {
+        "modelo": "claude-haiku-5-5",
+        "version_modelo": "claude-haiku-5-5",
+        "costo_usd": 0.000446,
+        "version_prompt": "1.0"
+      }
+    },
+    "version_prompt": {
+      "disenador": "1.1",
+      "evaluador": "1.3",
+      "filtro": "1.0"
+    },
+    "version_rubrica": "4.0",
+    "version_MAR03": "1.0",
+    "version_MED01": "1.5",
+    "diseno_simulador": null,
+    "fecha": "2026-12-07T23:15:31Z",
+    "costo_usd": 0.523143
+  }
+}

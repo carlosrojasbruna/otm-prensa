@@ -1,0 +1,109 @@
+{
+  "tarea_id": "2026-12-alcanza-diciembre-plan-retornos",
+  "fecha": "2026-12-07T23:26:01Z",
+  "rub01": {
+    "version_rubrica": "4.0",
+    "criterios": {
+      "genuino": {
+        "puntaje": 2,
+        "justificacion": "La situación plantea una necesidad real: juzgar la factibilidad del plan. No se entrega ninguna regla ni modelo para calcular viajes o repartirlos.",
+        "cita": "La organización quiere saber si el plan de diciembre es realista como operación logística"
+      },
+      "abierta": {
+        "puntaje": 2,
+        "justificacion": "La pregunta final admite varios modelos defendibles según la capacidad, la ocupación y el calendario que se supongan. Las subpreguntas orientan qué analizar, pero no prescriben el procedimiento.",
+        "cita": "¿Qué recomendarían ustedes a la organización sobre la factibilidad del plan? Pueden pedir información adicional."
+      },
+      "decisiones": {
+        "puntaje": 2,
+        "justificacion": "Resolver exige estimar la capacidad y la ocupación de los aviones y la capacidad del barco, suponer ritmos diarios y seleccionar datos pertinentes (R4 es prescindible). Esto corresponde al descriptor de 2.",
+        "cita": "no se ha informado cuántos aviones habrá disponibles ni de qué tamaño son; el grupo debe declarar sus propios supuestos"
+      },
+      "realismo": {
+        "puntaje": 2,
+        "justificacion": "Se trata de una operación real de retorno, con cifras concretas. La pregunta por su factibilidad logística es plausible para una organización observadora.",
+        "cita": "analiza el plan que Malasia anunció para diciembre hacia Birmania"
+      },
+      "autenticidad": {
+        "puntaje": 2,
+        "justificacion": "Las cifras provienen de una situación noticiosa real y son el núcleo de la tarea. El componente auténtico está integrado de manera sustantiva.",
+        "cita": "Para diciembre, el gobierno planeaba devolver a 6.803 personas: 1.500 por mar y 5.303 por aire."
+      },
+      "contexto": {
+        "puntaje": 2,
+        "justificacion": "El contexto condiciona las decisiones de modelación: tipo de transporte, capacidades, días del mes y depósitos. También es necesario para interpretar qué significa que el plan sea factible.",
+        "cita": "cuántos viajes harían falta, cómo conviene repartirlos a lo largo del mes y qué tan sensible es la conclusión"
+      },
+      "ciclo": {
+        "puntaje": 2,
+        "justificacion": "Resolver obliga a comprender la operación, simplificar con supuestos, matematizar la capacidad y el calendario, y calcular. Luego hay que interpretar la factibilidad y juzgar su sensibilidad; ninguna fase viene hecha.",
+        "cita": "cuántos viajes harían falta, cómo conviene repartirlos a lo largo del mes y qué tan sensible es la conclusión a lo que se suponga"
+      },
+      "validacion": {
+        "puntaje": 2,
+        "justificacion": "Existe evidencia independiente para contrastar el modelo: el antecedente marítimo, el ritmo anual implícito en las 10.476 personas devueltas y los datos posteriores públicos sobre lo ocurrido en diciembre.",
+        "cita": "A fines de septiembre, un barco de la armada birmana devolvió a 1.476 personas en un solo viaje."
+      },
+      "nivel": {
+        "puntaje": 1,
+        "justificacion": "El contexto es comprensible y pertinente para el nivel universitario. Sin embargo, la matemática requerida (cocientes y proporcionalidad) queda bajo las herramientas esperables en U según MAR03 (optimización con restricciones, modelos probabilísticos o dinámicos), por lo que el nivel requiere ajustes.",
+        "cita": "cuántos viajes harían falta, cómo conviene repartirlos a lo largo del mes"
+      },
+      "autodiferenciacion": {
+        "puntaje": 2,
+        "justificacion": "El piso es bajo: basta dividir por una capacidad estimada. La variabilidad de la ocupación, la programación del mes y la sensibilidad admiten soluciones claramente más sofisticadas, como escenarios, modelos probabilísticos o programación con restricciones.",
+        "cita": "La ocupación real de cada vuelo varía de uno a otro"
+      },
+      "fecundidad": {
+        "puntaje": 2,
+        "justificacion": "Las distintas hipótesis llevan a recomendaciones comparables entre grupos. Además, abren preguntas como el contraste con el ritmo del año o el cuello de botella en los depósitos.",
+        "cita": "qué tan sensible es la conclusión a lo que se suponga"
+      },
+      "recursos": {
+        "puntaje": 2,
+        "justificacion": "La información necesaria se entrega a solicitud o es estimable con una búsqueda simple, como la capacidad de un avión de pasajeros. Ningún recurso revela el modelo de solución.",
+        "cita": "Supuesto del escenario: los vuelos de repatriación se hacen con aviones de pasajeros contratados."
+      }
+    },
+    "total": 23,
+    "mejoras": [
+      {
+        "criterio": "nivel",
+        "mejora_minima": "Agregar al R2 restricciones operativas obtenibles a solicitud, como el tiempo de rotación de los aviones, los aeropuertos y los días disponibles, o la capacidad diaria de salida de los depósitos. Así, programar el mes se vuelve un problema de optimización con restricciones y ocupación variable, acorde con el nivel U."
+      }
+    ]
+  },
+  "reproducibilidad": {
+    "agentes": {
+      "disenador": {
+        "modelo": "claude-sonnet-5-5",
+        "version_modelo": "claude-sonnet-5-5",
+        "costo_usd": 0.218449,
+        "version_prompt": "1.1"
+      },
+      "evaluador": {
+        "modelo": "claude-opus-5-5",
+        "version_modelo": "claude-opus-5-5",
+        "costo_usd": 0.23079,
+        "version_prompt": "1.3"
+      },
+      "filtro": {
+        "modelo": "claude-haiku-5-5",
+        "version_modelo": "claude-haiku-5-5",
+        "costo_usd": 0.000415,
+        "version_prompt": "1.0"
+      }
+    },
+    "version_prompt": {
+      "disenador": "1.1",
+      "evaluador": "1.3",
+      "filtro": "1.0"
+    },
+    "version_rubrica": "4.0",
+    "version_MAR03": "1.0",
+    "version_MED01": "1.5",
+    "diseno_simulador": null,
+    "fecha": "2026-12-07T23:26:01Z",
+    "costo_usd": 0.449654
+  }
+}

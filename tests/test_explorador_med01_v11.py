@@ -210,6 +210,18 @@ def test_latercera_usa_cuerpo_del_feed_sin_bajar_pagina():
     assert r["meta"]["n_aceptadas"] == 1 and paginas == []
 
 
+def test_bajar_cuerpo_solo_toma_etiquetas_p():
+    """Página sintética con la forma de France 24: un <path> de un ícono antes de un bloque de estilos. Con
+    `<p[^>]*>` el primer «párrafo» iba de <path> al primer </p> y arrastraba los estilos."""
+    pagina = ("<html><head><svg><path d='M0 0L9 9'></path></svg><style>.a{color:red}" + "x" * 5000 + "</style></head><body>"
+              "<picture><source srcset='f.jpg'></picture><pre>código</pre><param name='n'>"
+              "<p>Primer párrafo sintético.</p><P class='intro'>Segundo párrafo sintético.</P>"
+              "<p\nid='t'>Tercero, con salto en la etiqueta.</p></body></html>")
+    cuerpo = ex.bajar_cuerpo("https://www.france24.com/es/s/1", leer=lambda u: pagina.encode(), cache={})
+    assert cuerpo.split("\n") == ["<p>Primer párrafo sintético.</p>", "<p>Segundo párrafo sintético.</p>",
+                                  "<p>Tercero, con salto en la etiqueta.</p>"]
+
+
 def test_error_de_api_en_una_noticia_no_detiene_el_lote(monkeypatch):
     from pipeline.agentes.explorador import run
 

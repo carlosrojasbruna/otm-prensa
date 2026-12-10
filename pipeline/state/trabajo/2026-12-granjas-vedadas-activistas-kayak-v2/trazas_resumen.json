@@ -1,0 +1,218 @@
+{
+  "tarea_id": "2026-12-granjas-vedadas-activistas-kayak-v2",
+  "diseno": "diseno_otm",
+  "corridas": 6,
+  "modelo": "claude-sonnet-5-5",
+  "costo_usd": 0.861,
+  "por_corrida": [
+    {
+      "id": "N1_VV_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N1",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P1-MRS",
+        "P3-MM",
+        "P2-RM",
+        "P3-MM",
+        "P4-WM",
+        "P5-INT",
+        "P6-VAL",
+        "P5-INT",
+        "P6-VAL",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "Los 11 sitios nuevos se suman a las 46 granjas (57 en total)",
+        "Las 57 granjas están dentro de las 208 de Escocia",
+        "La prohibición de Mowi es solo de subir a bordo, no fija distancia",
+        "15 metros equivalen más o menos al largo de la sala",
+        "La distancia de exclusión de 15 m aplica solo a las granjas de la otra empresa, no a las 208"
+      ],
+      "modelo": "proporcional",
+      "respuesta_final": "57 de 208 granjas (46 + 11), es decir cerca de 27 %, un poco más de un cuarto, quedarían cerradas para subir a bordo; ese porcentaje solo indica dónde no pueden subirse, porque podrían filmar desde el agua. La distancia de 15 m es otra medida que aplica solo a las granjas de la otra empresa; proponen comprobar en el patio con un aro a 15 metros qué tanto se ve, y pedir cuántas granjas tiene cada empresa y el tamaño de las jaulas.",
+      "validacion": true,
+      "archivo": "N1_VV_r1.json",
+      "costo_usd": 0.13066
+    },
+    {
+      "id": "N1_AA_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N1",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P3-MM",
+        "P4-WM",
+        "P2-RM",
+        "P3-MM",
+        "P2-RM",
+        "P3-MM",
+        "P4-WM",
+        "P6-VAL",
+        "P3-MM",
+        "P2-RM",
+        "P3-MM",
+        "P2-RM",
+        "P3-MM",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "las 11 granjas nuevas se suman a las 46 (57 en total)",
+        "total de 208 granjas como denominador",
+        "dos escenarios: 46 ya prohibidas y 57 si se aprueba la ampliación",
+        "las granjas de la otra empresa podrían repetirse con las de Mowi y no deben contarse dos veces",
+        "la prohibición de subir y la distancia de 15 m son medidas distintas y se calculan por separado",
+        "con la prohibición de subir igual pueden filmar desde el kayak"
+      ],
+      "modelo": "proporcional (porcentaje)",
+      "respuesta_final": "Prohibición de subir a bordo: 46 ÷ 208 × 100 = 22,1 % hoy y 57 ÷ 208 × 100 = 27,4 % si se aprueba la ampliación. Para la distancia de 15 m: (granjas de la otra empresa) ÷ 208 × 100, en cuenta separada. Juntas: (57 + otras − repetidas) ÷ 208 × 100. Piden los datos que faltan y comprueban multiplicando por 208.",
+      "validacion": true,
+      "archivo": "N1_AA_r1.json",
+      "costo_usd": 0.208796
+    },
+    {
+      "id": "N2_VV_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N2",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P1-MRS",
+        "P3-MM",
+        "P2-RM",
+        "P4-WM",
+        "P5-INT",
+        "P6-VAL",
+        "P7-EXP",
+        "P6-VAL"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "los 11 sitios nuevos no se repiten con los 46 (57 en total)",
+        "la distancia de 15 metros se aplica a las 208 granjas",
+        "con 15 metros el kayak igual puede filmar desde afuera",
+        "la prohibición de las 57 es solo de subir, no de acercarse"
+      ],
+      "modelo": "proporcional",
+      "respuesta_final": "Medimos cuántas de las 208 granjas quedan prohibidas: 57, o sea como el 27% (más o menos un cuarto), pero solo por no poder subir; los 15 metros afectan a las 208. Pedimos distancia actual de filmación, tamaño de jaula, alcance de cámara, si las 57 se repiten con las 46 y el mapa para comprobar.",
+      "validacion": true,
+      "archivo": "N2_VV_r1.json",
+      "costo_usd": 0.150272
+    },
+    {
+      "id": "N3_AA_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N3",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P3-MM",
+        "P4-WM",
+        "P2-RM",
+        "P4-WM",
+        "P5-INT",
+        "P4-WM",
+        "P6-VAL",
+        "P4-WM",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "el total de 208 granjas se usa como denominador e incluye los 11 sitios nuevos",
+        "la otra empresa tendría 20 de las 208 granjas",
+        "la ampliación a 11 sitios es solo un pedido aún no aprobado",
+        "la prohibición de subir y la distancia de 15 m son medidas distintas",
+        "si a 15 m la cámara distingue los peces, la limitación es poca",
+        "la prohibición afecta solo a uno de los dos activistas"
+      ],
+      "modelo": "proporcional",
+      "respuesta_final": "Hoy a uno de los activistas le prohíben subir en 46 de 208 granjas (22 %), y si se aprueba el pedido serían 57 (27 %). Los 15 m dependen del alcance de la cámara y de cuántas granjas tiene esa empresa (supuesto: 20, casi 10 %). La prohibición de Mowi es solo para uno de los dos activistas; piden saber si al otro le prohibieron algo.",
+      "validacion": true,
+      "archivo": "N3_AA_r1.json",
+      "costo_usd": 0.122456
+    },
+    {
+      "id": "N4_VV_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N4",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P3-MM",
+        "P5-INT",
+        "P1-MRS",
+        "P2-RM",
+        "P5-INT",
+        "P6-VAL",
+        "P4-WM",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "46 + 11 = 57 granjas, sin contar dos veces",
+        "denominador de 208 granjas",
+        "la prohibición de subir no impide filmar desde el kayak",
+        "los 15 m se aplican solo a las granjas de la otra empresa",
+        "la prohibición afecta solo a uno de los dos activistas",
+        "las 11 granjas nuevas aún no están prohibidas (escenario hoy y escenario si se aprueba)",
+        "15 pasos grandes equivalen aproximadamente a 15 m"
+      ],
+      "modelo": "proporcional (porcentaje)",
+      "respuesta_final": "Hoy, en 46 de 208 granjas (22 %) hay prohibición de subir a bordo, y serían 57 de 208 (27 %) si se aprueban las 11 granjas más. Esta prohibición se aplica solo a uno de los activistas. Lo de los 15 m depende de cuántas granjas tenga la otra empresa. Para comprobarlo, probaríamos la cámara a 15 pasos en la cancha y preguntaríamos si hay granjas contadas dos veces.",
+      "validacion": true,
+      "archivo": "N4_VV_r1.json",
+      "costo_usd": 0.115236
+    },
+    {
+      "id": "N4_AA_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N4",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P3-MM",
+        "P4-WM",
+        "P1-MRS",
+        "P3-MM",
+        "P2-RM",
+        "P3-MM",
+        "P5-INT",
+        "P6-VAL",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "las 11 granjas nuevas se suman a las 46",
+        "prohibir subir y la distancia de 15 m son medidas distintas, de empresas distintas, y se calculan por separado",
+        "la distancia de 15 m aplica solo a las granjas de la otra empresa (x), no a las 208",
+        "las 11 granjas nuevas pueden estar o no dentro de las 208 (denominador 208 o 219)",
+        "la ampliación a las 11 granjas es solo un pedido, aún no aprobado",
+        "la prohibición afecta a uno solo de los dos activistas"
+      ],
+      "modelo": "proporcional",
+      "respuesta_final": "Medimos el % de granjas vetadas para un activista: hoy 46÷208 ≈ 22%, y 57÷208 ≈ 27% si aprueban. Los 15 m serían x÷208. Pedimos x, repetidas, si las 11 están en las 208 y el alcance de la cámara.",
+      "validacion": true,
+      "archivo": "N4_AA_r1.json",
+      "costo_usd": 0.133532
+    }
+  ],
+  "agregado": {
+    "pct_bloqueo_por_transicion": {},
+    "modelos_observados": {
+      "proporcional": 4,
+      "proporcional (porcentaje)": 2
+    },
+    "pct_validan": 1.0
+  },
+  "fecha": "2026-12-10T12:09:02Z"
+}
