@@ -3,7 +3,10 @@ ramas, hooks de invariantes (.claude/hooks/otm_hook.py) y forma de los workflows
 import copy
 import importlib.util
 import json
+import os
 import re
+import shutil
+import subprocess
 
 import pytest
 import yaml
@@ -198,6 +201,33 @@ def test_settings_registra_el_hook_pretool():
     cmd = cfg["hooks"]["PreToolUse"][0]["hooks"][0]["command"]
     assert "otm_hook.py" in cmd and "pretool" in cmd
     assert (RAIZ / ".githooks" / "pre-commit").exists()
+
+
+@pytest.mark.skipif(os.name == "nt" or not shutil.which("sh") or not shutil.which("git"), reason="necesita sh y git")
+@pytest.mark.parametrize("python3_falso", [True, False])
+def test_pre_commit_no_se_queda_con_un_python3_que_no_ejecuta(tmp_path, python3_falso):
+    """En Windows `python3` suele ser el acceso directo a la Microsoft Store: está en el PATH, pero solo imprime
+    «Python was not found» y sale con error. El hook debe pasar a `python` en vez de abortar el commit."""
+    bandeja = tmp_path / "bin"
+    bandeja.mkdir()
+    registro = tmp_path / "llamada.txt"
+
+    def falso(nombre, cuerpo):
+        f = bandeja / nombre
+        f.write_text("#!/bin/sh\n" + cuerpo, encoding="utf-8")
+        f.chmod(0o755)
+
+    registra = 'case "$1" in -c) exit 0;; esac\necho "{n} $*" > "%s"\nexit 0\n' % registro
+    falso("python", registra.format(n="python"))
+    falso("python3", 'echo "Python was not found" >&2\nexit 1\n' if python3_falso else registra.format(n="python3"))
+    for herramienta in ("sh", "git"):
+        (bandeja / herramienta).symlink_to(shutil.which(herramienta))
+    entorno = {"PATH": str(bandeja), "HOME": str(tmp_path)}
+    r = subprocess.run(["sh", str(RAIZ / ".githooks" / "pre-commit")], cwd=RAIZ, env=entorno, capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+    quien, _, resto = registro.read_text(encoding="utf-8").strip().partition(" ")
+    assert quien == ("python" if python3_falso else "python3")
+    assert resto.endswith("otm_hook.py staged")
 
 
 # =========================================================================== workflows
