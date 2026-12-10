@@ -1,0 +1,119 @@
+{
+  "run": {
+    "id": "N4_VV_r1",
+    "nivel": "N4",
+    "composicion": "VV",
+    "rep": 1,
+    "estilos": [
+      "V",
+      "V"
+    ],
+    "empieza": 0
+  },
+  "modelo": "claude-opus-5-5",
+  "costo_usd": 0.058736,
+  "codificacion": {
+    "turnos": [
+      {
+        "n": 1,
+        "fase": "P3-MM",
+        "fase_secundaria": "P4-WM",
+        "eventos": [
+          "STRAT",
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 2,
+        "fase": "P5-INT",
+        "fase_secundaria": "P2-RM",
+        "eventos": [
+          "ASSUME",
+          "STRAT"
+        ]
+      },
+      {
+        "n": 3,
+        "fase": "P1-MRS",
+        "fase_secundaria": "P2-RM",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 4,
+        "fase": "P2-RM",
+        "fase_secundaria": "P6-VAL",
+        "eventos": [
+          "ASSUME",
+          "STRAT"
+        ]
+      },
+      {
+        "n": 5,
+        "fase": "P2-RM",
+        "fase_secundaria": "P6-VAL",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 6,
+        "fase": "P5-INT",
+        "fase_secundaria": "P6-VAL",
+        "eventos": [
+          "DIST"
+        ]
+      },
+      {
+        "n": 7,
+        "fase": "P6-VAL",
+        "fase_secundaria": "P4-WM",
+        "eventos": [
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 8,
+        "fase": "P4-WM",
+        "fase_secundaria": "P5-INT",
+        "eventos": []
+      },
+      {
+        "n": 9,
+        "fase": "P7-EXP",
+        "fase_secundaria": null,
+        "eventos": []
+      },
+      {
+        "n": 10,
+        "fase": "P7-EXP",
+        "fase_secundaria": "P6-VAL",
+        "eventos": [
+          "STRAT"
+        ]
+      }
+    ],
+    "bloqueos": [],
+    "supuestos": [
+      "46 + 11 = 57 granjas, sin contar dos veces",
+      "denominador de 208 granjas",
+      "la prohibición de subir no impide filmar desde el kayak",
+      "los 15 m se aplican solo a las granjas de la otra empresa",
+      "la prohibición afecta solo a uno de los dos activistas",
+      "las 11 granjas nuevas aún no están prohibidas (escenario hoy y escenario si se aprueba)",
+      "15 pasos grandes equivalen aproximadamente a 15 m"
+    ],
+    "modelo": "proporcional (porcentaje)",
+    "validacion": true,
+    "respuesta_final": {
+      "texto": "Hoy, en 46 de 208 granjas (22 %) hay prohibición de subir a bordo, y serían 57 de 208 (27 %) si se aprueban las 11 granjas más. Esta prohibición se aplica solo a uno de los activistas. Lo de los 15 m depende de cuántas granjas tenga la otra empresa. Para comprobarlo, probaríamos la cámara a 15 pasos en la cancha y preguntaríamos si hay granjas contadas dos veces."
+    },
+    "ruta_principal": "R2",
+    "rutas": [
+      "R2",
+      "R1",
+      "R3"
+    ]
+  }
+}

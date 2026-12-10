@@ -1,0 +1,89 @@
+{
+  "run": {
+    "id": "N4_VV_r1",
+    "nivel": "N4",
+    "composicion": "VV",
+    "rep": 1,
+    "estilos": [
+      "V",
+      "V"
+    ],
+    "empieza": 0
+  },
+  "modelo": "claude-opus-5-5",
+  "costo_usd": 0.045248,
+  "codificacion": {
+    "turnos": [
+      {
+        "n": 1,
+        "fase": "P1-MRS",
+        "fase_secundaria": "P3-MM",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 2,
+        "fase": "P4-WM",
+        "fase_secundaria": "P6-VAL",
+        "eventos": []
+      },
+      {
+        "n": 3,
+        "fase": "P6-VAL",
+        "fase_secundaria": "P2-RM",
+        "eventos": [
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 4,
+        "fase": "P4-WM",
+        "fase_secundaria": "P2-RM",
+        "eventos": [
+          "STRAT",
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 5,
+        "fase": "P4-WM",
+        "fase_secundaria": "P6-VAL",
+        "eventos": []
+      },
+      {
+        "n": 6,
+        "fase": "P7-EXP",
+        "fase_secundaria": "P2-RM",
+        "eventos": [
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 7,
+        "fase": "P5-INT",
+        "fase_secundaria": "EMK",
+        "eventos": []
+      }
+    ],
+    "bloqueos": [],
+    "supuestos": [
+      "proporción de menores del lunes (33/1.450) aplicable a diciembre",
+      "la proporción del lunes vale para la parte por mar",
+      "la proporción por aire puede ser igual, el doble o el triple",
+      "en avión podría haber menos menores",
+      "variación por muestreo de una sola operación"
+    ],
+    "modelo": "proporcional con intervalo",
+    "validacion": true,
+    "respuesta_final": {
+      "texto": "Prever unos 155 menores, con un rango de 100 a 390; confianza baja porque es una sola operación por mar. Para contratar conviene apuntar a la parte alta del rango, y piden datos de vuelos anteriores."
+    },
+    "ruta_principal": "R2",
+    "rutas": [
+      "R1",
+      "R2",
+      "R4"
+    ]
+  }
+}
