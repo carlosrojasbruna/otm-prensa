@@ -1,0 +1,486 @@
+{
+  "tarea_id": "2026-12-salmones-muertos-escocia",
+  "estado": "archivada",
+  "iteraciones": 1,
+  "artefactos": {
+    "tarea": {
+      "id": "2026-12-salmones-muertos-escocia",
+      "titulo": "¿Qué tan grande es la cifra de salmones muertos?",
+      "estado": "archivada",
+      "version": 1,
+      "fecha": "2026-12-07",
+      "noticia": {
+        "noticia_id": "2026-12-07-guardian-salmon-farming-firms-in-scotland-accused",
+        "medio": "The Guardian",
+        "titulo": "Salmon-farming firms in Scotland accused of using legal ‘bullyboy tactics’",
+        "fecha": "2026-12-07",
+        "url": "https://www.theguardian.com/environment/2026/dec/07/salmon-fish-farming-multinationals-scotland-accused-using-legal-bullyboy-tactics",
+        "resumen_propio": "Dos grandes empresas de cultivo de salmón en Escocia intentan prohibir a dos activistas acercarse a sus instalaciones, que ellos recorren en kayak para filmar peces enfermos y piojos de mar. Las organizaciones de derechos civiles lo denuncian como una táctica para callar críticas. La nota reúne datos sobre granjas, mortalidad y parásitos.",
+        "cifras_usadas": [
+          {
+            "valor": 208,
+            "unidad": "granjas de peces",
+            "que_es": "Número total de granjas piscícolas en Escocia",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 97"
+            }
+          },
+          {
+            "valor": "17 million",
+            "unidad": "peces",
+            "que_es": "Peces de salmón de granja que murieron en Escocia en 2023 según datos oficiales",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 103"
+            }
+          },
+          {
+            "valor": "1,200",
+            "unidad": "veces",
+            "que_es": "Veces que el número de piojos de mar superó el límite voluntario de la industria el año pasado",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 103"
+            }
+          }
+        ]
+      },
+      "nivel_principal": "P",
+      "variantes": {
+        "abajo": null,
+        "arriba": "S"
+      },
+      "area": "medio_ambiente",
+      "contenidos_matematicos": [
+        "división y reparto equitativo",
+        "estimación y redondeo",
+        "números grandes",
+        "razones y comparaciones"
+      ],
+      "tiempo_estimado": "2 sesiones de 90 min",
+      "estudiante": {
+        "enunciado_es": "En Escocia hay 208 granjas de peces. Según datos oficiales que cita la noticia, en un solo año murieron 17 millones de peces de salmón de granja en ese país. La noticia cuenta además que el año pasado el número de piojos de mar, unos parásitos pequeños que se pegan a los peces, superó 1.200 veces el límite voluntario que se puso la industria. Dos activistas recorren las granjas en kayak para filmar peces enfermos, y mucha gente se pregunta si esas muertes son muchas o pocas. Ustedes preparan un informe para el diario mural del colegio y quieren que cualquier compañero entienda qué tan grande es la cifra de peces muertos. ¿Cómo la explicarían con cálculos y comparaciones fáciles de imaginar? ¿Qué datos usarían y cuáles dejarían de lado? Pueden pedir información adicional.",
+        "foto_descripcion": "Ilustración sencilla de jaulas circulares de peces flotando en el mar, con un kayak pequeño a lo lejos.",
+        "recursos_a_solicitud": [
+          {
+            "id": "R2",
+            "que_es": "Aclaración sobre qué cuenta el número de granjas",
+            "contenido": "La noticia entrega 208 como el total de granjas de peces de Escocia, sin separar cuáles crían salmón y cuáles otras especies.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P2-RM",
+            "fuente": "noticia, párrafo 97"
+          },
+          {
+            "id": "R3",
+            "que_es": "Información sobre cómo se distribuyen las muertes",
+            "contenido": "Supuesto del escenario: la noticia no dice cómo se reparten las muertes entre granjas ni a lo largo del año. Algunas granjas pueden tener más peces que otras, y las muertes pueden concentrarse en ciertos meses.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P2-RM",
+            "fuente": "supuesto del escenario"
+          },
+          {
+            "id": "R4",
+            "que_es": "Dónde conseguir una cifra de comparación conocida",
+            "contenido": "Los resultados del último censo de población y vivienda del INE de Chile informan la población del país y de cada comuna; el equipo puede consultarlos en el sitio web del INE.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P6-VAL",
+            "fuente": "otra fuente: Instituto Nacional de Estadísticas de Chile (INE), resultados del Censo de Población y Vivienda"
+          }
+        ]
+      },
+      "variantes_detalle": {
+        "abajo": null,
+        "arriba": {
+          "tramo": "S",
+          "cambios": "Se pide además comparar la mortalidad entre escenarios (por ejemplo, que solo una parte de las granjas críe salmón) y expresarla como tasa respecto del total de peces criados, que el grupo debe solicitar o estimar. Se exige contrastar al menos dos modelos de reparto y justificar cuál es más razonable. El contexto es el mismo."
+        }
+      },
+      "recursos_de_entrada": [
+        {
+          "id": "R1",
+          "que_es": "Datos de partida que el grupo ya tiene en el enunciado",
+          "contenido": "Escocia tiene 208 granjas de peces. En un solo año murieron 17 millones de peces de salmón de granja según datos oficiales. El año pasado el número de piojos de mar superó 1.200 veces el límite voluntario de la industria.",
+          "disponibilidad": "de_entrada",
+          "fase": "P1-MRS",
+          "fuente": "noticia, párrafo 97 y párrafo 103"
+        }
+      ],
+      "mapa_ciclo": {
+        "P1-MRS": {
+          "decision": "Entender qué mide cada cifra: muertes de peces, número de granjas y veces que se superó el límite de piojos.",
+          "evidencia": "Explican con sus palabras qué cuenta cada número y qué pregunta quieren responder para el diario mural.",
+          "bloqueo_probable": "B12"
+        },
+        "P2-RM": {
+          "decision": "Elegir qué datos usar y cuáles descartar; acordar un supuesto de reparto de las muertes entre granjas o a lo largo del año.",
+          "evidencia": "Lista escrita de datos usados, datos descartados (por ejemplo, los piojos) y el supuesto acordado.",
+          "bloqueo_probable": "B23"
+        },
+        "P3-MM": {
+          "decision": "Decidir qué operación representa la idea de repartir parejo o de comparar (por granja, por día, por grupo de personas).",
+          "evidencia": "Esquema o expresión numérica con las cifras elegidas y la unidad de cada resultado.",
+          "bloqueo_probable": "B34"
+        },
+        "P4-WM": {
+          "decision": "Realizar las divisiones con números grandes, apoyándose en redondeo y en estimación previa.",
+          "evidencia": "Cálculos escritos con estimación previa y resultado con su unidad.",
+          "bloqueo_probable": "B45"
+        },
+        "P5-INT": {
+          "decision": "Traducir los resultados a frases comprensibles (cada granja pierde alrededor de tantos peces al año; tantos peces cada día).",
+          "evidencia": "Frases de interpretación que indican a qué se refiere el promedio y que no todas las granjas son iguales.",
+          "bloqueo_probable": "B56"
+        },
+        "P6-VAL": {
+          "decision": "Contrastar el resultado: multiplicar de vuelta por el número de granjas y comparar el orden de magnitud con una cifra conocida, como la población de su comuna.",
+          "evidencia": "Comparación escrita entre su resultado y la cifra externa, con una opinión sobre si es razonable.",
+          "bloqueo_probable": "B67"
+        },
+        "P7-EXP": {
+          "decision": "Elegir cómo presentar la cifra al curso (afiche, gráfico de barras o comparación con personas).",
+          "evidencia": "Borrador del diario mural con los datos, el supuesto y la conclusión.",
+          "bloqueo_probable": null
+        }
+      },
+      "task_space": {
+        "required_assumptions": [
+          "Las muertes se reparten de manera pareja entre las granjas y a lo largo del año.",
+          "Las 208 granjas sirven como aproximación del número de granjas que crían salmón, aunque incluyen otras especies.",
+          "Un año tiene 365 días.",
+          "Los datos oficiales de mortalidad son confiables y comparables con el número actual de granjas."
+        ],
+        "reference_solution": {
+          "steps": "1) Identificar que 208 granjas y 17 millones de peces muertos sirven para un reparto; los 1.200 de piojos miden otra cosa y se descartan. 2) Reparto por granja: 17.000.000 ÷ 208 ≈ 81.731 peces por granja al año. 3) Reparto por día: 17.000.000 ÷ 365 ≈ 46.575 peces cada día, y por hora ≈ 1.941. 4) Comparar con algo conocido: dividir 17.000.000 entre la población de su comuna o entre los estudiantes del colegio para decir cuántas veces cabe. 5) Validar: 81.731 × 208 recupera aproximadamente 17 millones; comparar el orden de magnitud con la población buscada en el INE.",
+          "result": "Cerca de 82 mil peces muertos por granja al año en promedio, unos 47 mil cada día en todo el país (alrededor de 2 mil cada hora). Lo importante es que el grupo explique la comparación elegida y sus límites.",
+          "acceptable_range": "Entre 80.000 y 82.000 peces por granja al año si se usan las 208 granjas; entre 45.000 y 48.000 por día. Si solo una parte de las granjas cría salmón, el promedio por granja sube de forma proporcional y también es defendible."
+        },
+        "routes": [
+          {
+            "id": "R1",
+            "nombre": "Promedio por granja",
+            "nivel": "P",
+            "modelo": "División 17.000.000 ÷ 208 con supuesto de reparto parejo entre granjas",
+            "resultado": "≈ 81.731 peces por granja al año"
+          },
+          {
+            "id": "R2",
+            "nombre": "Ritmo diario y por hora",
+            "nivel": "P",
+            "modelo": "División 17.000.000 ÷ 365 y luego ÷ 24, con supuesto de reparto parejo en el año",
+            "resultado": "≈ 46.575 peces por día; ≈ 1.941 por hora"
+          },
+          {
+            "id": "R3",
+            "nombre": "Comparación con personas conocidas",
+            "nivel": "P",
+            "modelo": "Razón entre 17 millones de peces y la población de la comuna o del país, solicitada o buscada",
+            "resultado": "Cantidad de peces muertos por cada persona, o cuántas comunas completas equivalen"
+          },
+          {
+            "id": "R4",
+            "nombre": "Sensibilidad por especie de granja",
+            "nivel": "S",
+            "modelo": "Repetir el reparto suponiendo que solo una fracción de las 208 granjas cría salmón y comparar escenarios",
+            "resultado": "Familia de promedios por granja que crece cuando disminuye la fracción de granjas de salmón"
+          }
+        ],
+        "modelo_inadecuado": {
+          "id": "RX",
+          "por_que_falla": "Dividir 17 millones entre 1.200 mezcla dos datos que miden cosas distintas: peces muertos y veces que el número de piojos superó un límite. El cociente no tiene unidad ni significado en el contexto, y no cambia la comprensión de la magnitud de la mortalidad."
+        },
+        "validation_evidence": "Dato independiente que el grupo consigue después de modelar: la población oficial de su comuna o del país (INE) o la capacidad de un estadio conocido, para comprobar que la comparación elegida tiene un orden de magnitud razonable; además verifican que el promedio por granja multiplicado por 208 recupere el total de la noticia.",
+        "agent_visibility": {
+          "students": [
+            "enunciado_es",
+            "foto_descripcion",
+            "recursos_a_solicitud"
+          ],
+          "coder": [
+            "enunciado_es",
+            "task_space"
+          ],
+          "guide": [
+            "all"
+          ]
+        }
+      },
+      "rubrica_rub01": {
+        "total": 23,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 1,
+          "nivel": 2,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 2
+        }
+      },
+      "rubrica_rub02": {
+        "P": null,
+        "S": null,
+        "U": null
+      },
+      "modelo_y_prompt": {
+        "diseñador": "claude-sonnet-5-5",
+        "version_prompt": "1.1",
+        "version_rubrica": "4.0"
+      }
+    },
+    "noticia": {
+      "id": "2026-12-07-guardian-salmon-farming-firms-in-scotland-accused",
+      "medio_id": "guardian",
+      "medio": "The Guardian",
+      "idioma": "en",
+      "titulo": "Salmon-farming firms in Scotland accused of using legal ‘bullyboy tactics’",
+      "fecha": "2026-12-07",
+      "url": "https://www.theguardian.com/environment/2026/dec/07/salmon-fish-farming-multinationals-scotland-accused-using-legal-bullyboy-tactics",
+      "area": "medio_ambiente",
+      "resumen_propio": "Dos grandes empresas de cultivo de salmón en Escocia intentan prohibir a dos activistas acercarse a sus instalaciones, que ellos recorren en kayak para filmar peces enfermos y piojos de mar. Las organizaciones de derechos civiles lo denuncian como una táctica para callar críticas. La nota reúne datos sobre granjas, mortalidad y parásitos.",
+      "cifras": [
+        {
+          "valor": 208,
+          "unidad": "granjas de peces",
+          "que_es": "Número total de granjas piscícolas en Escocia",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 97"
+          }
+        },
+        {
+          "valor": "17 million",
+          "unidad": "peces",
+          "que_es": "Peces de salmón de granja que murieron en Escocia en 2023 según datos oficiales",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 103"
+          }
+        },
+        {
+          "valor": "1,200",
+          "unidad": "veces",
+          "que_es": "Veces que el número de piojos de mar superó el límite voluntario de la industria el año pasado",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 103"
+          }
+        },
+        {
+          "valor": 46,
+          "unidad": "granjas de peces",
+          "que_es": "Granjas de Mowi en Escocia de las que Staniford fue prohibido acceder tras la acción de 2024",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 105"
+          }
+        },
+        {
+          "valor": 11,
+          "unidad": "sitios",
+          "que_es": "Sitios adicionales que Mowi busca incluir en la prohibición, comprados desde 2024",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 113"
+          }
+        },
+        {
+          "valor": "15 metres",
+          "unidad": "metros",
+          "que_es": "Distancia de exclusión que Bakkafrost pide fijar alrededor de todas sus granjas",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 109"
+          }
+        }
+      ],
+      "recuperada_en": "2026-12-07T22:55:17Z",
+      "filtro": {
+        "version_rubrica": "4.0",
+        "puntajes": {
+          "genuino": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "validacion": 2
+        },
+        "total": 10,
+        "pasa": true,
+        "justificacion": "Noticia muy modelable: hay una pregunta abierta sobre mortalidad, parásitos y distancias de exclusión, cifras oficiales con localizador y evidencia futura verificable. Los datos de piojos y mortalidad permiten supuestos y estimaciones contrastables."
+      }
+    },
+    "evaluacion": {
+      "tarea_id": "2026-12-salmones-muertos-escocia",
+      "fecha": "2026-12-07T23:20:09Z",
+      "rub01": {
+        "version_rubrica": "4.0",
+        "criterios": {
+          "genuino": {
+            "puntaje": 2,
+            "justificacion": "La situación plantea una necesidad real: comunicar la magnitud de una cifra para un diario mural. No se entrega ninguna regla, operación ni modelo para hacerlo.",
+            "cita": "quieren que cualquier compañero entienda qué tan grande es la cifra de peces muertos. ¿Cómo la explicarían con cálculos y comparaciones fáciles de imaginar?"
+          },
+          "abierta": {
+            "puntaje": 2,
+            "justificacion": "Admite muchos caminos defendibles: muertes por día, promedio por granja, comparación con la población de una comuna u otra referencia. No hay instrucciones que encaucen hacia una ruta única.",
+            "cita": "¿Cómo la explicarían con cálculos y comparaciones fáciles de imaginar? ¿Qué datos usarían y cuáles dejarían de lado?"
+          },
+          "decisiones": {
+            "puntaje": 2,
+            "justificacion": "Hay que seleccionar información, porque el dato de los piojos de mar no sirve para la magnitud. También hay que elegir una referencia de comparación, suponer un reparto de las muertes entre granjas o meses y pedir datos.",
+            "cita": "¿Qué datos usarían y cuáles dejarían de lado? Pueden pedir información adicional."
+          },
+          "realismo": {
+            "puntaje": 2,
+            "justificacion": "Es un hecho real informado por la prensa. Explicar su magnitud en un diario mural escolar es una actividad plausible fuera de un ejercicio.",
+            "cita": "Según datos oficiales que cita la noticia, en un solo año murieron 17 millones de peces de salmón de granja en ese país."
+          },
+          "autenticidad": {
+            "puntaje": 2,
+            "justificacion": "Los datos de la noticia (17 millones de muertes, 208 granjas) son el núcleo de la tarea. Se suma el censo del INE como recurso auténtico, y ninguno fue creado con fines educativos.",
+            "cita": "Según datos oficiales que cita la noticia, en un solo año murieron 17 millones de peces de salmón de granja en ese país."
+          },
+          "contexto": {
+            "puntaje": 2,
+            "justificacion": "El contexto condiciona las decisiones: qué comparación entiende un compañero y si 208 incluye granjas que no son de salmón. También es necesario para juzgar si un promedio por granja representa bien la situación.",
+            "cita": "quieren que cualquier compañero entienda qué tan grande es la cifra de peces muertos"
+          },
+          "ciclo": {
+            "puntaje": 2,
+            "justificacion": "Resolver obliga a recorrer el ciclo: comprender la cifra, seleccionar datos y suponer un reparto, matematizar con divisiones o proporciones, calcular, y volver a la situación para juzgar si la comparación es justa y comprensible. Ninguna fase viene hecha en el enunciado.",
+            "cita": "¿Cómo la explicarían con cálculos y comparaciones fáciles de imaginar? ¿Qué datos usarían y cuáles dejarían de lado?"
+          },
+          "validacion": {
+            "puntaje": 1,
+            "justificacion": "Las comparaciones resultantes se pueden revisar sobre todo por plausibilidad y consistencia, por ejemplo si el promedio por granja es razonable. No aparece evidencia independiente accesible para el nivel P, como un segundo dato o una medición, con la que contrastarlas. Dudé con el 2 porque existen datos públicos por granja en Escocia, pero no son fácilmente obtenibles a esta edad.",
+            "cita": "la noticia no dice cómo se reparten las muertes entre granjas ni a lo largo del año"
+          },
+          "nivel": {
+            "puntaje": 2,
+            "justificacion": "Se resuelve con operatoria, proporcionalidad y estimación con números grandes, herramientas esperables en P según MAR03. El tema de la salmonicultura es cercano y significativo en Chile, y el lenguaje explica los términos técnicos.",
+            "cita": "En Escocia hay 208 granjas de peces."
+          },
+          "autodiferenciacion": {
+            "puntaje": 2,
+            "justificacion": "El piso es bajo: basta dividir por los días del año o comparar con la población de una comuna. El techo es alto: se pueden combinar varias referencias, estimar masa o volumen de los peces y discutir cuánto engaña un promedio.",
+            "cita": "Pueden pedir información adicional."
+          },
+          "fecundidad": {
+            "puntaje": 2,
+            "justificacion": "Las distintas comparaciones pueden contrastarse entre grupos. Además abren preguntas nuevas: qué fracción del total criado representan, la relación con los piojos y el caso de Chile.",
+            "cita": "mucha gente se pregunta si esas muertes son muchas o pocas"
+          },
+          "recursos": {
+            "puntaje": 2,
+            "justificacion": "Los datos están en el enunciado y las aclaraciones se entregan a solicitud. Las cifras de comparación son obtenibles con una búsqueda simple o con conocimiento cotidiano, y los recursos aclaran límites sin entregar el modelo de comparación.",
+            "cita": "el equipo puede consultarlos en el sitio web del INE"
+          }
+        },
+        "total": 23,
+        "mejoras": [
+          {
+            "criterio": "validacion",
+            "mejora_minima": "Agregar un recurso a solicitud con un dato independiente de la misma fuente oficial, por ejemplo el total de salmones criados ese año o las muertes de otro año. Pedir además que los grupos usen ese dato para contrastar si su comparación representa bien la magnitud."
+          }
+        ]
+      },
+      "reproducibilidad": {
+        "agentes": {
+          "disenador": {
+            "modelo": "claude-sonnet-5-5",
+            "version_modelo": "claude-sonnet-5-5",
+            "costo_usd": 0.277892,
+            "version_prompt": "1.1"
+          },
+          "evaluador": {
+            "modelo": "claude-opus-5-5",
+            "version_modelo": "claude-opus-5-5",
+            "costo_usd": 0.266942,
+            "version_prompt": "1.3"
+          },
+          "filtro": {
+            "modelo": "claude-haiku-5-5",
+            "version_modelo": "claude-haiku-5-5",
+            "costo_usd": 0.000385,
+            "version_prompt": "1.0"
+          }
+        },
+        "version_prompt": {
+          "disenador": "1.1",
+          "evaluador": "1.3",
+          "filtro": "1.0"
+        },
+        "version_rubrica": "4.0",
+        "version_MAR03": "1.0",
+        "version_MED01": "1.5",
+        "diseno_simulador": null,
+        "fecha": "2026-12-07T23:20:09Z",
+        "costo_usd": 0.545219
+      }
+    }
+  },
+  "historial": [
+    {
+      "fecha": "2026-12-07T23:18:09+00:00",
+      "de": null,
+      "a": "borrador"
+    },
+    {
+      "fecha": "2026-12-07T23:20:09+00:00",
+      "de": "borrador",
+      "a": "evaluada",
+      "iteracion": 1,
+      "rub01_total": 23
+    },
+    {
+      "fecha": "2026-12-07T23:21:46+00:00",
+      "de": "evaluada",
+      "a": "archivada",
+      "motivo": "candidato no elegido: RUB01 23/24 frente a 24/24 de 2026-12-granjas-vedadas-activistas-kayak (2 candidatos por noticia; se sigue con el mejor)"
+    }
+  ],
+  "marcas": {
+    "ciclo_id": "ciclo_20261207T225516913102Z",
+    "noticia_id": "2026-12-07-guardian-salmon-farming-firms-in-scotland-accused",
+    "nivel_objetivo": "P",
+    "agentes": {
+      "disenador": {
+        "modelo": "claude-sonnet-5-5",
+        "versiones_modelo": [
+          "claude-sonnet-5-5"
+        ],
+        "costo_usd": 0.277892,
+        "llamadas": 2
+      },
+      "filtro": {
+        "modelo": "claude-haiku-5-5",
+        "versiones_modelo": [
+          "claude-haiku-5-5"
+        ],
+        "costo_usd": 0.000385,
+        "llamadas": 1
+      },
+      "evaluador": {
+        "modelo": "claude-opus-5-5",
+        "versiones_modelo": [
+          "claude-opus-5-5"
+        ],
+        "costo_usd": 0.266942,
+        "llamadas": 3
+      }
+    },
+    "costos_compartidos": [
+      "disenador",
+      "filtro"
+    ],
+    "version_MAR03": "1.0",
+    "evaluacion_inestable": false,
+    "evaluacion_rango_total": 1,
+    "evaluacion_corridas": "pipeline/state/trabajo/2026-12-salmones-muertos-escocia/evaluacion_corridas.json"
+  }
+}

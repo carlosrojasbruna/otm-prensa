@@ -1,0 +1,137 @@
+{
+  "run": {
+    "id": "N1_AA_r1",
+    "nivel": "N1",
+    "composicion": "AA",
+    "rep": 1,
+    "estilos": [
+      "A",
+      "A"
+    ],
+    "empieza": 0
+  },
+  "modelo": "claude-opus-5-5",
+  "costo_usd": 0.06802,
+  "codificacion": {
+    "turnos": [
+      {
+        "n": 1,
+        "fase": "P3-MM",
+        "fase_secundaria": "P4-WM",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 2,
+        "fase": "P4-WM",
+        "fase_secundaria": "P3-MM",
+        "eventos": []
+      },
+      {
+        "n": 3,
+        "fase": "P3-MM",
+        "fase_secundaria": "P5-INT",
+        "eventos": []
+      },
+      {
+        "n": 4,
+        "fase": "P4-WM",
+        "fase_secundaria": "P5-INT",
+        "eventos": []
+      },
+      {
+        "n": 5,
+        "fase": "P5-INT",
+        "fase_secundaria": "P1-MRS",
+        "eventos": []
+      },
+      {
+        "n": 6,
+        "fase": "P2-RM",
+        "fase_secundaria": "P1-MRS",
+        "eventos": []
+      },
+      {
+        "n": 7,
+        "fase": "P2-RM",
+        "fase_secundaria": "EMK",
+        "eventos": []
+      },
+      {
+        "n": 8,
+        "fase": "P2-RM",
+        "fase_secundaria": "P6-VAL",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 9,
+        "fase": "P6-VAL",
+        "fase_secundaria": "EMK",
+        "eventos": []
+      },
+      {
+        "n": 10,
+        "fase": "P1-MRS",
+        "fase_secundaria": "P2-RM",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 11,
+        "fase": "P7-EXP",
+        "fase_secundaria": "P5-INT",
+        "eventos": []
+      },
+      {
+        "n": 12,
+        "fase": "P7-EXP",
+        "fase_secundaria": null,
+        "eventos": []
+      },
+      {
+        "n": 13,
+        "fase": "P7-EXP",
+        "fase_secundaria": null,
+        "eventos": []
+      },
+      {
+        "n": 14,
+        "fase": "P6-VAL",
+        "fase_secundaria": "P7-EXP",
+        "eventos": [
+          "STRAT"
+        ]
+      }
+    ],
+    "bloqueos": [
+      {
+        "codigo": "B45",
+        "turnos": [
+          3,
+          4,
+          5
+        ],
+        "resolucion": "peer",
+        "descripcion": "Tras obtener 27,4 % ambos dudan explícitamente si es mucho o poco (turnos 3 y 4); B le pregunta a A y A lo interpreta como 'un cuarto de las granjas' y avanza hacia la distancia de 15 m, aunque la conclusión final sigue abierta."
+      }
+    ],
+    "supuestos": [
+      "los 11 sitios nuevos se suman a las 46 granjas vedadas",
+      "el total de referencia son 208 granjas",
+      "no se pueden sumar granjas con metros"
+    ],
+    "modelo": "proporcional (porcentaje)",
+    "validacion": false,
+    "respuesta_final": {
+      "texto": "57 ÷ 208 = 0,274, o sea 27,4 %, pero falta saber lo de los 15 metros; con preguntas: 1) ¿cuántas granjas tiene la otra empresa?, 2) ¿15 metros es mucho o poco para un kayak?, 3) ¿cuántas granjas se pueden filmar desde lejos?, 4) ¿la prohibición es solo para uno de los dos activistas?"
+    },
+    "ruta_principal": "R1",
+    "rutas": [
+      "R1"
+    ]
+  }
+}
