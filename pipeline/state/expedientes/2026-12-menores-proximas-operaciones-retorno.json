@@ -807,7 +807,7 @@
         "puntaje_rub01": 24,
         "version": 1,
         "fecha": "2026-12-10",
-        "cambios": ""
+        "cambios": "rev. 2 de la guía: correcciones de texto de la revisión humana 2 (Carlos Rojas Bruna): nota de contexto en el lanzamiento, pregunta sobre si la operación del lunes es parte del plan de diciembre y rango aceptable para esa lectura."
       },
       "meta": {
         "que_observar": "Se quiere observar cómo el grupo pasa de una única operación a una previsión con margen para el plan de diciembre, y si declara los supuestos que sostienen esa extrapolación (diciembre parecido al lunes, mar y aire iguales o distintos, posibles menores más pequeños no contados, dependencia entre personas del mismo depósito). También se observa si reconoce que repetir el conteo absoluto del lunes es un modelo inadecuado porque ignora el tamaño del plan y no da margen.",
@@ -864,7 +864,7 @@
           "por_que_falla": "Repetir el conteo absoluto del lunes (33 adolescentes) como cifra para diciembre ignora que el plan de diciembre es unas 4,7 veces mayor que la operación del lunes; subestima la dotación necesaria y no entrega ningún margen de error."
         },
         "solucion_referencia": "1) Menores identificados en la operación del lunes: 26 + 7 = 33, es decir una proporción de 33/1.450 ≈ 0,0228 (2,28 %). 2) Escalar al plan: 6.803 × 0,0228 ≈ 155 menores esperados. 3) Intervalo de confianza del 95 % para la proporción (Wilson): aproximadamente 1,6 % a 3,2 %, lo que da unos 110 a 216 menores. 4) Con la proporción fija, la binomial da una desviación de unos 12 menores (rango aproximado 131–179); el intervalo anterior, que incluye la incertidumbre de la proporción, es más amplio. 5) Enfoque bayesiano con previa uniforme: posterior Beta(34, 1.418), media ≈ 0,0234, esperado ≈ 159 menores. 6) Por sobredispersión (depósitos distintos) el intervalo real es más ancho, y los menores más pequeños no contados lo desplazan hacia arriba. 7) Sensibilidad: si la proporción de mar y de aire difiere, el total cambia de forma lineal en la proporción de aire, que pesa más (5.303 de 6.803). Resultado: Prever en torno a 155 menores (adolescentes) para el plan de diciembre, con un margen razonable entre unos 110 y unos 216; para planificar personal conviene considerar el extremo alto del rango y un margen adicional por menores más pequeños no contados y por la dispersión entre depósitos.",
-        "rango_aceptable": "Valor central entre 150 y 160 menores; intervalo que debe cubrir al menos de 130 a 180 y puede llegar a unos 110–216 o más si el modelo incluye sobredispersión.",
+        "rango_aceptable": "Valor central entre 150 y 160 menores; intervalo que debe cubrir al menos de 130 a 180 y puede llegar a unos 110–216 o más si el modelo incluye sobredispersión. También es aceptable un valor central cercano a 122 menores para las operaciones que faltan (intervalo de unos 87 a 170) si el grupo declara que la operación del lunes ya forma parte del plan de diciembre.",
         "barreras_por_fase": [
           {
             "fase": "P1-MRS",
@@ -898,7 +898,7 @@
             "momento": "Comprensión y trabajo grupal (sesión 1: lanzamiento y modelo)",
             "tiempo": "20 min de lanzamiento y 70 min de trabajo grupal",
             "estudiantes": "Leen el enunciado y los datos de partida (R1) y reformulan por escrito qué se estima y con qué datos. Después listan y jerarquizan supuestos, deciden qué solicitar (R2, R3, R4) y definen la variable, la proporción y la distribución elegida.",
-            "docente": "Presenta la situación sin aludir a la solución y aclara que pueden pedir información adicional. Circula y diagnostica preguntando qué han hecho y qué supuesto están usando. No interviene aún con ayudas y no entrega la regla, el modelo ni el resultado. Entrega R2, R3 y R4 solo cuando las piden."
+            "docente": "Presenta la situación sin aludir a la solución y aclara que pueden pedir información adicional. Nota de contexto: la noticia trata de personas deportadas, entre ellas adolescentes. El rol del grupo es ayudar a una organización que acompaña a esos menores; no se discute a las personas ni la medida. Considera que puede haber estudiantes migrantes, o con familiares en situaciones parecidas, y presenta el escenario con ese cuidado. Circula y diagnostica preguntando qué han hecho y qué supuesto están usando. No interviene aún con ayudas y no entrega la regla, el modelo ni el resultado. Entrega R2, R3 y R4 solo cuando las piden."
           },
           {
             "momento": "Comprensión y trabajo grupal (sesión 2: cálculo e interpretación)",
@@ -1147,6 +1147,7 @@
         ],
         "preguntas": [
           "¿Qué supuestos necesita cada grupo para pasar del lunes a diciembre y cuáles son datos y cuáles son decisiones suyas?",
+          "¿La operación del lunes es parte del plan de diciembre o se suma a él? El enunciado no lo aclara: el plan trae 1.500 personas por mar y la operación del lunes fue de 1.450, también por mar. Si ya está incluida, quedan unas 5.353 personas, casi todas por aire, y la misma proporción da unos 122 menores en lo que falta (con los 33 ya observados, los 155 del mes). Pida que cada grupo declare cuál de las dos lecturas usó.",
           "En E2, ¿qué proporciones aéreas fueron elegidas por los estudiantes y no medidas? ¿Cómo cambia el total según ellas?",
           "En E1 y E3, ¿por qué el intervalo para una proporción puede quedarse corto cuando las personas vienen de 14 depósitos?",
           "¿Es lo mismo un margen que viene de un modelo de muestreo que uno que viene de probar escenarios? ¿Cuál convence más y por qué?",
@@ -1344,6 +1345,18 @@
       "ruta": "tareas/2026-12/menores-proximas-operaciones-retorno/",
       "rama": "tareas/semana-2026-W50"
     },
-    "pendiente": "revision_humana_2"
+    "pendiente": "revision_humana_2",
+    "correccion_manual_guia": {
+      "revisor": "Carlos Rojas Bruna",
+      "fecha": "2026-12-10T11:39:31Z",
+      "etapa": "revision_humana_2",
+      "version_guia": 1,
+      "cambios": [
+        "organización, lanzamiento: nota de contexto sobre la deportación de menores",
+        "puesta en común: pregunta sobre si la operación del lunes ya es parte del plan de diciembre (quedarían unas 5.353 personas y unos 122 menores)",
+        "rango aceptable: se admite un valor central cercano a 122 (87 a 170) si el grupo declara esa lectura"
+      ],
+      "verificacion_codigo": "verificacion_codigo_correccion_guia.json"
+    }
   }
 }
