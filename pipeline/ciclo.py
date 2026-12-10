@@ -11,9 +11,10 @@ lo inventa. Por eso:
     (máx. 3 evaluaciones; si no llega al umbral: `archivada` con diagnóstico).
     Cada tarea que alcanza el umbral queda en `evaluada`, pendiente de la revisión humana 1.
     Selección (solo con el explorador): el filtro corre sobre TODAS las noticias aceptadas; las que pasan se
-    ordenan por puntaje del filtro (mayor primero; en empate, medio rotado por semana ISO, fecha más reciente y
+    ordenan por puntaje del filtro (mayor primero; en empate, medio barajado por semana ISO, fecha más reciente y
     orden del explorador) y se procesan en ese orden respetando `cuota_por_medio` y `cuotas_por_area` de MED01,
-    hasta juntar `--max-tareas`. El nivel rota S, P, U según las tareas ya logradas. Con `--noticia` no cambia
+    hasta juntar `--max-tareas`. Antes de ese orden, un cupo se reserva para el «área de turno»: la que tiene
+    menos tareas publicadas en el catálogo y alguna noticia que pase el filtro (pipeline/config.yaml). El nivel rota S, P, U según las tareas ya logradas. Con `--noticia` no cambia
     nada: las noticias del archivo se procesan en el orden dado.
 
   Tramo B (lo lanza quien hizo la revisión humana 1 de ESOS expedientes):
@@ -60,6 +61,7 @@ from __future__ import annotations
 import argparse
 import copy
 import functools
+import hashlib
 import json
 import re
 import sys
@@ -136,28 +138,100 @@ def version_med01() -> str:
 MISMO_MEDIO = {"bbcmundo": "bbc"}
 
 
+AREAS = ("medio_ambiente", "economia", "salud", "ciencia_tecnologia", "deporte", "transporte_ciudad", "sociedad_datos")
+
+
+def tareas_publicadas_por_area(catalogo: Path | None = None) -> dict[str, dict]:
+    """{area: {"tareas": n, "ultima": "AAAA-MM-DD" | None}} según `tareas/catalogo.json` (solo lo publicado)."""
+    ruta = catalogo if catalogo is not None else RAIZ / "tareas" / "catalogo.json"
+    res = {a: {"tareas": 0, "ultima": None} for a in AREAS}
+    if ruta.exists():
+        for t in json.loads(ruta.read_text(encoding="utf-8")).get("tareas", []):
+            d = res.setdefault(t.get("area"), {"tareas": 0, "ultima": None})
+            d["tareas"] += 1
+            f = str(t.get("fecha_publicacion") or "")[:10] or None
+            if f and (d["ultima"] is None or f > d["ultima"]):
+                d["ultima"] = f
+    return res
+
+
+def orden_por_deficit(publicadas: Mapping[str, Mapping]) -> list[str]:
+    """Áreas de la más escasa a la más cubierta: menos tareas publicadas primero; en empate, la que lleva más
+    tiempo sin publicar (una sin ninguna publicación va antes) y, al final, el orden de `AREAS`."""
+    areas = [a for a in AREAS if a in publicadas] + sorted(a for a in publicadas if a not in AREAS and a)
+    return sorted(areas, key=lambda a: (int(publicadas[a].get("tareas", 0)), publicadas[a].get("ultima") or "",
+                                        areas.index(a)))
+
+
 def reglas_seleccion() -> dict:
-    """Cuotas y orden de medios de la MED01 vigente, para elegir entre las noticias que pasan el filtro.
+    """Cuotas y medios de la MED01 vigente, para elegir entre las noticias que pasan el filtro, más el «área de
+    turno» de pipeline/config.yaml (`seleccion.area_de_turno`) con el conteo del catálogo publicado.
     Los medios con `activo: false` (MED01 v1.6) no entran en el orden de desempate."""
     import yaml
 
     rutas = sorted((RAIZ / "insumos" / "medios").glob("MED01_*.yaml"), key=inv._version_de_archivo)
     med = yaml.safe_load(rutas[-1].read_text(encoding="utf-8"))
-    return {"version_med01": str(med["version"]), "cuota_por_medio": med.get("cuota_por_medio"),
-            "cuotas_por_area": dict(med.get("cuotas_por_area") or {}),
-            "medios": [m["id"] for m in med.get("medios", []) if m.get("activo", True)]}
+    reglas = {"version_med01": str(med["version"]), "cuota_por_medio": med.get("cuota_por_medio"),
+              "cuotas_por_area": dict(med.get("cuotas_por_area") or {}),
+              "medios": [m["id"] for m in med.get("medios", []) if m.get("activo", True)]}
+    turno = dict((config().get("seleccion") or {}).get("area_de_turno") or {})
+    if turno.get("activo"):
+        reglas["area_de_turno"] = {"intentos": int(turno.get("intentos", 2)),
+                                   "publicadas": tareas_publicadas_por_area()}
+    return reglas
 
 
-def orden_de_seleccion(noticias: list[dict], medios: list[str], n_semana: int) -> list[dict]:
+SEMANA_BASE_BARAJADO = (2026, 40)   # primera semana del piloto: desde aquí se encadena la regla «no repetir arriba»
+PUESTOS_SIN_REPETIR = 3             # = cupos de un ciclo: quien estuvo entre los 3 primeros no repite la semana siguiente
+
+
+def _semana_iso(semana: str) -> tuple[int, int] | None:
+    m = re.fullmatch(r"(\d{4})-W(\d{2})", str(semana))
+    try:
+        return (int(m.group(1)), int(m.group(2))) if m and date.fromisocalendar(int(m.group(1)), int(m.group(2)), 1) else None
+    except ValueError:
+        return None
+
+
+def orden_de_medios(medios: Iterable[str], semana: str) -> list[str]:
+    """Medios barajados para la semana ISO `semana` («2026-W51»), reproducible y sin estado guardado.
+    1. Orden crudo: hash de (semana, medio). Cambia entero de una semana a otra y no depende del lugar del medio
+       en MED01, así que entre dos medios cualesquiera gana uno u otro la mitad de las veces.
+    2. Sin repetir arriba: los medios que quedaron entre los `PUESTOS_SIN_REPETIR` primeros la semana anterior
+       pasan al final esta semana (en su orden crudo). La regla se encadena desde `SEMANA_BASE_BARAJADO`.
+    Con una semana que no es «AAAA-Www», o anterior a la base, vale solo el orden crudo."""
+    unicos = sorted(dict.fromkeys(medios))
+
+    def crudo(etiqueta: str) -> list[str]:
+        return sorted(unicos, key=lambda m: hashlib.sha256(f"otm-prensa|{etiqueta}|{m}".encode("utf-8")).hexdigest())
+
+    iso = _semana_iso(semana)
+    k = min(PUESTOS_SIN_REPETIR, len(unicos) // 2)
+    if iso is None or iso < SEMANA_BASE_BARAJADO or k < 1:
+        return crudo(str(semana))
+    lunes = date.fromisocalendar(*SEMANA_BASE_BARAJADO, 1)
+    fin = date.fromisocalendar(*iso, 1)
+    orden = crudo("%d-W%02d" % SEMANA_BASE_BARAJADO)
+    while lunes < fin:
+        lunes = date.fromordinal(lunes.toordinal() + 7)
+        y, w, _ = lunes.isocalendar()
+        arriba = set(orden[:k])
+        base = crudo(f"{y}-W{w:02d}")
+        orden = [m for m in base if m not in arriba] + [m for m in base if m in arriba]
+    return orden
+
+
+def orden_de_seleccion(noticias: list[dict], medios: list[str], semana: str) -> list[dict]:
     """Noticias ya filtradas, en el orden en que el ciclo las procesa: puntaje del filtro (mayor primero); en
-    empate, el medio según el orden de MED01 rotado `n_semana` posiciones (así ningún medio gana siempre los
-    empates), luego la fecha más reciente y, al final, el orden en que las entregó el explorador."""
-    n_medios = max(len(medios), 1)
+    empate, el medio según `orden_de_medios` (barajado por semana), luego la fecha más reciente y, al final,
+    el orden en que las entregó el explorador."""
+    barajados = orden_de_medios(medios, str(semana))
+    n_medios = max(len(barajados), 1)
 
     def clave(par):
         i, n = par
         try:
-            pos = (medios.index(n.get("medio_id")) - n_semana) % n_medios
+            pos = barajados.index(n.get("medio_id"))
         except ValueError:          # medio fuera de MED01: al final de los empates
             pos = n_medios
         try:
@@ -1071,12 +1145,42 @@ class Ciclo:
                 continue
             pasan.append(n)
             llamadas[n.get("id", "?")] = llam
-        n_semana = int(self.semana.rsplit("W", 1)[1])
-        orden = orden_de_seleccion(pasan, list(reglas.get("medios") or []), n_semana)
+        medios = list(reglas.get("medios") or [])
+        orden = orden_de_seleccion(pasan, medios, self.semana)
+        puesto_de = {id(n): k for k, n in enumerate(orden, start=1)}
+        # Área de turno (decisión de Carlos, 2026-12-10): un cupo del ciclo va al área con menos tareas publicadas
+        # que tenga alguna noticia que pase el filtro, aunque otras áreas tengan mejor puntaje. Se prueban hasta
+        # `intentos` noticias de esa área; si ninguna llega a `evaluada`, el cupo vuelve al orden general.
+        turno = reglas.get("area_de_turno")
+        info_turno = None
+        reservadas: list[dict] = []
+        if turno and max_tareas >= 1:
+            deficit = orden_por_deficit(turno.get("publicadas") or {})
+            area_turno = next((a for a in deficit if any(n.get("area") == a for n in orden)), None)
+            info_turno = {"criterio": "déficit del catálogo: menos tareas publicadas; en empate, más tiempo sin publicar",
+                          "orden_por_deficit": deficit, "area": area_turno, "intentos": 0, "tarea_lograda": False}
+            if area_turno is not None:
+                reservadas = [n for n in orden if n.get("area") == area_turno][:max(int(turno.get("intentos", 2)), 1)]
+        probadas_en_turno: set[int] = set()
+        turno_cumplido = False
+
+        def cola():
+            """Primero las reservadas del área de turno, hasta que una llegue a `evaluada`; después el orden
+            general, sin las ya probadas. Las reservadas que no se llegaron a probar siguen en su puesto."""
+            for r in reservadas:
+                if turno_cumplido:
+                    break
+                probadas_en_turno.add(id(r))
+                yield r, True
+            for r in orden:
+                if id(r) not in probadas_en_turno:
+                    yield r, False
+
         por_medio: dict[str, int] = {}
         por_area: dict[str, int] = {}
         listas = 0
-        for puesto, n in enumerate(orden, start=1):
+        for n, es_turno in cola():
+            puesto = puesto_de[id(n)]
             nid, area = n.get("id", "?"), n.get("area")
             medio = MISMO_MEDIO.get(n.get("medio_id"), n.get("medio_id"))
             motivo = None
@@ -1090,6 +1194,8 @@ class Ciclo:
                 self.registro["noticias"].append({"noticia_id": nid, "nivel": None, **ficha(n), "puesto": puesto,
                                                   "resultado": motivo})
                 continue
+            if es_turno:
+                info_turno["intentos"] += 1
             niv = nivel or NIVELES_ROTACION[listas % len(NIVELES_ROTACION)]
             antes = len(self.registro["noticias"])
             try:
@@ -1102,17 +1208,24 @@ class Ciclo:
                 continue
             finally:
                 for info in self.registro["noticias"][antes:]:
-                    info.update(ficha(n), puesto=puesto)
+                    info.update(ficha(n), puesto=puesto, **({"cupo": "area_de_turno"} if es_turno else {}))
             if exp is not None and exp.estado == "evaluada":
                 listas += 1
                 por_medio[medio] = por_medio.get(medio, 0) + 1
                 por_area[area] = por_area.get(area, 0) + 1
+                if es_turno:
+                    turno_cumplido = True
+                    info_turno.update(tarea_lograda=True, tarea_id=exp.tarea_id)
         self.registro["seleccion"] = {
-            "criterio": "puntaje del filtro (mayor primero); empates: medio de MED01 rotado por semana ISO, "
-                        "fecha más reciente, orden del explorador",
+            "criterio": "puntaje del filtro (mayor primero); empates: medio barajado por semana ISO (hash de "
+                        "semana y medio; los 3 primeros de la semana anterior van al final), fecha más reciente, "
+                        "orden del explorador"
+                        + ("; un cupo reservado para el área de turno" if info_turno else ""),
             "version_med01": reglas.get("version_med01"), "cuota_por_medio": cuota_medio,
             "cuotas_por_area": cuotas_area, "filtradas": len(noticias), "pasan_el_filtro": len(pasan),
-            "tareas_por_medio": por_medio, "tareas_por_area": por_area}
+            "orden_de_medios": orden_de_medios(medios, self.semana),
+            "tareas_por_medio": por_medio, "tareas_por_area": por_area,
+            **({"area_de_turno": info_turno} if info_turno else {})}
 
     @_con_cierre_de_emergencia
     def correr(self, *, noticias: list[dict] | None = None, max_tareas: int = 3, nivel: str | None = None,
