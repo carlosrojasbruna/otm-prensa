@@ -14,7 +14,7 @@ Una vez por clon:
 git config core.hooksPath .githooks
 ```
 
-El hook `.githooks/pre-commit` ejecuta `python3 .claude/hooks/otm_hook.py staged`. Si no existe `python3`, usa `python`. Puedes fijar el intérprete con la variable `PYTHON`. Revisa lo que vas a commitear contra las invariantes 1, 2, 3, 5, 6, 7 y 8, y bloquea modificar o borrar archivos de `insumos/`. La invariante 4 la impone el esquema de cada artefacto. Para desactivar el hook: `git config --unset core.hooksPath`.
+El hook `.githooks/pre-commit` ejecuta `python3 .claude/hooks/otm_hook.py staged`. Si `python3` no existe o no ejecuta (en Windows suele ser el acceso directo a la Microsoft Store, que solo imprime «Python was not found»), usa `python`. Puedes fijar el intérprete con la variable `PYTHON`. Revisa lo que vas a commitear contra las invariantes 1, 2, 3, 5, 6, 7 y 8, y bloquea modificar o borrar archivos de `insumos/`. La invariante 4 la impone el esquema de cada artefacto. Para desactivar el hook: `git config --unset core.hooksPath`.
 
 La invariante 3 se comprueba contra el texto de las noticias solo si defines `OTM_TEXTOS_NOTICIAS` con una carpeta **fuera del repositorio** que contenga los `.txt`. El repositorio nunca guarda el cuerpo de una noticia.
 
