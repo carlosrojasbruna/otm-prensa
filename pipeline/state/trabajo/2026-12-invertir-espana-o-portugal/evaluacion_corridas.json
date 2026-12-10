@@ -1,0 +1,323 @@
+{
+  "tarea_id": "2026-12-invertir-espana-o-portugal",
+  "evaluaciones": [
+    {
+      "iteracion": 1,
+      "version_tarea": 1,
+      "fecha": "2026-12-07T23:14:01Z",
+      "modelo": "claude-opus-5-5",
+      "version_prompt": "1.3",
+      "version_rubrica": "4.0",
+      "corridas": [
+        {
+          "n": 1,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad real de decisión y no entrega ningún indicador, regla ni modelo de comparación. Quien resuelve debe construir el criterio de conveniencia.",
+                "cita": "¿Cómo compararían ambos países para decidir, con argumentos, dónde convendría poner primero el dinero?"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "Admite varios modelos defendibles: tamaño total, facturación por empleado o una combinación de criterios. Ninguna instrucción posterior encauza hacia una ruta única.",
+                "cita": "Entreguen una recomendación y expliquen en qué se apoyan."
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Hay que decidir qué significa «convenir», seleccionar qué cifras usar y formular supuestos sobre el alcance de los datos y la regla de decisión (R2, R3), además de solicitar información.",
+                "cita": "Pueden pedir información adicional."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Es una situación empresarial real y la asesoría de inversión es plausible fuera de la escuela.",
+                "cita": "acaba de nombrar presidente de sus negocios en España y Portugal al director de su planta de Braga"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos informados sobre una empresa real son el núcleo de la tarea y no fueron creados para enseñar el contenido.",
+                "cita": "Esto es lo que se informa de cada país. España: 8.270 empleados, 10 centros de trabajo y una facturación de 2.500 millones de euros."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto define qué indicador tiene sentido (escala frente a productividad) y es indispensable para interpretar los cocientes como una recomendación de inversión.",
+                "cita": "tienen que convencer a la casa matriz de que invierta en la península"
+              },
+              "ciclo": {
+                "puntaje": 1,
+                "justificacion": "Comprender, simplificar e interpretar son exigidos, pero el trabajo matemático se reduce a uno o dos cocientes. La validación no tiene un objeto claro más allá de la plausibilidad. Hay duda entre 1 y 2 y se asigna el menor.",
+                "cita": "¿Cómo compararían ambos países para decidir, con argumentos, dónde convendría poner primero el dinero?"
+              },
+              "validacion": {
+                "puntaje": 1,
+                "justificacion": "La única evidencia disponible (R4) permite comparar órdenes de magnitud con el grupo completo, pero no contrastar la recomendación con evidencia independiente.",
+                "cita": "se puede consultar para comparar órdenes de magnitud"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "La demanda (razones y tasas, comparación de dos escenarios) corresponde a S1. El lenguaje empresarial es comprensible con apoyo mínimo.",
+                "cita": "España: 8.270 empleados, 10 centros de trabajo y una facturación de 2.500 millones de euros. Portugal: 5.900 trabajadores y un negocio de 2.200 millones."
+              },
+              "autodiferenciacion": {
+                "puntaje": 1,
+                "justificacion": "El piso es bajo (comparar totales), pero con solo dos o tres datos por país y recursos acotados las soluciones más sofisticadas quedan limitadas, así que el techo es bajo.",
+                "cita": "Portugal: 5.900 trabajadores y un negocio de 2.200 millones."
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Distintos indicadores llevan a recomendaciones opuestas (España es mayor; Portugal factura más por empleado). Eso permite comparar soluciones y discutir los límites de cada criterio.",
+                "cita": "Entreguen una recomendación y expliquen en qué se apoyan."
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "Los datos necesarios están en el enunciado y las aclaraciones se entregan a solicitud sin revelar qué indicador usar ni la estructura de la solución.",
+                "cita": "Supuesto del escenario: la casa matriz dispone de un monto para la península que aún no está repartido y, en una primera etapa, solo puede …"
+              }
+            },
+            "total": 21,
+            "mejoras": [
+              {
+                "criterio": "ciclo",
+                "mejora_minima": "Pedir que la recomendación se ponga a prueba frente a un dato no usado al construirla (por ejemplo, la facturación por empleado del grupo según R4 o datos de un año posterior), para que interpretar y validar sean fases no triviales."
+              },
+              {
+                "criterio": "validacion",
+                "mejora_minima": "Ofrecer a solicitud un dato independiente, como las cifras de cada país en un año siguiente o la productividad media del grupo, con el cual contrastar el indicador elegido y no solo su orden de magnitud."
+              },
+              {
+                "criterio": "autodiferenciacion",
+                "mejora_minima": "Poner a disposición, a solicitud, información adicional real (número de centros en Portugal, evolución de cifras en años previos) que permita construir modelos multicriterio o de tendencia más sofisticados."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011ChoDF5HVUwZVxLf3MJ6dy",
+            "fecha": "2026-12-07T23:12:49+00:00",
+            "intentos": 1,
+            "costo_usd": 0.12962,
+            "avisos": [
+              "cita_recortada_25:recursos"
+            ]
+          }
+        },
+        {
+          "n": 2,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad real: decidir dónde invertir primero. No entrega ningún indicador, regla ni procedimiento de comparación.",
+                "cita": "¿Cómo compararían ambos países para decidir, con argumentos, dónde convendría poner primero el dinero?"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe el método. Admite varios criterios defendibles (tamaño total, facturación por empleado, por centro, información adicional), y no hay instrucciones posteriores que encaucen la ruta.",
+                "cita": "¿Cómo compararían ambos países para decidir, con argumentos, dónde convendría poner primero el dinero? Entreguen una recomendación y expliquen en qué se apoyan."
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige elegir qué datos e indicadores usar, suponer qué significa «convenir» y decidir si solicitar información. Además, el número de centros de Portugal falta y hay que tomar una decisión al respecto.",
+                "cita": "Pueden pedir información adicional."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "La situación es un hecho empresarial real. Asesorar sobre dónde atraer inversión es una tarea plausible fuera de la escuela y no un encuadre forzado para insertar un cálculo.",
+                "cita": "Bosch, una gran empresa alemana de tecnología e industria, acaba de nombrar presidente de sus negocios en España y Portugal al director de su planta …"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos informados sobre Bosch en ambos países constituyen el núcleo de la tarea y no fueron creados para enseñar. Se toma como cierta su procedencia periodística.",
+                "cita": "Esto es lo que se informa de cada país. España: 8.270 empleados, 10 centros de trabajo y una facturación de 2.500 millones de euros."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto define qué indicadores tienen sentido, como productividad, escala o presencia. También es indispensable para interpretar los cocientes y formular una recomendación argumentada.",
+                "cita": "Su encargo es atraer nuevas inversiones del grupo a la península ibérica, mientras la empresa recorta en Alemania."
+              },
+              "ciclo": {
+                "puntaje": 1,
+                "justificacion": "La tarea exige comprender, elegir criterios, matematizar e interpretar. Sin embargo, el trabajo matemático se reduce a pocos cocientes y la validación queda prácticamente trivial (solo órdenes de magnitud). Hay duda entre 1 y 2; se asigna el menor.",
+                "cita": "Entreguen una recomendación y expliquen en qué se apoyan."
+              },
+              "validacion": {
+                "puntaje": 1,
+                "justificacion": "El único contraste previsto es de orden de magnitud con cifras del grupo completo. Esa comprobación de plausibilidad no somete la recomendación a evidencia independiente.",
+                "cita": "Bosch publica cada año un informe con las ventas y la plantilla del grupo completo, que se puede consultar para comparar órdenes de magnitud."
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto de empleo e inversión es comprensible para 13–15 años. La matemática requerida (razones y tasas, comparación de escenarios) corresponde a las herramientas de S1.",
+                "cita": "España: 8.270 empleados, 10 centros de trabajo y una facturación de 2.500 millones de euros. Portugal: 5.900 trabajadores y un negocio de 2.200 millones."
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Se puede entrar comparando totales. También admite soluciones más sofisticadas: facturación por empleado, por centro, combinación ponderada de criterios o incorporación de datos externos que se soliciten o busquen.",
+                "cita": "¿Cómo compararían ambos países para decidir, con argumentos, dónde convendría poner primero el dinero?"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Criterios distintos llevan a recomendaciones distintas: España gana en tamaño y Portugal en facturación por empleado. Eso permite comparar soluciones y discutir límites, como la diferencia entre facturación y beneficio o los centros de Portugal que no se informan.",
+                "cita": "Entreguen una recomendación y expliquen en qué se apoyan."
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "Los datos necesarios están en el enunciado y las aclaraciones se obtienen a solicitud. Ningún material sugiere el indicador ni la regla de comparación.",
+                "cita": "Supuesto del escenario: la casa matriz dispone de un monto para la península que aún no está repartido y, en una primera etapa, solo puede …"
+              }
+            },
+            "total": 22,
+            "mejoras": [
+              {
+                "criterio": "ciclo",
+                "mejora_minima": "Pedir que, antes de recomendar, el grupo pruebe su criterio de comparación con un dato nuevo de cada país (por ejemplo, costo laboral o crecimiento de ventas obtenido a solicitud). Así validar deja de ser trivial."
+              },
+              {
+                "criterio": "validacion",
+                "mejora_minima": "Agregar como recurso a solicitud una fuente independiente por país (informe anual de Bosch España y de Bosch Portugal de otro año, o una noticia posterior sobre dónde se invirtió) para contrastar la recomendación más allá del orden de magnitud."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011ChoDHkn6UzAzCtLpD8rtF",
+            "fecha": "2026-12-07T23:13:26+00:00",
+            "intentos": 1,
+            "costo_usd": 0.084786,
+            "avisos": [
+              "cita_recortada_25:realismo",
+              "cita_recortada_25:recursos"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La situación plantea una necesidad real: recomendar dónde invertir. No entrega ninguna regla ni indicador para comparar, así que el modelo de comparación lo construyen los estudiantes.",
+                "cita": "¿Cómo compararían ambos países para decidir, con argumentos, dónde convendría poner primero el dinero?"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "Caben varios modelos defendibles: totales, facturación por empleado, por centro de trabajo o criterios combinados. Ninguna instrucción posterior encauza hacia una ruta única.",
+                "cita": "Entreguen una recomendación y expliquen en qué se apoyan. Pueden pedir información adicional."
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Hay que elegir qué indicadores usan y suponer que «facturación» y «negocio» son comparables. También hay que decidir cómo tratar el dato faltante de centros en Portugal y si se pide información adicional.",
+                "cita": "Portugal: 5.900 trabajadores y un negocio de 2.200 millones."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "La situación es real y la decisión de asesoría sobre dónde invertir es claramente plausible fuera de la escuela.",
+                "cita": "Bosch, una gran empresa alemana de tecnología e industria, acaba de nombrar presidente de sus negocios en España y Portugal al director de su planta …"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "El tema y las cifras provienen de lo informado sobre Bosch, no fueron creados para enseñar, y son el núcleo de la tarea. Los supuestos de R2 y R3 son añadidos, pero secundarios.",
+                "cita": "Esto es lo que se informa de cada país. España: 8.270 empleados, 10 centros de trabajo y una facturación de 2.500 millones de euros."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto de inversión define qué cuenta como «conveniente», es decir, qué indicador elegir. También es necesario para interpretar los cocientes como una recomendación defendible ante la casa matriz.",
+                "cita": "Su encargo es atraer nuevas inversiones del grupo a la península ibérica, mientras la empresa recorta en Alemania."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Resolverla obliga a recorrer el ciclo completo: comprender la decisión, elegir y estructurar indicadores, calcular razones y volver a la situación para recomendar y justificar. El enunciado no deja ninguna fase hecha.",
+                "cita": "Imaginen que ustedes asesoran al nuevo presidente y tienen que convencer a la casa matriz de que invierta en la península."
+              },
+              "validacion": {
+                "puntaje": 1,
+                "justificacion": "La única evidencia externa prevista sirve para revisar órdenes de magnitud, es decir, una comprobación de plausibilidad. No permite contrastar con evidencia independiente la recomendación ni el indicador elegido.",
+                "cita": "Bosch publica cada año un informe con las ventas y la plantilla del grupo completo, que se puede consultar para comparar órdenes de magnitud."
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "La matemática requerida (razones y tasas, como facturación por empleado o por centro) corresponde a las herramientas esperables en S1. El contexto empresarial es comprensible con el lenguaje usado.",
+                "cita": "¿Cómo compararían ambos países para decidir, con argumentos, dónde convendría poner primero el dinero?"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es razonable, porque se puede empezar comparando totales. El techo es alto: tasas por empleado y por centro, criterios ponderados o variables adicionales solicitadas.",
+                "cita": "Pueden pedir información adicional."
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Los distintos indicadores pueden llevar a recomendaciones opuestas (totales favorecen a España, la facturación por empleado a Portugal). Eso permite comparar soluciones y discutir los límites del modelo.",
+                "cita": "Entreguen una recomendación y expliquen en qué se apoyan."
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "Los datos necesarios están dados y las aclaraciones pueden solicitarse. Ni la imagen ni los recursos sugieren qué indicador usar ni la estructura de la solución.",
+                "cita": "R2 (Aclaración sobre el alcance de las cifras), disponible a solicitud del grupo"
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "validacion",
+                "mejora_minima": "Agregar un recurso a solicitud con evidencia independiente para contrastar la recomendación. Por ejemplo, los datos públicos de costo laboral o productividad industrial por país (Eurostat), o la noticia posterior sobre dónde invirtió efectivamente Bosch. Pedir que los estudiantes comparen su conclusión con esa evidencia."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011ChoDLVVfTFAeCv7mTpuDF",
+            "fecha": "2026-12-07T23:14:01+00:00",
+            "intentos": 1,
+            "costo_usd": 0.081626,
+            "avisos": [
+              "cita_recortada_25:realismo"
+            ]
+          }
+        }
+      ],
+      "totales": [
+        21,
+        22,
+        23
+      ],
+      "rango_total": 2,
+      "rango_inestable": 4,
+      "evaluacion_inestable": false,
+      "mediana": {
+        "regla": "mediana por criterio (n par: mediana inferior)",
+        "total": 22,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 1,
+          "validacion": 1,
+          "nivel": 2,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 2
+        },
+        "corrida_fuente": {
+          "genuino": 1,
+          "abierta": 1,
+          "decisiones": 1,
+          "realismo": 1,
+          "autenticidad": 1,
+          "contexto": 1,
+          "ciclo": 1,
+          "validacion": 1,
+          "nivel": 1,
+          "autodiferenciacion": 2,
+          "fecundidad": 1,
+          "recursos": 1
+        }
+      }
+    }
+  ]
+}

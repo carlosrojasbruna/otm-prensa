@@ -1,0 +1,668 @@
+{
+  "tarea_id": "2026-12-recorte-puestos-rentabilidad-bosch",
+  "estado": "archivada",
+  "iteraciones": 1,
+  "artefactos": {
+    "tarea": {
+      "id": "2026-12-recorte-puestos-rentabilidad-bosch",
+      "titulo": "¿Alcanza el recorte de puestos para recuperar la rentabilidad?",
+      "estado": "archivada",
+      "version": 1,
+      "fecha": "2026-12-07",
+      "noticia": {
+        "noticia_id": "2026-12-07-eldiario-bosch-busca-reforzar-el-mercado-iberico",
+        "medio": "elDiario.es",
+        "titulo": "Bosch busca reforzar el mercado ibérico con el nombramiento como presidente del director de la planta portuguesa de Braga",
+        "fecha": "2026-12-07",
+        "url": "https://www.eldiario.es/motor/sector_y_mercado/bosch-busca-reforzar-mercado-iberico-nombramiento-presidente-director-planta-portuguesa-braga_1_13721167.html",
+        "resumen_propio": "Bosch pone al frente de sus negocios en España y Portugal al director de su planta de Braga, con el encargo de atraer inversiones a la península mientras el grupo recorta en Alemania. El texto detalla el peso de la compañía en ambos países, un primer semestre con ventas al alza pero menor beneficio operativo, y un nuevo plan de ajuste que elimina miles de puestos de trabajo.",
+        "cifras_usadas": [
+          {
+            "valor": "46.400",
+            "unidad": "millones de euros",
+            "que_es": "ventas de Bosch en el primer semestre de 2026",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 16"
+            }
+          },
+          {
+            "valor": "3,6%",
+            "unidad": "%",
+            "que_es": "aumento de las ventas respecto al mismo periodo del año anterior",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 16"
+            }
+          },
+          {
+            "valor": "2.200",
+            "unidad": "millones",
+            "que_es": "beneficio operativo de Bosch en el primer semestre de 2026",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 16"
+            }
+          },
+          {
+            "valor": "2.300",
+            "unidad": "millones",
+            "que_es": "beneficio operativo de Bosch en el mismo periodo de 2025",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 16"
+            }
+          },
+          {
+            "valor": "27.800",
+            "unidad": "millones de euros",
+            "que_es": "facturación de la división de Movilidad",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 17"
+            }
+          },
+          {
+            "valor": "0,5%",
+            "unidad": "%",
+            "que_es": "caída de la facturación de la división de Movilidad",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 17"
+            }
+          },
+          {
+            "valor": "5,8%",
+            "unidad": "%",
+            "que_es": "margen operativo de Movilidad antes del cambio",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 17"
+            }
+          },
+          {
+            "valor": "4,7%",
+            "unidad": "%",
+            "que_es": "margen operativo de Movilidad tras el cambio",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 17"
+            }
+          },
+          {
+            "valor": "13.000",
+            "unidad": "puestos de trabajo",
+            "que_es": "eliminación adicional de puestos previstos hasta 2030",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 19"
+            }
+          },
+          {
+            "valor": "2.500",
+            "unidad": "millones de euros",
+            "que_es": "ahorros que pretende generar el ajuste de costes",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 19"
+            }
+          }
+        ]
+      },
+      "nivel_principal": "S",
+      "variantes": {
+        "abajo": null,
+        "arriba": "U"
+      },
+      "area": "economia",
+      "contenidos_matematicos": [
+        "porcentajes y variación porcentual",
+        "margen y beneficio",
+        "comparación de escenarios",
+        "modelos lineales en el tiempo"
+      ],
+      "tiempo_estimado": "2 sesiones de 90 min",
+      "estudiante": {
+        "enunciado_es": "Bosch, gran empresa alemana de tecnología, vendió 46.400 millones de euros en el primer semestre de este año, un 3,6% más que un año antes, pero su beneficio operativo fue de 2.200 millones, frente a 2.300 millones del mismo periodo del año anterior. Su división de Movilidad facturó 27.800 millones de euros, con una caída de 0,5%, y su margen operativo bajó de 5,8% a 4,7%. Para reaccionar, la empresa prevé eliminar 13.000 puestos de trabajo adicionales en los próximos años y generar ahorros por 2.500 millones de euros. Ustedes son analistas contratados por un sindicato de trabajadores. ¿Es razonable que este ajuste de costes sirva para recuperar la rentabilidad perdida? Elaboren una postura fundamentada. Pueden pedir información adicional.",
+        "foto_descripcion": "Ícono de una balanza con una pila de monedas en un plato y una fila de siluetas de trabajadores en el otro, sobre el fondo de una planta industrial.",
+        "recursos_a_solicitud": [
+          {
+            "id": "R4",
+            "que_es": "Aclaración sobre el periodo de la facturación de Movilidad",
+            "contenido": "Supuesto del escenario: la facturación de Movilidad corresponde al mismo semestre que las ventas del grupo.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P2-RM",
+            "fuente": "supuesto del escenario"
+          },
+          {
+            "id": "R5",
+            "que_es": "Aclaración sobre cómo se obtienen los ahorros",
+            "contenido": "Supuesto del escenario: los ahorros se alcanzan de forma gradual a lo largo del plan y, una vez completado, se mantienen cada año; el plan tiene costos iniciales por indemnizaciones que la empresa no ha detallado.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P2-RM",
+            "fuente": "supuesto del escenario"
+          },
+          {
+            "id": "R6",
+            "que_es": "Fuente donde contrastar con resultados posteriores de la empresa",
+            "contenido": "Bosch publica informes de resultados periódicos con ventas y beneficio operativo del grupo y de sus divisiones, que se pueden consultar para comprobar si el margen se recupera.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P6-VAL",
+            "fuente": "otra fuente: informes de resultados de Bosch (Bosch Annual Report e informes intermedios)"
+          }
+        ]
+      },
+      "variantes_detalle": {
+        "abajo": null,
+        "arriba": {
+          "tramo": "U",
+          "cambios": "Se quitan las aclaraciones de periodo y se pide un modelo dinámico de ahorros graduales a lo largo del plan con costos iniciales, con análisis de sensibilidad al ritmo de ahorro y al crecimiento de las ventas, y crítica de los límites del modelo."
+        }
+      },
+      "recursos_de_entrada": [
+        {
+          "id": "R1",
+          "que_es": "Datos del grupo en el primer semestre, tal como aparecen en el enunciado",
+          "contenido": "Ventas de 46.400 millones de euros, un 3,6% más que un año antes. Beneficio operativo de 2.200 millones, frente a 2.300 millones del mismo periodo del año anterior.",
+          "disponibilidad": "de_entrada",
+          "fase": "P1-MRS",
+          "fuente": "noticia, párrafo 16"
+        },
+        {
+          "id": "R2",
+          "que_es": "Datos de la división de Movilidad, tal como aparecen en el enunciado",
+          "contenido": "Facturación de 27.800 millones de euros, con una caída de 0,5%. Margen operativo de 5,8% antes del cambio y de 4,7% después.",
+          "disponibilidad": "de_entrada",
+          "fase": "P1-MRS",
+          "fuente": "noticia, párrafo 17"
+        },
+        {
+          "id": "R3",
+          "que_es": "Datos del plan de ajuste, tal como aparecen en el enunciado",
+          "contenido": "Eliminación adicional de 13.000 puestos de trabajo en los próximos años y ahorros por 2.500 millones de euros.",
+          "disponibilidad": "de_entrada",
+          "fase": "P1-MRS",
+          "fuente": "noticia, párrafo 19"
+        }
+      ],
+      "mapa_ciclo": {
+        "P1-MRS": {
+          "decision": "Entender qué significa recuperar rentabilidad (margen o beneficio) y distinguir ventas, beneficio y ahorro.",
+          "evidencia": "El grupo explica con sus palabras cuál es la pérdida de rentabilidad y qué promete el plan.",
+          "bloqueo_probable": "B12"
+        },
+        "P2-RM": {
+          "decision": "Seleccionar datos (grupo o Movilidad), suponer periodos comparables y decidir si los ahorros son anuales; descartar datos secundarios como la caída de 0,5%.",
+          "evidencia": "Lista de datos usados y supuestos escrita; solicitud de R4 o R5.",
+          "bloqueo_probable": "B23"
+        },
+        "P3-MM": {
+          "decision": "Definir margen operativo como beneficio sobre ventas, estimar las ventas del año anterior a partir del crecimiento y plantear la pérdida de beneficio frente al ahorro.",
+          "evidencia": "Fórmulas de margen y de variación porcentual con unidades; esquema del escenario temporal.",
+          "bloqueo_probable": "B34"
+        },
+        "P4-WM": {
+          "decision": "Calcular márgenes de ambos periodos, el beneficio perdido y la comparación con el ahorro.",
+          "evidencia": "Resultados numéricos para el grupo y para Movilidad.",
+          "bloqueo_probable": "B45"
+        },
+        "P5-INT": {
+          "decision": "Interpretar si el ahorro es mayor, menor o muy superior a la pérdida y qué implica para los trabajadores.",
+          "evidencia": "Postura redactada con la cifra que la respalda y sus límites (costos de ajuste, ritmo, qué no incluye).",
+          "bloqueo_probable": "B56"
+        },
+        "P6-VAL": {
+          "decision": "Contrastar con informes de resultados posteriores y revisar la sensibilidad a los supuestos (ahorro anual o acumulado).",
+          "evidencia": "Comentario sobre si los resultados posteriores muestran recuperación del margen y qué supuesto cambiaría la conclusión.",
+          "bloqueo_probable": "B56"
+        },
+        "P7-EXP": {
+          "decision": "Presentar la postura al sindicato con una tabla o gráfico de barras antes y después del ajuste.",
+          "evidencia": "Informe breve o presentación con gráfico y supuestos visibles.",
+          "bloqueo_probable": "B67"
+        }
+      },
+      "task_space": {
+        "required_assumptions": [
+          "La facturación de Movilidad corresponde al mismo semestre que las ventas del grupo.",
+          "Los ahorros de dos mil quinientos millones de euros son anuales una vez completado el plan.",
+          "Las ventas y los costos futuros se mantienen constantes, salvo lo que el plan modifica.",
+          "Los costos iniciales del ajuste (indemnizaciones) se ignoran o se estiman aparte."
+        ],
+        "reference_solution": {
+          "steps": "1) Margen del grupo actual: 2.200/46.400 ≈ 4,74%. 2) Ventas del año anterior: 46.400/1,036 ≈ 44.788 millones de euros; margen anterior: 2.300/44.788 ≈ 5,14%. 3) Brecha: unos 0,4 puntos porcentuales; para recuperar el margen anterior con las ventas actuales haría falta un beneficio de unos 2.383 millones, es decir unos 183 millones más por semestre (unos 366 por año). 4) Movilidad: el beneficio operativo pasó de unos 1.612 a unos 1.307 millones con la facturación actual, una pérdida de unos 306 millones por semestre (cerca de 314 si se usa la facturación anterior). 5) Ahorro del plan: 2.500 millones por año es muy superior a la pérdida de rentabilidad del grupo; por puesto, 2.500/13.000 ≈ 0,192 millones de euros (unos 192.000 euros) si todo el ahorro viniera de los puestos. 6) Escenario temporal: con ahorro gradual lineal a lo largo del plan el efecto completo llega tarde y hay costos iniciales. 7) Postura: el ahorro alcanza para recuperar el margen y más, por lo que el plan parece apuntar a algo más que recuperar la rentabilidad (o a la ampliación del margen), pero los supuestos pesan mucho.",
+          "result": "El plan de ahorro (2.500 millones de euros) supera con holgura lo necesario para recuperar el margen del grupo (unos 183 millones por semestre) y la pérdida de Movilidad (unos 306 millones por semestre), siempre que los ahorros sean anuales y completos; si son acumulados a lo largo del plan o hay costos de ajuste altos, la conclusión cambia. Cualquier postura fundamentada en estos cálculos es aceptable.",
+          "acceptable_range": "Margen del grupo actual entre 4,7% y 4,8%; margen anterior entre 5,1% y 5,2%; ahorro necesario para recuperar el margen entre 180 y 190 millones por semestre; pérdida de Movilidad entre 300 y 315 millones por semestre; ahorro por puesto entre 190.000 y 195.000 euros."
+        },
+        "routes": [
+          {
+            "id": "R1",
+            "nombre": "Margen del grupo",
+            "nivel": "S",
+            "modelo": "Margen = beneficio/ventas en ambos periodos, con ventas anteriores estimadas desde el crecimiento de 3,6%, y cálculo de lo que falta para recuperar el margen anterior.",
+            "resultado": "Margen de unos 4,74% frente a unos 5,14%; faltan unos 183 millones por semestre, cerca de 366 al año."
+          },
+          {
+            "id": "R2",
+            "nombre": "Pérdida en Movilidad",
+            "nivel": "S",
+            "modelo": "Beneficio de la división como margen por facturación antes y después del cambio; diferencia entre ambos.",
+            "resultado": "Pérdida de unos 306 a 314 millones por semestre; con ahorro anual la compensa con holgura."
+          },
+          {
+            "id": "R3",
+            "nombre": "Ahorro por puesto",
+            "nivel": "S",
+            "modelo": "Razón ahorro/puestos eliminados y comparación con un costo laboral anual estimado por el grupo (supuesto).",
+            "resultado": "Unos 192.000 euros por puesto; si el costo laboral estimado es menor, parte del ahorro debe venir de otras fuentes, lo que debilita el argumento de que el recorte de personal basta o es necesario."
+          },
+          {
+            "id": "R4",
+            "nombre": "Escenario temporal de ahorros",
+            "nivel": "S2",
+            "modelo": "Función lineal creciente de los ahorros a lo largo del plan frente a una pérdida constante de beneficio, con costos iniciales y comparación acumulada.",
+            "resultado": "Hay un año de cruce a partir del cual el ahorro acumulado compensa la pérdida acumulada; su fecha depende del ritmo supuesto y de los costos iniciales."
+          }
+        ],
+        "modelo_inadecuado": {
+          "id": "RX",
+          "por_que_falla": "Comparar directamente los 2.500 millones de euros de ahorro con los 2.200 millones de beneficio semestral y concluir que la rentabilidad se duplicaría mezcla periodos distintos (anual frente a semestral), supone que el ahorro es todo beneficio neto y olvida los costos del ajuste y que el ahorro es gradual."
+        },
+        "validation_evidence": "Los informes de resultados posteriores de Bosch (otra fuente) permiten comprobar si el margen operativo del grupo y de Movilidad se recuperó tras el ajuste; también sirve comparar el margen calculado por el grupo con el margen que la empresa publica. Estos datos no se usan para construir el modelo.",
+        "agent_visibility": {
+          "students": [
+            "enunciado_es",
+            "foto_descripcion",
+            "recursos_a_solicitud"
+          ],
+          "coder": [
+            "enunciado_es",
+            "task_space"
+          ],
+          "guide": [
+            "all"
+          ]
+        }
+      },
+      "rubrica_rub01": {
+        "total": 23,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 2,
+          "nivel": 1,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 2
+        }
+      },
+      "rubrica_rub02": {
+        "P": null,
+        "S": null,
+        "U": null
+      },
+      "modelo_y_prompt": {
+        "diseñador": "claude-sonnet-5-5",
+        "version_prompt": "1.1",
+        "version_rubrica": "4.0"
+      }
+    },
+    "noticia": {
+      "id": "2026-12-07-eldiario-bosch-busca-reforzar-el-mercado-iberico",
+      "medio_id": "eldiario",
+      "medio": "elDiario.es",
+      "idioma": "es",
+      "titulo": "Bosch busca reforzar el mercado ibérico con el nombramiento como presidente del director de la planta portuguesa de Braga",
+      "fecha": "2026-12-07",
+      "url": "https://www.eldiario.es/motor/sector_y_mercado/bosch-busca-reforzar-mercado-iberico-nombramiento-presidente-director-planta-portuguesa-braga_1_13721167.html",
+      "area": "economia",
+      "resumen_propio": "Bosch pone al frente de sus negocios en España y Portugal al director de su planta de Braga, con el encargo de atraer inversiones a la península mientras el grupo recorta en Alemania. El texto detalla el peso de la compañía en ambos países, un primer semestre con ventas al alza pero menor beneficio operativo, y un nuevo plan de ajuste que elimina miles de puestos de trabajo.",
+      "cifras": [
+        {
+          "valor": "8.270",
+          "unidad": "empleados",
+          "que_es": "plantilla de Bosch en España",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 12"
+          }
+        },
+        {
+          "valor": 10,
+          "unidad": "centros de trabajo",
+          "que_es": "centros de Bosch en España",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 12"
+          }
+        },
+        {
+          "valor": "2.500",
+          "unidad": "millones de euros",
+          "que_es": "facturación de Bosch en España",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 12"
+          }
+        },
+        {
+          "valor": "5.900",
+          "unidad": "trabajadores",
+          "que_es": "plantilla de Bosch en Portugal",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 12"
+          }
+        },
+        {
+          "valor": "2.200",
+          "unidad": "millones",
+          "que_es": "negocio de Bosch en Portugal",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 12"
+          }
+        },
+        {
+          "valor": "46.400",
+          "unidad": "millones de euros",
+          "que_es": "ventas de Bosch en el primer semestre de 2026",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 16"
+          }
+        },
+        {
+          "valor": "3,6%",
+          "unidad": "%",
+          "que_es": "aumento de las ventas respecto al mismo periodo del año anterior",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 16"
+          }
+        },
+        {
+          "valor": "2.200",
+          "unidad": "millones",
+          "que_es": "beneficio operativo de Bosch en el primer semestre de 2026",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 16"
+          }
+        },
+        {
+          "valor": "2.300",
+          "unidad": "millones",
+          "que_es": "beneficio operativo de Bosch en el mismo periodo de 2025",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 16"
+          }
+        },
+        {
+          "valor": "27.800",
+          "unidad": "millones de euros",
+          "que_es": "facturación de la división de Movilidad",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 17"
+          }
+        },
+        {
+          "valor": "0,5%",
+          "unidad": "%",
+          "que_es": "caída de la facturación de la división de Movilidad",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 17"
+          }
+        },
+        {
+          "valor": "5,8%",
+          "unidad": "%",
+          "que_es": "margen operativo de Movilidad antes del cambio",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 17"
+          }
+        },
+        {
+          "valor": "4,7%",
+          "unidad": "%",
+          "que_es": "margen operativo de Movilidad tras el cambio",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 17"
+          }
+        },
+        {
+          "valor": 270,
+          "unidad": "millones de euros",
+          "que_es": "pérdidas por deterioro de instalaciones productivas",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 17"
+          }
+        },
+        {
+          "valor": "13.000",
+          "unidad": "puestos de trabajo",
+          "que_es": "eliminación adicional de puestos previstos hasta 2030",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 19"
+          }
+        },
+        {
+          "valor": "2.500",
+          "unidad": "millones de euros",
+          "que_es": "ahorros que pretende generar el ajuste de costes",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 19"
+          }
+        }
+      ],
+      "recuperada_en": "2026-12-07T22:55:17Z",
+      "filtro": {
+        "version_rubrica": "4.0",
+        "puntajes": {
+          "genuino": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "validacion": 2
+        },
+        "total": 10,
+        "pasa": true,
+        "justificacion": "Noticia empresarial real con cifras abundantes y un ajuste de costes con efectos medibles a futuro. Permite plantear decisiones de modelación y contrastar con datos posteriores, aunque conviene verificar la coherencia interna de algunas cifras antes de usarlas."
+      }
+    },
+    "evaluacion": {
+      "tarea_id": "2026-12-recorte-puestos-rentabilidad-bosch",
+      "fecha": "2026-12-07T23:15:31Z",
+      "rub01": {
+        "version_rubrica": "4.0",
+        "criterios": {
+          "genuino": {
+            "puntaje": 2,
+            "justificacion": "Plantea una necesidad real: evaluar si el plan basta. No entrega ninguna regla ni modelo para relacionar ahorros, ventas y márgenes.",
+            "cita": "¿Es razonable que este ajuste de costes sirva para recuperar la rentabilidad perdida? Elaboren una postura fundamentada."
+          },
+          "abierta": {
+            "puntaje": 2,
+            "justificacion": "La pregunta admite varios caminos defendibles: comparar con la caída del beneficio del grupo o con la pérdida de margen de Movilidad, anualizar o no, considerar costos de indemnización. No prescribe ningún procedimiento.",
+            "cita": "Ustedes son analistas contratados por un sindicato de trabajadores. ¿Es razonable que este ajuste de costes sirva para recuperar la rentabilidad perdida?"
+          },
+          "decisiones": {
+            "puntaje": 2,
+            "justificacion": "Hay que decidir varias cosas: qué rentabilidad se busca recuperar (la del grupo o la de la división), cómo anualizar datos semestrales, en qué plazo llegan los ahorros y si se descuentan las indemnizaciones. También hay que seleccionar datos y solicitar información.",
+            "cita": "generar ahorros por 2.500 millones de euros"
+          },
+          "realismo": {
+            "puntaje": 2,
+            "justificacion": "Se trata de una situación empresarial real. Es plausible que un sindicato encargue el análisis de un plan de despidos.",
+            "cita": "Bosch, gran empresa alemana de tecnología, vendió 46.400 millones de euros en el primer semestre de este año"
+          },
+          "autenticidad": {
+            "puntaje": 2,
+            "justificacion": "Los datos provienen de información noticiosa sobre resultados reales de la empresa y forman el núcleo de la tarea; no fueron fabricados para enseñar el contenido.",
+            "cita": "Su división de Movilidad facturó 27.800 millones de euros, con una caída de 0,5%, y su margen operativo bajó de 5,8% a 4,7%."
+          },
+          "contexto": {
+            "puntaje": 2,
+            "justificacion": "El contexto condiciona las decisiones del modelo (gradualidad de los ahorros, costos del ajuste, plazo). También es necesario para juzgar qué significa «razonable» desde la perspectiva del sindicato.",
+            "cita": "el plan tiene costos iniciales por indemnizaciones que la empresa no ha detallado"
+          },
+          "ciclo": {
+            "puntaje": 2,
+            "justificacion": "Responder obliga a recorrer todas las fases: comprender los indicadores, simplificar (periodo, horizonte), matematizar la brecha de beneficio, calcular y volver al contexto para sostener y juzgar una postura. Ninguna fase viene resuelta en el enunciado.",
+            "cita": "¿Es razonable que este ajuste de costes sirva para recuperar la rentabilidad perdida? Elaboren una postura fundamentada."
+          },
+          "validacion": {
+            "puntaje": 2,
+            "justificacion": "Hay evidencia independiente accesible: los resultados posteriores de la empresa permiten contrastar si el margen efectivamente se recupera.",
+            "cita": "Bosch publica informes de resultados periódicos con ventas y beneficio operativo del grupo y de sus divisiones"
+          },
+          "nivel": {
+            "puntaje": 1,
+            "justificacion": "La matemática requerida (porcentajes, tasas, comparación de escenarios) está al alcance del nivel S. Sin embargo, «margen operativo» y «beneficio operativo» son términos financieros que no se definen y pueden dificultar la comprensión en el tramo inicial de S. Dudé entre 1 y 2; asigno el menor.",
+            "cita": "su margen operativo bajó de 5,8% a 4,7%"
+          },
+          "autodiferenciacion": {
+            "puntaje": 2,
+            "justificacion": "El piso es razonable: basta comparar los ahorros con la caída de 100 millones en el beneficio. El techo es alto: se puede anualizar, modelar la gradualidad de los ahorros, descontar indemnizaciones o analizar la sensibilidad a la división considerada.",
+            "cita": "Pueden pedir información adicional."
+          },
+          "fecundidad": {
+            "puntaje": 2,
+            "justificacion": "Las decisiones abren preguntas nuevas: el ahorro implícito por puesto, el plazo de recuperación, si el ajuste es proporcional al problema. También permiten comparar posturas entre grupos y los límites de cada modelo.",
+            "cita": "eliminar 13.000 puestos de trabajo adicionales en los próximos años"
+          },
+          "recursos": {
+            "puntaje": 2,
+            "justificacion": "La información necesaria está en el enunciado o disponible a solicitud. Las aclaraciones aportan datos del escenario sin revelar cómo comparar ahorros y rentabilidad.",
+            "cita": "R5 (Aclaración sobre cómo se obtienen los ahorros), disponible a solicitud del grupo"
+          }
+        },
+        "total": 23,
+        "mejoras": [
+          {
+            "criterio": "nivel",
+            "mejora_minima": "Agregar un recurso disponible a solicitud que defina brevemente «beneficio operativo» y «margen operativo» (beneficio operativo dividido por ventas), sin indicar cómo usarlos para responder."
+          }
+        ]
+      },
+      "reproducibilidad": {
+        "agentes": {
+          "disenador": {
+            "modelo": "claude-sonnet-5-5",
+            "version_modelo": "claude-sonnet-5-5",
+            "costo_usd": 0.306055,
+            "version_prompt": "1.1"
+          },
+          "evaluador": {
+            "modelo": "claude-opus-5-5",
+            "version_modelo": "claude-opus-5-5",
+            "costo_usd": 0.216642,
+            "version_prompt": "1.3"
+          },
+          "filtro": {
+            "modelo": "claude-haiku-5-5",
+            "version_modelo": "claude-haiku-5-5",
+            "costo_usd": 0.000446,
+            "version_prompt": "1.0"
+          }
+        },
+        "version_prompt": {
+          "disenador": "1.1",
+          "evaluador": "1.3",
+          "filtro": "1.0"
+        },
+        "version_rubrica": "4.0",
+        "version_MAR03": "1.0",
+        "version_MED01": "1.5",
+        "diseno_simulador": null,
+        "fecha": "2026-12-07T23:15:31Z",
+        "costo_usd": 0.523143
+      }
+    }
+  },
+  "historial": [
+    {
+      "fecha": "2026-12-07T23:12:13+00:00",
+      "de": null,
+      "a": "borrador"
+    },
+    {
+      "fecha": "2026-12-07T23:15:31+00:00",
+      "de": "borrador",
+      "a": "evaluada",
+      "iteracion": 1,
+      "rub01_total": 23
+    },
+    {
+      "fecha": "2026-12-10T06:35:40+00:00",
+      "de": "evaluada",
+      "a": "archivada",
+      "motivo": "Revisión humana 1 de W50: Carlos aprobó 2026-12-granjas-vedadas-activistas-kayak y 2026-12-menores-proximas-operaciones-retorno (Carlos Rojas Bruna)"
+    }
+  ],
+  "marcas": {
+    "ciclo_id": "ciclo_20261207T225516913102Z",
+    "noticia_id": "2026-12-07-eldiario-bosch-busca-reforzar-el-mercado-iberico",
+    "nivel_objetivo": "S",
+    "agentes": {
+      "disenador": {
+        "modelo": "claude-sonnet-5-5",
+        "versiones_modelo": [
+          "claude-sonnet-5-5"
+        ],
+        "costo_usd": 0.306055,
+        "llamadas": 2
+      },
+      "filtro": {
+        "modelo": "claude-haiku-5-5",
+        "versiones_modelo": [
+          "claude-haiku-5-5"
+        ],
+        "costo_usd": 0.000446,
+        "llamadas": 1
+      },
+      "evaluador": {
+        "modelo": "claude-opus-5-5",
+        "versiones_modelo": [
+          "claude-opus-5-5"
+        ],
+        "costo_usd": 0.216642,
+        "llamadas": 3
+      }
+    },
+    "costos_compartidos": [
+      "disenador",
+      "filtro"
+    ],
+    "version_MAR03": "1.0",
+    "evaluacion_inestable": false,
+    "evaluacion_rango_total": 0,
+    "evaluacion_corridas": "pipeline/state/trabajo/2026-12-recorte-puestos-rentabilidad-bosch/evaluacion_corridas.json",
+    "preverificacion": {
+      "fecha": "2026-12-07T23:15:31Z",
+      "version_tarea": 1,
+      "aprobado": true,
+      "criticos": [],
+      "texto_noticia": true
+    },
+    "revision_humana_1": {
+      "resultado": "negativa",
+      "revisor": "Carlos Rojas Bruna",
+      "fecha": "2026-12-10T06:35:40Z",
+      "motivo": "Revisión humana 1 de W50: Carlos aprobó 2026-12-granjas-vedadas-activistas-kayak y 2026-12-menores-proximas-operaciones-retorno"
+    }
+  }
+}
