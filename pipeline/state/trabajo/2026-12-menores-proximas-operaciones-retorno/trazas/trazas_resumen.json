@@ -1,0 +1,211 @@
+{
+  "tarea_id": "2026-12-menores-proximas-operaciones-retorno",
+  "diseno": "diseno_otm",
+  "corridas": 6,
+  "modelo": "claude-sonnet-5-5",
+  "costo_usd": 0.5949,
+  "por_corrida": [
+    {
+      "id": "N1_VV_r1",
+      "perfil": {
+        "nivel_edad": "U",
+        "nivel": "N1",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P1-MRS",
+        "P4-WM",
+        "P2-RM",
+        "P4-WM",
+        "P6-VAL",
+        "P4-WM",
+        "P5-INT",
+        "P7-EXP",
+        "P1-MRS"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "proporción de menores del lunes (33/1.450) aplicable a diciembre",
+        "en el mar la misma proporción que el lunes",
+        "en avión podría haber el doble de menores (más familias)",
+        "escenarios hipotéticos de 15 y 50 menores por operación",
+        "menores = los 33 niños y niñas adolescentes"
+      ],
+      "modelo": "proporcional",
+      "respuesta_final": "Prever entre 70 y 280 menores, contratando personal pensando en 280 para no quedarse cortos (valor central por regla de tres: unos 156). La estimación es poco confiable porque sale de una sola operación por mar con 33 menores; el 'doble' de menores en avión y los escenarios de 15 y 50 menores son supuestos propios. Piden datos de más operaciones, sobre todo aéreas, y señalan que los 33 son adolescentes, lo que podría requerir personal específico.",
+      "validacion": true,
+      "archivo": "N1_VV_r1.json",
+      "costo_usd": 0.117596
+    },
+    {
+      "id": "N1_AA_r1",
+      "perfil": {
+        "nivel_edad": "U",
+        "nivel": "N1",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P3-MM",
+        "P4-WM",
+        "P3-MM",
+        "P4-WM",
+        "P5-INT",
+        "P7-EXP"
+      ],
+      "bloqueos": [
+        {
+          "transicion": "B23",
+          "turnos": [
+            3,
+            4
+          ],
+          "resolucion": "peer"
+        }
+      ],
+      "supuestos": [
+        "la proporción de menores del lunes (2,28 %) se aplica a todo diciembre",
+        "mar y aire con la misma proporción de menores (por falta de datos del aire)",
+        "el lunes como muestra al azar",
+        "los 14 depósitos podrían ser distintos entre sí (el margen se quedaría corto)",
+        "total de diciembre de 6.803 personas"
+      ],
+      "modelo": "proporcional con intervalo binomial",
+      "respuesta_final": "Unos 155 menores (2,28 % de 6.803), con un rango de 103 a 207 según la fórmula del intervalo para una proporción (±52). La estimación es poco confiable, porque el lunes no fue necesariamente una muestra al azar (14 depósitos) y no hay datos de las operaciones por aire. Por eso conviene prever cerca de 207 menores y pedir datos de otras operaciones y de las de aire.",
+      "validacion": true,
+      "archivo": "N1_AA_r1.json",
+      "costo_usd": 0.090008
+    },
+    {
+      "id": "N2_VV_r1",
+      "perfil": {
+        "nivel_edad": "U",
+        "nivel": "N2",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P1-MRS",
+        "P4-WM",
+        "P6-VAL",
+        "P4-WM",
+        "P2-RM",
+        "P5-INT",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "menores = niños + niñas adolescentes (33)",
+        "proporción por mar igual a la del lunes (≈2,3%)",
+        "proporción por aire posiblemente distinta (más familias)",
+        "proporción aérea entre 2% y 6% (4% y 6% inventados)",
+        "volumen de diciembre según el plan: 1.500 por mar y 5.303 por aire",
+        "una sola operación da confianza baja"
+      ],
+      "modelo": "proporcional por estratos",
+      "respuesta_final": "Por mar unos 34 menores; por aire entre 106 y 318 suponiendo una proporción de 2% a 6% (4% y 6% son suposiciones, no datos); total entre 140 y 352 menores. Para contratar conviene pensar en el extremo alto, unos 350. La confianza es baja porque se basa en una sola operación, y piden datos de otras operaciones por mar y por aire para afinar.",
+      "validacion": true,
+      "archivo": "N2_VV_r1.json",
+      "costo_usd": 0.106992
+    },
+    {
+      "id": "N3_AA_r1",
+      "perfil": {
+        "nivel_edad": "U",
+        "nivel": "N3",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P4-WM",
+        "P6-VAL",
+        "P2-RM",
+        "P5-INT",
+        "P6-VAL",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "diciembre se parece al lunes (proporción constante)",
+        "personas independientes entre sí (para el error estándar)",
+        "la proporción del lunes solo vale para el tramo por mar",
+        "escenario: el aire se parece al mar (para obtener 155)"
+      ],
+      "modelo": "binomial (intervalo de wald)",
+      "respuesta_final": "Por mar, unos 34 menores, con un margen de ±12 como mínimo, que debería ser más ancho por la variabilidad entre los 14 depósitos. Por aire no se estima nada por falta de datos. Si el aire se pareciera al mar, el total sería de unos 155 ± 52 (también como mínimo). La confiabilidad es baja. Piden el número de menores por depósito y datos de otras operaciones, por mar y por aire.",
+      "validacion": true,
+      "archivo": "N3_AA_r1.json",
+      "costo_usd": 0.096088
+    },
+    {
+      "id": "N4_VV_r1",
+      "perfil": {
+        "nivel_edad": "U",
+        "nivel": "N4",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P1-MRS",
+        "P4-WM",
+        "P6-VAL",
+        "P4-WM",
+        "P7-EXP",
+        "P5-INT"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "proporción de menores del lunes (33/1.450) aplicable a diciembre",
+        "la proporción del lunes vale para la parte por mar",
+        "la proporción por aire puede ser igual, el doble o el triple",
+        "en avión podría haber menos menores",
+        "variación por muestreo de una sola operación"
+      ],
+      "modelo": "proporcional con intervalo",
+      "respuesta_final": "Prever unos 155 menores, con un rango de 100 a 390; confianza baja porque es una sola operación por mar. Para contratar conviene apuntar a la parte alta del rango, y piden datos de vuelos anteriores.",
+      "validacion": true,
+      "archivo": "N4_VV_r1.json",
+      "costo_usd": 0.091148
+    },
+    {
+      "id": "N4_AA_r1",
+      "perfil": {
+        "nivel_edad": "U",
+        "nivel": "N4",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P4-WM",
+        "P6-VAL",
+        "P5-INT",
+        "P6-VAL",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "proporción del lunes (2,3 %) aplicable a diciembre",
+        "misma tasa de menores por aire que por mar",
+        "muestra aleatoria e independiente (para el IC, luego cuestionada)",
+        "dependencia por conglomerados (14 depósitos) que ensancha el margen",
+        "menores = adolescentes del desglose; posibles menores de 12 no contados",
+        "total de diciembre = 6.803"
+      ],
+      "modelo": "binomial",
+      "respuesta_final": "Unos 155 menores (2,3 % de 6.803), plausible entre 100 y 250; estimación poco confiable (una sola operación por mar, 14 depósitos como conglomerados, se supone la misma tasa por aire). Dimensionar pensando en unos 250 y pedir datos por depósito, por vía (mar/aire) y la definición de menor.",
+      "validacion": true,
+      "archivo": "N4_AA_r1.json",
+      "costo_usd": 0.093108
+    }
+  ],
+  "agregado": {
+    "pct_bloqueo_por_transicion": {
+      "B23": 0.17
+    },
+    "modelos_observados": {
+      "proporcional": 1,
+      "proporcional con intervalo binomial": 1,
+      "proporcional por estratos": 1,
+      "binomial (intervalo de wald)": 1,
+      "proporcional con intervalo": 1,
+      "binomial": 1
+    },
+    "pct_validan": 1.0
+  },
+  "fecha": "2026-12-10T06:43:35Z"
+}
