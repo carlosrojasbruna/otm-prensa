@@ -553,6 +553,15 @@ def test_seleccion_bbc_mundo_cuenta_como_bbc(rutas):
     assert res[ns[0]["id"]] == "evaluada" and res[ns[2]["id"]] == "evaluada"
 
 
+def test_seleccion_el_deportivo_y_cooperativa_deportes_cuentan_como_su_medio(rutas):
+    ns = [noticia_de("latercera", "a", 10), noticia_de("eldeportivo", "b", 9, area="deporte"),
+          noticia_de("cooperativadeportes", "c", 8, area="deporte"), noticia_de("cooperativa", "d", 7, area="salud")]
+    res = resultados(ciclo_con_seleccion(rutas, ns, 3).correr(max_tareas=3))
+    assert res[ns[1]["id"]] == "omitida: cuota por medio (latercera)"
+    assert res[ns[0]["id"]] == "evaluada" and res[ns[2]["id"]] == "evaluada"
+    assert res[ns[3]["id"]] == "omitida: cuota por medio (cooperativa)"
+
+
 def test_seleccion_respeta_la_cuota_por_area(rutas):
     ns = [noticia_de("latercera", "a", 10, area="economia"), noticia_de("bbc", "b", 9, area="economia"),
           noticia_de("npr", "c", 7, area="salud")]

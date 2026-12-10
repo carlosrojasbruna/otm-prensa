@@ -135,7 +135,8 @@ def version_med01() -> str:
 
 
 # MED01: BBC Mundo es el «mismo medio que `bbc`» y «cuenta como BBC a efectos de cuota por medio».
-MISMO_MEDIO = {"bbcmundo": "bbc"}
+# MED01 v1.8: lo mismo para El Deportivo (La Tercera) y Cooperativa Deportes, que entran como medios aparte.
+MISMO_MEDIO = {"bbcmundo": "bbc", "eldeportivo": "latercera", "cooperativadeportes": "cooperativa"}
 
 
 AREAS = ("medio_ambiente", "economia", "salud", "ciencia_tecnologia", "deporte", "transporte_ciudad", "sociedad_datos")
