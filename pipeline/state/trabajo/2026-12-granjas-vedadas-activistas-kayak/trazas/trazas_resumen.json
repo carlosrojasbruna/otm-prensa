@@ -1,0 +1,233 @@
+{
+  "tarea_id": "2026-12-granjas-vedadas-activistas-kayak",
+  "diseno": "diseno_otm",
+  "corridas": 6,
+  "modelo": "claude-sonnet-5-5",
+  "costo_usd": 0.8161,
+  "por_corrida": [
+    {
+      "id": "N1_VV_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N1",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P1-MRS",
+        "P4-WM",
+        "P3-MM",
+        "P4-WM",
+        "P5-INT",
+        "P2-RM",
+        "P5-INT",
+        "P1-MRS",
+        "P5-INT",
+        "P2-RM",
+        "P6-VAL",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "los 11 sitios se suman a las 46 granjas",
+        "208 como total de granjas (denominador)",
+        "15 metros equivalen al largo de una sala de clases",
+        "la prohibición afecta solo a uno de los activistas",
+        "el 27 % es un mínimo si la otra empresa agrega exclusiones"
+      ],
+      "modelo": "proporcional (porcentaje)",
+      "respuesta_final": "Con lo de Mowi quedan prohibidas 57 de 208 granjas, como 27 %, casi 1 de cada 4, y serían más con los 15 metros. Piden información adicional: cuántas granjas tiene la otra empresa, el mapa, si el otro activista sí puede ir y cuánto demoran por granja.",
+      "validacion": true,
+      "archivo": "N1_VV_r1.json",
+      "costo_usd": 0.154912
+    },
+    {
+      "id": "N1_AA_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N1",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P3-MM",
+        "P4-WM",
+        "P3-MM",
+        "P4-WM",
+        "P5-INT",
+        "P2-RM",
+        "P6-VAL",
+        "P1-MRS",
+        "P7-EXP",
+        "P6-VAL"
+      ],
+      "bloqueos": [
+        {
+          "transicion": "B45",
+          "turnos": [
+            3,
+            4,
+            5
+          ],
+          "resolucion": "peer"
+        }
+      ],
+      "supuestos": [
+        "los 11 sitios nuevos se suman a las 46 granjas vedadas",
+        "el total de referencia son 208 granjas",
+        "no se pueden sumar granjas con metros"
+      ],
+      "modelo": "proporcional (porcentaje)",
+      "respuesta_final": "57 ÷ 208 = 0,274, o sea 27,4 %, pero falta saber lo de los 15 metros; con preguntas: 1) ¿cuántas granjas tiene la otra empresa?, 2) ¿15 metros es mucho o poco para un kayak?, 3) ¿cuántas granjas se pueden filmar desde lejos?, 4) ¿la prohibición es solo para uno de los dos activistas?",
+      "validacion": false,
+      "archivo": "N1_AA_r1.json",
+      "costo_usd": 0.12072
+    },
+    {
+      "id": "N2_VV_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N2",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P1-MRS",
+        "P4-WM",
+        "P1-MRS",
+        "P3-MM",
+        "P4-WM",
+        "P2-RM",
+        "P4-WM",
+        "P3-MM",
+        "P4-WM",
+        "P5-INT",
+        "P7-EXP",
+        "P6-VAL"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "los 11 sitios se suman a las 46 granjas",
+        "total de 208 granjas como denominador",
+        "los 15 m se aplican a las 208 granjas",
+        "jaula circular de ejemplo de 30 m de ancho",
+        "jaula como una piscina grande",
+        "las 57 granjas vedadas valen solo para un activista"
+      ],
+      "modelo": "proporcional y geométrico",
+      "respuesta_final": "57 de 208 granjas (como 27%) quedan con prohibición total para un activista; las 208 tienen un anillo de exclusión de 15 m, y en una jaula de ejemplo de 30 m de ancho el anillo prohibido es 3 veces el área de la jaula. Falta pedir el tamaño real de la jaula y cuánto se ve con zoom; la jaula real podría cambiar el resultado.",
+      "validacion": true,
+      "archivo": "N2_VV_r1.json",
+      "costo_usd": 0.16542
+    },
+    {
+      "id": "N3_AA_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N3",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P3-MM",
+        "P2-RM",
+        "P3-MM",
+        "P2-RM",
+        "P3-MM",
+        "P2-RM",
+        "P5-INT",
+        "P6-VAL",
+        "P2-RM",
+        "P6-VAL",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "Los 11 sitios nuevos se suman a las 46 vedadas (57)",
+        "El denominador es el total de 208 granjas",
+        "Las granjas repetidas entre empresas no se cuentan dos veces",
+        "La prohibición podría valer solo para un activista",
+        "Umbral de 50% solo como referencia de 'mucho'",
+        "Si la distancia de filmación d es mayor que 15 m la regla casi no los frena"
+      ],
+      "modelo": "proporcional",
+      "respuesta_final": "Medimos el porcentaje de granjas con restricción, (57 + N − repetidas) ÷ 208 (hoy 27%), y comparamos la distancia de filmación d con 15 m. Pedimos N, repetidas, d, alcance de la cámara, tamaño de jaulas y si la prohibición es para uno o dos activistas.",
+      "validacion": true,
+      "archivo": "N3_AA_r1.json",
+      "costo_usd": 0.131328
+    },
+    {
+      "id": "N4_VV_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N4",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P3-MM",
+        "P1-MRS",
+        "P2-RM",
+        "P4-WM",
+        "P5-INT",
+        "P6-VAL",
+        "P2-RM",
+        "P6-VAL",
+        "P2-RM",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "las 11 granjas nuevas se suman a las 46 (57 vedadas)",
+        "total de 208 granjas como denominador",
+        "con zoom se puede filmar a 15 m",
+        "el otro activista puede ir a todas las granjas",
+        "las granjas podrían no valer igual si las vedadas están agrupadas en una costa"
+      ],
+      "modelo": "proporcional",
+      "respuesta_final": "Medimos qué porcentaje de las 208 granjas quedan prohibidas: 57 de 208, como 27 % para un activista (hoy 46 de 208, como 22 %), y si están juntas o repartidas en el mapa. Para los 15 metros pedimos cuántas granjas tiene la otra empresa, y comprobamos con el mapa y preguntándole a un activista si desde 15 m se filma bien.",
+      "validacion": true,
+      "archivo": "N4_VV_r1.json",
+      "costo_usd": 0.12208
+    },
+    {
+      "id": "N4_AA_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N4",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P4-WM",
+        "P5-INT",
+        "P1-MRS",
+        "P5-INT",
+        "P3-MM",
+        "P6-VAL",
+        "P7-EXP",
+        "P5-INT"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "las 46 y las 11 granjas se suman (57 vedadas)",
+        "el total de referencia es 208 granjas",
+        "las x granjas de la otra empresa son distintas de las 57",
+        "15 metros no es prohibición total, por eso el porcentaje es un máximo",
+        "algunas granjas vedadas podrían estar cerca de otras visitables",
+        "si a 15 m no se puede filmar, esas granjas cuentan como vetadas"
+      ],
+      "modelo": "proporcional (porcentaje)",
+      "respuesta_final": "Miden el porcentaje máximo de granjas afectadas: (57 + x) ÷ 208 × 100, donde 57 = 46 + 11 granjas vedadas por Mowi (≈27 % si x = 0) y x es el número de granjas de la otra empresa, con x ≤ 151. Es un máximo porque 15 metros no es prohibición total. Lo comprueban pidiendo los datos, la distancia a la que se filma un pez enfermo y preguntando a un activista; si a 15 m no se puede filmar, esas x granjas cuentan como vetadas, y si se puede, como poco limitadas.",
+      "validacion": true,
+      "archivo": "N4_AA_r1.json",
+      "costo_usd": 0.121688
+    }
+  ],
+  "agregado": {
+    "pct_bloqueo_por_transicion": {
+      "B45": 0.17
+    },
+    "modelos_observados": {
+      "proporcional (porcentaje)": 3,
+      "proporcional y geométrico": 1,
+      "proporcional": 2
+    },
+    "pct_validan": 0.83
+  },
+  "fecha": "2026-12-10T06:39:40Z"
+}

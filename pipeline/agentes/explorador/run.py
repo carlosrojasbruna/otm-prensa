@@ -295,6 +295,11 @@ def robots_permite(url: str, leer=_get, cache: dict | None = None) -> bool:
     return bool(rp) and rp.can_fetch("OTM-Prensa", url_ascii(url))
 
 
+# Solo la etiqueta <p> (con o sin atributos). `<p[^>]*>` también abría «párrafo» en <path>, <picture>, <pre> o
+# <param>: en France 24 el primer «párrafo» era un bloque de estilos de 128 mil caracteres y ninguna nota pasaba.
+RE_PARRAFO = re.compile(r"(?is)<p(?:\s[^>]*)?>(.*?)</p>")
+
+
 def bajar_cuerpo(url: str, leer=_get, cache: dict | None = None) -> str:
     """Párrafos <p> de la página original, solo en memoria. Respeta robots.txt.
     Lanza ErrorLectura (con el motivo) si robots.txt lo prohíbe o la página no se puede leer."""
@@ -304,8 +309,7 @@ def bajar_cuerpo(url: str, leer=_get, cache: dict | None = None) -> str:
         pag = leer(url).decode("utf-8", "replace")
     except Exception as e:  # noqa: BLE001
         raise ErrorLectura(f"no se pudo leer el enlace original ({type(e).__name__})") from e
-    ps = re.findall(r"(?is)<p[^>]*>(.*?)</p>", pag)
-    return "\n".join(f"<p>{p}</p>" for p in ps)
+    return "\n".join(f"<p>{p}</p>" for p in RE_PARRAFO.findall(pag))
 
 
 # ------------------------------------------------------------------ gnews
