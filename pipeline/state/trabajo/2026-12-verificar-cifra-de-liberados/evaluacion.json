@@ -1,0 +1,104 @@
+{
+  "tarea_id": "2026-12-verificar-cifra-de-liberados",
+  "fecha": "2026-12-15T07:18:31Z",
+  "rub01": {
+    "version_rubrica": "4.0",
+    "criterios": {
+      "genuino": {
+        "puntaje": 2,
+        "justificacion": "La necesidad de verificar la cifra con recursos limitados es real. No se entrega ninguna fórmula de tamaño muestral ni regla de decisión, así que el modelo debe construirse.",
+        "cita": "¿Cuántos nombres conviene revisar, cómo escogerlos y con qué criterio dirían que la cifra es creíble o no?"
+      },
+      "abierta": {
+        "puntaje": 2,
+        "justificacion": "Caben varios diseños defendibles (muestreo aleatorio simple o estratificado, intervalos de confianza, contraste de hipótesis, enfoque bayesiano) y la pregunta no prescribe el método.",
+        "cita": "¿Cuántos nombres conviene revisar, cómo escogerlos y con qué criterio dirían que la cifra es creíble o no?"
+      },
+      "decisiones": {
+        "puntaje": 2,
+        "justificacion": "Hay que fijar un margen de error y un nivel de confianza, decidir cómo tratar la no respuesta y la información contradictoria, y estratificar. Además se puede solicitar información (R3–R6), lo que exige supuestos y decisiones sustantivas.",
+        "cita": "ubicar a cada persona (familiares, abogados, tribunales) toma tiempo y no siempre hay respuesta, así que no puede revisarlos todos"
+      },
+      "realismo": {
+        "puntaje": 2,
+        "justificacion": "Las organizaciones de verificación revisan muestras de este tipo de listas. El escenario es hipotético en el detalle, pero claramente plausible fuera de la escuela.",
+        "cita": "Una organización de verificación de datos quiere comprobar una afirmación oficial en Venezuela"
+      },
+      "autenticidad": {
+        "puntaje": 2,
+        "justificacion": "La afirmación oficial y el conteo de Foro Penal provienen de la prensa y son el núcleo de la tarea: definen la población y la discrepancia que se quiere verificar.",
+        "cita": "la presidenta encargada, Delcy Rodríguez, sostiene que 1.500 personas han recuperado su libertad gracias a la ley de amnistía"
+      },
+      "contexto": {
+        "puntaje": 2,
+        "justificacion": "El contexto condiciona el diseño: la no respuesta, el presupuesto de horas y el orden sesgado de la lista importan. También es necesario para interpretar qué significa que la cifra sea «creíble».",
+        "cita": "Algunas personas no pueden ser ubicadas y otras entregan información contradictoria."
+      },
+      "ciclo": {
+        "puntaje": 2,
+        "justificacion": "Resolverla obliga a comprender la situación, simplificar (definir éxito, tolerancia y estratos), matematizar como problema de muestreo e inferencia, calcular e interpretar un criterio de credibilidad. Ninguna fase viene hecha.",
+        "cita": "¿Cuántos nombres conviene revisar, cómo escogerlos y con qué criterio dirían que la cifra es creíble o no?"
+      },
+      "validacion": {
+        "puntaje": 2,
+        "justificacion": "Existe evidencia independiente, un registro externo y posterior, para contrastar la conclusión del plan. También es posible validarlo por simulación.",
+        "cita": "Los informes periódicos de Foro Penal sobre presos políticos en Venezuela y sobre excarcelaciones permiten contrastar lo que el plan de verificación concluyó"
+      },
+      "nivel": {
+        "puntaje": 2,
+        "justificacion": "La tarea pide probabilidad e inferencia (tamaño muestral, confianza, sesgo), que corresponden a las herramientas esperables en U. El contexto y el lenguaje son comprensibles y pertinentes para ese nivel.",
+        "cita": "con qué criterio dirían que la cifra es creíble o no"
+      },
+      "autodiferenciacion": {
+        "puntaje": 2,
+        "justificacion": "Se puede entrar con una muestra aleatoria y una proporción simple. La tarea admite soluciones más refinadas: estratificación, ajuste por no respuesta, análisis de potencia o enfoque bayesiano.",
+        "cita": "¿Cuántos nombres conviene revisar, cómo escogerlos"
+      },
+      "fecundidad": {
+        "puntaje": 2,
+        "justificacion": "Permite comparar diseños y criterios entre grupos. Abre preguntas sobre la diferencia entre 1.500 liberados, 9.000 casos archivados y 319 detenidos, sobre el sesgo de la lista y sobre los límites de la verificación.",
+        "cita": "Foro Penal, que lleva su propio registro, contabiliza 319 detenidos por motivos políticos en el país."
+      },
+      "recursos": {
+        "puntaje": 2,
+        "justificacion": "La información de escenario está disponible a solicitud y describe la situación sin entregar el modelo. El tamaño de muestra y el criterio de decisión quedan por construir.",
+        "cita": "la lista viene ordenada por fecha de excarcelación y por región, y los casos más conocidos por la prensa aparecen primero"
+      }
+    },
+    "total": 24,
+    "mejoras": []
+  },
+  "reproducibilidad": {
+    "agentes": {
+      "disenador": {
+        "modelo": "claude-sonnet-5-5",
+        "version_modelo": "claude-sonnet-5-5",
+        "costo_usd": 0.22325,
+        "version_prompt": "1.1"
+      },
+      "evaluador": {
+        "modelo": "claude-opus-5-5",
+        "version_modelo": "claude-opus-5-5",
+        "costo_usd": 0.197262,
+        "version_prompt": "1.3"
+      },
+      "filtro": {
+        "modelo": "claude-haiku-5-5",
+        "version_modelo": "claude-haiku-5-5",
+        "costo_usd": 0.000369,
+        "version_prompt": "1.0"
+      }
+    },
+    "version_prompt": {
+      "disenador": "1.1",
+      "evaluador": "1.3",
+      "filtro": "1.0"
+    },
+    "version_rubrica": "4.0",
+    "version_MAR03": "1.0",
+    "version_MED01": "1.8",
+    "diseno_simulador": null,
+    "fecha": "2026-12-15T07:18:31Z",
+    "costo_usd": 0.420881
+  }
+}

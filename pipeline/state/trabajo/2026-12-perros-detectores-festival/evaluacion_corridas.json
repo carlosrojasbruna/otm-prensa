@@ -1,0 +1,300 @@
+{
+  "tarea_id": "2026-12-perros-detectores-festival",
+  "evaluaciones": [
+    {
+      "iteracion": 1,
+      "version_tarea": 1,
+      "fecha": "2026-12-15T07:06:20Z",
+      "modelo": "claude-opus-5-5",
+      "version_prompt": "1.3",
+      "version_rubrica": "4.0",
+      "corridas": [
+        {
+          "n": 1,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad real: asesorar una recomendación. No entrega ninguna regla ni modelo, y queda por decidir cómo interpretar la precisión y cómo relacionarla con los acusados y las muestras.",
+                "cita": "Ustedes asesoran a una comisión de salud que debe dar una recomendación. ¿Son los perros una buena herramienta para encontrar drogas en un festival como …"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La subpregunta señala una magnitud sin prescribir el método. La pregunta central admite varios modelos defendibles: falsos positivos a partir de 11 y 30 %, portadores no detectados a partir de las 127 muestras, o ambos.",
+                "cita": "¿A cuánta gente revisan sin que lleve nada? ¿Qué recomendarían y por qué?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige varias decisiones del grupo: suponer qué relación hay entre los acusados y los hallazgos, interpretar «precisión», estimar cuántas revisiones hubo y decidir cómo usar las 127 muestras.",
+                "cita": "la policía no informó cuántas personas fueron marcadas por los perros ni cuántas revisiones terminaron sin hallazgo; el grupo debe estimarlo con los datos que …"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Es una situación real de política pública, con un debate genuino sobre si mantener los perros detectores.",
+                "cita": "En el festival de música electrónica Epik, en Sídney, murieron dos jóvenes, y la policía de Nueva Gales del Sur decidió seguir usando perros detectores"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Las cifras proceden de un hecho y de una declaración real, según lo que declara la tarea, y son el núcleo del modelo. Hay supuestos del escenario construidos, pero son secundarios frente a los datos auténticos.",
+                "cita": "Según lo que se dijo en un tribunal, la precisión de los perros es de 30 %."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto define qué cuenta como acierto o error y obliga a sopesar revisiones injustificadas frente a drogas no detectadas. Es indispensable para interpretar los resultados y formular la recomendación.",
+                "cita": "un servicio de análisis de pastillas examinó 127 muestras de droga. Algunas personas piden terminar con los perros y otras quieren mantenerlos."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a comprender qué significa la precisión, simplificar con supuestos, matematizar la cantidad de revisiones y de portadores no detectados, calcular, y volver a la situación para recomendar y juzgar. El enunciado no deja hecha ninguna fase.",
+                "cita": "¿Son los perros una buena herramienta para encontrar drogas en un festival como este?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "Las 127 muestras son evidencia independiente de que circularon drogas que los perros no detectaron. Además, existen datos públicos sobre el uso de perros detectores en Nueva Gales del Sur con los que contrastar el modelo.",
+                "cita": "las personas que entregaron muestras al servicio de análisis eran asistentes del mismo festival que habían pasado por la misma entrada con perros"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto de festivales y la discusión sobre revisiones policiales son significativos para estudiantes de 16 a 18 años. La matemática requerida (proporciones, razonamiento condicional y estimación) está al alcance de S2.",
+                "cita": "Al festival asistieron 20.000 personas durante la semana y 11 personas fueron acusadas de posesión de una droga prohibida."
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Hay un piso accesible: estimar los revisados sin hallazgo a partir de 11 y 30 %. El techo es alto: estimar la prevalencia y la sensibilidad, razonar de modo bayesiano y analizar la sensibilidad de la recomendación a los supuestos.",
+                "cita": "¿A cuánta gente revisan sin que lleve nada?"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Los resultados abren preguntas sobre la sensibilidad frente a la precisión, el costo de las revisiones injustificadas y alternativas como el análisis de pastillas. También permiten comparar recomendaciones distintas.",
+                "cita": "¿Qué recomendarían y por qué? Pueden pedir información adicional."
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "Los datos clave están en el enunciado y los supuestos del escenario se entregan a solicitud. R3 obliga a estimar sin dar la estructura de la solución, y ningún material revela el modelo.",
+                "cita": "Pueden pedir información adicional."
+              }
+            },
+            "total": 24,
+            "mejoras": []
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011Ci35twqD1E3pgiHjS3XMz",
+            "fecha": "2026-12-15T07:05:01+00:00",
+            "intentos": 1,
+            "costo_usd": 0.149104,
+            "avisos": [
+              "cita_recortada_25:genuino",
+              "cita_recortada_25:decisiones"
+            ]
+          }
+        },
+        {
+          "n": 2,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La tarea plantea una necesidad real: una recomendación para una comisión. No entrega ninguna regla ni modelo; la subpregunta sobre las revisiones sin hallazgo señala una cantidad de interés, pero no dice cómo calcularla.",
+                "cita": "Ustedes asesoran a una comisión de salud que debe dar una recomendación. ¿Son los perros una buena herramienta para encontrar drogas en un festival como …"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe un procedimiento y admite varios modelos defendibles. Por ejemplo, se puede interpretar el 30 % de distintas formas y estimar los marcados a partir de los 11 acusados o de las 127 muestras. La subpregunta intermedia no cierra la ruta.",
+                "cita": "¿Qué recomendarían y por qué? Pueden pedir información adicional."
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige varias decisiones: interpretar la precisión, estimar el número de personas marcadas, decidir cómo usar las 127 muestras y los 11 acusados, y formular supuestos sobre la relación entre hallazgo y acusación.",
+                "cita": "la policía no informó cuántas personas fueron marcadas por los perros ni cuántas revisiones terminaron sin hallazgo; el grupo debe estimarlo con los datos que …"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "El uso de perros detectores en festivales de Nueva Gales del Sur y el debate público sobre su eficacia existen fuera de la escuela. La situación es claramente plausible.",
+                "cita": "En el festival de música electrónica Epik, en Sídney, murieron dos jóvenes, y la policía de Nueva Gales del Sur decidió seguir usando perros detectores"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos centrales tienen procedencia extraescolar declarada: la precisión dicha en un tribunal, los asistentes, los acusados y las muestras del servicio de análisis. Esos datos son el núcleo de la tarea; solo los recursos R2 a R4 son supuestos del escenario.",
+                "cita": "Según lo que se dijo en un tribunal, la precisión de los perros es de 30 %."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona las decisiones: quiénes pasaron por la entrada, qué significa una acusación y qué indican las muestras no detectadas. También es imprescindible para interpretar los resultados y formular la recomendación.",
+                "cita": "un servicio de análisis de pastillas examinó 127 muestras de droga"
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a recorrer todas las fases: comprender la situación, simplificar estimando los marcados, matematizar con proporciones o probabilidades, calcular y volver al contexto para juzgar y recomendar. El enunciado no deja hecha ninguna fase; los supuestos solo se entregan a solicitud.",
+                "cita": "¿Son los perros una buena herramienta para encontrar drogas en un festival como este? ¿A cuánta gente revisan sin que lleve nada?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "Existe evidencia independiente para contrastar el modelo. Las muestras de quienes pasaron sin ser detectados permiten poner a prueba la eficacia estimada, y hay datos públicos sobre registros con perros en Nueva Gales del Sur.",
+                "cita": "las personas que entregaron muestras al servicio de análisis eran asistentes del mismo festival que habían pasado por la misma entrada con perros."
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "Para el tramo S2, el contexto de festivales y consumo de drogas es comprensible y significativo. La matemática requerida (porcentajes, razonamiento condicional y estimación) está al alcance de la estadística descriptiva esperable.",
+                "cita": "Al festival asistieron 20.000 personas durante la semana y 11 personas fueron acusadas de posesión de una droga prohibida."
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es accesible: basta con calcular el 70 % de los revisados con una estimación simple. El techo es alto, porque admite estimar los marcados combinando los datos, plantear tasas de falsos negativos con las 127 muestras y analizar la sensibilidad a los supuestos.",
+                "cita": "¿A cuánta gente revisan sin que lleve nada?"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Las distintas estimaciones e interpretaciones de la precisión permiten comparar soluciones. Además, abren preguntas sobre alternativas como el análisis de pastillas, sobre los límites de los datos policiales y sobre el costo de las revisiones sin hallazgo.",
+                "cita": "Algunas personas piden terminar con los perros y otras quieren mantenerlos."
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "Los datos de entrada y los recursos a solicitud bastan para estimar lo que falta, y ninguno entrega el modelo. R3 explicita que el grupo debe estimar el número de marcados, sin indicar cómo hacerlo.",
+                "cita": "Pueden pedir información adicional."
+              }
+            },
+            "total": 24,
+            "mejoras": []
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011Ci35xdn7oVch9TGE9H9h4",
+            "fecha": "2026-12-15T07:05:43+00:00",
+            "intentos": 1,
+            "costo_usd": 0.09145,
+            "avisos": [
+              "cita_recortada_25:genuino",
+              "cita_recortada_25:decisiones"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad real: dar una recomendación sobre los perros. No entrega ninguna regla ni modelo; incluso el significado de la «precisión de 30 %» queda por interpretar.",
+                "cita": "Ustedes asesoran a una comisión de salud que debe dar una recomendación. ¿Son los perros una buena herramienta para encontrar drogas en un festival como …"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La subpregunta sobre revisiones sin hallazgo orienta qué estimar, pero no prescribe el método. Admite distintas interpretaciones de la precisión y distintas estimaciones de personas marcadas, con recomendaciones defendibles diversas.",
+                "cita": "¿Son los perros una buena herramienta para encontrar drogas en un festival como este? ¿A cuánta gente revisan sin que lleve nada? ¿Qué recomendarían y …"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige varias decisiones: interpretar la precisión, suponer la relación entre acusados y hallazgos y estimar el número de personas marcadas. También exige decidir cómo usar las 127 muestras y pedir información.",
+                "cita": "la policía no informó cuántas personas fueron marcadas por los perros ni cuántas revisiones terminaron sin hallazgo; el grupo debe estimarlo con los datos que …"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Es una controversia pública real y plausible sobre una política policial. La situación existe fuera de la escuela.",
+                "cita": "la policía de Nueva Gales del Sur decidió seguir usando perros detectores de drogas. Según lo que se dijo en un tribunal, la precisión de …"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "El tema y los datos se presentan como hechos reales: festival, cifra dicha en tribunal, acusados y muestras analizadas. Constituyen el núcleo de la tarea y no fueron creados para enseñar el contenido. Se toma como cierta la procedencia declarada.",
+                "cita": "Según lo que se dijo en un tribunal, la precisión de los perros es de 30 %. Al festival asistieron 20.000 personas"
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona las decisiones: cómo se revisa en la entrada y quiénes entregaron muestras. También es imprescindible para interpretar el resultado como recomendación a una comisión de salud.",
+                "cita": "Algunas personas piden terminar con los perros y otras quieren mantenerlos."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a recorrer todas las fases: comprender la situación, simplificar estimando a las personas marcadas, matematizar la precisión y calcular. Luego hay que volver al contexto para recomendar y juzgar. Ninguna fase queda hecha por el enunciado.",
+                "cita": "¿Qué recomendarían y por qué? Pueden pedir información adicional."
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "Existe evidencia independiente para contrastar el modelo: las 127 muestras de personas que pasaron la entrada sin ser detectadas. También hay informes públicos sobre perros detectores.",
+                "cita": "eran asistentes del mismo festival que habían pasado por la misma entrada con perros"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "Para S2 el contexto es pertinente y comprensible. La matemática requerida (proporciones, tasas, razonamiento con falsos positivos, estadística descriptiva) está al alcance del nivel.",
+                "cita": "En el festival de música electrónica Epik, en Sídney, murieron dos jóvenes"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es razonable: se puede entrar con un cálculo proporcional a partir de 11 acusados y 30 %. El techo es alto: la tarea admite estimar la tasa de detección usando las 127 muestras, razonar con tasas base y analizar la sensibilidad a los supuestos.",
+                "cita": "¿A cuánta gente revisan sin que lleve nada?"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Las distintas interpretaciones de la precisión y las estimaciones resultantes permiten comparar soluciones y discutir los límites del dato policial. También abren preguntas sobre alternativas como el análisis de pastillas.",
+                "cita": "Algunas personas piden terminar con los perros y otras quieren mantenerlos."
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "Los datos clave se entregan y lo faltante debe estimarse, según declara R3. R2 y R4 aportan información del escenario sin entregar el modelo. Hay una duda menor: R4 orienta hacia comparar las muestras con las detecciones, pero es información de contexto y no la estructura de la solución.",
+                "cita": "Pueden pedir información adicional."
+              }
+            },
+            "total": 24,
+            "mejoras": []
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011Ci361iFLCr4NozwJ4WQv2",
+            "fecha": "2026-12-15T07:06:20+00:00",
+            "intentos": 1,
+            "costo_usd": 0.08223,
+            "avisos": [
+              "cita_recortada_25:genuino",
+              "cita_recortada_25:abierta",
+              "cita_recortada_25:decisiones",
+              "cita_recortada_25:realismo"
+            ]
+          }
+        }
+      ],
+      "totales": [
+        24,
+        24,
+        24
+      ],
+      "rango_total": 0,
+      "rango_inestable": 4,
+      "evaluacion_inestable": false,
+      "mediana": {
+        "regla": "mediana por criterio (n par: mediana inferior)",
+        "total": 24,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 2,
+          "nivel": 2,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 2
+        },
+        "corrida_fuente": {
+          "genuino": 1,
+          "abierta": 1,
+          "decisiones": 1,
+          "realismo": 1,
+          "autenticidad": 1,
+          "contexto": 1,
+          "ciclo": 1,
+          "validacion": 1,
+          "nivel": 1,
+          "autodiferenciacion": 1,
+          "fecundidad": 1,
+          "recursos": 1
+        }
+      }
+    }
+  ]
+}

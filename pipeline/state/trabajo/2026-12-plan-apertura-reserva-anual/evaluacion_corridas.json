@@ -1,0 +1,318 @@
+{
+  "tarea_id": "2026-12-plan-apertura-reserva-anual",
+  "evaluaciones": [
+    {
+      "iteracion": 1,
+      "version_tarea": 1,
+      "fecha": "2026-12-15T07:13:23Z",
+      "modelo": "claude-opus-5-5",
+      "version_prompt": "1.3",
+      "version_rubrica": "4.0",
+      "corridas": [
+        {
+          "n": 1,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad real de planificación y el enunciado no entrega ninguna regla ni modelo de reparto del terreno.",
+                "cita": "La guardaparque jefa debe planificar cada año cuánto sendero señalizar y cuánta gente contratar, pero no sabe cuánto terreno nuevo tendrá que atender año a …"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe procedimiento y admite varios planes defendibles: reparto uniforme, ritmo creciente o apertura concentrada después de la extracción.",
+                "cita": "¿Qué plan de apertura le recomendarían y qué podría hacer que ese plan cambie?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Para resolver hay que decidir desde qué año contar y qué ritmo de liberación suponer, y considerar el desfase entre extracción y restauración. También se puede pedir información.",
+                "cita": "la empresa Holcim UK tiene permiso para extraerla hasta 2029, y después hay que restaurar el lugar con lagos, islas y senderos"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Se trata de una reserva y un proyecto de ampliación reales, y la planificación de una guardaparque es una situación plausible fuera de la escuela.",
+                "cita": "La reserva natural Paxton Pits, en Cambridgeshire (Inglaterra), acaba de abrir a los visitantes la primera zona de su ampliación."
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "El tema y los datos (superficies, empresa, plazo del permiso) provienen de un hecho real extraescolar y son el núcleo de la tarea.",
+                "cita": "Hoy la reserva mide 78 hectáreas y, cuando termine el proyecto, medirá 280 hectáreas."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto de extracción y restauración condiciona el modelo de apertura. Además, es indispensable para responder qué podría cambiar el plan.",
+                "cita": "cada zona nueva solo se abre cuando termina la extracción de grava y se restaura el terreno, por lo que el orden y el ritmo …"
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a comprender la situación, fijar horizonte y ritmo, calcular un reparto, traducirlo a un plan y juzgar su robustez. El enunciado no deja hecha ninguna fase.",
+                "cita": "¿Qué plan de apertura le recomendarían y qué podría hacer que ese plan cambie?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "El plan puede contrastarse con una restricción del contexto: no se abre antes de restaurar. También existe evidencia independiente accesible, como los anuncios públicos de nuevas fases de apertura de la reserva.",
+                "cita": "La reserva natural Paxton Pits, en Cambridgeshire (Inglaterra), acaba de abrir a los visitantes la primera zona de su ampliación."
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "La matemática requerida (resta, reparto, proporcionalidad simple, unidades) corresponde al nivel P, y el contexto de planificar una reserva es comprensible para 10–12 años.",
+                "cita": "Superficie actual de la reserva: 78 hectáreas. Superficie prevista tras la ampliación: 280 hectáreas."
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es razonable: un reparto parejo de la diferencia por año. El techo es alto: considerar el desfase de restauración, ritmos variables, escenarios o la relación entre terreno y personal.",
+                "cita": "¿Qué plan de apertura le recomendarían y qué podría hacer que ese plan cambie?"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "La tarea abre la comparación entre planes distintos y la discusión de sus límites ante retrasos o variaciones en la liberación del terreno.",
+                "cita": "qué podría hacer que ese plan cambie"
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "La tarjeta R2 fija el horizonte de planificación, que es la decisión clave del modelo, y sugiere el reparto entre esos años. Eso constituye una sobreorientación parcial, aunque la información necesaria está disponible.",
+                "cita": "la guardaparque planifica desde el año que viene y cuenta los años completos que faltan hasta el año del permiso"
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Reescribir R2 para que solo entregue hechos (el año actual y que la restauración posterior a la extracción toma tiempo), sin indicar desde cuándo ni hasta cuándo contar los años; así el grupo decide el horizonte de planificación."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011Ci36S9GetSZYCUMeiM8c3",
+            "fecha": "2026-12-15T07:11:50+00:00",
+            "intentos": 1,
+            "costo_usd": 0.079102,
+            "avisos": [
+              "cita_recortada_25:genuino",
+              "cita_recortada_25:contexto"
+            ]
+          }
+        },
+        {
+          "n": 2,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad práctica de planificación. No entrega ninguna regla ni modelo de reparto del terreno por año.",
+                "cita": "La guardaparque jefa debe planificar cada año cuánto sendero señalizar y cuánta gente contratar, pero no sabe cuánto terreno nuevo tendrá que atender año a …"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe procedimiento. Admite planes defendibles distintos, como reparto uniforme, por etapas o con holgura, y no hay instrucciones posteriores que encaucen una ruta única.",
+                "cita": "¿Qué plan de apertura le recomendarían y qué podría hacer que ese plan cambie?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Para resolver hay que decidir desde qué año contar, qué hacer con la zona ya abierta y si el ritmo es uniforme o variable, además de solicitar información. Son decisiones de modelación sustantivas.",
+                "cita": "Pueden pedir información adicional."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Es una reserva real en ampliación sobre una cantera con permiso de extracción. La planificación de senderos y personal es claramente plausible fuera de la escuela.",
+                "cita": "La reserva natural Paxton Pits, en Cambridgeshire (Inglaterra), acaba de abrir a los visitantes la primera zona de su ampliación."
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos reales de superficie, el permiso hasta 2029 y la empresa Holcim UK forman el núcleo de la tarea y no fueron creados para enseñar un contenido.",
+                "cita": "Hoy la reserva mide 78 hectáreas y, cuando termine el proyecto, medirá 280 hectáreas."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El proceso de extracción y restauración condiciona el modelo de reparto anual. También es necesario para interpretar el plan y responder qué podría hacerlo cambiar.",
+                "cita": "cada zona nueva solo se abre cuando termina la extracción de grava y se restaura el terreno, por lo que el orden y el ritmo …"
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a comprender la ampliación, simplificar el horizonte y el ritmo, calcular el terreno por año, interpretarlo como plan y juzgar qué lo alteraría. El enunciado no deja hecha ninguna fase.",
+                "cita": "¿Qué plan de apertura le recomendarían y qué podría hacer que ese plan cambie?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "El plan puede contrastarse con restricciones del contexto: la apertura ocurre solo tras extracción y restauración. También con datos posteriores sobre las zonas que efectivamente abra la reserva.",
+                "cita": "la empresa Holcim UK tiene permiso para extraerla hasta 2029, y después hay que restaurar el lugar con lagos, islas y senderos"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "Para el nivel P basta restar, repartir y estimar en hectáreas, lo que coincide con la operatoria, la proporcionalidad y las unidades de MAR03. El contexto de senderos y personal es comprensible.",
+                "cita": "Hoy la reserva mide 78 hectáreas y, cuando termine el proyecto, medirá 280 hectáreas."
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es accesible: diferencia de superficies y reparto en partes iguales. La tarea admite soluciones más sofisticadas, como ritmos variables, escenarios de retraso o relación entre hectáreas y personal.",
+                "cita": "qué podría hacer que ese plan cambie"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "La propia pregunta abre la comparación entre planes y sus límites: retrasos en la extracción, orden de restauración, holgura de personal.",
+                "cita": "¿Qué plan de apertura le recomendarían y qué podría hacer que ese plan cambie?"
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "La información es obtenible, pero R2 fija el horizonte temporal y descarta la zona ya abierta, lo que deja el problema casi reducido a dividir 202 hectáreas por un número de años. Es una sobreorientación parcial; la duda con el 2 existe porque R2 solo se entrega a solicitud.",
+                "cita": "la guardaparque planifica desde el año que viene y cuenta los años completos que faltan hasta el año del permiso. Ya se abrió una zona …"
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Reemplazar el texto de R2 por un dato neutro (por ejemplo, «Estamos en 2026; la primera zona abierta mide unas pocas hectáreas»), sin indicar cómo contar los años ni qué ignorar, para que el grupo decida el horizonte y el tratamiento de la zona ya abierta."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011Ci36Uo72xSyvduP2v79Cg",
+            "fecha": "2026-12-15T07:12:42+00:00",
+            "intentos": 1,
+            "costo_usd": 0.110682,
+            "avisos": [
+              "cita_recortada_25:genuino",
+              "cita_recortada_25:contexto",
+              "cita_recortada_25:recursos"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Hay una necesidad real de planificación y el enunciado no entrega ninguna regla ni modelo de reparto. Los estudiantes deben construir el plan de apertura.",
+                "cita": "La guardaparque jefa debe planificar cada año cuánto sendero señalizar y cuánta gente contratar, pero no sabe cuánto terreno nuevo tendrá que atender año a …"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe procedimiento y admite varios planes defendibles: uniforme, escalonado o dependiente del ritmo de restauración. Las tarjetas solo se entregan a solicitud y no imponen una ruta única.",
+                "cita": "¿Qué plan de apertura le recomendarían y qué podría hacer que ese plan cambie?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige varias decisiones de modelación: desde qué año contar, si el reparto es parejo, cómo tratar el retraso de la restauración y qué hacer con la zona ya abierta.",
+                "cita": "tiene permiso para extraerla hasta 2029, y después hay que restaurar el lugar con lagos, islas y senderos"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "La situación es real y la planificación de una guardaparque ante una ampliación por fases es claramente plausible fuera de la escuela.",
+                "cita": "La reserva natural Paxton Pits, en Cambridgeshire (Inglaterra), acaba de abrir a los visitantes la primera zona de su ampliación."
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "El tema y los datos (reserva, empresa, superficies, plazo del permiso) provienen de un hecho real, no fueron creados para enseñar el contenido y son el núcleo de la tarea.",
+                "cita": "Hoy la reserva mide 78 hectáreas y, cuando termine el proyecto, medirá 280 hectáreas."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El proceso de extracción y restauración condiciona cómo repartir la superficie. También es necesario para juzgar qué haría cambiar el plan.",
+                "cita": "cada zona nueva solo se abre cuando termina la extracción de grava y se restaura el terreno, por lo que el orden y el ritmo …"
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a comprender la situación, simplificar el ritmo de apertura, calcular la superficie por año y volver al contexto para recomendar y juzgar el plan. El enunciado no deja ninguna fase hecha.",
+                "cita": "¿Qué plan de apertura le recomendarían y qué podría hacer que ese plan cambie?"
+              },
+              "validacion": {
+                "puntaje": 1,
+                "justificacion": "La contrastación accesible para estudiantes de P es sobre todo de plausibilidad: si el plan suma 280 ha y si la guardaparque podría atenderlo. Existen calendarios publicados del proyecto y aperturas posteriores, pero no están entregados y son difíciles de encontrar para el nivel. Por esa duda se asigna el menor.",
+                "cita": "cuando termine el proyecto, medirá 280 hectáreas"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto y el lenguaje son comprensibles para 10–12 años. La matemática requerida (resta, reparto, proporcionalidad, unidades) está entre las herramientas esperables en P.",
+                "cita": "Hoy la reserva mide 78 hectáreas y, cuando termine el proyecto, medirá 280 hectáreas."
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Se puede entrar con un reparto parejo mediante resta y división. La tarea admite soluciones más sofisticadas, como planes escalonados que consideren el retraso de la restauración o que vinculen personal con superficie abierta.",
+                "cita": "el orden y el ritmo pueden variar de un año a otro"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "La pregunta incorpora explícitamente el análisis de qué haría cambiar el plan. Eso abre la comparación entre planes y la discusión de sus límites.",
+                "cita": "¿Qué plan de apertura le recomendarían y qué podría hacer que ese plan cambie?"
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "La información necesaria está disponible, pero R2 fija cómo contar los años y casi entrega la estructura «diferencia dividida por años hasta 2029», lo que es una sobreorientación parcial. Además, R2 tensiona con el enunciado, que sitúa la restauración después de 2029.",
+                "cita": "la guardaparque planifica desde el año que viene y cuenta los años completos que faltan hasta el año del permiso"
+              }
+            },
+            "total": 22,
+            "mejoras": [
+              {
+                "criterio": "validacion",
+                "mejora_minima": "Agregar una tarjeta a solicitud con un dato independiente no usado para construir el plan, por ejemplo cuántas hectáreas tenía la primera zona ya abierta o el año previsto de apertura de una fase según una noticia, para contrastar el plan."
+              },
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Reformular R2 para que solo indique desde qué año empieza a planificar la guardaparque, sin decir hasta qué año contar. Así los estudiantes deciden si el plazo termina en 2029 o después, considerando la restauración."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011Ci36YafYECNBVuPzG2qAD",
+            "fecha": "2026-12-15T07:13:23+00:00",
+            "intentos": 1,
+            "costo_usd": 0.086642,
+            "avisos": [
+              "cita_recortada_25:genuino",
+              "cita_recortada_25:contexto"
+            ]
+          }
+        }
+      ],
+      "totales": [
+        23,
+        23,
+        22
+      ],
+      "rango_total": 1,
+      "rango_inestable": 4,
+      "evaluacion_inestable": false,
+      "mediana": {
+        "regla": "mediana por criterio (n par: mediana inferior)",
+        "total": 23,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 2,
+          "nivel": 2,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 1
+        },
+        "corrida_fuente": {
+          "genuino": 1,
+          "abierta": 1,
+          "decisiones": 1,
+          "realismo": 1,
+          "autenticidad": 1,
+          "contexto": 1,
+          "ciclo": 1,
+          "validacion": 1,
+          "nivel": 1,
+          "autodiferenciacion": 1,
+          "fecundidad": 1,
+          "recursos": 1
+        }
+      }
+    }
+  ]
+}

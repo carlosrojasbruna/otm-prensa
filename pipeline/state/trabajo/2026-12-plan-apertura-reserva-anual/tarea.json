@@ -1,0 +1,230 @@
+{
+  "id": "2026-12-plan-apertura-reserva-anual",
+  "titulo": "¿Cuánta reserva nueva habría que abrir cada año?",
+  "estado": "archivada",
+  "version": 1,
+  "fecha": "2026-12-15",
+  "noticia": {
+    "noticia_id": "2026-12-15-bbc-first-area-opens-in-nature-reserve",
+    "medio": "BBC News",
+    "titulo": "First area opens in nature reserve expansion project",
+    "fecha": "2026-12-15",
+    "url": "https://www.bbc.co.uk/news/articles/c8vg2yey0dvko?at_medium=RSS&at_campaign=rss",
+    "resumen_propio": "A wildlife site near St Neots in Cambridgeshire has opened its first newly added section to visitors as part of a multi-year plan to enlarge it. Once gravel digging ends and restoration finishes, the land will gain extra lakes and islands and better walking and cycling links, with full public access only expected around the end of the decade.",
+    "cifras_usadas": [
+      {
+        "valor": "78 hectares",
+        "unidad": "hectáreas",
+        "que_es": "Superficie actual de la reserva Paxton Pits antes de la ampliación",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 3"
+        }
+      },
+      {
+        "valor": 280,
+        "unidad": "hectáreas",
+        "que_es": "Superficie prevista de la reserva tras la ampliación",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 3"
+        }
+      },
+      {
+        "valor": 2029,
+        "unidad": "año",
+        "que_es": "Año hasta el que Holcim UK tiene permiso para extraer grava",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 16"
+        }
+      }
+    ]
+  },
+  "nivel_principal": "P",
+  "variantes": {
+    "abajo": null,
+    "arriba": "S"
+  },
+  "area": "medio_ambiente",
+  "contenidos_matematicos": [
+    "Resta y división como reparto",
+    "Tasa por año",
+    "Tablas de valores acumulados",
+    "Gráficos de barras"
+  ],
+  "tiempo_estimado": "2 sesiones de 90 min",
+  "estudiante": {
+    "enunciado_es": "La reserva natural Paxton Pits, en Cambridgeshire (Inglaterra), acaba de abrir a los visitantes la primera zona de su ampliación. Hoy la reserva mide 78 hectáreas y, cuando termine el proyecto, medirá 280 hectáreas. El terreno nuevo es una cantera de grava: la empresa Holcim UK tiene permiso para extraerla hasta 2029, y después hay que restaurar el lugar con lagos, islas y senderos. La guardaparque jefa debe planificar cada año cuánto sendero señalizar y cuánta gente contratar, pero no sabe cuánto terreno nuevo tendrá que atender año a año. ¿Qué plan de apertura le recomendarían y qué podría hacer que ese plan cambie? Pueden pedir información adicional.",
+    "foto_descripcion": "Ícono de un calendario con una flecha hacia un mapa de una reserva con lagos e islas.",
+    "recursos_a_solicitud": [
+      {
+        "id": "R2",
+        "que_es": "Tarjeta sobre desde cuándo contar",
+        "contenido": "Supuesto del escenario: la guardaparque planifica desde el año que viene y cuenta los años completos que faltan hasta el año del permiso. Ya se abrió una zona nueva pequeña, que se puede ignorar.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P2-RM",
+        "fuente": "supuesto del escenario"
+      },
+      {
+        "id": "R3",
+        "que_es": "Tarjeta sobre cómo se libera el terreno",
+        "contenido": "Supuesto del escenario: cada zona nueva solo se abre cuando termina la extracción de grava y se restaura el terreno, por lo que el orden y el ritmo pueden variar de un año a otro.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P2-RM",
+        "fuente": "supuesto del escenario"
+      },
+      {
+        "id": "R4",
+        "que_es": "Tarjeta sobre el trabajo de la guardaparque",
+        "contenido": "Supuesto del escenario: mientras más terreno esté abierto, más trabajo de señalización y vigilancia tiene la guardaparque, y ese trabajo no se puede dejar para después.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P5-INT",
+        "fuente": "supuesto del escenario"
+      }
+    ]
+  },
+  "variantes_detalle": {
+    "abajo": null,
+    "arriba": {
+      "tramo": "S1",
+      "cambios": "Se pide además un gráfico de la superficie abierta acumulada por año, comparar un ritmo constante con uno que aumenta cada año y justificar cuál se ajusta mejor al supuesto de restauración; el grupo debe proponer al menos dos escenarios y decir qué dato cambiaría su recomendación."
+    }
+  },
+  "recursos_de_entrada": [
+    {
+      "id": "R1",
+      "que_es": "Datos de superficie y de plazo",
+      "contenido": "Superficie actual de la reserva: 78 hectáreas. Superficie prevista tras la ampliación: 280 hectáreas. Año hasta el que la empresa tiene permiso para extraer grava: 2029.",
+      "disponibilidad": "de_entrada",
+      "fase": "P1-MRS",
+      "fuente": "noticia, párrafo 3 y párrafo 16"
+    }
+  ],
+  "mapa_ciclo": {
+    "P1-MRS": {
+      "decision": "Entender que 280 hectáreas es el total final, que la reserva ya tiene 78, y que el año del permiso fija un plazo.",
+      "evidencia": "El grupo explica qué se va a repartir en el tiempo y pregunta desde cuándo contar.",
+      "bloqueo_probable": null
+    },
+    "P2-RM": {
+      "decision": "Decidir cuántos años se cuentan, si se abre todo parejo o por etapas, y si se ignora la zona ya abierta.",
+      "evidencia": "Lista escrita de supuestos: año de partida, ritmo parejo o creciente.",
+      "bloqueo_probable": "B12"
+    },
+    "P3-MM": {
+      "decision": "Pasar de la situación a una cuenta: terreno nuevo repartido entre los años, o una tabla año por año.",
+      "evidencia": "Escriben una resta y una división, o una tabla con suma acumulada.",
+      "bloqueo_probable": "B23"
+    },
+    "P4-WM": {
+      "decision": "Calcular las hectáreas nuevas por año y armar la tabla o el gráfico.",
+      "evidencia": "Tabla de hectáreas por año con total acumulado.",
+      "bloqueo_probable": "B34"
+    },
+    "P5-INT": {
+      "decision": "Traducir el resultado en una recomendación para la guardaparque (cuánto terreno atender cada año).",
+      "evidencia": "Frase del tipo: cada año habría que abrir unas tantas hectáreas.",
+      "bloqueo_probable": "B45"
+    },
+    "P6-VAL": {
+      "decision": "Contrastar el plan con datos posteriores de apertura y probar con un año de inicio distinto para ver cuánto cambia.",
+      "evidencia": "Comparan con el dato de la reserva y rehacen la cuenta con otro número de años.",
+      "bloqueo_probable": "B56"
+    },
+    "P7-EXP": {
+      "decision": "Presentar el plan con una tabla o gráfico de barras y decir qué supuestos lo sostienen.",
+      "evidencia": "Cartel con el plan, los supuestos y qué lo cambiaría.",
+      "bloqueo_probable": "B67"
+    }
+  },
+  "task_space": {
+    "required_assumptions": [
+      "El año de partida y el número de años que quedan hasta el año del permiso los fija el grupo.",
+      "Las 280 hectáreas son el total final y las 78 ya están abiertas.",
+      "Se ignora el tamaño de la zona ya abierta.",
+      "El ritmo puede ser parejo o aumentar cada año, según lo que el grupo decida sobre la restauración."
+    ],
+    "reference_solution": {
+      "steps": "1) Terreno nuevo = 280 - 78 = 202 hectáreas. 2) Elegir años que faltan hasta el año del permiso (por ejemplo tres años). 3) Ritmo parejo: 202 / 3 ≈ 67 hectáreas por año. 4) Alternativa con ritmo creciente: abrir poco el primer año y más después, usando una tabla acumulada. 5) Recomendar el plan y decir qué cambiaría (menos años, restauración más lenta, etc.).",
+      "result": "Con tres años y ritmo parejo, unas 67 hectáreas nuevas por año; con dos años serían unas 101. Con ritmo creciente, por ejemplo unas 30, 70 y 100 hectáreas aproximadas, que suman 200 y se ajustan a 202.",
+      "acceptable_range": "Entre unas 50 y 101 hectáreas por año en promedio, según los años contados (de dos a cuatro). Cualquier plan que sume 202 hectáreas con supuestos declarados es defendible."
+    },
+    "routes": [
+      {
+        "id": "R1",
+        "nombre": "Reparto parejo",
+        "nivel": "P",
+        "modelo": "Resta 280 - 78 y división del resultado entre los años que faltan.",
+        "resultado": "Unas 67 hectáreas por año con tres años; unas 101 con dos."
+      },
+      {
+        "id": "R2",
+        "nombre": "Tabla año por año",
+        "nivel": "P",
+        "modelo": "Tabla con hectáreas por año y suma acumulada hasta llegar a la superficie nueva.",
+        "resultado": "Plan, por ejemplo, de unas 30, 70 y 100 hectáreas aproximadas que suman 200 y se ajustan a 202."
+      },
+      {
+        "id": "R3",
+        "nombre": "Gráfico de barras o línea del total abierto",
+        "nivel": "S1",
+        "modelo": "Función lineal total(t) = 78 + ritmo · t, con gráfico, comparada con un ritmo creciente.",
+        "resultado": "El total llega a 280 hectáreas al terminar el plazo; el ritmo parejo da una recta."
+      },
+      {
+        "id": "R4",
+        "nombre": "Dos escenarios con sensibilidad",
+        "nivel": "S1",
+        "modelo": "Comparar ritmo parejo con uno retrasado por la restauración y ver cómo cambia el ritmo si falta un año.",
+        "resultado": "Si falta un año menos, el ritmo por año sube de unas 67 a unas 101 hectáreas."
+      }
+    ],
+    "modelo_inadecuado": {
+      "id": "R5",
+      "por_que_falla": "Dividir 280 entre los años que faltan (unas 93 hectáreas por año con tres años): se reparte el total final y se olvidan las 78 hectáreas que ya existen, así que el ritmo sale demasiado alto."
+    },
+    "validation_evidence": "Después de armar el plan, comparar con lo que la reserva informe realmente sobre las zonas que se van abriendo cada año, o con el calendario de fases que publique; y rehacer la cuenta con otro año de partida para ver cuánto cambia el ritmo.",
+    "agent_visibility": {
+      "students": [
+        "enunciado_es",
+        "foto_descripcion",
+        "recursos_a_solicitud"
+      ],
+      "coder": [
+        "enunciado_es",
+        "task_space"
+      ],
+      "guide": [
+        "all"
+      ]
+    }
+  },
+  "rubrica_rub01": {
+    "total": 23,
+    "por_criterio": {
+      "genuino": 2,
+      "abierta": 2,
+      "decisiones": 2,
+      "realismo": 2,
+      "autenticidad": 2,
+      "contexto": 2,
+      "ciclo": 2,
+      "validacion": 2,
+      "nivel": 2,
+      "autodiferenciacion": 2,
+      "fecundidad": 2,
+      "recursos": 1
+    }
+  },
+  "rubrica_rub02": {
+    "P": null,
+    "S": null,
+    "U": null
+  },
+  "modelo_y_prompt": {
+    "diseñador": "claude-sonnet-5-5",
+    "version_prompt": "1.1",
+    "version_rubrica": "4.0"
+  }
+}
