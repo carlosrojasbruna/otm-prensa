@@ -1,0 +1,103 @@
+{
+  "tarea_id": "2026-12-perros-detectores-festival",
+  "aprobado": true,
+  "estado_destino": "verificada",
+  "hallazgos": [
+    {
+      "invariante": "notebook",
+      "severidad": "advertencia",
+      "ubicacion": "guia.materiales.notebook",
+      "descripcion": "notebook escenarios.ipynb no encontrado: ",
+      "origen": "codigo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "guia.escenarios[E2].que_aprende",
+      "descripcion": "El grupo llega a la estimación de marcas — La respuesta final de N1_AA_r1 solo da la fracción 70 de cada 100 marcas sin nada y pide cuántas marcas hubo; no estima el número de marcas.",
+      "origen": "modelo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "guia.puesta_en_comun.seleccion_y_orden[0]",
+      "descripcion": "E3 es la traba inicial más común — En las trazas B12 tiene la misma frecuencia (0,17) que B23, B56 y B67; nada indica que sea la más común.",
+      "origen": "modelo"
+    }
+  ],
+  "cifras_contrastadas": [
+    {
+      "indice": 0,
+      "que_es": "muestras analizadas por el servicio de testeo en el festival Epik",
+      "valor_tarea": 127,
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 13"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": 127,
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 13 de la noticia; modelo: Párrafo 13: muestras analizadas en Epik por el servicio de salud."
+    },
+    {
+      "indice": 1,
+      "que_es": "exactitud de los perros detectores de drogas según la policía, citada en un tribunal",
+      "valor_tarea": "30%",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 14"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "30%",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 14 de la noticia; modelo: Párrafo 14: exactitud de los perros, según lo oído en un tribunal."
+    },
+    {
+      "indice": 2,
+      "que_es": "personas acusadas por posesión de una droga prohibida en el festival Epik",
+      "valor_tarea": 11,
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 16"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": 11,
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 16 de la noticia; modelo: Párrafo 16: acusados por posesión de droga prohibida."
+    },
+    {
+      "indice": 3,
+      "que_es": "asistentes al festival Epik durante la semana del evento",
+      "valor_tarea": "20,000",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 35"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "20,000",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 35 de la noticia; modelo: Párrafo 35: asistentes durante la semana."
+    }
+  ],
+  "notebook": {
+    "estado": "no_encontrado",
+    "ruta": "escenarios.ipynb",
+    "salida_resumen": ""
+  },
+  "meta": {
+    "agente": "verificador",
+    "version_prompt": "1.1",
+    "modelo": "claude-opus-5-5",
+    "request_id": "req_011Ci5QKy6ejGiPd8uJLJTZg",
+    "fecha": "2026-12-16T12:27:22+00:00",
+    "costo_usd": 0.110856,
+    "modelo_llamado": true,
+    "texto_noticia_recibido": true,
+    "uso": {
+      "input_tokens": 16339,
+      "output_tokens": 1695,
+      "cache_creation_input_tokens": 2320,
+      "cache_read_input_tokens": 0
+    }
+  }
+}

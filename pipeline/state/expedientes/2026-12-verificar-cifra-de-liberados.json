@@ -1,12 +1,12 @@
 {
   "tarea_id": "2026-12-verificar-cifra-de-liberados",
-  "estado": "evaluada",
+  "estado": "revisada",
   "iteraciones": 1,
   "artefactos": {
     "tarea": {
       "id": "2026-12-verificar-cifra-de-liberados",
       "titulo": "¿Cuántos nombres hay que revisar para creerle a la cifra?",
-      "estado": "evaluada",
+      "estado": "revisada",
       "version": 1,
       "fecha": "2026-12-15",
       "noticia": {
@@ -448,6 +448,12 @@
       "a": "evaluada",
       "iteracion": 1,
       "rub01_total": 24
+    },
+    {
+      "fecha": "2026-12-16T13:29:25+00:00",
+      "de": "evaluada",
+      "a": "revisada",
+      "revisor": "Carlos Rojas Bruna"
     }
   ],
   "marcas": {
@@ -488,13 +494,31 @@
     "evaluacion_inestable": false,
     "evaluacion_rango_total": 1,
     "evaluacion_corridas": "pipeline/state/trabajo/2026-12-verificar-cifra-de-liberados/evaluacion_corridas.json",
+    "hallazgos_aceptados": [
+      {
+        "revisor": "Carlos Rojas Bruna",
+        "fecha": "2026-12-16T13:29:25Z",
+        "hallazgos": [
+          "[4] tarea.noticia.cifras_usadas[1]: localizador erróneo: '1.500' no está en «párrafo 14» (ni a ±1 párrafo) sino en el párrafo 17",
+          "[4] tarea.noticia.cifras_usadas[2]: localizador erróneo: '9.000' no está en «párrafo 14» (ni a ±1 párrafo) sino en el párrafo 17"
+        ]
+      }
+    ],
     "preverificacion": {
-      "fecha": "2026-12-15T07:18:31Z",
+      "fecha": "2026-12-16T13:29:35Z",
       "version_tarea": 1,
-      "aprobado": true,
-      "criticos": [],
+      "aprobado": false,
+      "criticos": [
+        "[4] tarea.noticia.cifras_usadas[1]: localizador erróneo: '1.500' no está en «párrafo 14» (ni a ±1 párrafo) sino en el párrafo 17",
+        "[4] tarea.noticia.cifras_usadas[2]: localizador erróneo: '9.000' no está en «párrafo 14» (ni a ±1 párrafo) sino en el párrafo 17"
+      ],
       "texto_noticia": true
     },
-    "pendiente": "revision_humana_1"
+    "ultimo_error": {
+      "tarea_id": "2026-12-verificar-cifra-de-liberados",
+      "estado": "revisada",
+      "etapa": "revisada",
+      "error": "FileNotFoundError: No se encontró sim.py en C:\\Users\\carro\\IDEA MODELAMIENTO\\simulacion\\sim.py (config simulador.repo)"
+    }
   }
 }

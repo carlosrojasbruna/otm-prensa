@@ -1,0 +1,72 @@
+{
+  "ciclo_id": "ciclo_20261216T132933979897Z",
+  "inicio": "2026-12-16T13:29:33Z",
+  "fin": "2026-12-16T13:29:35Z",
+  "semana": "2026-W51",
+  "parametros": {
+    "tope_semanal_usd": 35.0,
+    "fraccion_detencion": 0.9,
+    "presupuesto_ciclo_usd": null,
+    "limite_usd": 31.5,
+    "gasto_semana_previo_usd": 6.156451,
+    "corridas_evaluador": 3,
+    "rango_inestable": 4,
+    "corridas_simulador": 6,
+    "ids": [
+      "2026-12-verificar-cifra-de-liberados"
+    ],
+    "revisor": "Carlos Rojas Bruna",
+    "aceptar_hallazgos": true
+  },
+  "detenido_por_tope": false,
+  "eventos": [
+    {
+      "fecha": "2026-12-16T13:29:35Z",
+      "tipo": "preverificacion",
+      "tarea_id": "2026-12-verificar-cifra-de-liberados",
+      "aprobado": false,
+      "criticos": 2,
+      "pendientes": 0,
+      "localizadores_corregidos": 0
+    },
+    {
+      "fecha": "2026-12-16T13:29:35Z",
+      "tipo": "agente",
+      "agente": "simulador",
+      "tareas": [
+        "2026-12-verificar-cifra-de-liberados"
+      ],
+      "llamadas": 0,
+      "usd": 0
+    },
+    {
+      "fecha": "2026-12-16T13:29:35Z",
+      "tipo": "error",
+      "tarea_id": "2026-12-verificar-cifra-de-liberados",
+      "estado": "revisada",
+      "etapa": "revisada",
+      "error": "FileNotFoundError: No se encontró sim.py en C:\\Users\\carro\\IDEA MODELAMIENTO\\simulacion\\sim.py (config simulador.repo)",
+      "traza": "FileNotFoundError: No se encontró sim.py en C:\\Users\\carro\\IDEA MODELAMIENTO\\simulacion\\sim.py (config simulador.repo)\n"
+    }
+  ],
+  "expedientes": {
+    "2026-12-verificar-cifra-de-liberados": "revisada"
+  },
+  "noticias": [],
+  "pendientes_humanos": [],
+  "errores": [
+    {
+      "tarea_id": "2026-12-verificar-cifra-de-liberados",
+      "estado": "revisada",
+      "etapa": "revisada",
+      "error": "FileNotFoundError: No se encontró sim.py en C:\\Users\\carro\\IDEA MODELAMIENTO\\simulacion\\sim.py (config simulador.repo)"
+    }
+  ],
+  "orden": "tramo_b",
+  "gasto": {
+    "ciclo_usd": 0.0,
+    "semana_usd": 6.156451,
+    "limite_usd": 31.5,
+    "llamadas": 0
+  }
+}

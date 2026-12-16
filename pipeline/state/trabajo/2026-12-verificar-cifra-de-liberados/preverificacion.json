@@ -1,8 +1,23 @@
 {
   "tarea_id": "2026-12-verificar-cifra-de-liberados",
-  "aprobado": true,
+  "aprobado": false,
   "alcance": "tarea",
-  "hallazgos": [],
+  "hallazgos": [
+    {
+      "invariante": "4",
+      "severidad": "critico",
+      "ubicacion": "tarea.noticia.cifras_usadas[1]",
+      "descripcion": "localizador erróneo: '1.500' no está en «párrafo 14» (ni a ±1 párrafo) sino en el párrafo 17",
+      "origen": "codigo"
+    },
+    {
+      "invariante": "4",
+      "severidad": "critico",
+      "ubicacion": "tarea.noticia.cifras_usadas[2]",
+      "descripcion": "localizador erróneo: '9.000' no está en «párrafo 14» (ni a ±1 párrafo) sino en el párrafo 17",
+      "origen": "codigo"
+    }
+  ],
   "cifras_contrastadas": [
     {
       "indice": 0,
@@ -26,9 +41,9 @@
         "ubicacion": "párrafo 14"
       },
       "metodo": "codigo",
-      "valor_fuente": "1.500",
-      "resultado": "coincide",
-      "nota": "valor presente en el párrafo 14 de la noticia"
+      "valor_fuente": null,
+      "resultado": "distinto",
+      "nota": "valor en el párrafo 17, lejos del localizador"
     },
     {
       "indice": 2,
@@ -39,9 +54,9 @@
         "ubicacion": "párrafo 14"
       },
       "metodo": "codigo",
-      "valor_fuente": "9.000",
-      "resultado": "coincide",
-      "nota": "valor presente en el párrafo 14 de la noticia"
+      "valor_fuente": null,
+      "resultado": "distinto",
+      "nota": "valor en el párrafo 17, lejos del localizador"
     }
   ],
   "meta": {
@@ -50,7 +65,7 @@
     "modelo_llamado": false,
     "costo_usd": 0.0,
     "texto_noticia_recibido": true,
-    "fecha": "2026-12-15T07:18:31+00:00"
+    "fecha": "2026-12-16T13:29:35+00:00"
   },
   "localizadores_corregidos": {}
 }
