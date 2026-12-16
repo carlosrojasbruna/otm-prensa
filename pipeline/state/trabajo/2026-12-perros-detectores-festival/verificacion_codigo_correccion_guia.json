@@ -1,0 +1,91 @@
+{
+  "tarea_id": "2026-12-perros-detectores-festival",
+  "aprobado": true,
+  "estado_destino": "verificada",
+  "hallazgos": [
+    {
+      "invariante": "notebook",
+      "severidad": "advertencia",
+      "ubicacion": "guia.materiales.notebook",
+      "descripcion": "notebook escenarios.ipynb no encontrado: ",
+      "origen": "codigo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "tarea.recursos_de_entrada[R1]",
+      "descripcion": "no se pudo contrastar con el texto: el ciclo no entregó `texto_noticia`; la afirmación del recurso solo se juzgó contra título, resumen y cifras",
+      "origen": "codigo"
+    }
+  ],
+  "cifras_contrastadas": [
+    {
+      "indice": 0,
+      "que_es": "muestras analizadas por el servicio de testeo en el festival Epik",
+      "valor_tarea": 127,
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 13"
+      },
+      "metodo": "codigo",
+      "valor_fuente": 127,
+      "resultado": "coincide",
+      "nota": "valor igual al de la noticia"
+    },
+    {
+      "indice": 1,
+      "que_es": "exactitud de los perros detectores de drogas según la policía, citada en un tribunal",
+      "valor_tarea": "30%",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 14"
+      },
+      "metodo": "codigo",
+      "valor_fuente": "30%",
+      "resultado": "coincide",
+      "nota": "valor igual al de la noticia"
+    },
+    {
+      "indice": 2,
+      "que_es": "personas acusadas por posesión de una droga prohibida en el festival Epik",
+      "valor_tarea": 11,
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 16"
+      },
+      "metodo": "codigo",
+      "valor_fuente": 11,
+      "resultado": "coincide",
+      "nota": "valor igual al de la noticia"
+    },
+    {
+      "indice": 3,
+      "que_es": "asistentes al festival Epik, que duró un solo día",
+      "valor_tarea": "20,000",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 35"
+      },
+      "metodo": "codigo",
+      "valor_fuente": "20,000",
+      "resultado": "coincide",
+      "nota": "valor igual al de la noticia"
+    }
+  ],
+  "notebook": {
+    "estado": "no_encontrado",
+    "ruta": "escenarios.ipynb",
+    "salida_resumen": ""
+  },
+  "meta": {
+    "agente": "verificador",
+    "version_prompt": "1.1",
+    "modelo": null,
+    "request_id": null,
+    "fecha": "2026-12-16T13:47:01+00:00",
+    "costo_usd": 0.0,
+    "modelo_llamado": true,
+    "texto_noticia_recibido": false,
+    "uso": null
+  }
+}
