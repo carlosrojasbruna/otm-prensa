@@ -1,0 +1,109 @@
+{
+  "tarea_id": "2026-12-testeo-pastillas-capacidad",
+  "fecha": "2026-12-15T07:08:01Z",
+  "rub01": {
+    "version_rubrica": "4.0",
+    "criterios": {
+      "genuino": {
+        "puntaje": 2,
+        "justificacion": "La situación plantea una necesidad real de planificación. No entrega regla, fórmula ni modelo para calcular puestos u horarios.",
+        "cita": "Una organización de salud comunitaria debe proponer cuántos puestos de análisis y cuántas horas de atención hacen falta"
+      },
+      "abierta": {
+        "puntaje": 2,
+        "justificacion": "La pregunta admite varias propuestas defendibles según cómo se modele la demanda y qué se entienda por «sin esperar demasiado». No prescribe procedimiento y ningún recurso encauza hacia una ruta única.",
+        "cita": "¿Qué equipo y qué horario propondrían para una temporada completa? Pueden pedir información adicional."
+      },
+      "decisiones": {
+        "puntaje": 2,
+        "justificacion": "Resolver exige varias decisiones: definir una espera aceptable, suponer la duración de cada análisis, estimar la demanda por hora y por festival, y descartar datos poco pertinentes como la temperatura. También pueden solicitar información.",
+        "cita": "para que quien quiera revisar su muestra pueda hacerlo sin esperar demasiado"
+      },
+      "realismo": {
+        "puntaje": 2,
+        "justificacion": "Es un problema real de política pública, discutido fuera de la escuela. El encuadre no se percibe forzado para insertar un cálculo.",
+        "cita": "se discute cómo ampliar el análisis gratuito de pastillas que ofrece el gobierno de Nueva Gales del Sur"
+      },
+      "autenticidad": {
+        "puntaje": 2,
+        "justificacion": "El hecho noticioso y sus cifras (asistentes, muestras, compromiso de 15 festivales) provienen de una situación real. Son el núcleo de los datos de la tarea, por lo que el componente auténtico está integrado de manera sustantiva.",
+        "cita": "En Epik asistieron 20.000 personas durante la semana y el servicio examinó 127 muestras de droga."
+      },
+      "contexto": {
+        "puntaje": 2,
+        "justificacion": "El contexto condiciona el modelo: picos de demanda, tamaños distintos de festivales y horario de apertura. También es necesario para juzgar si la espera es aceptable y si la propuesta habría evitado el cierre de la fila.",
+        "cita": "la mayoría de las muestras llegan en las horas de mayor afluencia, de tarde y noche"
+      },
+      "ciclo": {
+        "puntaje": 2,
+        "justificacion": "Responder obliga a comprender la situación, simplificar la demanda, matematizarla con tasas, calcular y volver al contexto para proponer y juzgar. Los supuestos de R2 y R3 son parciales y se entregan solo a solicitud, así que no dejan hecha la estructuración.",
+        "cita": "¿Qué equipo y qué horario propondrían para una temporada completa?"
+      },
+      "validacion": {
+        "puntaje": 2,
+        "justificacion": "R4 ofrece un caso nuevo, no usado en la construcción, para contrastar la capacidad propuesta. Además existen informes públicos del servicio. Hubo duda porque R4 es cualitativo, pero funciona como restricción contextual independiente.",
+        "cita": "el servicio cerró la fila antes de terminar la jornada porque llegó más gente de la prevista; el grupo puede revisar si su propuesta habría …"
+      },
+      "nivel": {
+        "puntaje": 2,
+        "justificacion": "La matemática requerida (razones, tasas, promedios, escalamiento proporcional) corresponde a las herramientas de S1. El contexto es comprensible y pertinente para adolescentes como tema de salud pública.",
+        "cita": "cuántos puestos de análisis y cuántas horas de atención hacen falta"
+      },
+      "autodiferenciacion": {
+        "puntaje": 2,
+        "justificacion": "Se puede entrar con un cálculo elemental de muestras por hora. Admite soluciones más sofisticadas: modelar picos de afluencia, escalar por tamaño de festival, dejar margen ante demanda inesperada o analizar sensibilidad.",
+        "cita": "los festivales de la temporada son de tamaños distintos, algunos más pequeños y otros más grandes que Epik"
+      },
+      "fecundidad": {
+        "puntaje": 2,
+        "justificacion": "Las distintas propuestas pueden compararse por costo, cobertura y tiempo de espera. Abren preguntas sobre márgenes de capacidad, efecto de la temperatura sobre la demanda o límites del modelo.",
+        "cita": "el grupo puede revisar si su propuesta habría evitado ese cierre"
+      },
+      "recursos": {
+        "puntaje": 1,
+        "justificacion": "Ningún material revela el modelo. Sin embargo, el tiempo que toma analizar una muestra es imprescindible y no aparece en R1 a R4, y es difícil de estimar con conocimiento cotidiano para estudiantes de S1. Lo mismo ocurre, en menor medida, con la duración de las jornadas. Por eso corresponde 1.",
+        "cita": "Pueden pedir información adicional."
+      }
+    },
+    "total": 23,
+    "mejoras": [
+      {
+        "criterio": "recursos",
+        "mejora_minima": "Agregar un recurso R5, disponible a solicitud, con el tiempo típico de análisis y entrega de resultado por muestra y el horario de apertura de un festival tipo. También sirve indicar que esa información puede buscarse en los informes públicos del servicio de Nueva Gales del Sur."
+      }
+    ]
+  },
+  "reproducibilidad": {
+    "agentes": {
+      "disenador": {
+        "modelo": "claude-sonnet-5-5",
+        "version_modelo": "claude-sonnet-5-5",
+        "costo_usd": 0.183442,
+        "version_prompt": "1.1"
+      },
+      "evaluador": {
+        "modelo": "claude-opus-5-5",
+        "version_modelo": "claude-opus-5-5",
+        "costo_usd": 0.239918,
+        "version_prompt": "1.3"
+      },
+      "filtro": {
+        "modelo": "claude-haiku-5-5",
+        "version_modelo": "claude-haiku-5-5",
+        "costo_usd": 0.000386,
+        "version_prompt": "1.0"
+      }
+    },
+    "version_prompt": {
+      "disenador": "1.1",
+      "evaluador": "1.3",
+      "filtro": "1.0"
+    },
+    "version_rubrica": "4.0",
+    "version_MAR03": "1.0",
+    "version_MED01": "1.8",
+    "diseno_simulador": null,
+    "fecha": "2026-12-15T07:08:01Z",
+    "costo_usd": 0.423746
+  }
+}

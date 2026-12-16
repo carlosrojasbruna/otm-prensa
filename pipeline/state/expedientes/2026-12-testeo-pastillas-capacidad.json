@@ -1,0 +1,514 @@
+{
+  "tarea_id": "2026-12-testeo-pastillas-capacidad",
+  "estado": "archivada",
+  "iteraciones": 1,
+  "artefactos": {
+    "tarea": {
+      "id": "2026-12-testeo-pastillas-capacidad",
+      "titulo": "¿Cuántos puestos de testeo necesita una temporada de festivales?",
+      "estado": "archivada",
+      "version": 1,
+      "fecha": "2026-12-15",
+      "noticia": {
+        "noticia_id": "2026-12-15-guardian-experts-say-sniffer-dogs-encourage-harmful",
+        "medio": "The Guardian",
+        "titulo": "Experts say sniffer dogs encourage harmful drug taking at festivals. NSW police is keeping them anyway",
+        "fecha": "2026-12-15",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/15/sydney-epik-festival-deaths-nsw-police-drug-sniffer-dogs-pill-testing-ntwnfb",
+        "resumen_propio": "Two young men died at a Sydney dance festival, renewing pressure on New South Wales to rethink police tactics. Experts argue that drug-sniffing dogs push attendees toward riskier drug use, yet police keep deploying them, now outside the venue, while the state's pill-testing trial stays limited and critics want community-based checking.",
+        "cifras_usadas": [
+          {
+            "valor": "33C",
+            "unidad": "grados Celsius",
+            "que_es": "temperatura máxima registrada el día del festival al llegar los asistentes",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 5"
+            }
+          },
+          {
+            "valor": 15,
+            "unidad": "festivales de música por año",
+            "que_es": "cantidad de festivales donde el gobierno se comprometió a ofrecer testeo gratuito de pastillas",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 12"
+            }
+          },
+          {
+            "valor": 127,
+            "unidad": "muestras de droga",
+            "que_es": "muestras analizadas por el servicio de testeo en el festival Epik",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 13"
+            }
+          },
+          {
+            "valor": "20,000",
+            "unidad": "personas",
+            "que_es": "asistentes al festival Epik durante la semana del evento",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 35"
+            }
+          }
+        ]
+      },
+      "nivel_principal": "S",
+      "variantes": {
+        "abajo": null,
+        "arriba": "S"
+      },
+      "area": "salud",
+      "contenidos_matematicos": [
+        "razones y tasas",
+        "proporcionalidad",
+        "estimación",
+        "modelo lineal"
+      ],
+      "tiempo_estimado": "2 sesiones de 90 min",
+      "estudiante": {
+        "enunciado_es": "Tras la muerte de dos jóvenes en el festival Epik, en Sídney, se discute cómo ampliar el análisis gratuito de pastillas que ofrece el gobierno de Nueva Gales del Sur, que se comprometió a ofrecerlo en 15 festivales de música por año. En Epik asistieron 20.000 personas durante la semana y el servicio examinó 127 muestras de droga. El día en que llegó el público la temperatura máxima fue de 33 grados Celsius. Una organización de salud comunitaria debe proponer cuántos puestos de análisis y cuántas horas de atención hacen falta para que quien quiera revisar su muestra pueda hacerlo sin esperar demasiado. ¿Qué equipo y qué horario propondrían para una temporada completa? Pueden pedir información adicional.",
+        "foto_descripcion": "Ícono de una carpa de atención con una mesa y una fila de personas esperando bajo el sol.",
+        "recursos_a_solicitud": [
+          {
+            "id": "R2",
+            "que_es": "Cómo llega la demanda durante la jornada",
+            "contenido": "Supuesto del escenario: la mayoría de las muestras llegan en las horas de mayor afluencia, de tarde y noche, y cada puesto atiende una muestra a la vez.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P2-RM",
+            "fuente": "supuesto del escenario"
+          },
+          {
+            "id": "R3",
+            "que_es": "Variación entre festivales",
+            "contenido": "Supuesto del escenario: los festivales de la temporada son de tamaños distintos, algunos más pequeños y otros más grandes que Epik, y el servicio solo funciona mientras el festival está abierto.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P2-RM",
+            "fuente": "supuesto del escenario"
+          },
+          {
+            "id": "R4",
+            "que_es": "Experiencia de un festival posterior",
+            "contenido": "Supuesto del escenario: en un festival posterior de la temporada, el servicio cerró la fila antes de terminar la jornada porque llegó más gente de la prevista; el grupo puede revisar si su propuesta habría evitado ese cierre.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P6-VAL",
+            "fuente": "supuesto del escenario"
+          }
+        ]
+      },
+      "variantes_detalle": {
+        "abajo": null,
+        "arriba": {
+          "tramo": "S2",
+          "cambios": "Se pide considerar que el tamaño de los festivales varía y que la tasa de uso puede crecer con la confianza en el servicio, con un análisis de qué pasa si cambian la tasa y el tiempo por muestra, y un modelo simple de espera en la fila en horas punta."
+        }
+      },
+      "recursos_de_entrada": [
+        {
+          "id": "R1",
+          "que_es": "Resumen de los datos que el grupo recibe de entrada",
+          "contenido": "Festivales con análisis gratuito comprometidos: 15 por año. Asistentes a Epik: 20.000 personas. Muestras analizadas en Epik: 127. Temperatura máxima el día de llegada del público: 33 grados Celsius.",
+          "disponibilidad": "de_entrada",
+          "fase": "P1-MRS",
+          "fuente": "noticia, párrafos 5, 12, 13 y 35"
+        }
+      ],
+      "mapa_ciclo": {
+        "P1-MRS": {
+          "decision": "Entender qué significa suficiente capacidad: que nadie quede sin atender por falta de puestos u horas.",
+          "evidencia": "El grupo explicita la pregunta y qué magnitudes necesita (muestras, tiempo, puestos, horas).",
+          "bloqueo_probable": "B12"
+        },
+        "P2-RM": {
+          "decision": "Decidir qué datos usar (127, 20.000, 15) y estimar lo que falta: tiempo por muestra, horas abiertas, concentración en horas punta.",
+          "evidencia": "Lista de supuestos y tarjetas pedidas (R2, R3).",
+          "bloqueo_probable": "B23"
+        },
+        "P3-MM": {
+          "decision": "Escribir una tasa de uso (muestras por asistente) y una relación entre muestras, tiempo por muestra, horas y puestos.",
+          "evidencia": "Fórmulas o esquema con variables definidas.",
+          "bloqueo_probable": "B34"
+        },
+        "P4-WM": {
+          "decision": "Calcular muestras por temporada, carga por hora, incluyendo hora punta, y número de puestos.",
+          "evidencia": "Cálculos con razones y proporcionalidad y una tabla de resultados.",
+          "bloqueo_probable": "B45"
+        },
+        "P5-INT": {
+          "decision": "Traducir el resultado a un equipo y horario concretos, e interpretar qué significa en un día de calor.",
+          "evidencia": "Propuesta escrita con número de puestos, personas y horas.",
+          "bloqueo_probable": "B56"
+        },
+        "P6-VAL": {
+          "decision": "Probar la propuesta con el caso del festival posterior donde la fila se cerró antes de tiempo y variar los supuestos.",
+          "evidencia": "Revisión de si la capacidad propuesta habría bastado y cómo cambia con otros valores.",
+          "bloqueo_probable": "B67"
+        },
+        "P7-EXP": {
+          "decision": "Presentar la propuesta con justificación, supuestos y puntos de incertidumbre.",
+          "evidencia": "Informe breve con tabla de escenarios.",
+          "bloqueo_probable": null
+        }
+      },
+      "task_space": {
+        "required_assumptions": [
+          "La tasa de uso del servicio (muestras por asistente) de Epik se mantiene en los demás festivales de tamaño similar.",
+          "El tiempo de análisis por muestra, definido por el grupo, es razonable y constante.",
+          "Cada festival tiene una duración y horas de atención definidas por el grupo.",
+          "La demanda se concentra en horas punta, con un factor definido por el grupo."
+        ],
+        "reference_solution": {
+          "steps": "1) Tasa de uso en Epik = 127 / 20.000, aproximadamente 0,635 %. 2) Si los demás festivales son de tamaño similar, muestras por temporada = 15 por 127 = 1.905. 3) Estimar el tiempo por muestra, por ejemplo veinte minutos, y las horas de atención por festival, por ejemplo cuatro días de ocho horas. 4) Carga media = 127 / 32, aproximadamente 4 muestras por hora, es decir, poco más de un puesto en promedio. 5) Considerar horas punta, por ejemplo el triple de la media: 12 muestras por hora por veinte minutos, que requiere 4 puestos. 6) Proponer equipo y horario, y ajustar por tamaño del festival. 7) Validar contra el caso del festival posterior.",
+          "result": "Aproximadamente 1.905 muestras por temporada; para un festival tipo Epik, entre 3 y 5 puestos con unas 30 a 40 horas de atención, según el tiempo por muestra y la concentración en horas punta.",
+          "acceptable_range": "Entre 2 y 6 puestos por festival con tiempo por muestra entre diez y treinta minutos y factor de hora punta entre dos y cuatro; entre 1.500 y 2.500 muestras por temporada si el tamaño de los festivales varía de forma moderada. Cualquier propuesta con supuestos explícitos y coherentes es aceptable."
+        },
+        "routes": [
+          {
+            "id": "R1",
+            "nombre": "Tasa de uso escalada",
+            "nivel": "S1",
+            "modelo": "Muestras por festival = 0,00635 por asistentes; por temporada = 15 por 127; horas de puesto = muestras por tiempo por muestra.",
+            "resultado": "Aproximadamente 1.905 muestras por temporada y unas 635 horas de puesto con veinte minutos por muestra."
+          },
+          {
+            "id": "R2",
+            "nombre": "Carga por hora y puestos",
+            "nivel": "S1",
+            "modelo": "Muestras por hora = muestras / horas abiertas; puestos = muestras por hora por tiempo por muestra, con factor de hora punta.",
+            "resultado": "Entre 3 y 5 puestos por festival tipo Epik."
+          },
+          {
+            "id": "R3",
+            "nombre": "Sensibilidad a tasa de uso y tamaño",
+            "nivel": "S2",
+            "modelo": "Muestras = tasa por asistentes, con tasa entre 0,6 % y 2 % y asistentes variables; recalcular puestos para cada escenario.",
+            "resultado": "Rango de puestos entre 2 y 8 según escenario; la propuesta debe ser flexible."
+          },
+          {
+            "id": "R4",
+            "nombre": "Modelo de espera en fila",
+            "nivel": "U",
+            "modelo": "Cola simple con tasa de llegada en horas punta y tasa de servicio por puesto; se busca que la tasa de servicio supere la de llegada.",
+            "resultado": "Puestos suficientes para que la fila no crezca en horas punta; mayor al promedio simple."
+          }
+        ],
+        "modelo_inadecuado": {
+          "id": "R5",
+          "por_que_falla": "Suponer que los 20.000 asistentes usarán el servicio, y multiplicar por 15 festivales, genera una capacidad enormemente sobredimensionada. Ignora que en Epik solo una pequeña fracción (127 de 20.000) usó el servicio y que la demanda depende de la tasa de uso y no del total de asistentes."
+        },
+        "validation_evidence": "Tras proponer el equipo y el horario, el grupo recibe la tarjeta R4: en un festival posterior el servicio cerró la fila antes de tiempo porque llegó más gente de la prevista. Evidencia independiente, no usada para construir el modelo: el grupo revisa si su capacidad habría sido suficiente y cuánto margen tendría ante una demanda mayor.",
+        "agent_visibility": {
+          "students": [
+            "enunciado_es",
+            "foto_descripcion",
+            "recursos_a_solicitud"
+          ],
+          "coder": [
+            "enunciado_es",
+            "task_space"
+          ],
+          "guide": [
+            "all"
+          ]
+        }
+      },
+      "rubrica_rub01": {
+        "total": 23,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 2,
+          "nivel": 2,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 1
+        }
+      },
+      "rubrica_rub02": {
+        "P": null,
+        "S": null,
+        "U": null
+      },
+      "modelo_y_prompt": {
+        "diseñador": "claude-sonnet-5-5",
+        "version_prompt": "1.1",
+        "version_rubrica": "4.0"
+      },
+      "sub_tramo": "S1"
+    },
+    "noticia": {
+      "id": "2026-12-15-guardian-experts-say-sniffer-dogs-encourage-harmful",
+      "medio_id": "guardian",
+      "medio": "The Guardian",
+      "idioma": "en",
+      "titulo": "Experts say sniffer dogs encourage harmful drug taking at festivals. NSW police is keeping them anyway",
+      "fecha": "2026-12-15",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/sydney-epik-festival-deaths-nsw-police-drug-sniffer-dogs-pill-testing-ntwnfb",
+      "area": "salud",
+      "resumen_propio": "Two young men died at a Sydney dance festival, renewing pressure on New South Wales to rethink police tactics. Experts argue that drug-sniffing dogs push attendees toward riskier drug use, yet police keep deploying them, now outside the venue, while the state's pill-testing trial stays limited and critics want community-based checking.",
+      "cifras": [
+        {
+          "valor": "33C",
+          "unidad": "grados Celsius",
+          "que_es": "temperatura máxima registrada el día del festival al llegar los asistentes",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 5"
+          }
+        },
+        {
+          "valor": 15,
+          "unidad": "festivales de música por año",
+          "que_es": "cantidad de festivales donde el gobierno se comprometió a ofrecer testeo gratuito de pastillas",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 12"
+          }
+        },
+        {
+          "valor": 127,
+          "unidad": "muestras de droga",
+          "que_es": "muestras analizadas por el servicio de testeo en el festival Epik",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 13"
+          }
+        },
+        {
+          "valor": "30%",
+          "unidad": "precisión",
+          "que_es": "exactitud de los perros detectores de drogas según la policía, citada en un tribunal",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 14"
+          }
+        },
+        {
+          "valor": 11,
+          "unidad": "personas",
+          "que_es": "personas acusadas por posesión de una droga prohibida en el festival Epik",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 16"
+          }
+        },
+        {
+          "valor": "20,000",
+          "unidad": "personas",
+          "que_es": "asistentes al festival Epik durante la semana del evento",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 35"
+          }
+        },
+        {
+          "valor": "22 y 27",
+          "unidad": "años",
+          "que_es": "edades de los dos hombres que murieron en el festival Epik",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 10"
+          }
+        },
+        {
+          "valor": 18,
+          "unidad": "años",
+          "que_es": "edad de Jetson, hijo de John Gordon, que murió en 2022 tras consumir medicamento falsificado",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 37"
+          }
+        }
+      ],
+      "recuperada_en": "2026-12-15T06:42:21Z",
+      "filtro": {
+        "version_rubrica": "4.0",
+        "puntajes": {
+          "genuino": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "validacion": 2
+        },
+        "total": 10,
+        "pasa": true,
+        "justificacion": "Noticia con pregunta real sobre políticas de control de drogas, cifras auténticas y posibilidad de contraste con datos futuros. Los supuestos sobre riesgo y eficacia exigen decisiones de modelación. Potencial alto para una tarea de modelamiento."
+      }
+    },
+    "evaluacion": {
+      "tarea_id": "2026-12-testeo-pastillas-capacidad",
+      "fecha": "2026-12-15T07:08:01Z",
+      "rub01": {
+        "version_rubrica": "4.0",
+        "criterios": {
+          "genuino": {
+            "puntaje": 2,
+            "justificacion": "La situación plantea una necesidad real de planificación. No entrega regla, fórmula ni modelo para calcular puestos u horarios.",
+            "cita": "Una organización de salud comunitaria debe proponer cuántos puestos de análisis y cuántas horas de atención hacen falta"
+          },
+          "abierta": {
+            "puntaje": 2,
+            "justificacion": "La pregunta admite varias propuestas defendibles según cómo se modele la demanda y qué se entienda por «sin esperar demasiado». No prescribe procedimiento y ningún recurso encauza hacia una ruta única.",
+            "cita": "¿Qué equipo y qué horario propondrían para una temporada completa? Pueden pedir información adicional."
+          },
+          "decisiones": {
+            "puntaje": 2,
+            "justificacion": "Resolver exige varias decisiones: definir una espera aceptable, suponer la duración de cada análisis, estimar la demanda por hora y por festival, y descartar datos poco pertinentes como la temperatura. También pueden solicitar información.",
+            "cita": "para que quien quiera revisar su muestra pueda hacerlo sin esperar demasiado"
+          },
+          "realismo": {
+            "puntaje": 2,
+            "justificacion": "Es un problema real de política pública, discutido fuera de la escuela. El encuadre no se percibe forzado para insertar un cálculo.",
+            "cita": "se discute cómo ampliar el análisis gratuito de pastillas que ofrece el gobierno de Nueva Gales del Sur"
+          },
+          "autenticidad": {
+            "puntaje": 2,
+            "justificacion": "El hecho noticioso y sus cifras (asistentes, muestras, compromiso de 15 festivales) provienen de una situación real. Son el núcleo de los datos de la tarea, por lo que el componente auténtico está integrado de manera sustantiva.",
+            "cita": "En Epik asistieron 20.000 personas durante la semana y el servicio examinó 127 muestras de droga."
+          },
+          "contexto": {
+            "puntaje": 2,
+            "justificacion": "El contexto condiciona el modelo: picos de demanda, tamaños distintos de festivales y horario de apertura. También es necesario para juzgar si la espera es aceptable y si la propuesta habría evitado el cierre de la fila.",
+            "cita": "la mayoría de las muestras llegan en las horas de mayor afluencia, de tarde y noche"
+          },
+          "ciclo": {
+            "puntaje": 2,
+            "justificacion": "Responder obliga a comprender la situación, simplificar la demanda, matematizarla con tasas, calcular y volver al contexto para proponer y juzgar. Los supuestos de R2 y R3 son parciales y se entregan solo a solicitud, así que no dejan hecha la estructuración.",
+            "cita": "¿Qué equipo y qué horario propondrían para una temporada completa?"
+          },
+          "validacion": {
+            "puntaje": 2,
+            "justificacion": "R4 ofrece un caso nuevo, no usado en la construcción, para contrastar la capacidad propuesta. Además existen informes públicos del servicio. Hubo duda porque R4 es cualitativo, pero funciona como restricción contextual independiente.",
+            "cita": "el servicio cerró la fila antes de terminar la jornada porque llegó más gente de la prevista; el grupo puede revisar si su propuesta habría …"
+          },
+          "nivel": {
+            "puntaje": 2,
+            "justificacion": "La matemática requerida (razones, tasas, promedios, escalamiento proporcional) corresponde a las herramientas de S1. El contexto es comprensible y pertinente para adolescentes como tema de salud pública.",
+            "cita": "cuántos puestos de análisis y cuántas horas de atención hacen falta"
+          },
+          "autodiferenciacion": {
+            "puntaje": 2,
+            "justificacion": "Se puede entrar con un cálculo elemental de muestras por hora. Admite soluciones más sofisticadas: modelar picos de afluencia, escalar por tamaño de festival, dejar margen ante demanda inesperada o analizar sensibilidad.",
+            "cita": "los festivales de la temporada son de tamaños distintos, algunos más pequeños y otros más grandes que Epik"
+          },
+          "fecundidad": {
+            "puntaje": 2,
+            "justificacion": "Las distintas propuestas pueden compararse por costo, cobertura y tiempo de espera. Abren preguntas sobre márgenes de capacidad, efecto de la temperatura sobre la demanda o límites del modelo.",
+            "cita": "el grupo puede revisar si su propuesta habría evitado ese cierre"
+          },
+          "recursos": {
+            "puntaje": 1,
+            "justificacion": "Ningún material revela el modelo. Sin embargo, el tiempo que toma analizar una muestra es imprescindible y no aparece en R1 a R4, y es difícil de estimar con conocimiento cotidiano para estudiantes de S1. Lo mismo ocurre, en menor medida, con la duración de las jornadas. Por eso corresponde 1.",
+            "cita": "Pueden pedir información adicional."
+          }
+        },
+        "total": 23,
+        "mejoras": [
+          {
+            "criterio": "recursos",
+            "mejora_minima": "Agregar un recurso R5, disponible a solicitud, con el tiempo típico de análisis y entrega de resultado por muestra y el horario de apertura de un festival tipo. También sirve indicar que esa información puede buscarse en los informes públicos del servicio de Nueva Gales del Sur."
+          }
+        ]
+      },
+      "reproducibilidad": {
+        "agentes": {
+          "disenador": {
+            "modelo": "claude-sonnet-5-5",
+            "version_modelo": "claude-sonnet-5-5",
+            "costo_usd": 0.183442,
+            "version_prompt": "1.1"
+          },
+          "evaluador": {
+            "modelo": "claude-opus-5-5",
+            "version_modelo": "claude-opus-5-5",
+            "costo_usd": 0.239918,
+            "version_prompt": "1.3"
+          },
+          "filtro": {
+            "modelo": "claude-haiku-5-5",
+            "version_modelo": "claude-haiku-5-5",
+            "costo_usd": 0.000386,
+            "version_prompt": "1.0"
+          }
+        },
+        "version_prompt": {
+          "disenador": "1.1",
+          "evaluador": "1.3",
+          "filtro": "1.0"
+        },
+        "version_rubrica": "4.0",
+        "version_MAR03": "1.0",
+        "version_MED01": "1.8",
+        "diseno_simulador": null,
+        "fecha": "2026-12-15T07:08:01Z",
+        "costo_usd": 0.423746
+      }
+    }
+  },
+  "historial": [
+    {
+      "fecha": "2026-12-15T07:04:11+00:00",
+      "de": null,
+      "a": "borrador"
+    },
+    {
+      "fecha": "2026-12-15T07:08:01+00:00",
+      "de": "borrador",
+      "a": "evaluada",
+      "iteracion": 1,
+      "rub01_total": 23
+    },
+    {
+      "fecha": "2026-12-15T07:08:02+00:00",
+      "de": "evaluada",
+      "a": "archivada",
+      "motivo": "candidato no elegido: RUB01 23/24 frente a 24/24 de 2026-12-perros-detectores-festival (2 candidatos por noticia; se sigue con el mejor)"
+    }
+  ],
+  "marcas": {
+    "ciclo_id": "ciclo_20261215T064221811075Z",
+    "noticia_id": "2026-12-15-guardian-experts-say-sniffer-dogs-encourage-harmful",
+    "nivel_objetivo": "S",
+    "agentes": {
+      "disenador": {
+        "modelo": "claude-sonnet-5-5",
+        "versiones_modelo": [
+          "claude-sonnet-5-5"
+        ],
+        "costo_usd": 0.183442,
+        "llamadas": 1
+      },
+      "filtro": {
+        "modelo": "claude-haiku-5-5",
+        "versiones_modelo": [
+          "claude-haiku-5-5"
+        ],
+        "costo_usd": 0.000386,
+        "llamadas": 1
+      },
+      "evaluador": {
+        "modelo": "claude-opus-5-5",
+        "versiones_modelo": [
+          "claude-opus-5-5"
+        ],
+        "costo_usd": 0.239918,
+        "llamadas": 3
+      }
+    },
+    "costos_compartidos": [
+      "disenador",
+      "filtro"
+    ],
+    "version_MAR03": "1.0",
+    "evaluacion_inestable": false,
+    "evaluacion_rango_total": 1,
+    "evaluacion_corridas": "pipeline/state/trabajo/2026-12-testeo-pastillas-capacidad/evaluacion_corridas.json"
+  }
+}

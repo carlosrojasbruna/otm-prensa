@@ -1,0 +1,304 @@
+{
+  "tarea_id": "2026-12-testeo-pastillas-capacidad",
+  "evaluaciones": [
+    {
+      "iteracion": 1,
+      "version_tarea": 1,
+      "fecha": "2026-12-15T07:08:01Z",
+      "modelo": "claude-opus-5-5",
+      "version_prompt": "1.3",
+      "version_rubrica": "4.0",
+      "corridas": [
+        {
+          "n": 1,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La situación plantea una necesidad real de planificación. No entrega regla, fórmula ni modelo para calcular puestos u horarios.",
+                "cita": "Una organización de salud comunitaria debe proponer cuántos puestos de análisis y cuántas horas de atención hacen falta"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta admite varias propuestas defendibles según cómo se modele la demanda y qué se entienda por «sin esperar demasiado». No prescribe procedimiento y ningún recurso encauza hacia una ruta única.",
+                "cita": "¿Qué equipo y qué horario propondrían para una temporada completa? Pueden pedir información adicional."
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige varias decisiones: definir una espera aceptable, suponer la duración de cada análisis, estimar la demanda por hora y por festival, y descartar datos poco pertinentes como la temperatura. También pueden solicitar información.",
+                "cita": "para que quien quiera revisar su muestra pueda hacerlo sin esperar demasiado"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Es un problema real de política pública, discutido fuera de la escuela. El encuadre no se percibe forzado para insertar un cálculo.",
+                "cita": "se discute cómo ampliar el análisis gratuito de pastillas que ofrece el gobierno de Nueva Gales del Sur"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "El hecho noticioso y sus cifras (asistentes, muestras, compromiso de 15 festivales) provienen de una situación real. Son el núcleo de los datos de la tarea, por lo que el componente auténtico está integrado de manera sustantiva.",
+                "cita": "En Epik asistieron 20.000 personas durante la semana y el servicio examinó 127 muestras de droga."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona el modelo: picos de demanda, tamaños distintos de festivales y horario de apertura. También es necesario para juzgar si la espera es aceptable y si la propuesta habría evitado el cierre de la fila.",
+                "cita": "la mayoría de las muestras llegan en las horas de mayor afluencia, de tarde y noche"
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a comprender la situación, simplificar la demanda, matematizarla con tasas, calcular y volver al contexto para proponer y juzgar. Los supuestos de R2 y R3 son parciales y se entregan solo a solicitud, así que no dejan hecha la estructuración.",
+                "cita": "¿Qué equipo y qué horario propondrían para una temporada completa?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "R4 ofrece un caso nuevo, no usado en la construcción, para contrastar la capacidad propuesta. Además existen informes públicos del servicio. Hubo duda porque R4 es cualitativo, pero funciona como restricción contextual independiente.",
+                "cita": "el servicio cerró la fila antes de terminar la jornada porque llegó más gente de la prevista; el grupo puede revisar si su propuesta habría …"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "La matemática requerida (razones, tasas, promedios, escalamiento proporcional) corresponde a las herramientas de S1. El contexto es comprensible y pertinente para adolescentes como tema de salud pública.",
+                "cita": "cuántos puestos de análisis y cuántas horas de atención hacen falta"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Se puede entrar con un cálculo elemental de muestras por hora. Admite soluciones más sofisticadas: modelar picos de afluencia, escalar por tamaño de festival, dejar margen ante demanda inesperada o analizar sensibilidad.",
+                "cita": "los festivales de la temporada son de tamaños distintos, algunos más pequeños y otros más grandes que Epik"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Las distintas propuestas pueden compararse por costo, cobertura y tiempo de espera. Abren preguntas sobre márgenes de capacidad, efecto de la temperatura sobre la demanda o límites del modelo.",
+                "cita": "el grupo puede revisar si su propuesta habría evitado ese cierre"
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "Ningún material revela el modelo. Sin embargo, el tiempo que toma analizar una muestra es imprescindible y no aparece en R1 a R4, y es difícil de estimar con conocimiento cotidiano para estudiantes de S1. Lo mismo ocurre, en menor medida, con la duración de las jornadas. Por eso corresponde 1.",
+                "cita": "Pueden pedir información adicional."
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Agregar un recurso R5, disponible a solicitud, con el tiempo típico de análisis y entrega de resultado por muestra y el horario de apertura de un festival tipo. También sirve indicar que esa información puede buscarse en los informes públicos del servicio de Nueva Gales del Sur."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011Ci364UWvHUFP9RNfqN5Gq",
+            "fecha": "2026-12-15T07:06:52+00:00",
+            "intentos": 1,
+            "costo_usd": 0.076466,
+            "avisos": [
+              "cita_recortada_25:validacion"
+            ]
+          }
+        },
+        {
+          "n": 2,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La situación plantea una necesidad real de dimensionar un servicio y no entrega una regla ni un modelo para calcular puestos u horas; el grupo debe construirlo.",
+                "cita": "Una organización de salud comunitaria debe proponer cuántos puestos de análisis y cuántas horas de atención hacen falta"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta pide una propuesta y no prescribe el procedimiento. Admite varios modelos defendibles: tasa promedio, picos de demanda o escalamiento por tamaño de festival.",
+                "cita": "¿Qué equipo y qué horario propondrían para una temporada completa?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Para resolver hay que definir qué es una espera aceptable y estimar el tiempo por análisis y la distribución horaria. También hay que decidir qué datos usar (la temperatura puede ser irrelevante) y pedir información.",
+                "cita": "para que quien quiera revisar su muestra pueda hacerlo sin esperar demasiado"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Es un problema de planificación de un servicio público real y claramente plausible fuera de la escuela.",
+                "cita": "se discute cómo ampliar el análisis gratuito de pastillas que ofrece el gobierno de Nueva Gales del Sur"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "El tema (una política real de análisis de drogas tras un hecho noticioso) y sus cifras son el núcleo de la tarea, aunque no se cita una fuente formal. Los recursos R2-R4 sí son supuestos construidos.",
+                "cita": "Tras la muerte de dos jóvenes en el festival Epik, en Sídney"
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona las decisiones (picos, horario de apertura, tamaños de festival) y es necesario para interpretar la propuesta y contrastarla con el cierre de fila de R4.",
+                "cita": "la mayoría de las muestras llegan en las horas de mayor afluencia, de tarde y noche"
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Resolver obliga a comprender la situación, simplificar (supuestos de demanda y de atención), matematizar con tasas, calcular y volver al contexto para juzgar la propuesta. Los supuestos de R2-R3 solo se entregan a solicitud, así que no dejan hecha la fase de simplificación.",
+                "cita": "Pueden pedir información adicional."
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "R4 ofrece un caso nuevo, no usado en la construcción del modelo, contra el cual contrastarlo. Además existen datos públicos de festivales posteriores.",
+                "cita": "el grupo puede revisar si su propuesta habría evitado ese cierre"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "La matemática requerida (razones, tasas, proporcionalidad) está al alcance de S1. El tema de salud y prevención es comprensible y pertinente para adolescentes.",
+                "cita": "En Epik asistieron 20.000 personas durante la semana y el servicio examinó 127 muestras de droga."
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Se puede entrar con un cálculo elemental de muestras por hora y por puesto. A la vez, la tarea admite soluciones más sofisticadas con picos horarios, escalamiento por tamaño y márgenes ante sobredemanda.",
+                "cita": "los festivales de la temporada son de tamaños distintos, algunos más pequeños y otros más grandes que Epik"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Las propuestas pueden compararse entre sí y abren preguntas sustantivas: costos, robustez ante sobredemanda, efecto del calor y escalamiento a festivales de distinto tamaño.",
+                "cita": "en un festival posterior de la temporada, el servicio cerró la fila antes de terminar la jornada porque llegó más gente de la prevista"
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "Un dato imprescindible, el tiempo que toma analizar una muestra, no se entrega ni está entre los recursos a solicitud, y es difícil de estimar para S1. Tampoco se precisa cuántos días u horas abrió Epik.",
+                "cita": "cada puesto atiende una muestra a la vez."
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Agregar un recurso a solicitud con el tiempo aproximado que demora analizar una muestra y los días y horas de apertura de Epik, sin indicar cómo combinarlos."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011Ci366pjedhkEd11J8rKHV",
+            "fecha": "2026-12-15T07:07:21+00:00",
+            "intentos": 1,
+            "costo_usd": 0.069206,
+            "avisos": []
+          }
+        },
+        {
+          "n": 3,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La situación plantea una necesidad real de planificación. No se entrega ninguna regla ni relación entre muestras, puestos y horas; R2 solo describe el escenario sin fijar el modelo.",
+                "cita": "Una organización de salud comunitaria debe proponer cuántos puestos de análisis y cuántas horas de atención hacen falta"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe procedimiento. Admite varios modelos defendibles: una tasa de muestras por asistente, la capacidad en horas punta o escenarios según el tamaño del festival, cada uno con criterios distintos de espera aceptable.",
+                "cita": "¿Qué equipo y qué horario propondrían para una temporada completa? Pueden pedir información adicional."
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Hay que decidir qué es esperar demasiado y estimar el tiempo por análisis, la concentración horaria y el tamaño de los demás festivales. También hay que seleccionar datos pertinentes y descartar otros, como la temperatura.",
+                "cita": "para que quien quiera revisar su muestra pueda hacerlo sin esperar demasiado"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Es una situación real de política de salud pública: dimensionar un servicio de análisis en festivales. Es plausible fuera de la escuela y no un encuadre forzado.",
+                "cita": "Tras la muerte de dos jóvenes en el festival Epik, en Sídney, se discute cómo ampliar el análisis gratuito de pastillas"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos de un hecho periodístico real (asistencia, muestras, compromiso de 15 festivales) son el núcleo de la tarea. Quedan integrados de manera sustantiva y no fueron creados para enseñar.",
+                "cita": "En Epik asistieron 20.000 personas durante la semana y el servicio examinó 127 muestras de droga."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona las decisiones: horas punta, horario del festival, tamaños distintos y espera tolerable. También es necesario para interpretar la propuesta y validarla con el cierre de la fila descrito en R4.",
+                "cita": "el servicio solo funciona mientras el festival está abierto"
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a comprender el servicio y a simplificar la demanda y la atención. Luego hay que matematizar tasas y capacidad, calcular, y volver a juzgar la propuesta frente a la espera y la temporada; ninguna fase viene hecha.",
+                "cita": "¿Qué equipo y qué horario propondrían para una temporada completa?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "R4 ofrece un caso nuevo, no usado en la construcción, para contrastar el modelo. Existen además restricciones del contexto y datos públicos sobre servicios de análisis; la duda está en que R4 es cualitativo, pero se trata de evidencia independiente.",
+                "cita": "el servicio cerró la fila antes de terminar la jornada porque llegó más gente de la prevista; el grupo puede revisar si su propuesta habría …"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "La matemática requerida (razones, tasas, proporcionalidad y modelos lineales de capacidad) está dentro de las herramientas de S1. El contexto de salud juvenil es comprensible y pertinente para adolescentes.",
+                "cita": "En Epik asistieron 20.000 personas durante la semana y el servicio examinó 127 muestras de droga."
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Se puede entrar con una proporción simple de muestras por asistente escalada a 15 festivales. La tarea admite soluciones más sofisticadas, como la concentración horaria, tamaños variables, el aumento de la demanda y la sensibilidad al tiempo por análisis.",
+                "cita": "los festivales de la temporada son de tamaños distintos, algunos más pequeños y otros más grandes que Epik"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Las propuestas pueden compararse según cómo cada grupo definió la espera y la demanda. Abren preguntas sobre el crecimiento de la demanda al ampliarse el servicio, sobre el efecto del calor y sobre los límites del modelo.",
+                "cita": "el grupo puede revisar si su propuesta habría evitado ese cierre"
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "Los recursos a solicitud describen el escenario sin revelar la regla de solución. El tiempo por análisis y los tamaños de los festivales pueden estimarse como supuestos o encontrarse con una búsqueda simple, y la tarea permite pedir información.",
+                "cita": "Supuesto del escenario: la mayoría de las muestras llegan en las horas de mayor afluencia, de tarde y noche, y cada puesto atiende una muestra …"
+              }
+            },
+            "total": 24,
+            "mejoras": []
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011Ci368ws5eWQoypFHxqyH8",
+            "fecha": "2026-12-15T07:08:01+00:00",
+            "intentos": 1,
+            "costo_usd": 0.094246,
+            "avisos": [
+              "cita_recortada_25:validacion",
+              "cita_recortada_25:recursos"
+            ]
+          }
+        }
+      ],
+      "totales": [
+        23,
+        23,
+        24
+      ],
+      "rango_total": 1,
+      "rango_inestable": 4,
+      "evaluacion_inestable": false,
+      "mediana": {
+        "regla": "mediana por criterio (n par: mediana inferior)",
+        "total": 23,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 2,
+          "nivel": 2,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 1
+        },
+        "corrida_fuente": {
+          "genuino": 1,
+          "abierta": 1,
+          "decisiones": 1,
+          "realismo": 1,
+          "autenticidad": 1,
+          "contexto": 1,
+          "ciclo": 1,
+          "validacion": 1,
+          "nivel": 1,
+          "autodiferenciacion": 1,
+          "fecundidad": 1,
+          "recursos": 1
+        }
+      }
+    }
+  ]
+}
