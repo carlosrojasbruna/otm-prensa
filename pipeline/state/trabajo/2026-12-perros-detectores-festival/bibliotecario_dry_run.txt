@@ -1,0 +1,29 @@
+# DRY-RUN: no se escribe ningún archivo ni se ejecuta ningún comando
+# tarea 2026-12-perros-detectores-festival v1 -> tareas/2026-12/perros-detectores-festival/
+#   escribiría tareas/2026-12/perros-detectores-festival/tarea_v1.0_2026-12-16.json
+#   escribiría tareas/2026-12/perros-detectores-festival/tarea_v1.0_2026-12-16.md
+#   escribiría tareas/2026-12/perros-detectores-festival/guia_v1.0_2026-12-16.json
+#   escribiría tareas/2026-12/perros-detectores-festival/guia_v1.0_2026-12-16.md
+#   escribiría tareas/2026-12/perros-detectores-festival/evaluacion_v1.0_2026-12-16.json
+#   escribiría tareas/2026-12/perros-detectores-festival/trazas_v1.0_2026-12-16.json
+#   actualizaría tareas/catalogo.json (21 tarea(s); valida contra `catalogo`)
+#   el commit del catálogo es el real tras el primer commit (aquí 0000000)
+$ git switch -c tareas/semana-2026-W51
+$ git add -- tareas/2026-12/perros-detectores-festival/
+$ git commit -m 'tareas: publica 2026-12-perros-detectores-festival v1'
+$ git add -- tareas/catalogo.json
+$ git commit -m 'tareas: catálogo: 2026-12-perros-detectores-festival v1'
+$ git push -u origin tareas/semana-2026-W51
+$ gh pr create --base main --head tareas/semana-2026-W51 --title 'Tareas de la semana 2026-W51' --body '<cuerpo del PR, ver abajo>'
+# cuerpo del PR:
+#   ## Tareas incluidas
+#   
+#   - `2026-12-perros-detectores-festival` v1 · nivel S · RUB01 24/24
+#     - Noticia: The Guardian, «Experts say sniffer dogs encourage harmful drug taking at festivals. NSW police is keeping them anyway», 2026-12-15, https://www.theguardian.com/australia-news/2026/dec/15/sydney-epik-festival-deaths-nsw-police-drug-sniffer-dogs-pill-testing-ntwnfb
+#   
+#   ## Revisión (GOB01 §2)
+#   - [ ] Quien revisó la guía aprueba el merge.
+#   - [ ] Cifras con localizador; ningún texto literal de noticia > 25 palabras.
+#   - [ ] Productos bajo CC BY-NC-SA 4.0.
+#   
+#   Generado por el agente bibliotecario (script determinista).

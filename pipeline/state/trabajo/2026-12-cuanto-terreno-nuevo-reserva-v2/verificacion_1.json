@@ -1,0 +1,84 @@
+{
+  "tarea_id": "2026-12-cuanto-terreno-nuevo-reserva-v2",
+  "aprobado": true,
+  "estado_destino": "verificada",
+  "hallazgos": [
+    {
+      "invariante": "notebook",
+      "severidad": "advertencia",
+      "ubicacion": "guia.materiales.notebook",
+      "descripcion": "notebook escenarios.ipynb no encontrado: ",
+      "origen": "codigo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "tarea.task_space.acceptable_range y guia.analisis_a_priori.rango_aceptable",
+      "descripcion": "El terreno nuevo es 202 hectáreas (dato fijo). — La fuente da la superficie final como aproximada (unas 280 ha). Por eso 202 ha es una diferencia aproximada y no un dato fijo. El cálculo 280 − 78 = 202 es correcto; lo que sobreinterpreta es la redacción.",
+      "origen": "modelo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "tarea.estudiante.enunciado_es",
+      "descripcion": "Reserva donde viven aves y otros animales y la gente sale a pasear; tendrá 280 hectáreas. — La fuente solo habla de un sitio de vida silvestre con mejores accesos para caminar y pedalear previstos a futuro. Que hoy la gente pasee allí es un detalle no respaldado. Además, las 280 ha se presentan como exactas cuando la fuente dice «unas».",
+      "origen": "modelo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "guia.escenarios[E3].bloqueos[B34].como_se_destrabo",
+      "descripcion": "La corrida termina por límite de turnos sin que se haga la medición. — La traza N1_AA_r1 registra dos bloqueos B34 sin resolver (turnos 19-24 y 28-30), pero no indica que la corrida terminara por límite de turnos. Además, el escenario fusiona los dos bloqueos en uno.",
+      "origen": "modelo"
+    }
+  ],
+  "cifras_contrastadas": [
+    {
+      "indice": 0,
+      "que_es": "Superficie actual de la reserva Paxton Pits antes de la ampliación",
+      "valor_tarea": "78 hectares",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 3"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "78 hectares",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 3 de la noticia; modelo: Coincide en valor, unidad y significado: superficie actual antes de la ampliación (párrafo 3)."
+    },
+    {
+      "indice": 1,
+      "que_es": "Superficie prevista de la reserva tras la ampliación",
+      "valor_tarea": 280,
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 3"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": 280,
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 3 de la noticia; modelo: Coincide en valor, unidad y significado: superficie total prevista tras la ampliación. La fuente la da como aproximada."
+    }
+  ],
+  "notebook": {
+    "estado": "no_encontrado",
+    "ruta": "escenarios.ipynb",
+    "salida_resumen": ""
+  },
+  "meta": {
+    "agente": "verificador",
+    "version_prompt": "1.1",
+    "modelo": "claude-opus-5-5",
+    "request_id": "req_011Ci5QpbC6DkicXJeFMKwW9",
+    "fecha": "2026-12-16T12:33:57+00:00",
+    "costo_usd": 0.124392,
+    "modelo_llamado": true,
+    "texto_noticia_recibido": true,
+    "uso": {
+      "input_tokens": 14778,
+      "output_tokens": 2684,
+      "cache_creation_input_tokens": 2320,
+      "cache_read_input_tokens": 0
+    }
+  }
+}

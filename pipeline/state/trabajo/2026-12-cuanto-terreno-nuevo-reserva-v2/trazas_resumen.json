@@ -1,0 +1,294 @@
+{
+  "tarea_id": "2026-12-cuanto-terreno-nuevo-reserva-v2",
+  "diseno": "diseno_otm",
+  "corridas": 6,
+  "modelo": "claude-sonnet-5-5",
+  "costo_usd": 1.3596,
+  "por_corrida": [
+    {
+      "id": "N1_VV_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N1",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P3-MM",
+        "P4-WM",
+        "P2-RM",
+        "P3-MM",
+        "P4-WM",
+        "P6-VAL",
+        "P5-INT",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "280 hectáreas es el total; el terreno nuevo es la diferencia",
+        "una hectárea es un cuadrado de 100 por 100 metros",
+        "la cancha es un rectángulo de 20 por 40 metros",
+        "las canchas se acomodan dentro del cuadrado de la hectárea y los sobrantes cuentan como fracción de cancha"
+      ],
+      "modelo": "proporcional",
+      "respuesta_final": "Se agregan 202 hectáreas (280 - 78). Una hectárea es un cuadrado de 100 por 100 metros, donde caben 12 canchas y media de nuestro colegio, así que en total son como 2525 canchas.",
+      "validacion": true,
+      "archivo": "N1_VV_r1.json",
+      "costo_usd": 0.149824
+    },
+    {
+      "id": "N1_AA_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N1",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P3-MM",
+        "P4-WM",
+        "P2-RM",
+        "P4-WM",
+        "P2-RM",
+        "P4-WM",
+        "P7-EXP",
+        "P6-VAL",
+        "P7-EXP",
+        "P3-MM",
+        "P7-EXP",
+        "P4-WM",
+        "P2-RM"
+      ],
+      "bloqueos": [
+        {
+          "transicion": "B34",
+          "turnos": [
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "resolucion": "sin_resolver"
+        },
+        {
+          "transicion": "B34",
+          "turnos": [
+            28,
+            29,
+            30
+          ],
+          "resolucion": "sin_resolver"
+        }
+      ],
+      "supuestos": [
+        "1 hectárea = 10.000 m² (cuadrado de 100 m × 100 m)",
+        "cancha de 20 m × 40 m (medida inventada)",
+        "cancha tratada como rectángulo",
+        "redondear el número de canchas/colegios a un entero",
+        "un paso mide unos 50 cm"
+      ],
+      "modelo": "diferencia y conversión",
+      "respuesta_final": "280 - 78 = 202 hectáreas nuevas; 202 × 10.000 = 2.020.000 m². Ejemplo con medida inventada: cancha de 20 × 40 = 800 m², 2.020.000 ÷ 800 = 2525 canchas. Cabrían ____ colegios en las 202 hectáreas nuevas (pendiente de la medida real que dé la profesora).",
+      "validacion": true,
+      "archivo": "N1_AA_r1.json",
+      "costo_usd": 0.244216
+    },
+    {
+      "id": "N2_VV_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N2",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P4-WM",
+        "P1-MRS",
+        "P2-RM",
+        "P3-MM",
+        "P2-RM",
+        "P3-MM",
+        "P4-WM",
+        "P6-VAL",
+        "P4-WM",
+        "P5-INT",
+        "P4-WM",
+        "P7-EXP",
+        "P6-VAL",
+        "P3-MM",
+        "P4-WM"
+      ],
+      "bloqueos": [
+        {
+          "transicion": "B34",
+          "turnos": [
+            27,
+            28,
+            29,
+            30
+          ],
+          "resolucion": "sin_resolver"
+        }
+      ],
+      "supuestos": [
+        "1 hectárea = cuadrado de 100 m × 100 m",
+        "patio de 20 m × 40 m (inventado, provisorio)",
+        "patio tratado como rectángulo",
+        "1 hectárea ≈ una cancha de fútbol (tentativo)",
+        "escala: cuadradito de 1 cm = 1 ha"
+      ],
+      "modelo": "diferencia y proporcional",
+      "respuesta_final": "Borrador sin terminar: se agregan 202 hectáreas (280 - 78); una hectárea es un cuadrado de 100 m por 100 m (10.000 m²); lo que se agrega es más del doble de lo que hay hoy. Con un patio supuesto de 20 × 40 m caben 12,5 patios por hectárea, unos 2.525 patios en total, pero queda pendiente medir el patio real y la plaza para completar '___ patios' y '___ plazas'.",
+      "validacion": true,
+      "archivo": "N2_VV_r1.json",
+      "costo_usd": 0.286512
+    },
+    {
+      "id": "N3_AA_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N3",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P3-MM",
+        "P2-RM",
+        "P4-WM",
+        "P2-RM",
+        "P3-MM",
+        "P2-RM",
+        "P6-VAL",
+        "P2-RM",
+        "P6-VAL",
+        "P7-EXP",
+        "P4-WM",
+        "P5-INT",
+        "P4-WM",
+        "P2-RM",
+        "P3-MM",
+        "P4-WM",
+        "P6-VAL",
+        "P4-WM",
+        "P6-VAL",
+        "P7-EXP"
+      ],
+      "bloqueos": [
+        {
+          "transicion": "B23",
+          "turnos": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "resolucion": "peer"
+        }
+      ],
+      "supuestos": [
+        "280 ha es la superficie total final (lo nuevo es la diferencia)",
+        "1 ha = 10.000 m²",
+        "paso de A mide 60 cm",
+        "cancha rectangular (largo × ancho)",
+        "cuadra rectangular (largo × ancho)",
+        "cuadra de 100 m × 100 m (supuesto provisional, luego reemplazado por medición)",
+        "cancha hipotética de 20 m × 40 m (provisional)"
+      ],
+      "modelo": "diferencia y razón",
+      "respuesta_final": "Se agregan 280 − 78 = 202 ha = 2.020.000 m², como unas 3.200 canchas del colegio (cancha medida con pasos ≈ 626 m²) o unas 310 cuadras del barrio (cuadra ≈ 6.480 m²); lo nuevo es casi 2,6 veces la reserva actual y la reserva completa será ≈ 3,6 veces la actual.",
+      "validacion": true,
+      "archivo": "N3_AA_r1.json",
+      "costo_usd": 0.258808
+    },
+    {
+      "id": "N4_VV_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N4",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P4-WM",
+        "P2-RM",
+        "P4-WM",
+        "P5-INT",
+        "P3-MM",
+        "P5-INT",
+        "P7-EXP",
+        "P6-VAL",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "280 ha es el total y lo nuevo es la diferencia",
+        "una hectárea es un cuadrado de 100 m por 100 m (10.000 m²)",
+        "cancha del colegio de 90 m por 60 m (dato provisional, a medir)",
+        "la superficie nueva se representa como un cuadrado"
+      ],
+      "modelo": "cociente de áreas",
+      "respuesta_final": "Se agregan 202 hectáreas (280 − 78), unas 2 veces y media lo que hay hoy; equivale a unas 374 canchas del cole, con la medida real, o a un cuadrado de 1,4 km por lado marcado en el mapa del barrio.",
+      "validacion": true,
+      "archivo": "N4_VV_r1.json",
+      "costo_usd": 0.131752
+    },
+    {
+      "id": "N4_AA_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N4",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P4-WM",
+        "P2-RM",
+        "P6-VAL",
+        "P2-RM",
+        "P3-MM",
+        "P4-WM",
+        "P5-INT",
+        "P7-EXP",
+        "P3-MM",
+        "P4-WM",
+        "P5-INT",
+        "P6-VAL",
+        "P7-EXP",
+        "P3-MM",
+        "P2-RM",
+        "P6-VAL",
+        "P2-RM",
+        "P6-VAL",
+        "P4-WM",
+        "P6-VAL"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "1 ha = 10.000 m² (cuadrado de 100 × 100 m)",
+        "cancha hipotética de 40 × 20 m",
+        "cuadra de 100 × 100 m (provisorio)",
+        "superficies rectangulares (largo × ancho)",
+        "terreno nuevo como cuadrado imaginario",
+        "caminata a 5 km/h",
+        "paso de unos 0,6 m",
+        "promedio de las medidas de ambas como aproximación"
+      ],
+      "modelo": "diferencia y razón",
+      "respuesta_final": "Borrador: 280 − 78 = 202 ha nuevas; 202 × 10.000 = 2.020.000 m²; el terreno nuevo es unas 2,6 veces la reserva de hoy y la reserva completa será unas 3,6 veces la actual; como cuadrado tendría 1,4 km de lado (unos 17 min caminando). Con una cancha hipotética de 800 m² serían 2.525 canchas; con cuadras de 100 × 100 m, unas 200 cuadras. Quedan en blanco '___ canchas' y '___ cuadras' hasta medir con pasos o recibir las medidas reales.",
+      "validacion": true,
+      "archivo": "N4_AA_r1.json",
+      "costo_usd": 0.288524
+    }
+  ],
+  "agregado": {
+    "pct_bloqueo_por_transicion": {
+      "B23": 0.17,
+      "B34": 0.33
+    },
+    "modelos_observados": {
+      "proporcional": 1,
+      "diferencia y conversión": 1,
+      "diferencia y proporcional": 1,
+      "diferencia y razón": 2,
+      "cociente de áreas": 1
+    },
+    "pct_validan": 1.0
+  },
+  "fecha": "2026-12-16T12:31:00Z"
+}
