@@ -1,0 +1,85 @@
+{
+  "tarea_id": "2026-12-verificar-cifra-de-liberados",
+  "aprobado": false,
+  "estado_destino": "evaluada",
+  "hallazgos": [
+    {
+      "invariante": "notebook",
+      "severidad": "advertencia",
+      "ubicacion": "guia.materiales.notebook",
+      "descripcion": "notebook escenarios.ipynb no encontrado: ",
+      "origen": "codigo"
+    },
+    {
+      "invariante": "4",
+      "severidad": "critico",
+      "ubicacion": "tarea.noticia.cifras_usadas[1]",
+      "descripcion": "localizador erróneo: '1.500' no está en «párrafo 14» (ni a ±1 párrafo) sino en el párrafo 17",
+      "origen": "codigo"
+    },
+    {
+      "invariante": "4",
+      "severidad": "critico",
+      "ubicacion": "tarea.noticia.cifras_usadas[2]",
+      "descripcion": "localizador erróneo: '9.000' no está en «párrafo 14» (ni a ±1 párrafo) sino en el párrafo 17",
+      "origen": "codigo"
+    }
+  ],
+  "cifras_contrastadas": [
+    {
+      "indice": 0,
+      "que_es": "presos políticos contabilizados en el país por Foro Penal",
+      "valor_tarea": 319,
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 11"
+      },
+      "metodo": "codigo",
+      "valor_fuente": 319,
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 11 de la noticia"
+    },
+    {
+      "indice": 1,
+      "que_es": "que, según Rodríguez, han recuperado su libertad por la ley de amnistía",
+      "valor_tarea": "1.500",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 14"
+      },
+      "metodo": "codigo",
+      "valor_fuente": null,
+      "resultado": "distinto",
+      "nota": "valor en el párrafo 17, lejos del localizador"
+    },
+    {
+      "indice": 2,
+      "que_es": "cuyos casos fueron archivados por la ley de amnistía, según Rodríguez",
+      "valor_tarea": "9.000",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 14"
+      },
+      "metodo": "codigo",
+      "valor_fuente": null,
+      "resultado": "distinto",
+      "nota": "valor en el párrafo 17, lejos del localizador"
+    }
+  ],
+  "notebook": {
+    "estado": "no_encontrado",
+    "ruta": "escenarios.ipynb",
+    "salida_resumen": ""
+  },
+  "meta": {
+    "agente": "verificador",
+    "version_prompt": "1.1",
+    "modelo": null,
+    "request_id": null,
+    "fecha": "2026-12-16T13:48:02+00:00",
+    "costo_usd": 0.0,
+    "modelo_llamado": false,
+    "texto_noticia_recibido": true,
+    "uso": null
+  }
+}

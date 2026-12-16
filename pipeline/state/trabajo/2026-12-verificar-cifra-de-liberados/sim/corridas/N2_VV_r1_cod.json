@@ -1,0 +1,166 @@
+{
+  "run": {
+    "id": "N2_VV_r1",
+    "nivel": "N2",
+    "composicion": "VV",
+    "rep": 1,
+    "estilos": [
+      "V",
+      "V"
+    ],
+    "empieza": 0
+  },
+  "modelo": "claude-opus-5-5",
+  "costo_usd": 0.067096,
+  "codificacion": {
+    "turnos": [
+      {
+        "n": 1,
+        "fase": "P1-MRS",
+        "fase_secundaria": null,
+        "eventos": [
+          "STRAT",
+          "DIST"
+        ]
+      },
+      {
+        "n": 2,
+        "fase": "P1-MRS",
+        "fase_secundaria": "EMK",
+        "eventos": [
+          "STRAT",
+          "DIST"
+        ]
+      },
+      {
+        "n": 3,
+        "fase": "P2-RM",
+        "fase_secundaria": "EMK",
+        "eventos": [
+          "ASSUME",
+          "DIST"
+        ]
+      },
+      {
+        "n": 4,
+        "fase": "P2-RM",
+        "fase_secundaria": null,
+        "eventos": [
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 5,
+        "fase": "P2-RM",
+        "fase_secundaria": null,
+        "eventos": [
+          "STRAT",
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 6,
+        "fase": "P2-RM",
+        "fase_secundaria": "EMK",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 7,
+        "fase": "P2-RM",
+        "fase_secundaria": "P6-VAL",
+        "eventos": [
+          "STRAT",
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 8,
+        "fase": "P3-MM",
+        "fase_secundaria": "P6-VAL",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 9,
+        "fase": "P3-MM",
+        "fase_secundaria": null,
+        "eventos": [
+          "ASSUME",
+          "DIST"
+        ]
+      },
+      {
+        "n": 10,
+        "fase": "P2-RM",
+        "fase_secundaria": "EMK",
+        "eventos": [
+          "STRAT",
+          "DIST"
+        ]
+      },
+      {
+        "n": 11,
+        "fase": "P2-RM",
+        "fase_secundaria": "EMK",
+        "eventos": [
+          "DIST",
+          "LEX",
+          "STRAT"
+        ]
+      },
+      {
+        "n": 12,
+        "fase": "EMK",
+        "fase_secundaria": "P7-EXP",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 13,
+        "fase": "P7-EXP",
+        "fase_secundaria": null,
+        "eventos": [
+          "DIST"
+        ]
+      },
+      {
+        "n": 14,
+        "fase": "P6-VAL",
+        "fase_secundaria": null,
+        "eventos": []
+      }
+    ],
+    "bloqueos": [
+      {
+        "codigo": "B23",
+        "turnos": [
+          4,
+          5
+        ],
+        "resolucion": "unresolved",
+        "descripcion": "Ambos dudan de si 100 nombres alcanzan sin traducir la pregunta a un criterio matemático de tamaño de muestra. Pasan a otro tema y la duda reaparece sin resolver en el turno 14."
+      }
+    ],
+    "supuestos": [
+      "la población son las 1.500 personas, no los 9.000 casos",
+      "muestra al azar de toda la lista",
+      "los no ubicados se cuentan aparte como sin confirmar, sin reemplazarlos",
+      "umbral de 90 % confirmados para decir creíble",
+      "los 319 de Foro Penal se revisan completos"
+    ],
+    "modelo": "umbral porcentual",
+    "validacion": true,
+    "respuesta_final": {
+      "texto": "Revisar 100 nombres al azar de los 1.500 y contar aparte los 'sin confirmar'. La cifra es creíble si al menos 90 están confirmados y casi todos libres; si no, 'no se puede concluir'. Cruzar completos los 319 de Foro Penal con la lista y pedir la fecha y el tipo de libertad."
+    },
+    "ruta_principal": "otra",
+    "rutas": [
+      "otra",
+      "R4"
+    ]
+  }
+}
