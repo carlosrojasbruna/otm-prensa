@@ -1,0 +1,104 @@
+{
+  "tarea_id": "2026-12-verificar-cifra-de-liberados",
+  "aprobado": true,
+  "estado_destino": "verificada",
+  "hallazgos": [
+    {
+      "invariante": "notebook",
+      "severidad": "advertencia",
+      "ubicacion": "guia.materiales.notebook",
+      "descripcion": "notebook escenarios.ipynb no encontrado: ",
+      "origen": "codigo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "tarea.estudiante.enunciado_es",
+      "descripcion": "Rodríguez sostiene que 1.500 personas han recuperado su libertad y que 9.000 casos fueron archivados. — La fuente presenta 1.500 como un mínimo («al menos») y habla de 9.000 personas con casos archivados, no de 9.000 casos. Es un matiz menor que no cambia las cifras.",
+      "origen": "modelo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "guia.escenarios[E2].que_aprende",
+      "descripcion": "Los no ubicados no se reemplazan porque el grupo advierte que reemplazarlos sesga hacia los fáciles de ubicar. — La traza de N2_VV_r1 registra que los no ubicados se cuentan aparte sin reemplazarlos, pero no consigna esa justificación del grupo.",
+      "origen": "modelo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "guia.escenarios[E2].bloqueos[B23]",
+      "descripcion": "La duda sobre el tamaño reaparece en el último turno. — La traza solo registra el bloqueo en los turnos 4 y 5. No hay dato sobre el último turno, aunque el extracto de diálogo es coherente con esa afirmación.",
+      "origen": "modelo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "guia.intervenciones[B12].z5",
+      "descripcion": "Como hicieron los grupos que se destrabaron en E3. — E3 se basa en una sola corrida (N1_AA_r1). Hablar de varios grupos sobreinterpreta la evidencia.",
+      "origen": "modelo"
+    }
+  ],
+  "cifras_contrastadas": [
+    {
+      "indice": 0,
+      "que_es": "presos políticos contabilizados en el país por Foro Penal",
+      "valor_tarea": 319,
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 11"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": 319,
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 11 de la noticia; modelo: Mismo valor, unidad y significado."
+    },
+    {
+      "indice": 1,
+      "que_es": "que, según Rodríguez, han recuperado su libertad por la ley de amnistía",
+      "valor_tarea": "1.500",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 17"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "1.500",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 17 de la noticia; modelo: Mismo valor y significado. La fuente lo presenta como un mínimo («al menos»)."
+    },
+    {
+      "indice": 2,
+      "que_es": "cuyos casos fueron archivados por la ley de amnistía, según Rodríguez",
+      "valor_tarea": "9.000",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 17"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "9.000",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 17 de la noticia; modelo: Mismo valor y significado. La fuente habla de personas cuyos casos se archivaron."
+    }
+  ],
+  "notebook": {
+    "estado": "no_encontrado",
+    "ruta": "escenarios.ipynb",
+    "salida_resumen": ""
+  },
+  "meta": {
+    "agente": "verificador",
+    "version_prompt": "1.1",
+    "modelo": "claude-opus-5-5",
+    "request_id": "req_011Ci5Y45sRwbmyvVRiWAtem",
+    "fecha": "2026-12-16T14:08:50+00:00",
+    "costo_usd": 0.136048,
+    "modelo_llamado": true,
+    "texto_noticia_recibido": true,
+    "uso": {
+      "input_tokens": 17287,
+      "output_tokens": 2765,
+      "cache_creation_input_tokens": 2320,
+      "cache_read_input_tokens": 0
+    }
+  }
+}
