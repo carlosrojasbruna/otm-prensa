@@ -51,8 +51,8 @@
     "recursos_a_solicitud": [
       {
         "id": "R2",
-        "que_es": "Tarjeta sobre qué mide una hectárea y a cuánto equivale",
-        "contenido": "Una hectárea es una unidad para medir la superficie de terrenos grandes, como parques, campos o reservas. Indica cuánto suelo cubre un lugar, no cuánto mide de largo. Equivale a diez mil metros cuadrados, es decir, la superficie de un cuadrado de cien metros por cada lado.",
+        "que_es": "Tarjeta sobre qué mide una hectárea",
+        "contenido": "Una hectárea es una unidad para medir la superficie de terrenos grandes, como parques, campos o reservas. Indica cuánto suelo cubre un lugar, no cuánto mide de largo. Una hectárea equivale a diez mil metros cuadrados: es la superficie de un cuadrado de cien metros por lado.",
         "disponibilidad": "a_solicitud",
         "fase": "P1-MRS",
         "fuente": "otra fuente: Oficina Internacional de Pesas y Medidas (BIPM), folleto del Sistema Internacional de Unidades"
@@ -79,7 +79,7 @@
     "abajo": null,
     "arriba": {
       "tramo": "S1",
-      "cambios": "Se pide además expresar el crecimiento como razón y porcentaje, elegir un segundo lugar de comparación con distinta forma y justificar cuál comparación es más honesta; el grupo decide por su cuenta si necesita la tarjeta de la unidad y cómo usar la equivalencia entre hectárea y metros cuadrados."
+      "cambios": "Se pide además expresar el crecimiento como razón y porcentaje, elegir un segundo lugar de comparación con distinta forma y justificar cuál comparación es más honesta; el grupo debe pedir por su cuenta la tarjeta con la equivalencia entre hectárea y metros cuadrados y decidir cómo usarla."
     }
   },
   "recursos_de_entrada": [
@@ -94,8 +94,8 @@
   ],
   "mapa_ciclo": {
     "P1-MRS": {
-      "decision": "Distinguir qué significa cada cifra: 280 es la superficie total tras la ampliación, no el aumento; entender qué mide una hectárea y decidir si piden la tarjeta de la unidad.",
-      "evidencia": "El grupo reformula con sus palabras qué representa cada cifra y pide aclarar la unidad.",
+      "decision": "Distinguir qué significa cada cifra: 280 es la superficie total tras la ampliación, no el aumento; entender qué mide una hectárea.",
+      "evidencia": "El grupo reformula con sus palabras qué representa cada cifra y pide aclarar la unidad (solicita la tarjeta sobre la hectárea).",
       "bloqueo_probable": null
     },
     "P2-RM": {
@@ -134,10 +134,10 @@
       "Las 280 hectáreas son la superficie total tras la ampliación y la reserva actual queda incluida.",
       "Se toma la superficie como terreno plano, sin descontar lagos ni islas.",
       "El patio o la cancha elegidos se tratan como rectángulos.",
-      "La equivalencia entre hectárea y metros cuadrados (10.000 m²) no está en el enunciado: el grupo la obtiene pidiendo la tarjeta R2."
+      "La equivalencia entre hectárea y metros cuadrados se obtiene pidiendo la tarjeta R2 (qué mide una hectárea); el grupo debe decidir cómo usarla."
     ],
     "reference_solution": {
-      "steps": "1) Terreno nuevo = 280 - 78 = 202 hectáreas. 2) Con la equivalencia de R2, una hectárea son 10.000 m², así que 202 hectáreas son 2.020.000 m². 3) Medir el patio (por ejemplo 600 m²) y dividir: 2.020.000 / 600 ≈ 3.367 patios. 4) Alternativa: razón 280 / 78 ≈ 3,6, la reserva futura es unas tres veces y media la actual. 5) Escoger la comparación que mejor se entienda y decir qué supuestos se usaron.",
+      "steps": "1) Terreno nuevo = 280 - 78 = 202 hectáreas. 2) Con la equivalencia de la tarjeta R2, una hectárea son 10.000 m², así que 202 hectáreas son 2.020.000 m². 3) Medir el patio (por ejemplo 600 m²) y dividir: 2.020.000 / 600 ≈ 3.367 patios. 4) Alternativa: razón 280 / 78 ≈ 3,6, la reserva futura es unas tres veces y media la actual. 5) Escoger la comparación que mejor se entienda y decir qué supuestos se usaron.",
       "result": "Se agregan 202 hectáreas; la reserva final será cerca de 3,6 veces la actual; con un patio de 600 m², la parte nueva equivale a unos 3.400 patios.",
       "acceptable_range": "El terreno nuevo es 202 hectáreas (dato fijo). Las comparaciones dependen del lugar elegido: con patios de 300 a 1.000 m², entre unos 2.000 y 6.700 patios. Razón total entre 3,5 y 3,6."
     },
@@ -146,7 +146,7 @@
         "id": "R1",
         "nombre": "Diferencia y equivalencia con el patio",
         "nivel": "P",
-        "modelo": "Resta de superficies, conversión de hectáreas a metros cuadrados y división por la superficie medida del patio.",
+        "modelo": "Resta de superficies, conversión de hectáreas a metros cuadrados con la equivalencia de la tarjeta R2 y división por la superficie medida del patio.",
         "resultado": "202 hectáreas; unos 3.400 patios de 600 m²."
       },
       {

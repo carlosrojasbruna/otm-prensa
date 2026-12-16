@@ -56,8 +56,8 @@
         "recursos_a_solicitud": [
           {
             "id": "R2",
-            "que_es": "Tarjeta sobre qué mide una hectárea y a cuánto equivale",
-            "contenido": "Una hectárea es una unidad para medir la superficie de terrenos grandes, como parques, campos o reservas. Indica cuánto suelo cubre un lugar, no cuánto mide de largo. Equivale a diez mil metros cuadrados, es decir, la superficie de un cuadrado de cien metros por cada lado.",
+            "que_es": "Tarjeta sobre qué mide una hectárea",
+            "contenido": "Una hectárea es una unidad para medir la superficie de terrenos grandes, como parques, campos o reservas. Indica cuánto suelo cubre un lugar, no cuánto mide de largo. Una hectárea equivale a diez mil metros cuadrados: es la superficie de un cuadrado de cien metros por lado.",
             "disponibilidad": "a_solicitud",
             "fase": "P1-MRS",
             "fuente": "otra fuente: Oficina Internacional de Pesas y Medidas (BIPM), folleto del Sistema Internacional de Unidades"
@@ -84,7 +84,7 @@
         "abajo": null,
         "arriba": {
           "tramo": "S1",
-          "cambios": "Se pide además expresar el crecimiento como razón y porcentaje, elegir un segundo lugar de comparación con distinta forma y justificar cuál comparación es más honesta; el grupo decide por su cuenta si necesita la tarjeta de la unidad y cómo usar la equivalencia entre hectárea y metros cuadrados."
+          "cambios": "Se pide además expresar el crecimiento como razón y porcentaje, elegir un segundo lugar de comparación con distinta forma y justificar cuál comparación es más honesta; el grupo debe pedir por su cuenta la tarjeta con la equivalencia entre hectárea y metros cuadrados y decidir cómo usarla."
         }
       },
       "recursos_de_entrada": [
@@ -99,8 +99,8 @@
       ],
       "mapa_ciclo": {
         "P1-MRS": {
-          "decision": "Distinguir qué significa cada cifra: 280 es la superficie total tras la ampliación, no el aumento; entender qué mide una hectárea y decidir si piden la tarjeta de la unidad.",
-          "evidencia": "El grupo reformula con sus palabras qué representa cada cifra y pide aclarar la unidad.",
+          "decision": "Distinguir qué significa cada cifra: 280 es la superficie total tras la ampliación, no el aumento; entender qué mide una hectárea.",
+          "evidencia": "El grupo reformula con sus palabras qué representa cada cifra y pide aclarar la unidad (solicita la tarjeta sobre la hectárea).",
           "bloqueo_probable": null
         },
         "P2-RM": {
@@ -139,10 +139,10 @@
           "Las 280 hectáreas son la superficie total tras la ampliación y la reserva actual queda incluida.",
           "Se toma la superficie como terreno plano, sin descontar lagos ni islas.",
           "El patio o la cancha elegidos se tratan como rectángulos.",
-          "La equivalencia entre hectárea y metros cuadrados (10.000 m²) no está en el enunciado: el grupo la obtiene pidiendo la tarjeta R2."
+          "La equivalencia entre hectárea y metros cuadrados se obtiene pidiendo la tarjeta R2 (qué mide una hectárea); el grupo debe decidir cómo usarla."
         ],
         "reference_solution": {
-          "steps": "1) Terreno nuevo = 280 - 78 = 202 hectáreas. 2) Con la equivalencia de R2, una hectárea son 10.000 m², así que 202 hectáreas son 2.020.000 m². 3) Medir el patio (por ejemplo 600 m²) y dividir: 2.020.000 / 600 ≈ 3.367 patios. 4) Alternativa: razón 280 / 78 ≈ 3,6, la reserva futura es unas tres veces y media la actual. 5) Escoger la comparación que mejor se entienda y decir qué supuestos se usaron.",
+          "steps": "1) Terreno nuevo = 280 - 78 = 202 hectáreas. 2) Con la equivalencia de la tarjeta R2, una hectárea son 10.000 m², así que 202 hectáreas son 2.020.000 m². 3) Medir el patio (por ejemplo 600 m²) y dividir: 2.020.000 / 600 ≈ 3.367 patios. 4) Alternativa: razón 280 / 78 ≈ 3,6, la reserva futura es unas tres veces y media la actual. 5) Escoger la comparación que mejor se entienda y decir qué supuestos se usaron.",
           "result": "Se agregan 202 hectáreas; la reserva final será cerca de 3,6 veces la actual; con un patio de 600 m², la parte nueva equivale a unos 3.400 patios.",
           "acceptable_range": "El terreno nuevo es 202 hectáreas (dato fijo). Las comparaciones dependen del lugar elegido: con patios de 300 a 1.000 m², entre unos 2.000 y 6.700 patios. Razón total entre 3,5 y 3,6."
         },
@@ -151,7 +151,7 @@
             "id": "R1",
             "nombre": "Diferencia y equivalencia con el patio",
             "nivel": "P",
-            "modelo": "Resta de superficies, conversión de hectáreas a metros cuadrados y división por la superficie medida del patio.",
+            "modelo": "Resta de superficies, conversión de hectáreas a metros cuadrados con la equivalencia de la tarjeta R2 y división por la superficie medida del patio.",
             "resultado": "202 hectáreas; unos 3.400 patios de 600 m²."
           },
           {
@@ -280,69 +280,69 @@
     },
     "evaluacion": {
       "tarea_id": "2026-12-cuanto-terreno-nuevo-reserva-v2",
-      "fecha": "2026-12-16T12:15:09Z",
+      "fecha": "2026-12-16T12:19:47Z",
       "rub01": {
         "version_rubrica": "4.0",
         "criterios": {
           "genuino": {
             "puntaje": 2,
-            "justificacion": "Plantea una necesidad real: hacer comprensible una superficie abstracta. No entrega ninguna regla ni modelo para construir las comparaciones; la resta inicial es solo un paso hacia el problema de fondo.",
+            "justificacion": "Plantea una necesidad real: hacer comprensible una superficie grande. No entrega ninguna regla ni modelo de comparación; los estudiantes deben construirlo.",
             "cita": "Una profesora quiere que su curso entienda de verdad cuánto terreno nuevo se agregará, porque la palabra hectárea les suena lejana."
           },
           "abierta": {
             "puntaje": 2,
-            "justificacion": "La pregunta admite muchas comparaciones defendibles (patio, cancha, cuadras del barrio, cuadrados de 100 m) y no prescribe procedimiento alguno.",
+            "justificacion": "Admite muchas comparaciones defendibles (patio, canchas, manzanas del barrio, un cuadrado equivalente) y no prescribe un procedimiento.",
             "cita": "¿Cuánto terreno nuevo se agregará y cómo podrían hacérselo sentir a otros estudiantes con comparaciones que se entiendan?"
           },
           "decisiones": {
             "puntaje": 2,
-            "justificacion": "Los grupos deben elegir un referente, medirlo o estimarlo, decidir cómo aproximar su superficie y si piden información adicional. Son decisiones y supuestos de modelación sustantivos.",
+            "justificacion": "Hay que decidir qué referente usar, medirlo o estimarlo, solicitar la equivalencia de la hectárea y simplificar formas. Son decisiones de modelación genuinas.",
             "cita": "usando cosas que conozcan de su colegio o de su barrio"
           },
           "realismo": {
             "puntaje": 2,
-            "justificacion": "Se trata de una reserva real en ampliación, y comunicar su tamaño con comparaciones cotidianas es una necesidad plausible fuera de la escuela.",
+            "justificacion": "La reserva y su ampliación son una situación real. Comunicar magnitudes con comparaciones cotidianas también es una práctica plausible fuera de la escuela.",
             "cita": "En Cambridgeshire, Inglaterra, hay una reserva natural llamada Paxton Pits"
           },
           "autenticidad": {
             "puntaje": 2,
-            "justificacion": "El tema y los datos corresponden a un proyecto real y nombrado, no creado para enseñar, y son el núcleo de la tarea. La tarea no cita una fuente explícita, pero se toma como cierta la procedencia real que presenta.",
-            "cita": "Hoy tiene 78 hectáreas, pero se está ampliando: cuando termine el proyecto tendrá 280 hectáreas, con más lagos, islas y senderos."
+            "justificacion": "El tema y los datos de un proyecto real, no fabricados para enseñar, son el núcleo de la tarea. Aunque no se cita una fuente explícita, se toma como cierta la procedencia declarada.",
+            "cita": "Hoy tiene 78 hectáreas, pero se está ampliando: cuando termine el proyecto tendrá 280 hectáreas"
           },
           "contexto": {
             "puntaje": 2,
-            "justificacion": "El contexto condiciona qué referentes elegir y es necesario para interpretar el resultado como una comparación comprensible para el público destinatario.",
+            "justificacion": "El contexto determina qué referentes elegir. También es necesario para juzgar si la comparación se entiende y si cuadra con lugares conocidos.",
             "cita": "preparar una explicación para mostrar a otros cursos, usando cosas que conozcan de su colegio o de su barrio"
           },
           "ciclo": {
             "puntaje": 2,
-            "justificacion": "Resolverla obliga a comprender qué es una hectárea, elegir y simplificar un referente, calcular superficies y razones, e interpretar el resultado como comparación. También obliga a juzgar si esa comparación se entiende; ninguna fase queda hecha por el enunciado.",
+            "justificacion": "Resolver la tarea obliga a recorrer el ciclo completo: comprender la hectárea, elegir y medir un referente, matematizar como razón de áreas y calcular. Luego hay que volver a la situación para formular la comparación y contrastarla.",
             "cita": "¿Cuánto terreno nuevo se agregará y cómo podrían hacérselo sentir a otros estudiantes con comparaciones que se entiendan?"
           },
           "validacion": {
             "puntaje": 2,
-            "justificacion": "Existe evidencia independiente para contrastar el modelo: la superficie publicada de parques comunales y la posibilidad de medir el patio o la cancha.",
-            "cita": "el grupo puede consultarla una vez terminada su comparación para ver si cuadra"
+            "justificacion": "Existe evidencia independiente, no usada al construir el modelo, para contrastarlo: superficies oficiales de parques y mediciones del patio o la cancha.",
+            "cita": "la municipalidad publica la superficie de algunos parques de la comuna; el grupo puede consultarla una vez terminada su comparación para ver si cuadra"
           },
           "nivel": {
             "puntaje": 2,
-            "justificacion": "El contexto y el lenguaje son comprensibles para 10–12 años. La matemática requerida (resta, área de rectángulos, conversión de unidades, proporcionalidad y estimación) corresponde a las herramientas de P.",
-            "cita": "Equivale a diez mil metros cuadrados, es decir, la superficie de un cuadrado de cien metros por cada lado."
+            "justificacion": "Se requiere resta, área de rectángulos, conversión de unidades y división o proporcionalidad, todo dentro de las herramientas de P. El contexto se vuelve cercano mediante referentes del colegio y del barrio.",
+            "cita": "Una hectárea equivale a diez mil metros cuadrados: es la superficie de un cuadrado de cien metros por lado."
           },
           "autodiferenciacion": {
             "puntaje": 2,
-            "justificacion": "El piso es accesible: restar y expresar 202 ha como cuadrados de 100 m. El techo es alto: medir el patio, calcular cuántos caben, componer comparaciones con la cancha, expresar el lado de un cuadrado equivalente o contrastar con parques.",
-            "cita": "usando cosas que conozcan de su colegio o de su barrio"
+            "justificacion": "El piso es accesible: restar y contar cuántas canchas caben. El techo es alto: varias comparaciones combinadas, el lado de un cuadrado equivalente o una escala sobre un mapa del barrio.",
+            "cita": "Pueden pedir información adicional."
           },
           "fecundidad": {
             "puntaje": 2,
-            "justificacion": "Las distintas comparaciones de los grupos pueden contrastarse en cuanto a cuál es más comprensible o precisa y cuáles son sus límites. Esto abre preguntas sobre formas, escalas y la superficie de otros lugares.",
-            "cita": "preparar una explicación para mostrar a otros cursos"
+            "justificacion": "Las comparaciones de distintos grupos pueden contrastarse según su precisión y comprensibilidad. Esto abre preguntas sobre forma frente a superficie y sobre los límites de cada referente.",
+            "cita": "Les pide a los grupos preparar una explicación para mostrar a otros cursos"
           },
           "recursos": {
             "puntaje": 2,
-            "justificacion": "Los datos están en el enunciado y la definición de hectárea se entrega a solicitud. El patio es medible y las superficies de parques son consultables; nada de esto revela qué comparación construir.",
-            "cita": "Pueden pedir información adicional."
+            "justificacion": "La información necesaria está dada o es obtenible a solicitud y mediante medición. R3 menciona posibles referentes, pero el enunciado ya orienta a usar lugares del colegio y no revela el modelo de comparación, así que no se considera sobreorientación.",
+            "cita": "el curso dispone de huincha, cuerdas y un patio de forma rectangular que se puede medir, y puede pedir una cancha cercana como lugar de …"
           }
         },
         "total": 24,
@@ -353,13 +353,13 @@
           "disenador": {
             "modelo": "claude-sonnet-5-5",
             "version_modelo": "claude-sonnet-5-5",
-            "costo_usd": 0.097839,
+            "costo_usd": 0.071225,
             "version_prompt": "1.1"
           },
           "evaluador": {
             "modelo": "claude-opus-5-5",
             "version_modelo": "claude-opus-5-5",
-            "costo_usd": 0.257172,
+            "costo_usd": 0.22299,
             "version_prompt": "1.3"
           }
         },
@@ -371,19 +371,19 @@
         "version_MAR03": "1.0",
         "version_MED01": "1.8",
         "diseno_simulador": null,
-        "fecha": "2026-12-16T12:15:09Z",
-        "costo_usd": 0.355011
+        "fecha": "2026-12-16T12:19:48Z",
+        "costo_usd": 0.294215
       }
     }
   },
   "historial": [
     {
-      "fecha": "2026-12-16T12:13:26+00:00",
+      "fecha": "2026-12-16T12:18:08+00:00",
       "de": null,
       "a": "borrador"
     },
     {
-      "fecha": "2026-12-16T12:15:10+00:00",
+      "fecha": "2026-12-16T12:19:48+00:00",
       "de": "borrador",
       "a": "evaluada",
       "iteracion": 1,
@@ -391,7 +391,7 @@
     }
   ],
   "marcas": {
-    "ciclo_id": "ciclo_20261216T121247023268Z",
+    "ciclo_id": "ciclo_20261216T121732572177Z",
     "noticia_id": "2026-12-15-bbc-first-area-opens-in-nature-reserve",
     "nivel_objetivo": "P",
     "origen": "v2 de 2026-12-cuanto-terreno-nuevo-reserva (revisión humana)",
@@ -401,7 +401,7 @@
     "atencion_mejoras": [
       {
         "criterio": "recursos",
-        "que_cambio": "En el recurso R2 (a solicitud) agregué la equivalencia de la hectárea con los metros cuadrados: diez mil metros cuadrados, la superficie de un cuadrado de cien metros por lado. Los números van escritos con palabras porque no son cifras de la noticia, y la fuente sigue siendo el folleto del SI del BIPM. En required_assumptions el supuesto de la equivalencia ahora dice que el dato se obtiene pidiendo R2. En variantes_detalle.arriba ajusté una frase para que no pida conseguir esa equivalencia por cuenta propia. No toqué enunciado_es, foto_descripcion, el nivel P, las cifras de la noticia ni los recursos R1, R3 y R4."
+        "que_cambio": "En el recurso R2 (a solicitud, fuente BIPM) agregué la equivalencia: una hectárea son diez mil metros cuadrados, la superficie de un cuadrado de cien metros por lado. Escribí ambos valores con palabras, porque no son cifras de la noticia. Ajusté el cuarto supuesto de required_assumptions para decir que el dato se obtiene pidiendo R2, y el paso 2 de solucion_pasos y la ruta R1 para que citen R2. Por coherencia, en la variante hacia arriba, el grupo ahora pide la tarjeta R2 en vez de conseguir la equivalencia por su cuenta, y en la fase P1 la evidencia menciona que piden la tarjeta. No cambié enunciado_es, foto_descripcion, el nivel P, las cifras (78 y 280 hectáreas) ni los demás recursos."
       }
     ],
     "agentes": {
@@ -410,7 +410,7 @@
         "versiones_modelo": [
           "claude-sonnet-5-5"
         ],
-        "costo_usd": 0.097839,
+        "costo_usd": 0.071225,
         "llamadas": 1
       },
       "evaluador": {
@@ -418,7 +418,7 @@
         "versiones_modelo": [
           "claude-opus-5-5"
         ],
-        "costo_usd": 0.257172,
+        "costo_usd": 0.22299,
         "llamadas": 3
       }
     },
@@ -427,7 +427,7 @@
     "evaluacion_rango_total": 0,
     "evaluacion_corridas": "pipeline/state/trabajo/2026-12-cuanto-terreno-nuevo-reserva-v2/evaluacion_corridas.json",
     "preverificacion": {
-      "fecha": "2026-12-16T12:15:10Z",
+      "fecha": "2026-12-16T12:19:48Z",
       "version_tarea": 2,
       "aprobado": true,
       "criticos": [],
