@@ -1,0 +1,243 @@
+{
+  "id": "2026-12-perros-detectores-festival",
+  "titulo": "¿Sirven los perros para encontrar drogas en un festival?",
+  "estado": "verificada",
+  "version": 1,
+  "fecha": "2026-12-15",
+  "noticia": {
+    "noticia_id": "2026-12-15-guardian-experts-say-sniffer-dogs-encourage-harmful",
+    "medio": "The Guardian",
+    "titulo": "Experts say sniffer dogs encourage harmful drug taking at festivals. NSW police is keeping them anyway",
+    "fecha": "2026-12-15",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/15/sydney-epik-festival-deaths-nsw-police-drug-sniffer-dogs-pill-testing-ntwnfb",
+    "resumen_propio": "Two young men died at a Sydney dance festival, renewing pressure on New South Wales to rethink police tactics. Experts argue that drug-sniffing dogs push attendees toward riskier drug use, yet police keep deploying them, now outside the venue, while the state's pill-testing trial stays limited and critics want community-based checking.",
+    "cifras_usadas": [
+      {
+        "valor": 127,
+        "unidad": "muestras de droga",
+        "que_es": "muestras analizadas por el servicio de testeo en el festival Epik",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 13"
+        }
+      },
+      {
+        "valor": "30%",
+        "unidad": "precisión",
+        "que_es": "exactitud de los perros detectores de drogas según la policía, citada en un tribunal",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 14"
+        }
+      },
+      {
+        "valor": 11,
+        "unidad": "personas",
+        "que_es": "personas acusadas por posesión de una droga prohibida en el festival Epik",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 16"
+        }
+      },
+      {
+        "valor": "20,000",
+        "unidad": "personas",
+        "que_es": "asistentes al festival Epik, que duró un solo día",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 35"
+        }
+      }
+    ]
+  },
+  "nivel_principal": "S",
+  "variantes": {
+    "abajo": "S",
+    "arriba": "U"
+  },
+  "area": "salud",
+  "contenidos_matematicos": [
+    "porcentajes y proporcionalidad",
+    "probabilidad condicional",
+    "estimación",
+    "análisis de sensibilidad"
+  ],
+  "tiempo_estimado": "2 sesiones de 90 min",
+  "estudiante": {
+    "enunciado_es": "En el festival de música electrónica Epik, en Sídney, murieron dos jóvenes, y la policía de Nueva Gales del Sur decidió seguir usando perros detectores de drogas. Según lo que se dijo en un tribunal, la precisión de los perros es de 30 %. Al festival, que duró un solo día, asistieron 20.000 personas y 11 personas fueron acusadas de posesión de una droga prohibida. En el mismo festival, un servicio de análisis de pastillas examinó 127 muestras de droga. Algunas personas piden terminar con los perros y otras quieren mantenerlos. Ustedes asesoran a una comisión de salud que debe dar una recomendación. ¿Son los perros una buena herramienta para encontrar drogas en un festival como este? ¿A cuánta gente revisan sin que lleve nada? ¿Qué recomendarían y por qué? Pueden pedir información adicional.",
+    "foto_descripcion": "Ícono de un perro con correa frente a la entrada de un festival, con una lupa sobre una mochila.",
+    "recursos_a_solicitud": [
+      {
+        "id": "R2",
+        "que_es": "Cómo se usan los perros en la entrada",
+        "contenido": "Supuesto del escenario: cuando un perro marca a una persona en la entrada, la policía le revisa la mochila y la ropa; si no encuentra nada, la persona entra al festival.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P2-RM",
+        "fuente": "supuesto del escenario"
+      },
+      {
+        "id": "R3",
+        "que_es": "Información que no entregó la policía",
+        "contenido": "Supuesto del escenario: la policía no informó cuántas personas fueron marcadas por los perros ni cuántas revisiones terminaron sin hallazgo; el grupo debe estimarlo con los datos que tiene.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P2-RM",
+        "fuente": "supuesto del escenario"
+      },
+      {
+        "id": "R4",
+        "que_es": "Origen de las muestras del servicio de análisis",
+        "contenido": "Supuesto del escenario: las personas que entregaron muestras al servicio de análisis eran asistentes del mismo festival que habían pasado por la misma entrada con perros.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P6-VAL",
+        "fuente": "supuesto del escenario"
+      }
+    ]
+  },
+  "variantes_detalle": {
+    "abajo": {
+      "tramo": "S1",
+      "cambios": "Se aclara que las personas acusadas fueron todas detectadas gracias a una señal del perro y se pide solo estimar cuántas revisiones terminaron sin hallazgo, comparando con el total de asistentes en porcentaje, sin análisis de sensibilidad."
+    },
+    "arriba": {
+      "tramo": "U",
+      "cambios": "Se pide un modelo probabilístico con sensibilidad y especificidad del perro, prevalencia estimada con otra fuente, análisis de sensibilidad a los supuestos y crítica de qué mide realmente el 30 %; se discuten costos de errores."
+    }
+  },
+  "recursos_de_entrada": [
+    {
+      "id": "R1",
+      "que_es": "Resumen de los datos que el grupo recibe de entrada",
+      "contenido": "Asistentes al festival: 20.000 personas. Precisión de los perros según la policía en un tribunal: 30 %. Personas acusadas de posesión: 11. Muestras analizadas por el servicio de análisis: 127.",
+      "disponibilidad": "de_entrada",
+      "fase": "P1-MRS",
+      "fuente": "noticia, párrafos 13, 14, 16 y 35"
+    }
+  ],
+  "mapa_ciclo": {
+    "P1-MRS": {
+      "decision": "Interpretar qué significa 30 % de precisión y qué se quiere saber: eficacia para encontrar droga y personas revisadas sin motivo.",
+      "evidencia": "El grupo escribe con sus palabras qué cuenta como acierto del perro y qué pregunta responderá.",
+      "bloqueo_probable": "B12"
+    },
+    "P2-RM": {
+      "decision": "Decidir qué datos usar (11, 20.000, 127, 30 %) y suponer qué parte de las acusaciones vino de los perros y si cada muestra es de una persona distinta.",
+      "evidencia": "Lista de supuestos explícitos y tarjetas pedidas (R2, R3).",
+      "bloqueo_probable": "B23"
+    },
+    "P3-MM": {
+      "decision": "Traducir a una relación entre señales, hallazgos y porcentaje de asistentes, por ejemplo hallazgos igual a 30 % de las señales.",
+      "evidencia": "Ecuación o tabla de frecuencias con incógnitas definidas.",
+      "bloqueo_probable": "B34"
+    },
+    "P4-WM": {
+      "decision": "Calcular señales estimadas, revisiones sin hallazgo y cobertura respecto de las muestras analizadas, con al menos dos valores del supuesto.",
+      "evidencia": "Cálculos con porcentajes y razones, y tabla de escenarios.",
+      "bloqueo_probable": "B45"
+    },
+    "P5-INT": {
+      "decision": "Traducir los números a personas revisadas sin motivo y a qué parte de la droga presente se detecta.",
+      "evidencia": "Frases que interpretan cada resultado en el contexto del festival.",
+      "bloqueo_probable": "B56"
+    },
+    "P6-VAL": {
+      "decision": "Contrastar la cobertura estimada con las 127 muestras y con lo que dice la tarjeta R4, y probar si el resultado cambia con otros supuestos.",
+      "evidencia": "Comparación escrita entre el modelo y la evidencia independiente, con sensibilidad.",
+      "bloqueo_probable": "B67"
+    },
+    "P7-EXP": {
+      "decision": "Redactar una recomendación a la comisión de salud con cifras y límites.",
+      "evidencia": "Informe o presentación con recomendación, supuestos y qué datos faltarían.",
+      "bloqueo_probable": null
+    }
+  },
+  "task_space": {
+    "required_assumptions": [
+      "Se interpreta 30 % de precisión como la fracción de señales del perro que terminan con hallazgo.",
+      "Una parte conocida p (entre la mitad y todas) de las 11 acusaciones se originó en señales de perros.",
+      "Cada una de las muestras analizadas corresponde a una persona distinta y a droga que llevaba en el festival.",
+      "Los asistentes pasan una sola vez por la entrada con perros."
+    ],
+    "reference_solution": {
+      "steps": "1) Interpretar 30 % como la fracción de señales que terminan en hallazgo. 2) Suponer que las 11 acusaciones vienen de señales de perro (o una fracción p de ellas). 3) Señales estimadas = 11 / 0,3, aproximadamente 37. 4) Revisiones sin hallazgo = 37 menos 11, aproximadamente 26. 5) Porcentaje de asistentes revisados = 37 / 20.000, aproximadamente 0,18 %. 6) Cobertura: si cada una de las 127 muestras es de una persona distinta con droga, los perros llevaron a acusación a 11 de al menos 127, alrededor de 9 %. 7) Recomendar sopesando el costo de revisar sin hallazgo, la baja cobertura y los efectos sobre las conductas de consumo señalados por los expertos.",
+      "result": "Aproximadamente 37 señales, unas 26 revisiones sin hallazgo (0,18 % de los asistentes) y una cobertura de cerca de 9 % como cota superior de lo que los perros encuentran. La recomendación depende del criterio (reducir daño, incautar droga, costo para los asistentes).",
+      "acceptable_range": "Si entre la mitad y la totalidad de las acusaciones vienen de perros: entre 18 y 37 señales, entre 13 y 26 revisiones sin hallazgo, y cobertura entre 4 % y 9 %. Cualquier recomendación argumentada con estos órdenes de magnitud y supuestos explícitos es aceptable."
+    },
+    "routes": [
+      {
+        "id": "R1",
+        "nombre": "Tabla de frecuencias",
+        "nivel": "S1",
+        "modelo": "Hallazgos = 0,3 por señales; se despeja señales con las 11 acusaciones y se resta para obtener revisiones sin hallazgo.",
+        "resultado": "Alrededor de 37 señales y 26 sin hallazgo."
+      },
+      {
+        "id": "R2",
+        "nombre": "Escenarios con fracción p",
+        "nivel": "S2",
+        "modelo": "Señales = 11 p / 0,3 para p entre 0,5 y 1; se compara con el total de asistentes.",
+        "resultado": "Entre 18 y 37 señales; entre 13 y 26 sin hallazgo; menos de 0,2 % de asistentes revisados."
+      },
+      {
+        "id": "R3",
+        "nombre": "Cobertura frente a las muestras",
+        "nivel": "S2",
+        "modelo": "Razón entre acusaciones por señal de perro y muestras analizadas, 11 / 127, con análisis de qué pasa si hay más de una muestra por persona.",
+        "resultado": "Cobertura de 9 % o menos: los perros dejan pasar a la mayoría de quienes llevan droga."
+      },
+      {
+        "id": "R4",
+        "nombre": "Modelo probabilístico con sensibilidad y especificidad",
+        "nivel": "U",
+        "modelo": "Probabilidad condicional (Bayes) con prevalencia estimada desde las muestras, sensibilidad y especificidad supuestas del perro y su valor predictivo.",
+        "resultado": "Valor predictivo positivo cercano a 30 % compatible con baja prevalencia y falsos positivos; recomendación sujeta a costos de errores."
+      }
+    ],
+    "modelo_inadecuado": {
+      "id": "R5",
+      "por_que_falla": "Interpretar 30 % de precisión como que el perro se equivoca con el 70 % de los 20.000 asistentes (14.000 revisiones erróneas). La precisión se aplica solo a las personas marcadas, no a todos los asistentes, y el resultado sobreestima enormemente las revisiones sin hallazgo."
+    },
+    "validation_evidence": "Después de modelar, el grupo contrasta la cobertura estimada con las 127 muestras analizadas por el servicio de análisis y con la tarjeta R4 (muestras de personas que pasaron por la misma entrada): si el modelo implica que los perros detectan casi toda la droga, es incompatible con que solo 11 personas fueran acusadas frente a 127 muestras.",
+    "agent_visibility": {
+      "students": [
+        "enunciado_es",
+        "foto_descripcion",
+        "recursos_a_solicitud"
+      ],
+      "coder": [
+        "enunciado_es",
+        "task_space"
+      ],
+      "guide": [
+        "all"
+      ]
+    }
+  },
+  "rubrica_rub01": {
+    "total": 24,
+    "por_criterio": {
+      "genuino": 2,
+      "abierta": 2,
+      "decisiones": 2,
+      "realismo": 2,
+      "autenticidad": 2,
+      "contexto": 2,
+      "ciclo": 2,
+      "validacion": 2,
+      "nivel": 2,
+      "autodiferenciacion": 2,
+      "fecundidad": 2,
+      "recursos": 2
+    }
+  },
+  "rubrica_rub02": {
+    "P": null,
+    "S": null,
+    "U": null
+  },
+  "modelo_y_prompt": {
+    "diseñador": "claude-sonnet-5-5",
+    "version_prompt": "1.1",
+    "version_rubrica": "4.0"
+  },
+  "sub_tramo": "S2"
+}
