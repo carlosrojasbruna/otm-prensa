@@ -1,0 +1,85 @@
+{
+  "tarea_id": "2026-12-verificar-cifra-de-liberados",
+  "aprobado": true,
+  "estado_destino": "verificada",
+  "hallazgos": [
+    {
+      "invariante": "notebook",
+      "severidad": "advertencia",
+      "ubicacion": "guia.materiales.notebook",
+      "descripcion": "notebook escenarios.ipynb no encontrado: ",
+      "origen": "codigo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "tarea.recursos_de_entrada[R1]",
+      "descripcion": "no se pudo contrastar con el texto: el ciclo no entregó `texto_noticia`; la afirmación del recurso solo se juzgó contra título, resumen y cifras",
+      "origen": "codigo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "tarea.recursos_de_entrada[R2]",
+      "descripcion": "no se pudo contrastar con el texto: el ciclo no entregó `texto_noticia`; la afirmación del recurso solo se juzgó contra título, resumen y cifras",
+      "origen": "codigo"
+    }
+  ],
+  "cifras_contrastadas": [
+    {
+      "indice": 0,
+      "que_es": "presos políticos contabilizados en el país por Foro Penal",
+      "valor_tarea": 319,
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 11"
+      },
+      "metodo": "codigo",
+      "valor_fuente": 319,
+      "resultado": "coincide",
+      "nota": "valor igual al de la noticia"
+    },
+    {
+      "indice": 1,
+      "que_es": "como mínimo («al menos»), personas que, según Rodríguez, han recuperado su libertad por la ley de amnistía",
+      "valor_tarea": "1.500",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 17"
+      },
+      "metodo": "codigo",
+      "valor_fuente": "1.500",
+      "resultado": "coincide",
+      "nota": "valor igual al de la noticia"
+    },
+    {
+      "indice": 2,
+      "que_es": "personas cuyos casos fueron archivados por la ley de amnistía, según Rodríguez",
+      "valor_tarea": "9.000",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 17"
+      },
+      "metodo": "codigo",
+      "valor_fuente": "9.000",
+      "resultado": "coincide",
+      "nota": "valor igual al de la noticia"
+    }
+  ],
+  "notebook": {
+    "estado": "no_encontrado",
+    "ruta": "escenarios.ipynb",
+    "salida_resumen": ""
+  },
+  "meta": {
+    "agente": "verificador",
+    "version_prompt": "1.1",
+    "modelo": null,
+    "request_id": null,
+    "fecha": "2026-12-16T14:12:37+00:00",
+    "costo_usd": 0.0,
+    "modelo_llamado": true,
+    "texto_noticia_recibido": false,
+    "uso": null
+  }
+}
