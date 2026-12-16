@@ -1,0 +1,133 @@
+{
+  "run": {
+    "id": "N4_AA_r1",
+    "nivel": "N4",
+    "composicion": "AA",
+    "rep": 1,
+    "estilos": [
+      "A",
+      "A"
+    ],
+    "empieza": 0
+  },
+  "modelo": "claude-opus-5-5",
+  "costo_usd": 0.053924,
+  "codificacion": {
+    "turnos": [
+      {
+        "n": 1,
+        "fase": "P1-MRS",
+        "fase_secundaria": "P3-MM",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 2,
+        "fase": "P3-MM",
+        "fase_secundaria": "P2-RM",
+        "eventos": [
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 3,
+        "fase": "P4-WM",
+        "fase_secundaria": "P2-RM",
+        "eventos": []
+      },
+      {
+        "n": 4,
+        "fase": "P2-RM",
+        "fase_secundaria": "P3-MM",
+        "eventos": [
+          "ASSUME",
+          "STRAT"
+        ]
+      },
+      {
+        "n": 5,
+        "fase": "P3-MM",
+        "fase_secundaria": "P5-INT",
+        "eventos": []
+      },
+      {
+        "n": 6,
+        "fase": "P3-MM",
+        "fase_secundaria": "P2-RM",
+        "eventos": [
+          "ASSUME",
+          "LEX"
+        ]
+      },
+      {
+        "n": 7,
+        "fase": "P6-VAL",
+        "fase_secundaria": "P1-MRS",
+        "eventos": [
+          "DIST"
+        ]
+      },
+      {
+        "n": 8,
+        "fase": "P4-WM",
+        "fase_secundaria": "P5-INT",
+        "eventos": [
+          "DIST"
+        ]
+      },
+      {
+        "n": 9,
+        "fase": "P6-VAL",
+        "fase_secundaria": null,
+        "eventos": [
+          "DIST"
+        ]
+      },
+      {
+        "n": 10,
+        "fase": "P7-EXP",
+        "fase_secundaria": "P6-VAL",
+        "eventos": [
+          "STRAT",
+          "DIST"
+        ]
+      },
+      {
+        "n": 11,
+        "fase": "P7-EXP",
+        "fase_secundaria": null,
+        "eventos": [
+          "DIST"
+        ]
+      },
+      {
+        "n": 12,
+        "fase": "P7-EXP",
+        "fase_secundaria": null,
+        "eventos": []
+      }
+    ],
+    "bloqueos": [],
+    "supuestos": [
+      "población = los 1.500 nombres de la lista",
+      "p = 0,5 como peor caso",
+      "confianza 95 % y margen de 0,05",
+      "selección por sorteo aleatorio, sin elegir los fáciles de ubicar",
+      "no respuesta acotada con peor y mejor caso",
+      "umbral de 95 % fijado antes de ver los datos",
+      "definición de 'libertad' (plena o cautelar) fijada antes"
+    ],
+    "modelo": "estimación de proporción",
+    "validacion": true,
+    "respuesta_final": {
+      "texto": "Revisar unos 306 nombres, sorteados al azar sobre la lista numerada de 1.500. 'Libertad' (plena o con medidas cautelares) y el umbral de 95 % se fijan antes de revisar. La proporción se estima con un intervalo de Clopper-Pearson, o con la regla del tres si no aparecen fallas. La no respuesta se acota en el peor y en el mejor caso. Como control extra, la lista se cruza con los 319 detenidos de Foro Penal. Se pediría además la lista de los 9.000 casos archivados."
+    },
+    "ruta_principal": "R1",
+    "rutas": [
+      "R1",
+      "R4",
+      "R2"
+    ]
+  }
+}

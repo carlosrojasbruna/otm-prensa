@@ -1,0 +1,28 @@
+# Corrida N1_AA_r1
+
+Nivel N1 · estilos A/A · rep 1 · 24 turnos · término: acuerdo · modelo claude-sonnet-5-5
+
+**1. Cami:** Uf, esto no trae como un número claro de la lista, ¿no? Yo diría que primero anotemos qué datos tenemos: 1.500, 9.000 y 319, y ver cuál sería la población de la que sacamos los nombres.  
+**2. Fran:** Ya, pero ¿cuál sería la población, los 1.500 que dicen que salieron? Porque los 319 son los que Foro Penal dice que siguen presos, entonces no sé si son la misma lista.  
+**3. Cami:** Mmm, tienes razón, no sé si son la misma lista. Yo diría que la lista sería la de los 1.500 que dicen que salieron, y los 319 serían para comparar, ¿o los 9.000 casos archivados también entran?  
+**4. Fran:** Ya, pero los 9.000 son casos archivados, no sé si son personas distintas o es el mismo caso contado varias veces. Yo pediría información adicional: ¿la lista que consigue el equipo es la de los 1.500, la de los 9.000 o la de los 319?  
+**5. Cami:** Sí, pidamos eso, y también si cada nombre trae fecha de salida o de archivo. Mientras tanto supongamos que la lista es la de los 1.500, y ahí veamos cuántos revisar, ¿te parece?  
+**6. Fran:** Ya, supongamos que son los 1.500, pero no sé cuántos revisar, ¿sería como un porcentaje, por ejemplo el 10%, o sea 150 nombres? ¿O hay alguna fórmula para eso?  
+**7. Cami:** Mmm, yo recuerdo que hay una fórmula de tamaño de muestra con un margen de error, pero no me acuerdo bien cómo era, creo que n = z²·p(1−p)/e². ¿Probamos con 95% de confianza y un error de 5%, a ver cuánto da?  
+**8. Fran:** Ya, probemos: z para 95% es 1,96, y si p = 0,5 queda n = (1,96)² · 0,5 · 0,5 / (0,05)² = 3,8416 · 0,25 / 0,0025 = 384,16. ¿Eso da como 385 nombres, o hay que corregir porque la población es de solo 1.500?  
+**9. Cami:** Creo que sí hay una corrección para población finita, algo como n = n₀/(1 + (n₀−1)/N), pero no estoy segura. Si la usamos queda 385/(1 + 384/1500) = 385/1,256 ≈ 307, ¿te parece?  
+**10. Fran:** Me da igual: 384/1500 = 0,256 y 385/1,256 ≈ 306,5, o sea 307. Pero eso es un montón si cada nombre demora y no responden, ¿qué hacemos con los que no contestan?  
+**11. Cami:** Mmm, no sé bien, pero si no contestan igual hay que contarlos, no botarlos, porque capaz justo los que no responden son los que siguen presos. Podríamos sacar más nombres de los 307, por ejemplo calculando cuántos esperamos que no respondan, ¿te parece?  
+**12. Fran:** Ya, pero ¿cuántos esperamos que no respondan? Si por ejemplo responde la mitad, serían 307/0,5 = 614 nombres, y eso ya es como el 40% de la lista, ¿o mejor pedimos información adicional sobre cuántos suelen responder?  
+**13. Cami:** Sí, pidamos la tasa de respuesta. Mientras tanto, con error de 10% sale n₀ = 3,8416·0,25/0,01 ≈ 96, corregido 96/(1 + 95/1500) ≈ 90, y si responde la mitad serían unos 180 nombres, ¿te parece más manejable?  
+**14. Fran:** Ya, 96/1,0633 da como 90, y 180 se ve más manejable. Pero ¿cómo escogemos los nombres, numerándolos del 1 al 1.500 y sacando al azar con la calculadora, y qué porcentaje confirmado como libres nos haría creer la cifra?  
+**15. Cami:** Sí, numerémoslos del 1 al 1.500 y saquemos números al azar con la calculadora (Ran#), sin repetir. Para el criterio, yo diría que si confirmamos un porcentaje p̂ y el intervalo p̂ ± 1,96·√(p̂(1−p̂)/n) llega a 100%, creemos la cifra, ¿no?  
+**16. Fran:** Ya, pero si p̂ = 1 queda √(1·0/n) = 0 y el intervalo no dice nada, y si sale 98% ya no llegaría nunca. ¿No sería mejor ver si la cifra de ellos cae dentro del intervalo?  
+**17. Cami:** Mmm, pero si la lista es la de los 1.500 que dicen que salieron, la cifra de ellos sería 100%, y con un solo nombre que siga preso ya no cae en el intervalo. ¿Y si fijamos antes un mínimo, por ejemplo que el límite inferior p̂ − 1,96·√(p̂(1−p̂)/n) sea al menos 0,90?  
+**18. Fran:** Ya, probemos con n = 90 que responden: si p̂ = 0,95, √(0,95·0,05/90) ≈ 0,023, y 0,95 − 1,96·0,023 ≈ 0,905, o sea justo pasaría. Pero ¿por qué 0,90 y no otro número? ¿No habría que pedir información adicional sobre qué se considera aceptable?  
+**19. Cami:** Tienes razón, el 0,90 me lo inventé yo, no hay una regla que yo sepa. Pidamos qué margen aceptan, y mientras tanto lo anotamos como supuesto y contamos a los que no responden como no confirmados, ¿te parece?  
+**20. Fran:** Ya, pero ojo: si contamos a los que no responden como no confirmados, con 180 nombres y respondiendo la mitad, el máximo sería 90/180 = 0,5 y nunca llegaríamos al 0,90. ¿Mejor calculamos p̂ solo con los que responden y aparte reportamos cuántos quedaron sin respuesta?  
+**21. Cami:** Sí, tienes razón, así no llegaríamos nunca al 0,90; calculemos p̂ solo con los que responden y reportemos aparte cuántos no contestaron. Pero ojo, si responde poca gente la conclusión es débil, así que diríamos "creíble" solo si el límite inferior pasa 0,90 y la tasa de respuesta es decente.  
+**22. Fran:** Ya, entonces dejamos: muestra de unos 180 al azar de la lista, p̂ solo con los que responden, y creíble si el límite inferior pasa 0,90 (supuesto) y la respuesta es decente. ¿Escribimos eso y pedimos la tasa de respuesta y el margen aceptable?  
+**23. Cami:** ENTREGAMOS: lista de 1.500 numerada, muestra al azar de unos 180 y p̂ solo con quienes responden. Es creíble si el límite inferior es ≥ 0,90 (supuesto) y la respuesta es decente; pedimos tasa de respuesta, margen aceptable y cuál es la lista.  
+**24. Fran:** DE ACUERDO. Solo agregaría anotar qué es "decente" (por ejemplo, que responda al menos la mitad, supuesto) y que los no respondientes se reportan aparte, por si justo son los que siguen presos.  

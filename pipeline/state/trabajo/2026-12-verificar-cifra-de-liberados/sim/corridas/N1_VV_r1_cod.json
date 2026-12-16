@@ -1,0 +1,242 @@
+{
+  "run": {
+    "id": "N1_VV_r1",
+    "nivel": "N1",
+    "composicion": "VV",
+    "rep": 1,
+    "estilos": [
+      "V",
+      "V"
+    ],
+    "empieza": 0
+  },
+  "modelo": "claude-opus-5-5",
+  "costo_usd": 0.095716,
+  "codificacion": {
+    "turnos": [
+      {
+        "n": 1,
+        "fase": "P1-MRS",
+        "fase_secundaria": null,
+        "eventos": [
+          "DIST"
+        ]
+      },
+      {
+        "n": 2,
+        "fase": "P1-MRS",
+        "fase_secundaria": null,
+        "eventos": [
+          "DIST"
+        ]
+      },
+      {
+        "n": 3,
+        "fase": "P1-MRS",
+        "fase_secundaria": "P2-RM",
+        "eventos": [
+          "DIST",
+          "STRAT"
+        ]
+      },
+      {
+        "n": 4,
+        "fase": "P2-RM",
+        "fase_secundaria": "P1-MRS",
+        "eventos": [
+          "ASSUME",
+          "DIST"
+        ]
+      },
+      {
+        "n": 5,
+        "fase": "P2-RM",
+        "fase_secundaria": null,
+        "eventos": [
+          "DIST"
+        ]
+      },
+      {
+        "n": 6,
+        "fase": "P2-RM",
+        "fase_secundaria": null,
+        "eventos": [
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 7,
+        "fase": "P2-RM",
+        "fase_secundaria": "P4-WM",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 8,
+        "fase": "P2-RM",
+        "fase_secundaria": "P6-VAL",
+        "eventos": [
+          "ASSUME",
+          "STRAT"
+        ]
+      },
+      {
+        "n": 9,
+        "fase": "P2-RM",
+        "fase_secundaria": "P3-MM",
+        "eventos": [
+          "ASSUME",
+          "STRAT"
+        ]
+      },
+      {
+        "n": 10,
+        "fase": "P2-RM",
+        "fase_secundaria": "P6-VAL",
+        "eventos": []
+      },
+      {
+        "n": 11,
+        "fase": "P2-RM",
+        "fase_secundaria": null,
+        "eventos": []
+      },
+      {
+        "n": 12,
+        "fase": "P2-RM",
+        "fase_secundaria": null,
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 13,
+        "fase": "P3-MM",
+        "fase_secundaria": "P2-RM",
+        "eventos": [
+          "STRAT",
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 14,
+        "fase": "P4-WM",
+        "fase_secundaria": "P3-MM",
+        "eventos": [
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 15,
+        "fase": "P4-WM",
+        "fase_secundaria": "P5-INT",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 16,
+        "fase": "P6-VAL",
+        "fase_secundaria": "P5-INT",
+        "eventos": []
+      },
+      {
+        "n": 17,
+        "fase": "P6-VAL",
+        "fase_secundaria": "P2-RM",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 18,
+        "fase": "P6-VAL",
+        "fase_secundaria": "EMK",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 19,
+        "fase": "P7-EXP",
+        "fase_secundaria": "P6-VAL",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 20,
+        "fase": "P6-VAL",
+        "fase_secundaria": "P5-INT",
+        "eventos": [
+          "DIST"
+        ]
+      },
+      {
+        "n": 21,
+        "fase": "P7-EXP",
+        "fase_secundaria": null,
+        "eventos": [
+          "DIST",
+          "STRAT"
+        ]
+      },
+      {
+        "n": 22,
+        "fase": "P7-EXP",
+        "fase_secundaria": null,
+        "eventos": [
+          "DIST"
+        ]
+      },
+      {
+        "n": 23,
+        "fase": "P6-VAL",
+        "fase_secundaria": "P7-EXP",
+        "eventos": []
+      }
+    ],
+    "bloqueos": [
+      {
+        "codigo": "B23",
+        "turnos": [
+          10,
+          11,
+          12
+        ],
+        "resolucion": "peer",
+        "descripcion": "No logran fijar un criterio cuantitativo de credibilidad: el 90% se objeta como arbitrario, 'una parte grande' y 'cerca de 1.500' se objetan como vagos; A destraba en el turno 13 proponiendo proyectar la proporción de los que responden con un margen. El umbral numérico queda sin definir."
+      },
+      {
+        "codigo": "B34",
+        "turnos": [
+          16,
+          17
+        ],
+        "resolucion": "unresolved",
+        "descripcion": "B señala que falta un margen por haber muestreado solo 200 pero no sabe cómo calcularlo; A desvía la atención a la no respuesta y el margen muestral queda anotado como pendiente."
+      }
+    ],
+    "supuestos": [
+      "la lista corresponde a los 1.500 liberados",
+      "los 319 de Foro Penal son personas distintas que siguen presas",
+      "muestra al azar, no los fáciles de ubicar",
+      "los que no responden se dejan como no verificados",
+      "peor caso: ningún no verificado salió; mejor caso: todos salieron",
+      "la proporción observada en la muestra se extrapola a los 1.500",
+      "criterio de decisión fijado antes de revisar",
+      "números de respuesta inventados (120 de 200 responden, 108 confirman)"
+    ],
+    "modelo": "proporción con cotas",
+    "validacion": true,
+    "respuesta_final": {
+      "texto": "Revisar 200 nombres al azar de los 1.500 (y otra muestra al azar de los 9.000), pedir registros de tribunales para ubicar a quienes no responden y dejarlos como 'no verificados', reportando un rango entre peor y mejor caso (en su ejemplo, de 810 a 1.410). El criterio se fija antes: si ni el mejor caso llega cerca de 1.500 la cifra es dudosa; el 319 de Foro Penal se usa aparte para comparar. Quedan pendientes fijar numéricamente 'cerca' y el margen por muestreo."
+    },
+    "ruta_principal": "R4",
+    "rutas": [
+      "R4",
+      "R1"
+    ]
+  }
+}
