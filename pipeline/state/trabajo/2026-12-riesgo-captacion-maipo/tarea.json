@@ -1,0 +1,264 @@
+{
+  "id": "2026-12-riesgo-captacion-maipo",
+  "titulo": "¿Cuándo conviene cerrar la llave del Maipo?",
+  "estado": "evaluada",
+  "version": 1,
+  "fecha": "2026-12-21",
+  "noticia": {
+    "noticia_id": "2026-12-21-df-se-encienden-alertas-en-las-costas",
+    "medio": "Diario Financiero",
+    "titulo": "Se encienden alertas en las costas de la Región de Valparaíso por emergencia ambiental provocada por vertimientos de la mina Los Bronces",
+    "fecha": "2026-12-21",
+    "url": "http://www.df.cl/regiones/valparaiso/aguas-de-color-verde-llegan-al-litora-y-encienden-preocupacion-por-los",
+    "resumen_propio": "Descargas de una faena minera en la cordillera tiñen de verde la desembocadura del río Maipo y podrían extenderse por playas del norte de San Antonio, en plena temporada estival. La sanitaria local sostiene que el agua aún puede tratarse y que sus mediciones de metales son frecuentes, mientras se esperan análisis de muestras marinas y nuevas tomas de laboratorio en la zona costera.",
+    "cifras_usadas": [
+      {
+        "valor": "0,06 ppm",
+        "unidad": "partes por millón de manganeso",
+        "que_es": "Última concentración de manganeso informada por Esval en el agua potable",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 42"
+        }
+      },
+      {
+        "valor": "0,1 ppm",
+        "unidad": "partes por millón de manganeso",
+        "que_es": "Límite de manganeso establecido por la normativa vigente para el agua potable",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 42"
+        }
+      },
+      {
+        "valor": "90 mil",
+        "unidad": "hogares",
+        "que_es": "Número de hogares del litoral central a los que Esval presta servicio y que dependen del río Maipo",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 41"
+        }
+      },
+      {
+        "valor": "12 horas",
+        "unidad": "horas",
+        "que_es": "Tiempo de anticipación que le da el control en Melipilla para ajustar el tratamiento",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 43"
+        }
+      }
+    ]
+  },
+  "nivel_principal": "U",
+  "variantes": {
+    "abajo": "S",
+    "arriba": null
+  },
+  "area": "medio_ambiente",
+  "contenidos_matematicos": [
+    "probabilidad y distribuciones",
+    "teorema de Bayes",
+    "cadenas de Markov",
+    "decisión con pérdida esperada"
+  ],
+  "tiempo_estimado": "2 sesiones de 90 min",
+  "estudiante": {
+    "enunciado_es": "Esval entrega agua del río Maipo a 90 mil hogares del litoral central, y las descargas de una minera en la cordillera han teñido de verde la desembocadura. Su última medición de manganeso en agua potable fue de 0,06 ppm, y la normativa permite como máximo 0,1 ppm. Las lecturas no son iguales de un día a otro, y a veces el río trae pulsos que suben de golpe. El control aguas arriba, en Melipilla, da 12 horas de anticipación antes de que esa agua llegue a la planta. Imaginen que, como medida extrema, la empresa puede suspender por un tiempo la captación del río y pasar a una fuente alternativa, más cara y limitada. Con la información que tienen, ¿cuándo debería hacerlo, y cómo decidirían cuánto riesgo de superar la norma es aceptable? Pueden pedir información adicional.",
+    "foto_descripcion": "Ícono de una llave de paso sobre un río con una mancha verde, y al lado una balanza con una casa de un lado y una moneda del otro.",
+    "recursos_a_solicitud": [
+      {
+        "id": "R5",
+        "que_es": "Comportamiento habitual de las lecturas",
+        "contenido": "Supuesto del escenario: en períodos sin descargas, las lecturas oscilan de forma moderada en torno a un valor habitual; solo suben bruscamente cuando llega un pulso, y los pulsos duran varias horas. El grupo debe estimar cuánta variación y cuántos pulsos considerar.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P2-RM",
+        "fuente": "supuesto del escenario"
+      },
+      {
+        "id": "R6",
+        "que_es": "Costo y daño de las decisiones",
+        "contenido": "Supuesto del escenario: suspender la captación es costoso y la fuente alternativa solo alcanza por pocos días y para una parte de los hogares; superar la norma tiene un daño que no tiene valor fijado y que el grupo debe ponderar y justificar.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P3-MM",
+        "fuente": "supuesto del escenario"
+      },
+      {
+        "id": "R7",
+        "que_es": "Lecturas posteriores para contrastar",
+        "contenido": "Supuesto del escenario: reporte de las lecturas de manganeso de los días siguientes al episodio, que se entrega cuando el grupo ya presentó su modelo.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P6-VAL",
+        "fuente": "supuesto del escenario"
+      }
+    ]
+  },
+  "variantes_detalle": {
+    "abajo": {
+      "tramo": "S2",
+      "cambios": "Se pide comparar dos escenarios (llega un pulso o no llega) con probabilidades que el propio grupo asigna, sin actualizar con la lectura de Melipilla; la decisión se toma comparando pérdidas esperadas con una distribución dada por el grupo (por ejemplo, normal). La validación se limita a revisar si las lecturas posteriores caen dentro del rango previsto."
+    },
+    "arriba": null
+  },
+  "recursos_de_entrada": [
+    {
+      "id": "R1",
+      "que_es": "Lectura reciente de manganeso en agua potable y límite normativo",
+      "contenido": "Última concentración de manganeso informada en el agua potable: 0,06 ppm. Límite de manganeso fijado por la normativa vigente: 0,1 ppm.",
+      "disponibilidad": "de_entrada",
+      "fase": "P1-MRS",
+      "fuente": "noticia, párrafo 42"
+    },
+    {
+      "id": "R2",
+      "que_es": "Población abastecida que depende del río",
+      "contenido": "Esval presta servicio a 90 mil hogares del litoral central que dependen del río Maipo.",
+      "disponibilidad": "de_entrada",
+      "fase": "P1-MRS",
+      "fuente": "noticia, párrafo 41"
+    },
+    {
+      "id": "R3",
+      "que_es": "Anticipación que da el control en Melipilla",
+      "contenido": "El control en Melipilla da 12 horas de anticipación para ajustar el tratamiento.",
+      "disponibilidad": "de_entrada",
+      "fase": "P1-MRS",
+      "fuente": "noticia, párrafo 43"
+    },
+    {
+      "id": "R4",
+      "que_es": "Medida extrema hipotética",
+      "contenido": "Supuesto del escenario: como medida extrema, la empresa puede suspender temporalmente la captación del río y usar una fuente alternativa, más cara y de capacidad limitada.",
+      "disponibilidad": "de_entrada",
+      "fase": "P2-RM",
+      "fuente": "supuesto del escenario"
+    }
+  ],
+  "mapa_ciclo": {
+    "P1-MRS": {
+      "decision": "Entender qué significa superar la norma, qué decisión se toma y con qué anticipación, y qué se sabe de la variación de las lecturas.",
+      "evidencia": "El grupo explicita la decisión (suspender o no la captación) y sus consecuencias, y qué dato quiere pedir.",
+      "bloqueo_probable": "B12"
+    },
+    "P2-RM": {
+      "decision": "Decidir cómo representar la variabilidad (ruido diario, pulsos), qué horizonte considerar y cómo medir el daño y el costo.",
+      "evidencia": "Solicitud de tarjetas sobre variabilidad y costos; lista de supuestos sobre frecuencia y tamaño de pulsos.",
+      "bloqueo_probable": "B23"
+    },
+    "P3-MM": {
+      "decision": "Formular el modelo: distribución de la concentración, o cadena de Markov por estados, más actualización bayesiana con la lectura de Melipilla y pérdida esperada con costo c y daño H.",
+      "evidencia": "Expresiones como P(C > 0,1), matriz de transición o regla de decisión «actuar si p > c/(c + H)».",
+      "bloqueo_probable": "B34"
+    },
+    "P4-WM": {
+      "decision": "Calcular probabilidades de superar la norma, probabilidades posteriores y el umbral de decisión; explorar con simulación o planilla.",
+      "evidencia": "Tabla de probabilidades por escenario y gráfico de pérdida esperada de cada decisión.",
+      "bloqueo_probable": "B45"
+    },
+    "P5-INT": {
+      "decision": "Traducir el resultado a una regla de acción (desde qué lectura suspender) y a hogares potencialmente afectados.",
+      "evidencia": "Regla escrita en lenguaje de la empresa y estimación de hogares en riesgo como probabilidad por 90 mil.",
+      "bloqueo_probable": "B56"
+    },
+    "P6-VAL": {
+      "decision": "Contrastar con las lecturas posteriores: cuántas superaciones se esperaban frente a las observadas, y sensibilidad a la variabilidad y al cociente costo/daño.",
+      "evidencia": "Comparación de probabilidades predichas con lo observado; tabla de sensibilidad del umbral.",
+      "bloqueo_probable": "B67"
+    },
+    "P7-EXP": {
+      "decision": "Comunicar la recomendación y el riesgo aceptado a una autoridad que no es experta, con sus supuestos.",
+      "evidencia": "Presentación con la regla, el riesgo asumido, los supuestos y los límites del modelo.",
+      "bloqueo_probable": null
+    }
+  },
+  "task_space": {
+    "required_assumptions": [
+      "El 0,06 ppm se toma como valor central de las lecturas del agua que llega a los hogares.",
+      "La variación de las lecturas sin pulso se modela con una desviación típica que el grupo estima.",
+      "La probabilidad diaria de llegada de un pulso y su altura son supuestos del grupo.",
+      "El costo de suspender la captación y el daño de superar la norma se expresan en una misma escala elegida por el grupo.",
+      "La lectura de Melipilla es informativa de lo que llegará 12 horas después, con un error de medición."
+    ],
+    "reference_solution": {
+      "steps": "1) Margen: 0,1 - 0,06 = 0,04 ppm. Con ruido normal de desviación típica s (por ejemplo, 0,015 ppm), P(C > 0,1) = 1 - Phi(0,04/s). 2) Mezcla con pulsos: con probabilidad q diaria llega un pulso que desplaza la media a m_p; P(superar) = (1-q) * P_base + q * P_pulso. 3) Actualización bayesiana con la lectura de Melipilla x: P(pulso | x) = q * f_p(x)/(q * f_p(x) + (1-q) * f_b(x)). 4) Regla de decisión: suspender si p * H > c, es decir p > c/H, con p la probabilidad actualizada de superar la norma; el costo esperado de la inacción es p * H y el de suspender es c. 5) Alternativa Markov: estados bajo, medio, alto y sobre la norma, matriz de transición estimada, probabilidad de llegar al estado sobre la norma en la ventana de 12 horas. 6) Sensibilidad en s, q y el cociente c/H.",
+      "result": "Regla: suspender la captación cuando la probabilidad actualizada de superar 0,1 ppm sea mayor que c/H. Con s = 0,015, q = 0,05, pulso que sube la media a 0,09 y c/H = 0,05, sin lectura previa no se suspende (p cercano a 0,03), pero una lectura en Melipilla de alrededor de 0,08 ppm eleva p por sobre 0,05 y gatilla la suspensión. Hogares en riesgo esperados: p por 90 mil.",
+      "acceptable_range": "Probabilidad de superar la norma sin pulso: de 0,1% a 2%. Umbral de decisión c/H defendible: de 0,01 a 0,2. Lectura gatillo en Melipilla: de 0,07 a 0,09 ppm. Se aceptan otras respuestas si el grupo declara sus supuestos, justifica c y H y muestra sensibilidad."
+    },
+    "routes": [
+      {
+        "id": "R1",
+        "nombre": "Escenarios con probabilidades asignadas",
+        "nivel": "S2",
+        "modelo": "Dos escenarios (con y sin pulso) con probabilidades que asigna el grupo; compara costo esperado de suspender contra el de no suspender.",
+        "resultado": "Suspender si q * P_pulso * H > c; resultado cualitativo dependiente del cociente c/H."
+      },
+      {
+        "id": "R2",
+        "nombre": "Distribución normal alrededor de la lectura actual",
+        "nivel": "S2",
+        "modelo": "C ~ Normal(0,06; s), P(C > 0,1) = 1 - Phi(0,04/s); decisión con pérdida esperada.",
+        "resultado": "Con s = 0,015, P cercano a 0,4%; no suspender sin información de pulso."
+      },
+      {
+        "id": "R3",
+        "nombre": "Mezcla con pulsos y actualización bayesiana",
+        "nivel": "U",
+        "modelo": "Mezcla de dos normales (base y pulso) y teorema de Bayes con la lectura de Melipilla; regla p > c/H.",
+        "resultado": "Umbral de lectura en Melipilla cercano a 0,08 ppm para c/H = 0,05; análisis de sensibilidad en q, s y c/H."
+      },
+      {
+        "id": "R4",
+        "nombre": "Cadena de Markov por estados de concentración",
+        "nivel": "U",
+        "modelo": "Cuatro estados (bajo, medio, alto, sobre la norma), matriz de transición por intervalos de 12 horas estimada por el grupo; probabilidad de absorber en sobre la norma.",
+        "resultado": "Probabilidad de superar la norma en uno o dos intervalos según el estado actual; el estado alto gatilla la suspensión."
+      }
+    ],
+    "modelo_inadecuado": {
+      "id": "RX",
+      "por_que_falla": "Decidir comparando solo 0,06 ppm con 0,1 ppm («está bajo la norma, no pasa nada») o suspender apenas la lectura sube. Falla porque ignora la variabilidad y los pulsos que pueden cruzar el margen en pocas horas, y porque no pondera el costo de suspender contra el daño de superar la norma; sin umbral explícito, la decisión es arbitraria."
+    },
+    "validation_evidence": "Reporte de las lecturas de manganeso de los días siguientes al episodio, no usado para estimar los parámetros: se contrastan las superaciones y las lecturas altas observadas con las probabilidades predichas (calibración) y se comprueba si la regla habría suspendido la captación a tiempo.",
+    "agent_visibility": {
+      "students": [
+        "enunciado_es",
+        "foto_descripcion",
+        "recursos_a_solicitud"
+      ],
+      "coder": [
+        "enunciado_es",
+        "task_space"
+      ],
+      "guide": [
+        "all"
+      ]
+    }
+  },
+  "rubrica_rub01": {
+    "total": 24,
+    "por_criterio": {
+      "genuino": 2,
+      "abierta": 2,
+      "decisiones": 2,
+      "realismo": 2,
+      "autenticidad": 2,
+      "contexto": 2,
+      "ciclo": 2,
+      "validacion": 2,
+      "nivel": 2,
+      "autodiferenciacion": 2,
+      "fecundidad": 2,
+      "recursos": 2
+    }
+  },
+  "rubrica_rub02": {
+    "P": null,
+    "S": null,
+    "U": null
+  },
+  "modelo_y_prompt": {
+    "diseñador": "claude-sonnet-5-5",
+    "version_prompt": "1.1",
+    "version_rubrica": "4.0"
+  }
+}

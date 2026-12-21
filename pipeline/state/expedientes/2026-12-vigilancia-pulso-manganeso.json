@@ -1,0 +1,513 @@
+{
+  "tarea_id": "2026-12-vigilancia-pulso-manganeso",
+  "estado": "archivada",
+  "iteraciones": 1,
+  "artefactos": {
+    "tarea": {
+      "id": "2026-12-vigilancia-pulso-manganeso",
+      "titulo": "¿Cada cuánto mirar el río para llegar a tiempo?",
+      "estado": "archivada",
+      "version": 1,
+      "fecha": "2026-12-21",
+      "noticia": {
+        "noticia_id": "2026-12-21-df-se-encienden-alertas-en-las-costas",
+        "medio": "Diario Financiero",
+        "titulo": "Se encienden alertas en las costas de la Región de Valparaíso por emergencia ambiental provocada por vertimientos de la mina Los Bronces",
+        "fecha": "2026-12-21",
+        "url": "http://www.df.cl/regiones/valparaiso/aguas-de-color-verde-llegan-al-litora-y-encienden-preocupacion-por-los",
+        "resumen_propio": "Descargas de una faena minera en la cordillera tiñen de verde la desembocadura del río Maipo y podrían extenderse por playas del norte de San Antonio, en plena temporada estival. La sanitaria local sostiene que el agua aún puede tratarse y que sus mediciones de metales son frecuentes, mientras se esperan análisis de muestras marinas y nuevas tomas de laboratorio en la zona costera.",
+        "cifras_usadas": [
+          {
+            "valor": "0,06 ppm",
+            "unidad": "partes por millón de manganeso",
+            "que_es": "Última concentración de manganeso informada por Esval en el agua potable",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 42"
+            }
+          },
+          {
+            "valor": "0,1 ppm",
+            "unidad": "partes por millón de manganeso",
+            "que_es": "Límite de manganeso establecido por la normativa vigente para el agua potable",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 42"
+            }
+          },
+          {
+            "valor": "90 mil",
+            "unidad": "hogares",
+            "que_es": "Número de hogares del litoral central a los que Esval presta servicio y que dependen del río Maipo",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 41"
+            }
+          },
+          {
+            "valor": "40 kilómetros",
+            "unidad": "kilómetros",
+            "que_es": "Distancia aproximada entre Melipilla y la planta de tratamiento de Esval, donde también se hacen controles",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 43"
+            }
+          },
+          {
+            "valor": "12 horas",
+            "unidad": "horas",
+            "que_es": "Tiempo de anticipación que le da el control en Melipilla para ajustar el tratamiento",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 43"
+            }
+          }
+        ]
+      },
+      "nivel_principal": "U",
+      "variantes": {
+        "abajo": "S",
+        "arriba": null
+      },
+      "area": "medio_ambiente",
+      "contenidos_matematicos": [
+        "modelos dinámicos discretos",
+        "ecuaciones diferenciales lineales",
+        "sensibilidad de parámetros",
+        "muestreo y detección de pulsos"
+      ],
+      "tiempo_estimado": "2 sesiones de 90 min",
+      "estudiante": {
+        "enunciado_es": "Las descargas de una faena minera en la cordillera han teñido de verde la desembocadura del río Maipo. La sanitaria Esval abastece desde ese río a 90 mil hogares del litoral central y vigila el manganeso del agua. Su última medición en agua potable fue de 0,06 ppm, y la normativa permite como máximo 0,1 ppm. Esval también toma muestras en Melipilla, a unos 40 kilómetros de su planta de tratamiento, y esa lectura le da 12 horas de anticipación para ajustar el tratamiento. Imaginen que por el río baja un pulso de agua con más manganeso que el habitual. ¿Cómo deberían organizar la vigilancia en Melipilla (cada cuánto medir y desde qué lectura dar la alarma) para que el agua que llega a los hogares no supere la norma? Pueden pedir información adicional.",
+        "foto_descripcion": "Ícono sencillo de un río con una flecha de corriente que va desde un punto de control rotulado Melipilla hasta una planta de tratamiento, con una mancha verde que avanza por el agua.",
+        "recursos_a_solicitud": [
+          {
+            "id": "R4",
+            "que_es": "Descripción cualitativa del comportamiento del agua en el tramo",
+            "contenido": "Supuesto del escenario: el pulso avanza con la corriente del río, se mezcla con el agua del tramo y llega a la planta más repartido en el tiempo que como salió; el caudal del río se mantiene estable durante el episodio y las lecturas en Melipilla son puntuales, no continuas.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P2-RM",
+            "fuente": "supuesto del escenario"
+          },
+          {
+            "id": "R5",
+            "que_es": "Capacidad de reacción de la planta",
+            "contenido": "Supuesto del escenario: la planta puede reforzar su tratamiento para retirar más manganeso, pero el refuerzo necesita un tiempo de preparación y tiene un máximo de remoción que el grupo debe estimar o fijar como supuesto.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P2-RM",
+            "fuente": "supuesto del escenario"
+          },
+          {
+            "id": "R6",
+            "que_es": "Registro de un episodio para contrastar el modelo",
+            "contenido": "Supuesto del escenario: registro de lecturas de manganeso tomadas a la par en Melipilla y en la planta durante un episodio distinto al usado por el grupo; se entrega cuando el grupo ya presentó su modelo.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P6-VAL",
+            "fuente": "supuesto del escenario"
+          }
+        ]
+      },
+      "variantes_detalle": {
+        "abajo": {
+          "tramo": "S2",
+          "cambios": "Se trabaja un solo pulso ya ocurrido en vez de pulsos de distinta duración: la pregunta pasa a ser cuánto margen queda antes de superar la norma y qué lectura en Melipilla daría la alarma, sin optimizar la frecuencia de muestreo. Basta un modelo de retardo con una atenuación proporcional supuesta y se valida con una sola lectura posterior."
+        },
+        "arriba": null
+      },
+      "recursos_de_entrada": [
+        {
+          "id": "R1",
+          "que_es": "Lectura reciente de manganeso en agua potable y límite normativo",
+          "contenido": "Última concentración de manganeso informada en el agua potable: 0,06 ppm. Límite de manganeso fijado por la normativa vigente: 0,1 ppm.",
+          "disponibilidad": "de_entrada",
+          "fase": "P1-MRS",
+          "fuente": "noticia, párrafo 42"
+        },
+        {
+          "id": "R2",
+          "que_es": "Población abastecida que depende del río",
+          "contenido": "Esval presta servicio a 90 mil hogares del litoral central que dependen del río Maipo.",
+          "disponibilidad": "de_entrada",
+          "fase": "P1-MRS",
+          "fuente": "noticia, párrafo 41"
+        },
+        {
+          "id": "R3",
+          "que_es": "Punto de control aguas arriba y anticipación que ofrece",
+          "contenido": "Los controles en Melipilla se hacen a unos 40 kilómetros de la planta de tratamiento de Esval y dan 12 horas de anticipación para ajustar el tratamiento.",
+          "disponibilidad": "de_entrada",
+          "fase": "P1-MRS",
+          "fuente": "noticia, párrafo 43"
+        }
+      ],
+      "mapa_ciclo": {
+        "P1-MRS": {
+          "decision": "Entender qué mide cada cifra (lectura en agua potable, límite, lectura en Melipilla) y qué significa «dar la alarma» con 12 horas de anticipación.",
+          "evidencia": "El grupo reformula la situación con un esquema río, punto de control, planta y hogares, y pregunta qué se mide dónde.",
+          "bloqueo_probable": "B12"
+        },
+        "P2-RM": {
+          "decision": "Decidir si el tiempo de tránsito es igual a la anticipación, si el caudal es estable, si se modela el pulso como instantáneo o con duración, y si se incluye atenuación y capacidad de remoción.",
+          "evidencia": "Lista escrita de supuestos jerarquizados y solicitud de las tarjetas sobre el comportamiento del agua y la reacción de la planta.",
+          "bloqueo_probable": "B23"
+        },
+        "P3-MM": {
+          "decision": "Traducir a un modelo: retardo puro, tanques en serie o advección-dispersión; definir la regla de alarma y la restricción retardo de detección más tiempo de ajuste menor o igual al tiempo de tránsito.",
+          "evidencia": "Ecuaciones o recurrencias con variables y parámetros nombrados (concentración, tiempo de tránsito, intervalo de muestreo, fracción removida).",
+          "bloqueo_probable": "B34"
+        },
+        "P4-WM": {
+          "decision": "Resolver o simular pulsos de distinta duración y altura; calcular intervalo máximo de muestreo y umbral de alarma bajo cada conjunto de parámetros.",
+          "evidencia": "Tabla o gráfico de concentración en la planta contra el tiempo, con el intervalo y el umbral resultantes.",
+          "bloqueo_probable": "B45"
+        },
+        "P5-INT": {
+          "decision": "Volver al contexto: traducir el umbral y el intervalo a una instrucción operativa y discutir qué pasa si el pulso es más corto o más alto de lo supuesto.",
+          "evidencia": "Una regla de vigilancia formulada en palabras (cada cuántas horas medir y desde qué lectura alertar) con su margen de seguridad.",
+          "bloqueo_probable": "B56"
+        },
+        "P6-VAL": {
+          "decision": "Contrastar la curva predicha con el registro de un episodio distinto y analizar la sensibilidad al tiempo de tránsito y a la atenuación.",
+          "evidencia": "Comparación del retraso y la altura del pico predichos con los observados; ajuste de parámetros o crítica del modelo.",
+          "bloqueo_probable": "B67"
+        },
+        "P7-EXP": {
+          "decision": "Presentar a la jefatura de la sanitaria la regla propuesta, sus supuestos y sus límites.",
+          "evidencia": "Informe o exposición con gráfico, regla de alarma, supuestos y escenarios donde la regla falla.",
+          "bloqueo_probable": null
+        }
+      },
+      "task_space": {
+        "required_assumptions": [
+          "El tiempo de tránsito del agua entre Melipilla y la planta es aproximadamente igual a las 12 horas de anticipación (velocidad media cercana a 3,3 km/h).",
+          "La lectura de 0,06 ppm se toma como nivel de base comparable con lo que se mide en el punto de control.",
+          "El caudal del río es estable durante el episodio.",
+          "El pulso tiene una duración mínima que el grupo debe estimar o fijar como supuesto (de varias horas).",
+          "El tiempo que la planta necesita para ajustar su tratamiento y la fracción máxima de manganeso que puede retirar son supuestos del grupo.",
+          "La atenuación del pulso durante el tránsito se modela con un parámetro (tanques en serie o dispersión)."
+        ],
+        "reference_solution": {
+          "steps": "1) Tiempo de tránsito tau = 12 h y velocidad media 40/12 = 3,3 km/h. 2) Margen sin acción adicional: 0,1/0,06 = 1,67, es decir, el agua tratada puede subir cerca de 67% antes de superar la norma. 3) Modelo de tanques en serie (n tanques, tiempo de residencia tau/n cada uno): dC_i/dt = (n/tau)(C_{i-1} - C_i), con C_0 la lectura en Melipilla; o bien advección-dispersión con pulso gaussiano que se ensancha con la raíz del tiempo. 4) Se obtiene el factor de atenuación a del pico (0 < a <= 1) para pulsos de duración D. 5) Condición de cumplimiento: (1 - r) * a * C_Melipilla <= 0,1, con r la fracción removida por el refuerzo; umbral de alarma C* = 0,1/((1 - r) * a), con un margen por error de medición. 6) Condición de tiempo: intervalo de muestreo Delta + tiempo de ajuste T_aj <= tau, de modo que Delta <= tau - T_aj, y además Delta <= D_min para no perder pulsos cortos. 7) Sensibilidad: variar tau, n, r, T_aj y D_min y reportar cómo se mueven Delta y C*.",
+          "result": "Regla de vigilancia con intervalo de muestreo Delta = tau - T_aj (o menor que la duración mínima del pulso) y umbral de alarma C* = 0,1/((1 - r) * a). Con T_aj de 4 a 6 horas, a entre 0,7 y 0,9 y r entre 0 y 0,3, resulta Delta de 2 a 6 horas y un umbral de alarma entre 0,08 y 0,14 ppm en Melipilla; se recomienda una alarma temprana (cerca de 0,08 ppm) y la revisión de la tendencia.",
+          "acceptable_range": "Intervalo de muestreo razonable: 1 a 8 horas, siempre menor que 12 horas menos el tiempo de ajuste. Umbral de alarma defendible: 0,07 a 0,14 ppm en Melipilla según atenuación, remoción y margen de seguridad. Se aceptan otras respuestas si el grupo declara sus supuestos y muestra la sensibilidad."
+        },
+        "routes": [
+          {
+            "id": "R1",
+            "nombre": "Retardo puro con atenuación proporcional",
+            "nivel": "S2",
+            "modelo": "C_planta(t) = a * C_Melipilla(t - tau); regla Delta <= tau - T_aj; umbral C* = 0,1/a. Se compara a mano con casos de pulso corto y largo.",
+            "resultado": "Delta <= 12 h - T_aj (por ejemplo 6 h si T_aj = 6 h); C* cercano a 0,11 ppm con a = 0,9, con margen que lo baja a cerca de 0,08 ppm."
+          },
+          {
+            "id": "R2",
+            "nombre": "Tanques en serie (modelo dinámico discreto)",
+            "nivel": "U",
+            "modelo": "Recurrencia C_i[k+1] = C_i[k] + (n/tau) * dt * (C_{i-1}[k] - C_i[k]) simulada en planilla o código para pulsos de duración D variable.",
+            "resultado": "Curva del pico atenuado y retrasado; Delta y C* como funciones de D, n y r; el pico se atenúa más cuanto más corto es el pulso."
+          },
+          {
+            "id": "R3",
+            "nombre": "Advección-dispersión con pulso gaussiano",
+            "nivel": "U",
+            "modelo": "C(x,t) con solución de la ecuación de advección-dispersión para un pulso; la varianza crece como 2*D_d*t; se evalúa en x = 40 km.",
+            "resultado": "Pico a 40 km en función de la dispersión D_d; C* y Delta; análisis de sensibilidad de D_d y de la velocidad."
+          },
+          {
+            "id": "R4",
+            "nombre": "Regla proporcional sobre el margen",
+            "nivel": "S1",
+            "modelo": "Margen = 0,1/0,06 = 1,67; alarma cuando la lectura en Melipilla supere un porcentaje fijo del límite (por ejemplo 80%).",
+            "resultado": "Alarma cerca de 0,08 ppm; muestreo sin justificación dinámica (cada 6 h por convención)."
+          }
+        ],
+        "modelo_inadecuado": {
+          "id": "RX",
+          "por_que_falla": "Medir una vez al día y alarmar solo cuando Melipilla supere 0,1 ppm, asumiendo que el agua llega igual que sale. Falla porque un pulso más corto que el intervalo pasa inadvertido, la alarma en el propio límite no deja margen para el tiempo de ajuste de la planta y se ignora la dinámica entre el punto de control y los hogares."
+        },
+        "validation_evidence": "Registro de lecturas simultáneas en Melipilla y en la planta durante un episodio distinto al usado para construir el modelo: se compara el retraso y la altura del pico predichos con los observados y se comprueba si la regla de alarma habría disparado a tiempo.",
+        "agent_visibility": {
+          "students": [
+            "enunciado_es",
+            "foto_descripcion",
+            "recursos_a_solicitud"
+          ],
+          "coder": [
+            "enunciado_es",
+            "task_space"
+          ],
+          "guide": [
+            "all"
+          ]
+        }
+      },
+      "rubrica_rub01": {
+        "total": 23,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 2,
+          "nivel": 2,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 1
+        }
+      },
+      "rubrica_rub02": {
+        "P": null,
+        "S": null,
+        "U": null
+      },
+      "modelo_y_prompt": {
+        "diseñador": "claude-sonnet-5-5",
+        "version_prompt": "1.1",
+        "version_rubrica": "4.0"
+      }
+    },
+    "noticia": {
+      "id": "2026-12-21-df-se-encienden-alertas-en-las-costas",
+      "medio_id": "df",
+      "medio": "Diario Financiero",
+      "idioma": "es",
+      "titulo": "Se encienden alertas en las costas de la Región de Valparaíso por emergencia ambiental provocada por vertimientos de la mina Los Bronces",
+      "fecha": "2026-12-21",
+      "url": "http://www.df.cl/regiones/valparaiso/aguas-de-color-verde-llegan-al-litora-y-encienden-preocupacion-por-los",
+      "area": "medio_ambiente",
+      "resumen_propio": "Descargas de una faena minera en la cordillera tiñen de verde la desembocadura del río Maipo y podrían extenderse por playas del norte de San Antonio, en plena temporada estival. La sanitaria local sostiene que el agua aún puede tratarse y que sus mediciones de metales son frecuentes, mientras se esperan análisis de muestras marinas y nuevas tomas de laboratorio en la zona costera.",
+      "cifras": [
+        {
+          "valor": "0,06 ppm",
+          "unidad": "partes por millón de manganeso",
+          "que_es": "Última concentración de manganeso informada por Esval en el agua potable",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 42"
+          }
+        },
+        {
+          "valor": "0,1 ppm",
+          "unidad": "partes por millón de manganeso",
+          "que_es": "Límite de manganeso establecido por la normativa vigente para el agua potable",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 42"
+          }
+        },
+        {
+          "valor": "90 mil",
+          "unidad": "hogares",
+          "que_es": "Número de hogares del litoral central a los que Esval presta servicio y que dependen del río Maipo",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 41"
+          }
+        },
+        {
+          "valor": "40 kilómetros",
+          "unidad": "kilómetros",
+          "que_es": "Distancia aproximada entre Melipilla y la planta de tratamiento de Esval, donde también se hacen controles",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 43"
+          }
+        },
+        {
+          "valor": "12 horas",
+          "unidad": "horas",
+          "que_es": "Tiempo de anticipación que le da el control en Melipilla para ajustar el tratamiento",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 43"
+          }
+        }
+      ],
+      "recuperada_en": "2026-12-21T19:00:46Z",
+      "filtro": {
+        "version_rubrica": "4.0",
+        "puntajes": {
+          "genuino": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "validacion": 2
+        },
+        "total": 10,
+        "pasa": true,
+        "justificacion": "Noticia muy modelable: hay una pregunta real sobre la evolución del manganeso, cifras auténticas y límites normativos, y se anuncian mediciones posteriores para contrastar. Falta algún dato de caudal o volumen para modelar la dispersión."
+      }
+    },
+    "evaluacion": {
+      "tarea_id": "2026-12-vigilancia-pulso-manganeso",
+      "fecha": "2026-12-21T19:35:06Z",
+      "rub01": {
+        "version_rubrica": "4.0",
+        "criterios": {
+          "genuino": {
+            "puntaje": 2,
+            "justificacion": "La situación plantea una necesidad real: proteger el agua potable ante un pulso de manganeso. No se entrega ninguna regla, fórmula ni modelo de transporte o de alarma; R4 solo describe cualitativamente el comportamiento del pulso.",
+            "cita": "¿Cómo deberían organizar la vigilancia en Melipilla (cada cuánto medir y desde qué lectura dar la alarma) para que el agua que llega a los …"
+          },
+          "abierta": {
+            "puntaje": 2,
+            "justificacion": "La pregunta admite varios modelos defendibles (tiempo de viaje con atenuación simple, mezcla con dispersión, márgenes de seguridad distintos) y ninguna instrucción posterior prescribe el procedimiento.",
+            "cita": "cada cuánto medir y desde qué lectura dar la alarma"
+          },
+          "decisiones": {
+            "puntaje": 2,
+            "justificacion": "Resolver exige varias decisiones de modelación: suponer la forma y magnitud del pulso, la atenuación en el tramo, el tiempo de preparación y la capacidad de la planta, y elegir qué información pedir.",
+            "cita": "tiene un máximo de remoción que el grupo debe estimar o fijar como supuesto"
+          },
+          "realismo": {
+            "puntaje": 2,
+            "justificacion": "La vigilancia aguas arriba de una sanitaria real ante una contaminación minera es una situación existente fuera de la escuela, y el encuadre no está forzado para insertar un cálculo.",
+            "cita": "Esval también toma muestras en Melipilla, a unos 40 kilómetros de su planta de tratamiento, y esa lectura le da 12 horas de anticipación"
+          },
+          "autenticidad": {
+            "puntaje": 2,
+            "justificacion": "Los datos de tono periodístico sobre entidades reales (Esval, río Maipo, Melipilla, 12 horas de anticipación, norma de 0,1 ppm) son el núcleo de la tarea y no fueron creados para enseñar el contenido. Hay una duda menor, porque la fuente no se cita explícitamente, pero los componentes auténticos están integrados de manera sustantiva.",
+            "cita": "Su última medición en agua potable fue de 0,06 ppm, y la normativa permite como máximo 0,1 ppm."
+          },
+          "contexto": {
+            "puntaje": 2,
+            "justificacion": "El contexto condiciona las decisiones de modelación: la anticipación, la mezcla en el tramo y la capacidad de la planta fijan el intervalo y el umbral. También es necesario para interpretar si la alarma protege efectivamente a los hogares.",
+            "cita": "esa lectura le da 12 horas de anticipación para ajustar el tratamiento"
+          },
+          "ciclo": {
+            "puntaje": 2,
+            "justificacion": "Responder obliga a comprender el sistema, simplificar el pulso y la planta, matematizar el transporte y el muestreo, calcular el intervalo y el umbral, e interpretar y validar con R6. R4 aporta solo algunos supuestos de escenario y deja la estructuración principal al grupo.",
+            "cita": "Imaginen que por el río baja un pulso de agua con más manganeso que el habitual."
+          },
+          "validacion": {
+            "puntaje": 2,
+            "justificacion": "R6 ofrece evidencia independiente, no usada en la construcción del modelo, para contrastar la regla de vigilancia propuesta.",
+            "cita": "registro de lecturas de manganeso tomadas a la par en Melipilla y en la planta durante un episodio distinto al usado por el grupo"
+          },
+          "nivel": {
+            "puntaje": 2,
+            "justificacion": "El contexto es comprensible para estudiantes universitarios. La tarea requiere modelos dinámicos, muestreo y optimización con restricciones, que son herramientas esperables del nivel U según MAR03.",
+            "cita": "se mezcla con el agua del tramo y llega a la planta más repartido en el tiempo que como salió"
+          },
+          "autodiferenciacion": {
+            "puntaje": 2,
+            "justificacion": "El piso es razonable: se puede empezar con tiempo de viaje y proporcionalidad para fijar un umbral con margen. El techo es alto: la tarea admite modelos de advección-dispersión, análisis de sensibilidad o tratamiento probabilístico del muestreo.",
+            "cita": "Pueden pedir información adicional."
+          },
+          "fecundidad": {
+            "puntaje": 2,
+            "justificacion": "La disyuntiva entre frecuencia de medición y umbral permite comparar soluciones y discutir límites del modelo, como falsas alarmas, costo de muestreo o cambios de caudal. Esto abre preguntas nuevas.",
+            "cita": "cada cuánto medir y desde qué lectura dar la alarma"
+          },
+          "recursos": {
+            "puntaje": 1,
+            "justificacion": "Los recursos no revelan el modelo, pero solo informan la concentración en agua potable. No entregan la concentración habitual en agua cruda en Melipilla ni la remoción normal de la planta, imprescindibles para fijar un umbral numérico y difíciles de obtener. Dudé entre 1 y 2 porque se pueden parametrizar, y asigné el menor.",
+            "cita": "Última concentración de manganeso informada en el agua potable: 0,06 ppm."
+          }
+        },
+        "total": 23,
+        "mejoras": [
+          {
+            "criterio": "recursos",
+            "mejora_minima": "Agregar un recurso a solicitud (R7) con un rango típico de manganeso en agua cruda medido en Melipilla y el porcentaje habitual de remoción de la planta, sin indicar cómo combinarlos."
+          }
+        ]
+      },
+      "reproducibilidad": {
+        "agentes": {
+          "disenador": {
+            "modelo": "claude-sonnet-5-5",
+            "version_modelo": "claude-sonnet-5-5",
+            "costo_usd": 0.176393,
+            "version_prompt": "1.1"
+          },
+          "evaluador": {
+            "modelo": "claude-opus-5-5",
+            "version_modelo": "claude-opus-5-5",
+            "costo_usd": 0.244026,
+            "version_prompt": "1.3"
+          },
+          "filtro": {
+            "modelo": "claude-haiku-5-5",
+            "version_modelo": "claude-haiku-5-5",
+            "costo_usd": 0.000351,
+            "version_prompt": "1.0"
+          }
+        },
+        "version_prompt": {
+          "disenador": "1.1",
+          "evaluador": "1.3",
+          "filtro": "1.0"
+        },
+        "version_rubrica": "4.0",
+        "version_MAR03": "1.0",
+        "version_MED01": "1.8",
+        "diseno_simulador": null,
+        "fecha": "2026-12-21T19:35:06Z",
+        "costo_usd": 0.42077
+      }
+    }
+  },
+  "historial": [
+    {
+      "fecha": "2026-12-21T19:33:21+00:00",
+      "de": null,
+      "a": "borrador"
+    },
+    {
+      "fecha": "2026-12-21T19:35:06+00:00",
+      "de": "borrador",
+      "a": "evaluada",
+      "iteracion": 1,
+      "rub01_total": 23
+    },
+    {
+      "fecha": "2026-12-21T19:36:52+00:00",
+      "de": "evaluada",
+      "a": "archivada",
+      "motivo": "candidato no elegido: RUB01 23/24 frente a 24/24 de 2026-12-riesgo-captacion-maipo (2 candidatos por noticia; se sigue con el mejor)"
+    }
+  ],
+  "marcas": {
+    "ciclo_id": "ciclo_20261221T190046325027Z",
+    "noticia_id": "2026-12-21-df-se-encienden-alertas-en-las-costas",
+    "nivel_objetivo": "U",
+    "agentes": {
+      "disenador": {
+        "modelo": "claude-sonnet-5-5",
+        "versiones_modelo": [
+          "claude-sonnet-5-5"
+        ],
+        "costo_usd": 0.176393,
+        "llamadas": 1
+      },
+      "filtro": {
+        "modelo": "claude-haiku-5-5",
+        "versiones_modelo": [
+          "claude-haiku-5-5"
+        ],
+        "costo_usd": 0.000351,
+        "llamadas": 1
+      },
+      "evaluador": {
+        "modelo": "claude-opus-5-5",
+        "versiones_modelo": [
+          "claude-opus-5-5"
+        ],
+        "costo_usd": 0.244026,
+        "llamadas": 3
+      }
+    },
+    "costos_compartidos": [
+      "disenador",
+      "filtro"
+    ],
+    "version_MAR03": "1.0",
+    "evaluacion_inestable": false,
+    "evaluacion_rango_total": 1,
+    "evaluacion_corridas": "pipeline/state/trabajo/2026-12-vigilancia-pulso-manganeso/evaluacion_corridas.json"
+  }
+}

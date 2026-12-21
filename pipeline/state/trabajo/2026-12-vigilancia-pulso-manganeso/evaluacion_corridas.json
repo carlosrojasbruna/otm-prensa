@@ -1,0 +1,306 @@
+{
+  "tarea_id": "2026-12-vigilancia-pulso-manganeso",
+  "evaluaciones": [
+    {
+      "iteracion": 1,
+      "version_tarea": 1,
+      "fecha": "2026-12-21T19:35:06Z",
+      "modelo": "claude-opus-5-5",
+      "version_prompt": "1.3",
+      "version_rubrica": "4.0",
+      "corridas": [
+        {
+          "n": 1,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La situación plantea una necesidad real: proteger el agua potable ante un pulso de manganeso. No se entrega ninguna regla, fórmula ni modelo de transporte o de alarma; R4 solo describe cualitativamente el comportamiento del pulso.",
+                "cita": "¿Cómo deberían organizar la vigilancia en Melipilla (cada cuánto medir y desde qué lectura dar la alarma) para que el agua que llega a los …"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta admite varios modelos defendibles (tiempo de viaje con atenuación simple, mezcla con dispersión, márgenes de seguridad distintos) y ninguna instrucción posterior prescribe el procedimiento.",
+                "cita": "cada cuánto medir y desde qué lectura dar la alarma"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige varias decisiones de modelación: suponer la forma y magnitud del pulso, la atenuación en el tramo, el tiempo de preparación y la capacidad de la planta, y elegir qué información pedir.",
+                "cita": "tiene un máximo de remoción que el grupo debe estimar o fijar como supuesto"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "La vigilancia aguas arriba de una sanitaria real ante una contaminación minera es una situación existente fuera de la escuela, y el encuadre no está forzado para insertar un cálculo.",
+                "cita": "Esval también toma muestras en Melipilla, a unos 40 kilómetros de su planta de tratamiento, y esa lectura le da 12 horas de anticipación"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos de tono periodístico sobre entidades reales (Esval, río Maipo, Melipilla, 12 horas de anticipación, norma de 0,1 ppm) son el núcleo de la tarea y no fueron creados para enseñar el contenido. Hay una duda menor, porque la fuente no se cita explícitamente, pero los componentes auténticos están integrados de manera sustantiva.",
+                "cita": "Su última medición en agua potable fue de 0,06 ppm, y la normativa permite como máximo 0,1 ppm."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona las decisiones de modelación: la anticipación, la mezcla en el tramo y la capacidad de la planta fijan el intervalo y el umbral. También es necesario para interpretar si la alarma protege efectivamente a los hogares.",
+                "cita": "esa lectura le da 12 horas de anticipación para ajustar el tratamiento"
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a comprender el sistema, simplificar el pulso y la planta, matematizar el transporte y el muestreo, calcular el intervalo y el umbral, e interpretar y validar con R6. R4 aporta solo algunos supuestos de escenario y deja la estructuración principal al grupo.",
+                "cita": "Imaginen que por el río baja un pulso de agua con más manganeso que el habitual."
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "R6 ofrece evidencia independiente, no usada en la construcción del modelo, para contrastar la regla de vigilancia propuesta.",
+                "cita": "registro de lecturas de manganeso tomadas a la par en Melipilla y en la planta durante un episodio distinto al usado por el grupo"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto es comprensible para estudiantes universitarios. La tarea requiere modelos dinámicos, muestreo y optimización con restricciones, que son herramientas esperables del nivel U según MAR03.",
+                "cita": "se mezcla con el agua del tramo y llega a la planta más repartido en el tiempo que como salió"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es razonable: se puede empezar con tiempo de viaje y proporcionalidad para fijar un umbral con margen. El techo es alto: la tarea admite modelos de advección-dispersión, análisis de sensibilidad o tratamiento probabilístico del muestreo.",
+                "cita": "Pueden pedir información adicional."
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "La disyuntiva entre frecuencia de medición y umbral permite comparar soluciones y discutir límites del modelo, como falsas alarmas, costo de muestreo o cambios de caudal. Esto abre preguntas nuevas.",
+                "cita": "cada cuánto medir y desde qué lectura dar la alarma"
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "La información necesaria está en el enunciado, puede solicitarse (R4, R5, R6) o puede fijarse como supuesto. Los recursos describen el comportamiento solo de forma cualitativa, sin revelar el modelo ni la regla de alarma.",
+                "cita": "el refuerzo necesita un tiempo de preparación y tiene un máximo de remoción que el grupo debe estimar o fijar como supuesto"
+              }
+            },
+            "total": 24,
+            "mejoras": []
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiFRswF5nf54ouhNr1SpU",
+            "fecha": "2026-12-21T19:33:53+00:00",
+            "intentos": 1,
+            "costo_usd": 0.078762,
+            "avisos": [
+              "cita_recortada_25:genuino"
+            ]
+          }
+        },
+        {
+          "n": 2,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La tarea plantea una necesidad real de decisión (frecuencia y umbral de alarma) sin entregar regla ni modelo. R4 describe el tránsito del pulso solo cualitativamente, sin insinuar el procedimiento.",
+                "cita": "¿Cómo deberían organizar la vigilancia en Melipilla (cada cuánto medir y desde qué lectura dar la alarma) para que el agua que llega a los …"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe método y no hay instrucciones posteriores que encaucen. Admite varios modelos defendibles: tiempo de viaje simple, dispersión del pulso, márgenes de seguridad o compromisos entre frecuencia y umbral.",
+                "cita": "cada cuánto medir y desde qué lectura dar la alarma"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige suponer la forma y magnitud del pulso, el tiempo de preparación y la capacidad de remoción, además de solicitar información. Son decisiones de modelación sustantivas.",
+                "cita": "tiene un máximo de remoción que el grupo debe estimar o fijar como supuesto."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "La situación existe fuera de la escuela: una sanitaria real decide cómo vigilar un contaminante con un punto de control aguas arriba. El pulso hipotético es claramente plausible dado el episodio descrito.",
+                "cita": "La sanitaria Esval abastece desde ese río a 90 mil hogares del litoral central y vigila el manganeso del agua."
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos de la noticia forman el núcleo de la tarea y están integrados de manera sustantiva: lectura, norma, población, distancia de 40 km y anticipación de 12 h. Esto se cumple aunque R4–R6 sean supuestos del escenario.",
+                "cita": "Su última medición en agua potable fue de 0,06 ppm, y la normativa permite como máximo 0,1 ppm."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "La anticipación, la norma y la capacidad de reacción de la planta condicionan la frecuencia y el umbral. Además, son necesarios para interpretar y validar la propuesta.",
+                "cita": "esa lectura le da 12 horas de anticipación para ajustar el tratamiento."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a comprender el escenario, simplificar el pulso y la reacción de la planta, matematizar, calcular y volver a la situación para juzgar el umbral. R4 aporta algunos supuestos a solicitud, pero deja la estructuración al grupo.",
+                "cita": "Imaginen que por el río baja un pulso de agua con más manganeso que el habitual."
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "R6 ofrece evidencia independiente, no usada en la construcción, que se entrega después de presentar el modelo. Corresponde plenamente al descriptor de 2.",
+                "cita": "registro de lecturas de manganeso tomadas a la par en Melipilla y en la planta durante un episodio distinto al usado por el grupo"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto es comprensible y pertinente para nivel U. La demanda se ajusta a las herramientas esperables: un modelo dinámico del tránsito y la dispersión del pulso, y optimización con restricciones del muestreo y el umbral.",
+                "cita": "el pulso avanza con la corriente del río, se mezcla con el agua del tramo y llega a la planta más repartido en el tiempo"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es razonable: un modelo de tiempo de viaje con margen fijo. El techo es alto: dispersión del pulso, capacidad de remoción limitada y análisis de sensibilidad entre frecuencia y umbral.",
+                "cita": "Esval también toma muestras en Melipilla, a unos 40 kilómetros de su planta de tratamiento"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "La disyuntiva entre frecuencia y umbral abre comparaciones entre soluciones y preguntas nuevas, como falsas alarmas, costos de muestreo o pulsos de otra forma, así como límites del modelo.",
+                "cita": "cada cuánto medir y desde qué lectura dar la alarma"
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "Los recursos no revelan el modelo, pero solo informan la concentración en agua potable. No entregan la concentración habitual en agua cruda en Melipilla ni la remoción normal de la planta, imprescindibles para fijar un umbral numérico y difíciles de obtener. Dudé entre 1 y 2 porque se pueden parametrizar, y asigné el menor.",
+                "cita": "Última concentración de manganeso informada en el agua potable: 0,06 ppm."
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Agregar un recurso a solicitud (R7) con un rango típico de manganeso en agua cruda medido en Melipilla y el porcentaje habitual de remoción de la planta, sin indicar cómo combinarlos."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiFRvHEfYowaGHdWQ47wq",
+            "fecha": "2026-12-21T19:34:29+00:00",
+            "intentos": 1,
+            "costo_usd": 0.081142,
+            "avisos": [
+              "cita_recortada_25:genuino"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad real de decisión operativa: diseñar la vigilancia para cumplir la norma. No entrega regla, fórmula ni modelo de transporte o de alarma.",
+                "cita": "¿Cómo deberían organizar la vigilancia en Melipilla (cada cuánto medir y desde qué lectura dar la alarma) para que el agua que llega a los …"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta fija qué decidir, pero no cómo: admite modelos de tránsito simple, de dispersión o probabilísticos y distintos criterios de umbral y frecuencia. Ninguna instrucción posterior encauza la ruta.",
+                "cita": "¿Cómo deberían organizar la vigilancia en Melipilla (cada cuánto medir y desde qué lectura dar la alarma)"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Hay que suponer la forma y la duración del pulso, la relación entre agua cruda y tratada, la capacidad y el tiempo de reacción de la planta, y pedir información. Son decisiones de modelación sustantivas.",
+                "cita": "tiene un máximo de remoción que el grupo debe estimar o fijar como supuesto"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "La vigilancia aguas arriba de un contaminante para ajustar el tratamiento de agua potable es una situación real del mundo extra-matemático.",
+                "cita": "La sanitaria Esval abastece desde ese río a 90 mil hogares del litoral central y vigila el manganeso del agua."
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos son el núcleo de la tarea y provienen de un episodio real informado: medición, norma, punto de control y anticipación de 12 horas. Aunque R4 a R6 son supuestos del escenario, el componente auténtico está integrado de manera sustantiva.",
+                "cita": "Su última medición en agua potable fue de 0,06 ppm, y la normativa permite como máximo 0,1 ppm."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El tiempo de tránsito, la mezcla del pulso, la capacidad de la planta y la norma condicionan los supuestos. El contexto también es necesario para interpretar el umbral de alarma y validar.",
+                "cita": "esa lectura le da 12 horas de anticipación para ajustar el tratamiento"
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Resolver obliga a comprender el sistema río-planta, simplificar el pulso, matematizar el transporte y el muestreo, calcular frecuencia y umbral, e interpretar y validar con R6. Ninguna fase queda hecha por el enunciado.",
+                "cita": "Imaginen que por el río baja un pulso de agua con más manganeso que el habitual."
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "R6 es evidencia independiente, no usada en la construcción del modelo, y se entrega después de presentarlo. Corresponde a validación externa.",
+                "cita": "registro de lecturas de manganeso tomadas a la par en Melipilla y en la planta durante un episodio distinto al usado por el grupo"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto y el lenguaje son comprensibles para universitarios. La demanda (modelo dinámico de transporte y dispersión, muestreo, optimización con restricciones) calza con las herramientas del nivel U.",
+                "cita": "cada cuánto medir y desde qué lectura dar la alarma"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Hay un piso accesible: tránsito de 12 h y medición más frecuente que la duración del pulso con umbral proporcional. El techo es alto: dispersión, análisis de sensibilidad, enfoque probabilístico y costo frente a riesgo.",
+                "cita": "Pueden pedir información adicional."
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Las soluciones permiten comparar compromisos entre frecuencia, falsas alarmas y capacidad de la planta, discutir los límites del modelo frente a R6 y abrir preguntas sobre caudal variable o pulsos sucesivos.",
+                "cita": "el refuerzo necesita un tiempo de preparación y tiene un máximo de remoción"
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "La información es obtenible o asumible, pero R4 anticipa la simplificación clave: dispersión del pulso y caudal constante. Esto constituye una sobreorientación parcial; la duda entre 1 y 2 se resuelve en el menor.",
+                "cita": "se mezcla con el agua del tramo y llega a la planta más repartido en el tiempo que como salió; el caudal del río se …"
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Reescribir R4 para que entregue solo datos físicos solicitables (caudal típico, velocidad media, registro de caudales del período) sin afirmar que el pulso llega repartido ni que el caudal es estable, de modo que el grupo decida esos supuestos."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiFRxsnbtr6PvZd5SJijd",
+            "fecha": "2026-12-21T19:35:06+00:00",
+            "intentos": 1,
+            "costo_usd": 0.084122,
+            "avisos": [
+              "cita_recortada_25:genuino",
+              "cita_recortada_25:recursos"
+            ]
+          }
+        }
+      ],
+      "totales": [
+        24,
+        23,
+        23
+      ],
+      "rango_total": 1,
+      "rango_inestable": 4,
+      "evaluacion_inestable": false,
+      "mediana": {
+        "regla": "mediana por criterio (n par: mediana inferior)",
+        "total": 23,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 2,
+          "nivel": 2,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 1
+        },
+        "corrida_fuente": {
+          "genuino": 1,
+          "abierta": 1,
+          "decisiones": 1,
+          "realismo": 1,
+          "autenticidad": 1,
+          "contexto": 1,
+          "ciclo": 1,
+          "validacion": 1,
+          "nivel": 1,
+          "autodiferenciacion": 1,
+          "fecundidad": 1,
+          "recursos": 2
+        }
+      }
+    }
+  ]
+}

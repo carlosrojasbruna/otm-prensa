@@ -1,0 +1,302 @@
+{
+  "tarea_id": "2026-12-riesgo-captacion-maipo",
+  "evaluaciones": [
+    {
+      "iteracion": 1,
+      "version_tarea": 1,
+      "fecha": "2026-12-21T19:36:51Z",
+      "modelo": "claude-opus-5-5",
+      "version_prompt": "1.3",
+      "version_rubrica": "4.0",
+      "corridas": [
+        {
+          "n": 1,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La situación plantea una necesidad real: decidir cuándo suspender la captación. No se entrega ninguna regla, umbral ni modelo de decisión listo para aplicar.",
+                "cita": "Con la información que tienen, ¿cuándo debería hacerlo, y cómo decidirían cuánto riesgo de superar la norma es aceptable?"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe el procedimiento. Admite varios modelos defendibles, como un umbral fijo sobre la lectura de Melipilla, un modelo probabilístico de pulsos o una comparación de costo esperado, y no hay instrucciones posteriores que encaucen la ruta.",
+                "cita": "¿cuándo debería hacerlo, y cómo decidirían cuánto riesgo de superar la norma es aceptable? Pueden pedir información adicional."
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige formular supuestos sobre la variabilidad y los pulsos, estimar márgenes y ponderar un daño sin valor fijado (R6). Además, el grupo debe decidir qué información solicitar.",
+                "cita": "El grupo debe estimar cuánta variación y cuántos pulsos considerar."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Un episodio de contaminación que amenaza el agua potable y obliga a una empresa sanitaria a decidir medidas es claramente plausible fuera de la escuela. La medida extrema hipotética no fuerza el encuadre.",
+                "cita": "Esval entrega agua del río Maipo a 90 mil hogares del litoral central, y las descargas de una minera en la cordillera han teñido de …"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "El tema (contaminación del Maipo y la empresa Esval), la medición, el límite normativo y la anticipación de 12 horas se presentan como datos reales y no como supuestos del escenario. Son el núcleo de la tarea: el margen entre 0,06 y 0,1 ppm y la ventana de aviso estructuran la decisión.",
+                "cita": "Su última medición de manganeso en agua potable fue de 0,06 ppm, y la normativa permite como máximo 0,1 ppm."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "La ventana de 12 horas, la duración de los pulsos y la capacidad limitada de la fuente alternativa condicionan el modelo. El contexto también es indispensable para juzgar cuánto riesgo es aceptable.",
+                "cita": "El control aguas arriba, en Melipilla, da 12 horas de anticipación antes de que esa agua llegue a la planta."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Ninguna fase queda hecha: hay que comprender el problema, simplificar la variabilidad, matematizar el riesgo y el costo, calcular un criterio de decisión e interpretarlo. La validación con R7 cierra el ciclo.",
+                "cita": "Imaginen que, como medida extrema, la empresa puede suspender por un tiempo la captación del río y pasar a una fuente alternativa, más cara y …"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "R7 ofrece datos independientes, no usados en la construcción del modelo, para contrastar la regla de decisión propuesta.",
+                "cita": "reporte de las lecturas de manganeso de los días siguientes al episodio, que se entrega cuando el grupo ya presentó su modelo."
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto es comprensible y relevante para universitarios. La demanda (modelación probabilística del riesgo y decisión bajo incertidumbre con costos) corresponde a las herramientas esperables en U según MAR03: probabilidad y optimización con restricciones.",
+                "cita": "¿cuándo debería hacerlo, y cómo decidirían cuánto riesgo de superar la norma es aceptable?"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Hay un piso razonable: una regla de umbral simple con margen de seguridad. El techo es alto: modelos estocásticos de pulsos, costo esperado, análisis de sensibilidad del nivel de riesgo aceptable o consideración de la capacidad limitada de la fuente alternativa.",
+                "cita": "Las lecturas no son iguales de un día a otro, y a veces el río trae pulsos que suben de golpe."
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "La ponderación del daño y del riesgo aceptable produce soluciones distintas y comparables. También abre preguntas sobre los límites del modelo y la contrastación con las lecturas posteriores.",
+                "cita": "superar la norma tiene un daño que no tiene valor fijado y que el grupo debe ponderar y justificar."
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "La información esencial está en el enunciado o se entrega a solicitud. Lo que falta, como la magnitud de la variación o los costos, se indica explícitamente que debe estimarse. Los recursos no revelan el modelo ni la regla de decisión.",
+                "cita": "Supuesto del escenario: en períodos sin descargas, las lecturas oscilan de forma moderada en torno a un valor habitual"
+              }
+            },
+            "total": 24,
+            "mejoras": []
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiFS1eXiSsT4MDuJo1oWJ",
+            "fecha": "2026-12-21T19:35:37+00:00",
+            "intentos": 1,
+            "costo_usd": 0.07605,
+            "avisos": [
+              "cita_recortada_25:realismo",
+              "cita_recortada_25:ciclo"
+            ]
+          }
+        },
+        {
+          "n": 2,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La tarea plantea una decisión real: cuándo suspender la captación para proteger a los hogares. No entrega ninguna regla, umbral ni modelo de decisión para aplicar.",
+                "cita": "Con la información que tienen, ¿cuándo debería hacerlo, y cómo decidirían cuánto riesgo de superar la norma es aceptable?"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe el procedimiento y no hay instrucciones posteriores que la encaucen. Admite modelos defendibles distintos: una regla de umbral en Melipilla, un modelo probabilístico de pulsos o un análisis de costo esperado.",
+                "cita": "¿cuándo debería hacerlo, y cómo decidirían cuánto riesgo de superar la norma es aceptable? Pueden pedir información adicional."
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver la tarea exige formular supuestos sobre la variabilidad y los pulsos, y estimar costos y daños. También obliga a ponderar un daño sin valor fijado (R6) y a decidir qué información solicitar.",
+                "cita": "El grupo debe estimar cuánta variación y cuántos pulsos considerar."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "La situación es real: una sanitaria enfrenta contaminación por manganeso en su fuente. La medida hipotética de suspender la captación es claramente plausible para una empresa de agua.",
+                "cita": "Esval entrega agua del río Maipo a 90 mil hogares del litoral central, y las descargas de una minera en la cordillera han teñido de …"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "La lectura, el límite normativo, la población abastecida y la anticipación del control en Melipilla se presentan como datos reales y no como supuestos del escenario. Esos datos, junto con el tema de la contaminación minera, son el núcleo del problema de decisión.",
+                "cita": "Su última medición de manganeso en agua potable fue de 0,06 ppm, y la normativa permite como máximo 0,1 ppm."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "La anticipación de 12 horas, la duración de los pulsos y la capacidad limitada de la fuente alternativa condicionan el modelo. El contexto también es necesario para interpretar qué nivel de riesgo es aceptable.",
+                "cita": "El control aguas arriba, en Melipilla, da 12 horas de anticipación antes de que esa agua llegue a la planta."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Para responder hay que comprender la situación, simplificar la variabilidad y los pulsos, y matematizar el riesgo y el costo. Luego hay que calcular, interpretar una regla de decisión y validarla. El enunciado no deja ninguna fase hecha.",
+                "cita": "Las lecturas no son iguales de un día a otro, y a veces el río trae pulsos que suben de golpe."
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "R7 aporta datos posteriores, no usados en la construcción del modelo, con los cuales contrastar la regla de decisión. Es evidencia independiente.",
+                "cita": "reporte de las lecturas de manganeso de los días siguientes al episodio, que se entrega cuando el grupo ya presentó su modelo."
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "Decidir bajo incertidumbre con probabilidad, modelos de pulsos y costo esperado o optimización con restricciones calza con las herramientas esperables del nivel U según MAR03. El contexto es comprensible y pertinente.",
+                "cita": "¿cómo decidirían cuánto riesgo de superar la norma es aceptable?"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Hay una entrada elemental: una regla de umbral sobre la lectura de Melipilla. La misma tarea admite soluciones mucho más sofisticadas, como modelos estocásticos de pulsos, minimización de costo esperado o análisis de sensibilidad del umbral.",
+                "cita": "Imaginen que, como medida extrema, la empresa puede suspender por un tiempo la captación del río y pasar a una fuente alternativa, más cara y …"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "La ponderación del daño y la elección del riesgo aceptable producen soluciones comparables entre grupos. También abren preguntas sobre los límites del modelo, la capacidad de la fuente alternativa y la equidad entre hogares.",
+                "cita": "superar la norma tiene un daño que no tiene valor fijado y que el grupo debe ponderar y justificar."
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "Los datos clave se entregan o pueden solicitarse (R5–R7) sin revelar ninguna regla de decisión. Lo que no se cuantifica se declara explícitamente como estimación del grupo, lo que es obtenible para el nivel U.",
+                "cita": "Pueden pedir información adicional."
+              }
+            },
+            "total": 24,
+            "mejoras": []
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiFS3wVEpVGwdfzxPEvpe",
+            "fecha": "2026-12-21T19:36:13+00:00",
+            "intentos": 1,
+            "costo_usd": 0.08565,
+            "avisos": [
+              "cita_recortada_25:realismo",
+              "cita_recortada_25:autodiferenciacion"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad real de decisión: cuándo suspender la captación. No entrega regla, umbral ni modelo de riesgo para aplicar.",
+                "cita": "Con la información que tienen, ¿cuándo debería hacerlo, y cómo decidirían cuánto riesgo de superar la norma es aceptable?"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "Admite varios modelos defendibles (regla de umbral, modelo probabilístico de pulsos, análisis costo-daño). Ninguna instrucción posterior prescribe el procedimiento.",
+                "cita": "¿cuándo debería hacerlo, y cómo decidirían cuánto riesgo de superar la norma es aceptable?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige estimar la variabilidad y los pulsos, ponderar un daño sin valor fijado y solicitar información, lo que corresponde al descriptor 2.",
+                "cita": "El grupo debe estimar cuánta variación y cuántos pulsos considerar."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "La situación es claramente plausible: una sanitaria enfrenta una contaminación y debe decidir sobre su captación. La medida extrema se presenta como hipotética, pero es verosímil.",
+                "cita": "Esval entrega agua del río Maipo a 90 mil hogares del litoral central, y las descargas de una minera en la cordillera han teñido de …"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "La empresa, el río, la medición, el límite normativo y el control en Melipilla son componentes extraescolares y forman el núcleo de la tarea. Aunque el escenario de decisión y R4–R7 fueron construidos, esos datos reales están integrados de manera sustantiva.",
+                "cita": "Su última medición de manganeso en agua potable fue de 0,06 ppm, y la normativa permite como máximo 0,1 ppm."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "La anticipación, los pulsos y el costo frente al daño condicionan la regla de decisión. El contexto es indispensable también para interpretar y juzgar el riesgo aceptable.",
+                "cita": "El control aguas arriba, en Melipilla, da 12 horas de anticipación antes de que esa agua llegue a la planta."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a comprender la situación, simplificar la variabilidad, matematizar el riesgo, calcular, interpretar la regla y validarla. El enunciado no deja ninguna fase hecha.",
+                "cita": "Las lecturas no son iguales de un día a otro, y a veces el río trae pulsos que suben de golpe."
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "R7 entrega datos independientes, no usados en la construcción del modelo, para contrastar la regla propuesta.",
+                "cita": "reporte de las lecturas de manganeso de los días siguientes al episodio, que se entrega cuando el grupo ya presentó su modelo."
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "La decisión bajo incertidumbre con modelos probabilísticos y de optimización corresponde a las herramientas esperables del nivel U. El contexto y el lenguaje son comprensibles y pertinentes.",
+                "cita": "cómo decidirían cuánto riesgo de superar la norma es aceptable?"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Se puede entrar con una regla de umbral simple usando las 12 horas de anticipación. La tarea también admite modelos estocásticos de pulsos, minimización de costo esperado y análisis de sensibilidad.",
+                "cita": "Pueden pedir información adicional."
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Las distintas ponderaciones del daño y los distintos umbrales generan reglas comparables. Además, abren preguntas sobre los límites de la fuente alternativa y la tolerancia al riesgo.",
+                "cita": "superar la norma tiene un daño que no tiene valor fijado y que el grupo debe ponderar y justificar."
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "Los materiales no revelan el modelo. Sin embargo, la magnitud de la variabilidad y de los pulsos, la relación entre la lectura en Melipilla y el agua potable y los costos se entregan solo cualitativamente, y no son estimables con conocimiento cotidiano ni con una búsqueda simple. Hubo duda entre 1 y 2; se asigna el menor.",
+                "cita": "en períodos sin descargas, las lecturas oscilan de forma moderada en torno a un valor habitual; solo suben bruscamente cuando llega un pulso"
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Agregar a R5, a solicitud del grupo, una serie breve de lecturas históricas de manganeso en Melipilla y en la planta, o indicar la fuente pública donde obtenerlas. Debe entregarse sin sugerir la distribución ni la regla de decisión."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiFS6az35qLzbNDsx2AWT",
+            "fecha": "2026-12-21T19:36:51+00:00",
+            "intentos": 1,
+            "costo_usd": 0.08963,
+            "avisos": [
+              "cita_recortada_25:realismo"
+            ]
+          }
+        }
+      ],
+      "totales": [
+        24,
+        24,
+        23
+      ],
+      "rango_total": 1,
+      "rango_inestable": 4,
+      "evaluacion_inestable": false,
+      "mediana": {
+        "regla": "mediana por criterio (n par: mediana inferior)",
+        "total": 24,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 2,
+          "nivel": 2,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 2
+        },
+        "corrida_fuente": {
+          "genuino": 1,
+          "abierta": 1,
+          "decisiones": 1,
+          "realismo": 1,
+          "autenticidad": 1,
+          "contexto": 1,
+          "ciclo": 1,
+          "validacion": 1,
+          "nivel": 1,
+          "autodiferenciacion": 1,
+          "fecundidad": 1,
+          "recursos": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "tarea_id": "2026-12-co2-pasajeros-tren-avion",
+  "evaluaciones": [
+    {
+      "iteracion": 1,
+      "version_tarea": 1,
+      "fecha": "2026-12-21T19:24:03Z",
+      "modelo": "claude-opus-5-5",
+      "version_prompt": "1.3",
+      "version_rubrica": "4.0",
+      "corridas": [
+        {
+          "n": 1,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La tarea plantea una necesidad real de asesoría y no entrega factor de emisión, fórmula ni procedimiento. El grupo debe construir el modelo que vincule pasajeros con toneladas de CO2.",
+                "cita": "una autoridad de transporte quiere saber cuánto pesa este cambio para el clima. Su grupo asesora a esa autoridad."
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe el método. Admite modelos defendibles distintos, por ejemplo emisión por pasajero-km según distancias por ruta o emisión por vuelo según ocupación, y no hay instrucciones posteriores que encaucen una ruta.",
+                "cita": "¿cuántas toneladas de CO2 adicionales creen que produjo este aumento de pasajeros en avión? ¿Qué tan segura es su estimación y de qué depende?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Para resolver hay que estimar distancias, emisiones por pasajero o por vuelo y ocupación, y decidir cómo repartir los pasajeros entre rutas. También hay que solicitar u obtener información pertinente, lo que corresponde al descriptor de 2.",
+                "cita": "Cada vuelo gasta combustible y emite CO2"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "La situación es real y actual: los problemas ferroviarios y el aumento de pasajeros aéreos tienen un impacto climático. El encuadre de asesoría es plausible y no forzado.",
+                "cita": "Un informe de Greenpeace dice que, en las conexiones aéreas de Madrid con Barcelona, Valencia, Sevilla y Málaga, los pasajeros aumentaron un 18,5 por ciento"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos provienen de un informe de Greenpeace citado en la noticia y son el núcleo de la tarea. La estimación publicada (R4) también es un componente auténtico, por lo que lo auténtico está integrado de forma sustantiva.",
+                "cita": "son 531.397 pasajeros más que el año anterior"
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "Las rutas concretas condicionan las distancias y el reparto de pasajeros. El contexto es necesario además para interpretar la incertidumbre y contrastar con la estimación de Greenpeace.",
+                "cita": "en las conexiones aéreas de Madrid con Barcelona, Valencia, Sevilla y Málaga"
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "La tarea obliga a comprender la situación, simplificar con supuestos, matematizar con tasas, calcular, interpretar el resultado y juzgar su confiabilidad. El enunciado no deja ninguna fase hecha.",
+                "cita": "¿Qué tan segura es su estimación y de qué depende? Pueden pedir información adicional."
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "R4 es evidencia independiente, no usada en la construcción del modelo, que permite contrastar la estimación después de modelar.",
+                "cita": "Greenpeace estima 42.718 toneladas de CO2 equivalente adicionales en las conexiones aéreas analizadas."
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto y el lenguaje son comprensibles para estudiantes de 13 a 15 años. La matemática requerida (razones, tasas, porcentajes y un modelo lineal) corresponde a las herramientas esperables de S1.",
+                "cita": "los pasajeros aumentaron un 18,5 por ciento: son 531.397 pasajeros más que el año anterior"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es razonable: basta multiplicar los pasajeros por una emisión estimada por pasajero. La propia tarea admite soluciones más sofisticadas, con distancias por ruta, ocupación de vuelos, rangos de incertidumbre y fracción de pasajeros desviados del tren.",
+                "cita": "¿Qué tan segura es su estimación y de qué depende?"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "La tarea abre preguntas sobre qué parte del aumento se atribuye al tren, la sensibilidad a supuestos y la comparación con la cifra de Greenpeace. También permite comparar modelos y examinar sus límites.",
+                "cita": "Supuesto del escenario: cada pasajero se cuenta una vez por viaje de un solo sentido, y una parte de los pasajeros adicionales habría viajado en …"
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "Los datos faltantes (distancias y emisión por pasajero-km) pueden solicitarse o encontrarse con una búsqueda simple al alcance de S1. Las tarjetas aportan datos y supuestos sin revelar el modelo, y la cifra de contraste se reserva para después.",
+                "cita": "Pueden pedir información adicional."
+              }
+            },
+            "total": 24,
+            "mejoras": []
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiFR4V9NsMZyddfZ7fgNt",
+            "fecha": "2026-12-21T19:23:11+00:00",
+            "intentos": 1,
+            "costo_usd": 0.126584,
+            "avisos": [
+              "cita_recortada_25:fecundidad"
+            ]
+          }
+        },
+        {
+          "n": 2,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La situación plantea una necesidad real de asesoría. No se entrega ninguna regla, factor de emisión ni modelo para pasar de pasajeros a toneladas de CO2.",
+                "cita": "una autoridad de transporte quiere saber cuánto pesa este cambio para el clima. Su grupo asesora a esa autoridad."
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe el procedimiento. Admite modelos por pasajero-km, por vuelo con consumo y ocupación, o por ruta, todos defendibles.",
+                "cita": "¿cuántas toneladas de CO2 adicionales creen que produjo este aumento de pasajeros en avión? ¿Qué tan segura es su estimación y de qué depende?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Hay que estimar las distancias de cada ruta y un factor de emisión por pasajero o por vuelo, y suponer ocupación o reparto entre rutas. También hay que decidir qué información pedir, lo que exige supuestos y estimaciones sustantivas.",
+                "cita": "Pueden pedir información adicional."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Es una situación real y actual: los problemas del tren y el traslado de pasajeros al avión. La pregunta por su impacto climático tiene sentido fuera de la escuela.",
+                "cita": "Un informe de Greenpeace dice que, en las conexiones aéreas de Madrid con Barcelona, Valencia, Sevilla y Málaga, los pasajeros aumentaron un 18,5 por ciento"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos de un informe de Greenpeace, citado como procedencia, son el núcleo de la tarea. Su estimación publicada sirve para contrastar, así que el componente auténtico está integrado de manera sustantiva.",
+                "cita": "son 531.397 pasajeros más que el año anterior."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona las decisiones: rutas, distancias, tipo de vuelo, viajes de un solo sentido y sustitución del tren. También es necesario para interpretar la incertidumbre y validar con la cifra publicada.",
+                "cita": "Sevilla-Madrid: 183.750 pasajeros adicionales. Málaga-Madrid: 205.896 pasajeros adicionales."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a comprender la situación, simplificar (emisión por pasajero-km, distancias), matematizar con tasas y calcular. Luego hay que interpretar la incertidumbre pedida y validar con la estimación publicada. La tarjeta R3 aporta solo un supuesto menor.",
+                "cita": "Sin buscar todavía la estimación de la organización, ¿cuántas toneladas de CO2 adicionales creen que produjo este aumento de pasajeros en avión?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "Existe evidencia independiente, no usada en la construcción del modelo, para contrastar el resultado después de modelar.",
+                "cita": "Greenpeace estima 42.718 toneladas de CO2 equivalente adicionales en las conexiones aéreas analizadas."
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto de viajes y clima es comprensible y pertinente para 13–15 años. La matemática requerida (tasas, proporcionalidad, conversión de unidades) corresponde a las herramientas de S1.",
+                "cita": "¿cuántas toneladas de CO2 adicionales creen que produjo este aumento de pasajeros en avión?"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es razonable: basta multiplicar pasajeros por una emisión estimada por pasajero. El techo es alto: se puede desagregar por rutas y distancias, modelar vuelos con ocupación y consumo, y dar rangos de incertidumbre.",
+                "cita": "¿Qué tan segura es su estimación y de qué depende?"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "La tarea abre preguntas sustantivas: el balance neto frente al tren, la diferencia entre CO2 y CO2 equivalente y la sensibilidad a los supuestos. También permite comparar soluciones con la cifra publicada.",
+                "cita": "Supuesto del escenario: cada pasajero se cuenta una vez por viaje de un solo sentido, y una parte de los pasajeros adicionales habría viajado en …"
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "Los datos de pasajeros están disponibles y las tarjetas no revelan el modelo. Las distancias y un factor de emisión por pasajero-km pueden obtenerse con una búsqueda simple. Hubo una duda por la falta de una tarjeta con ese factor, pero se considera obtenible para S1.",
+                "cita": "Pueden pedir información adicional."
+              }
+            },
+            "total": 24,
+            "mejoras": []
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiFR6wL2ua5FacDZDGzCj",
+            "fecha": "2026-12-21T19:23:42+00:00",
+            "intentos": 1,
+            "costo_usd": 0.07365,
+            "avisos": [
+              "cita_recortada_25:fecundidad"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La situación plantea una necesidad real: estimar el impacto climático del aumento de pasajeros. No entrega factor de emisión, fórmula ni procedimiento, así que el modelo debe construirse.",
+                "cita": "una autoridad de transporte quiere saber cuánto pesa este cambio para el clima. Su grupo asesora a esa autoridad."
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe método. Admite varios modelos defendibles: por pasajero-km, por vuelo y consumo de combustible, o por distancia promedio frente a distancia por ruta.",
+                "cita": "¿cuántas toneladas de CO2 adicionales creen que produjo este aumento de pasajeros en avión?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige estimar u obtener un factor de emisión y las distancias, repartir los pasajeros entre rutas y decidir cómo contar los viajes. Son supuestos y decisiones de información sustantivos.",
+                "cita": "Pueden pedir información adicional."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Se trata de una situación real (problemas ferroviarios y aumento de vuelos) con una pregunta que una autoridad efectivamente se plantearía; no es un encuadre forzado.",
+                "cita": "Un informe de Greenpeace dice que, en las conexiones aéreas de Madrid con Barcelona, Valencia, Sevilla y Málaga, los pasajeros aumentaron un 18,5 por ciento"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos de un informe de Greenpeace citado son el núcleo de la tarea, y su estimación publicada sirve para contrastar. Es un componente auténtico integrado sustantivamente.",
+                "cita": "son 531.397 pasajeros más que el año anterior."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "Las rutas, sus distancias y el modo de contar pasajeros condicionan el modelo. El contexto es necesario también para juzgar la incertidumbre y contrastar con la cifra de Greenpeace.",
+                "cita": "Sevilla-Madrid: 183.750 pasajeros adicionales. Málaga-Madrid: 205.896 pasajeros adicionales."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Para responder hay que comprender la situación, simplificar (distancias, factor de emisión), matematizar, calcular e interpretar. Juzgar la seguridad obliga a validar, y ninguna fase viene hecha.",
+                "cita": "¿Qué tan segura es su estimación y de qué depende?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "La tarjeta R4 ofrece una estimación independiente, no usada en la construcción del modelo, para contrastar el resultado después de modelar.",
+                "cita": "Greenpeace estima 42.718 toneladas de CO2 equivalente adicionales en las conexiones aéreas analizadas."
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto y el lenguaje son comprensibles para 13–15 años. La matemática requerida (tasas, proporcionalidad, productos y conversión de unidades) está dentro de las herramientas de S1.",
+                "cita": "¿cuántas toneladas de CO2 adicionales creen que produjo este aumento de pasajeros en avión?"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es razonable: basta multiplicar pasajeros por una distancia promedio y un factor de emisión. El techo es alto: cálculo por ruta, emisiones por vuelo y ocupación, sustitución del tren y rangos de sensibilidad.",
+                "cita": "¿Qué tan segura es su estimación y de qué depende?"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "La tarea abre preguntas sobre la atribución del aumento al tren, la comparación de modelos con la cifra de Greenpeace, la sensibilidad a supuestos y las emisiones evitadas por el tren.",
+                "cita": "una parte de los pasajeros adicionales habría viajado en tren si este hubiera funcionado con normalidad."
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "Las tarjetas aportan datos parciales sin revelar el modelo. Las distancias y el factor de emisión por pasajero-km pueden encontrarse con una búsqueda simple, y la estimación publicada se reserva para después de modelar.",
+                "cita": "Pueden pedir información adicional."
+              }
+            },
+            "total": 24,
+            "mejoras": []
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiFR9DNVjTf8KTpQjq8kE",
+            "fecha": "2026-12-21T19:24:03+00:00",
+            "intentos": 1,
+            "costo_usd": 0.05367,
+            "avisos": []
+          }
+        }
+      ],
+      "totales": [
+        24,
+        24,
+        24
+      ],
+      "rango_total": 0,
+      "rango_inestable": 4,
+      "evaluacion_inestable": false,
+      "mediana": {
+        "regla": "mediana por criterio (n par: mediana inferior)",
+        "total": 24,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 2,
+          "nivel": 2,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 2
+        },
+        "corrida_fuente": {
+          "genuino": 1,
+          "abierta": 1,
+          "decisiones": 1,
+          "realismo": 1,
+          "autenticidad": 1,
+          "contexto": 1,
+          "ciclo": 1,
+          "validacion": 1,
+          "nivel": 1,
+          "autodiferenciacion": 1,
+          "fecundidad": 1,
+          "recursos": 1
+        }
+      }
+    }
+  ]
+}

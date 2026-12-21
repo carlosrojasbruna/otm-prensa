@@ -1,0 +1,109 @@
+{
+  "tarea_id": "2026-12-vigilancia-pulso-manganeso",
+  "fecha": "2026-12-21T19:35:06Z",
+  "rub01": {
+    "version_rubrica": "4.0",
+    "criterios": {
+      "genuino": {
+        "puntaje": 2,
+        "justificacion": "La situación plantea una necesidad real: proteger el agua potable ante un pulso de manganeso. No se entrega ninguna regla, fórmula ni modelo de transporte o de alarma; R4 solo describe cualitativamente el comportamiento del pulso.",
+        "cita": "¿Cómo deberían organizar la vigilancia en Melipilla (cada cuánto medir y desde qué lectura dar la alarma) para que el agua que llega a los …"
+      },
+      "abierta": {
+        "puntaje": 2,
+        "justificacion": "La pregunta admite varios modelos defendibles (tiempo de viaje con atenuación simple, mezcla con dispersión, márgenes de seguridad distintos) y ninguna instrucción posterior prescribe el procedimiento.",
+        "cita": "cada cuánto medir y desde qué lectura dar la alarma"
+      },
+      "decisiones": {
+        "puntaje": 2,
+        "justificacion": "Resolver exige varias decisiones de modelación: suponer la forma y magnitud del pulso, la atenuación en el tramo, el tiempo de preparación y la capacidad de la planta, y elegir qué información pedir.",
+        "cita": "tiene un máximo de remoción que el grupo debe estimar o fijar como supuesto"
+      },
+      "realismo": {
+        "puntaje": 2,
+        "justificacion": "La vigilancia aguas arriba de una sanitaria real ante una contaminación minera es una situación existente fuera de la escuela, y el encuadre no está forzado para insertar un cálculo.",
+        "cita": "Esval también toma muestras en Melipilla, a unos 40 kilómetros de su planta de tratamiento, y esa lectura le da 12 horas de anticipación"
+      },
+      "autenticidad": {
+        "puntaje": 2,
+        "justificacion": "Los datos de tono periodístico sobre entidades reales (Esval, río Maipo, Melipilla, 12 horas de anticipación, norma de 0,1 ppm) son el núcleo de la tarea y no fueron creados para enseñar el contenido. Hay una duda menor, porque la fuente no se cita explícitamente, pero los componentes auténticos están integrados de manera sustantiva.",
+        "cita": "Su última medición en agua potable fue de 0,06 ppm, y la normativa permite como máximo 0,1 ppm."
+      },
+      "contexto": {
+        "puntaje": 2,
+        "justificacion": "El contexto condiciona las decisiones de modelación: la anticipación, la mezcla en el tramo y la capacidad de la planta fijan el intervalo y el umbral. También es necesario para interpretar si la alarma protege efectivamente a los hogares.",
+        "cita": "esa lectura le da 12 horas de anticipación para ajustar el tratamiento"
+      },
+      "ciclo": {
+        "puntaje": 2,
+        "justificacion": "Responder obliga a comprender el sistema, simplificar el pulso y la planta, matematizar el transporte y el muestreo, calcular el intervalo y el umbral, e interpretar y validar con R6. R4 aporta solo algunos supuestos de escenario y deja la estructuración principal al grupo.",
+        "cita": "Imaginen que por el río baja un pulso de agua con más manganeso que el habitual."
+      },
+      "validacion": {
+        "puntaje": 2,
+        "justificacion": "R6 ofrece evidencia independiente, no usada en la construcción del modelo, para contrastar la regla de vigilancia propuesta.",
+        "cita": "registro de lecturas de manganeso tomadas a la par en Melipilla y en la planta durante un episodio distinto al usado por el grupo"
+      },
+      "nivel": {
+        "puntaje": 2,
+        "justificacion": "El contexto es comprensible para estudiantes universitarios. La tarea requiere modelos dinámicos, muestreo y optimización con restricciones, que son herramientas esperables del nivel U según MAR03.",
+        "cita": "se mezcla con el agua del tramo y llega a la planta más repartido en el tiempo que como salió"
+      },
+      "autodiferenciacion": {
+        "puntaje": 2,
+        "justificacion": "El piso es razonable: se puede empezar con tiempo de viaje y proporcionalidad para fijar un umbral con margen. El techo es alto: la tarea admite modelos de advección-dispersión, análisis de sensibilidad o tratamiento probabilístico del muestreo.",
+        "cita": "Pueden pedir información adicional."
+      },
+      "fecundidad": {
+        "puntaje": 2,
+        "justificacion": "La disyuntiva entre frecuencia de medición y umbral permite comparar soluciones y discutir límites del modelo, como falsas alarmas, costo de muestreo o cambios de caudal. Esto abre preguntas nuevas.",
+        "cita": "cada cuánto medir y desde qué lectura dar la alarma"
+      },
+      "recursos": {
+        "puntaje": 1,
+        "justificacion": "Los recursos no revelan el modelo, pero solo informan la concentración en agua potable. No entregan la concentración habitual en agua cruda en Melipilla ni la remoción normal de la planta, imprescindibles para fijar un umbral numérico y difíciles de obtener. Dudé entre 1 y 2 porque se pueden parametrizar, y asigné el menor.",
+        "cita": "Última concentración de manganeso informada en el agua potable: 0,06 ppm."
+      }
+    },
+    "total": 23,
+    "mejoras": [
+      {
+        "criterio": "recursos",
+        "mejora_minima": "Agregar un recurso a solicitud (R7) con un rango típico de manganeso en agua cruda medido en Melipilla y el porcentaje habitual de remoción de la planta, sin indicar cómo combinarlos."
+      }
+    ]
+  },
+  "reproducibilidad": {
+    "agentes": {
+      "disenador": {
+        "modelo": "claude-sonnet-5-5",
+        "version_modelo": "claude-sonnet-5-5",
+        "costo_usd": 0.176393,
+        "version_prompt": "1.1"
+      },
+      "evaluador": {
+        "modelo": "claude-opus-5-5",
+        "version_modelo": "claude-opus-5-5",
+        "costo_usd": 0.244026,
+        "version_prompt": "1.3"
+      },
+      "filtro": {
+        "modelo": "claude-haiku-5-5",
+        "version_modelo": "claude-haiku-5-5",
+        "costo_usd": 0.000351,
+        "version_prompt": "1.0"
+      }
+    },
+    "version_prompt": {
+      "disenador": "1.1",
+      "evaluador": "1.3",
+      "filtro": "1.0"
+    },
+    "version_rubrica": "4.0",
+    "version_MAR03": "1.0",
+    "version_MED01": "1.8",
+    "diseno_simulador": null,
+    "fecha": "2026-12-21T19:35:06Z",
+    "costo_usd": 0.42077
+  }
+}
