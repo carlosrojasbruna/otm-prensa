@@ -1,0 +1,311 @@
+{
+  "tarea_id": "2026-12-mapocho-planta-al-limite-v2",
+  "evaluaciones": [
+    {
+      "iteracion": 1,
+      "version_tarea": 2,
+      "fecha": "2026-12-22T16:26:57Z",
+      "modelo": "claude-opus-5-5",
+      "version_prompt": "1.3",
+      "version_rubrica": "4.0",
+      "corridas": [
+        {
+          "n": 1,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad real: arbitrar entre afirmaciones en conflicto. No entrega una regla ni un modelo; quien resuelve debe decidir qué límite comparar y con qué cifras.",
+                "cita": "Ustedes asesoran a un equipo de periodistas que quiere explicar con números si la planta estuvo dentro de sus límites o los superó."
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe el procedimiento y admite varias conclusiones defendibles según el límite que se considere: recirculación, capacidad de neutralización con una línea o agua circulante total.",
+                "cita": "¿Qué conclusión pueden defender y qué tan segura es? Pueden pedir información adicional."
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Hay que seleccionar qué cifras son comparables (refino frente a recirculación), suponer qué significa «límite» y cómo afecta operar con una sola línea, y decidir si pedir más información. Son decisiones de modelación sustantivas.",
+                "cita": "trabajaba con una sola línea de cal cuando empezó el problema"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Es un hecho real y actual con actores identificables, y la pregunta tiene sentido fuera de la escuela.",
+                "cita": "El río Mapocho recibió descargas desde la minera Los Bronces, de Anglo American."
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "El tema, las cifras de la empresa y de la SMA y el reportaje de CIPER son el núcleo de la tarea. Son componentes auténticos integrados de manera sustantiva.",
+                "cita": "según un reportaje de CIPER, trabajaba con una sola línea de cal"
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto define qué capacidades son comparables y qué se entiende por sobrecarga. También es necesario para interpretar la conclusión y juzgar su seguridad ante versiones en conflicto.",
+                "cita": "La SMA afirma que los caudales no superaron la capacidad de recirculación hacia el embalse, que cita como 880 L/s."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a recorrer el ciclo: comprender las versiones, estructurar qué límite comparar, matematizar con tasas y conversión de unidades, calcular, interpretar para los periodistas y juzgar la seguridad de la conclusión. Ninguna fase queda hecha por el enunciado.",
+                "cita": "quiere explicar con números si la planta estuvo dentro de sus límites o los superó"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "R4 es un dato independiente, no usado en la construcción del modelo, con el cual contrastar la conclusión.",
+                "cita": "un geólogo consultado señala una sobrecarga mínima del sistema de 22% del agua circulante"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El enunciado explica los términos técnicos y el tema es pertinente para estudiantes chilenos. La matemática requerida (tasas, conversión L/s a m³/h, porcentajes) está en las herramientas de S1.",
+                "cita": "La empresa dice que la planta procesó 2.200 m³/h de refino (la solución residual del proceso minero)"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Hay piso accesible: comparar caudales o calcular el aumento porcentual. El techo es alto: integrar la operación con una línea, los deshielos y el 22% de sobrecarga, construir escenarios y analizar la incertidumbre.",
+                "cita": "mientras que en condición normal procesa 1.300 m³/h"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Las conclusiones dependen del límite elegido, lo que permite comparar soluciones y discutir los límites de cada versión. Abre preguntas sobre capacidad de diseño y deshielos.",
+                "cita": "Otras personas consultadas hablan de una sobrecarga del sistema."
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "Los materiales no revelan el modelo. Pero la capacidad de neutralización de una línea de cal, imprescindible para juzgar ese límite, no se entrega ni es obtenible para S1. Tampoco se da el agua circulante total que da sentido al 22%. Dudé entre 1 y 2 porque la pregunta pide estimar la seguridad de la conclusión; elegí el menor.",
+                "cita": "trabajaba con una sola línea de cal cuando empezó el problema"
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Agregar un recurso a solicitud con la capacidad nominal de cada línea de cal (o el número de líneas de diseño) y el caudal total de agua circulante citado en el expediente de la SMA. Alternativamente, indicar dónde puede consultarse."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiH5HxicZcqJUfBwioYGE",
+            "fecha": "2026-12-22T16:25:08+00:00",
+            "intentos": 1,
+            "costo_usd": 0.125824,
+            "avisos": [
+              "cita_no_literal:contexto"
+            ]
+          }
+        },
+        {
+          "n": 2,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad real: decidir con números entre versiones en conflicto. No entrega regla ni modelo; la yuxtaposición de cifras sugiere comparar, pero no resuelve qué comparar ni cómo.",
+                "cita": "Ustedes asesoran a un equipo de periodistas que quiere explicar con números si la planta estuvo dentro de sus límites o los superó."
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe procedimiento y admite varias conclusiones defendibles según qué caudal se compare con qué capacidad y cómo se pondere la incertidumbre.",
+                "cita": "¿Qué conclusión pueden defender y qué tan segura es? Pueden pedir información adicional."
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Hay que decidir si el refino es todo el caudal relevante y qué información solicitar (deshielos, estimación del geólogo). También hay que formular supuestos para juzgar qué tan segura es la conclusión.",
+                "cita": "La SMA afirma que los caudales no superaron la capacidad de recirculación hacia el embalse, que cita como 880 L/s. Otras personas consultadas hablan de …"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Es un hecho real con actores identificados (empresa, SMA, prensa). La situación existe fuera de la escuela.",
+                "cita": "El río Mapocho recibió descargas desde la minera Los Bronces, de Anglo American."
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos provienen de un reportaje y de fuentes oficiales citadas, y constituyen el núcleo de la tarea. Es un componente auténtico integrado de manera sustantiva.",
+                "cita": "según un reportaje de CIPER, trabajaba con una sola línea de cal cuando empezó el problema. La empresa dice que la planta procesó 2.200 m³/h"
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto define qué caudales son comparables (refino vs. agua circulante, deshielos) y es indispensable para interpretar la discrepancia entre fuentes y juzgar la seguridad de la conclusión.",
+                "cita": "Según especialistas y la SMA, los deshielos aumentaron las aguas contaminadas que el sistema debía procesar."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Resolver obliga a comprender qué mide cada cifra, simplificar, matematizar (convertir 880 L/s a m³/h, comparar tasas), interpretar para los periodistas y validar frente a la incertidumbre. Ninguna fase queda hecha por el enunciado.",
+                "cita": "¿Qué conclusión pueden defender y qué tan segura es?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "R4 es evidencia independiente, no usada en la construcción del modelo, contra la cual contrastar la conclusión basada en los caudales.",
+                "cita": "un geólogo consultado señala una sobrecarga mínima del sistema de 22% del agua circulante."
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "Requiere razones, tasas, conversión de unidades y porcentajes, herramientas esperables en S1. El contexto es noticioso, cercano y explica el término técnico «refino».",
+                "cita": "Capacidad de recirculación hacia el embalse Los Bronces que cita la SMA: 880 L/s."
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es accesible: se puede comparar 2.200 con 1.300 sin convertir unidades. El techo es alto: conciliar fuentes, estimar el aporte de deshielos y analizar qué aumento haría superar 3.168 m³/h.",
+                "cita": "mientras que en condición normal procesa 1.300 m³/h"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Las versiones contradictorias abren preguntas sobre qué capacidad es el límite relevante y sobre el papel de la línea única de cal y de los deshielos. Permiten comparar conclusiones y sus límites.",
+                "cita": "Otras personas consultadas hablan de una sobrecarga del sistema."
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "Ningún material revela el modelo, pero falta un dato difícil de obtener en S1: el aporte de los deshielos aparece solo de forma cualitativa y no hay capacidad de neutralización con una línea de cal. Ninguno de los dos se entrega ni se indica cómo conseguirlo. Hay duda entre 1 y 2, porque la incertidumbre puede ser parte de la respuesta; se asigna el menor.",
+                "cita": "Según especialistas y la SMA, los deshielos aumentaron las aguas contaminadas que el sistema debía procesar."
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Agregar un recurso disponible a solicitud que cuantifique lo que hoy falta: la capacidad de neutralización con una sola línea de cal o el caudal adicional estimado por deshielos (por ejemplo, tomado del expediente de la SMA o del reportaje de CIPER). Como alternativa, indicar dónde buscar ese dato."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiH5LHehUm4WzUCaSaFbY",
+            "fecha": "2026-12-22T16:25:49+00:00",
+            "intentos": 1,
+            "costo_usd": 0.09315,
+            "avisos": [
+              "cita_recortada_25:decisiones",
+              "cita_no_literal:decisiones"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad real: dirimir versiones contrapuestas. No entrega ninguna regla ni modelo; qué comparar y cómo hacerlo queda a cargo de los estudiantes.",
+                "cita": "Ustedes asesoran a un equipo de periodistas que quiere explicar con números si la planta estuvo dentro de sus límites o los superó."
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe el procedimiento y admite varias conclusiones defendibles según qué caudales se comparen y qué supuestos se adopten.",
+                "cita": "¿Qué conclusión pueden defender y qué tan segura es? Pueden pedir información adicional."
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige varias decisiones: qué flujos son comparables (refino frente a recirculación), homogeneizar unidades (m³/h y L/s), suponer cuánta agua adicional circuló y pedir información.",
+                "cita": "La SMA afirma que los caudales no superaron la capacidad de recirculación hacia el embalse, que cita como 880 L/s."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Es un caso real y actual con actores identificables, no un encuadre forzado para insertar un cálculo.",
+                "cita": "El río Mapocho recibió descargas desde la minera Los Bronces, de Anglo American."
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Las cifras de la empresa y de la SMA, y el reportaje de CIPER, son el núcleo de la tarea y no fueron creados para enseñar.",
+                "cita": "según un reportaje de CIPER, trabajaba con una sola línea de cal cuando empezó el problema"
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto determina qué se compara y cómo se interpreta la diferencia entre fuentes. También es necesario para juzgar la seguridad de la conclusión: deshielos, una sola línea de cal.",
+                "cita": "Otras personas consultadas hablan de una sobrecarga del sistema."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a comprender las versiones y a estructurar qué flujos son comparables. Luego hay que convertir y calcular razones, interpretar y juzgar la seguridad de la conclusión. Aunque el cálculo es sencillo, la simplificación y la validación no son triviales.",
+                "cita": "¿Qué conclusión pueden defender y qué tan segura es?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "R4 es evidencia independiente no usada en la construcción del modelo, con la que puede contrastarse la conclusión basada en los datos de la empresa y de la SMA.",
+                "cita": "un geólogo consultado señala una sobrecarga mínima del sistema de 22% del agua circulante"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "Para S1 basta con tasas, conversión de unidades, porcentajes y comparación de escenarios. Los términos técnicos se explican y el contexto es nacional y pertinente.",
+                "cita": "La empresa dice que la planta procesó 2.200 m³/h de refino (la solución residual del proceso minero), mientras que en condición normal procesa 1.300 m³/h."
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Hay un piso accesible: comparar 2.200 con 1.300 en porcentaje. El techo es alto: convertir 880 L/s, modelar el aporte de los deshielos, reconstruir el 22% y analizar la incertidumbre de la conclusión.",
+                "cita": "en condición normal procesa 1.300 m³/h"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Las versiones contradictorias permiten comparar conclusiones de distintos grupos y discutir los límites de cada dato. También abren preguntas sobre qué capacidad es la relevante.",
+                "cita": "Otras personas consultadas hablan de una sobrecarga del sistema."
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "Faltan dos datos clave para juzgar los límites: la capacidad de neutralización de una línea de cal y el agua total circulante con deshielos. La tarea no los entrega ni indica cómo obtenerlos, y son difíciles de conseguir para S1. Duda entre 1 y 2: la pregunta por la seguridad de la conclusión absorbe en parte esa falta, por lo que se asigna el menor.",
+                "cita": "trabajaba con una sola línea de cal cuando empezó el problema"
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Agregar un recurso disponible a solicitud con la capacidad de diseño de cada línea de cal (o del sistema con una sola línea), citado del expediente de la SMA o del reportaje, sin indicar cómo compararla con los caudales."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiH5RnRxSdwQr5oKWZiwa",
+            "fecha": "2026-12-22T16:26:57+00:00",
+            "intentos": 2,
+            "costo_usd": 0.154821,
+            "avisos": [
+              "cita_no_literal:decisiones"
+            ]
+          }
+        }
+      ],
+      "totales": [
+        23,
+        23,
+        23
+      ],
+      "rango_total": 0,
+      "rango_inestable": 4,
+      "evaluacion_inestable": false,
+      "mediana": {
+        "regla": "mediana por criterio (n par: mediana inferior)",
+        "total": 23,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 2,
+          "nivel": 2,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 1
+        },
+        "corrida_fuente": {
+          "genuino": 1,
+          "abierta": 1,
+          "decisiones": 1,
+          "realismo": 1,
+          "autenticidad": 1,
+          "contexto": 1,
+          "ciclo": 1,
+          "validacion": 1,
+          "nivel": 1,
+          "autodiferenciacion": 1,
+          "fecundidad": 1,
+          "recursos": 1
+        }
+      }
+    }
+  ]
+}

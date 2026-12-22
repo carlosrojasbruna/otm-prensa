@@ -1,0 +1,102 @@
+{
+  "tarea_id": "2026-12-co2-pasajeros-tren-avion",
+  "aprobado": true,
+  "estado_destino": "verificada",
+  "hallazgos": [
+    {
+      "invariante": "notebook",
+      "severidad": "advertencia",
+      "ubicacion": "guia.materiales.notebook",
+      "descripcion": "notebook escenarios.ipynb no encontrado: ",
+      "origen": "codigo"
+    }
+  ],
+  "cifras_contrastadas": [
+    {
+      "indice": 0,
+      "que_es": "Incremento de pasajeros aéreos atribuido por Greenpeace a la crisis ferroviaria de 2026",
+      "valor_tarea": "18,5 por ciento",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 2"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "18,5 por ciento",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 2 de la noticia; modelo: Mismo valor y significado: aumento de pasajeros aéreos en las cuatro conexiones con Madrid."
+    },
+    {
+      "indice": 1,
+      "que_es": "Pasajeros aéreos adicionales frente a 2025 en las conexiones analizadas",
+      "valor_tarea": "531.397",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 2"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "531.397",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 2 de la noticia; modelo: Pasajeros aéreos adicionales frente a 2025; coincide valor, unidad y significado."
+    },
+    {
+      "indice": 2,
+      "que_es": "Emisiones adicionales estimadas por Greenpeace en las conexiones aéreas analizadas",
+      "valor_tarea": "42.718",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 2"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "42.718",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 2 de la noticia; modelo: Toneladas de CO2 equivalente adicionales estimadas por Greenpeace; coincide."
+    },
+    {
+      "indice": 3,
+      "que_es": "Pasajeros aéreos extra en la ruta Sevilla-Madrid",
+      "valor_tarea": "183.750",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 5"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "183.750",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 5 de la noticia; modelo: Pasajeros adicionales en Sevilla-Madrid; coincide."
+    },
+    {
+      "indice": 4,
+      "que_es": "Pasajeros aéreos extra en la ruta Málaga-Madrid",
+      "valor_tarea": "205.896",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 5"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "205.896",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 5 de la noticia; modelo: Pasajeros adicionales en Málaga-Madrid; coincide."
+    }
+  ],
+  "notebook": {
+    "estado": "no_encontrado",
+    "ruta": "escenarios.ipynb",
+    "salida_resumen": ""
+  },
+  "meta": {
+    "agente": "verificador",
+    "version_prompt": "1.1",
+    "modelo": "claude-opus-5-5",
+    "request_id": "req_011CiH22cwTpApZRXHHJaW65",
+    "fecha": "2026-12-22T15:42:06+00:00",
+    "costo_usd": 0.12012,
+    "modelo_llamado": true,
+    "texto_noticia_recibido": true,
+    "uso": {
+      "input_tokens": 16470,
+      "output_tokens": 2132,
+      "cache_creation_input_tokens": 2320,
+      "cache_read_input_tokens": 0
+    }
+  }
+}

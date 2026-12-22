@@ -1,0 +1,238 @@
+{
+  "ciclo_id": "ciclo_20261222T153731766847Z",
+  "inicio": "2026-12-22T15:37:31Z",
+  "fin": "2026-12-22T15:46:57Z",
+  "semana": "2026-W52",
+  "parametros": {
+    "tope_semanal_usd": 35.0,
+    "fraccion_detencion": 0.9,
+    "presupuesto_ciclo_usd": null,
+    "limite_usd": 31.5,
+    "gasto_semana_previo_usd": 2.267237,
+    "corridas_evaluador": 3,
+    "rango_inestable": 4,
+    "corridas_simulador": 6,
+    "ids": [
+      "2026-12-co2-pasajeros-tren-avion",
+      "2026-12-equipo-seguimiento-contactos"
+    ],
+    "revisor": "Carlos Rojas Bruna",
+    "aceptar_hallazgos": false
+  },
+  "detenido_por_tope": false,
+  "eventos": [
+    {
+      "fecha": "2026-12-22T15:37:34Z",
+      "tipo": "preverificacion",
+      "tarea_id": "2026-12-co2-pasajeros-tren-avion",
+      "aprobado": true,
+      "criticos": 0,
+      "pendientes": 0,
+      "localizadores_corregidos": 0
+    },
+    {
+      "fecha": "2026-12-22T15:37:34Z",
+      "tipo": "transicion",
+      "tarea_id": "2026-12-co2-pasajeros-tren-avion",
+      "de": "evaluada",
+      "a": "revisada"
+    },
+    {
+      "fecha": "2026-12-22T15:37:34Z",
+      "tipo": "preverificacion",
+      "tarea_id": "2026-12-co2-pasajeros-tren-avion",
+      "aprobado": true,
+      "criticos": 0,
+      "pendientes": 0,
+      "localizadores_corregidos": 0
+    },
+    {
+      "fecha": "2026-12-22T15:39:21Z",
+      "tipo": "agente",
+      "agente": "simulador",
+      "tareas": [
+        "2026-12-co2-pasajeros-tren-avion"
+      ],
+      "llamadas": 75,
+      "usd": 0.665661
+    },
+    {
+      "fecha": "2026-12-22T15:39:22Z",
+      "tipo": "transicion",
+      "tarea_id": "2026-12-co2-pasajeros-tren-avion",
+      "de": "revisada",
+      "a": "simulada"
+    },
+    {
+      "fecha": "2026-12-22T15:41:39Z",
+      "tipo": "agente",
+      "agente": "redactor",
+      "tareas": [
+        "2026-12-co2-pasajeros-tren-avion"
+      ],
+      "llamadas": 3,
+      "usd": 0.333527
+    },
+    {
+      "fecha": "2026-12-22T15:41:40Z",
+      "tipo": "transicion",
+      "tarea_id": "2026-12-co2-pasajeros-tren-avion",
+      "de": "simulada",
+      "a": "con_guia"
+    },
+    {
+      "fecha": "2026-12-22T15:41:47Z",
+      "tipo": "agente",
+      "agente": "ilustrador",
+      "tareas": [
+        "2026-12-co2-pasajeros-tren-avion"
+      ],
+      "llamadas": 1,
+      "usd": 0.01495
+    },
+    {
+      "fecha": "2026-12-22T15:42:06Z",
+      "tipo": "agente",
+      "agente": "verificador",
+      "tareas": [
+        "2026-12-co2-pasajeros-tren-avion"
+      ],
+      "llamadas": 1,
+      "usd": 0.12012
+    },
+    {
+      "fecha": "2026-12-22T15:42:06Z",
+      "tipo": "transicion",
+      "tarea_id": "2026-12-co2-pasajeros-tren-avion",
+      "de": "con_guia",
+      "a": "verificada"
+    },
+    {
+      "fecha": "2026-12-22T15:42:06Z",
+      "tipo": "bibliotecario_dry_run",
+      "tarea_id": "2026-12-co2-pasajeros-tren-avion",
+      "ok": true,
+      "ruta": "tareas/2026-12/co2-pasajeros-tren-avion/",
+      "rama": "tareas/semana-2026-W52"
+    },
+    {
+      "fecha": "2026-12-22T15:42:08Z",
+      "tipo": "preverificacion",
+      "tarea_id": "2026-12-equipo-seguimiento-contactos",
+      "aprobado": true,
+      "criticos": 0,
+      "pendientes": 0,
+      "localizadores_corregidos": 0
+    },
+    {
+      "fecha": "2026-12-22T15:42:08Z",
+      "tipo": "transicion",
+      "tarea_id": "2026-12-equipo-seguimiento-contactos",
+      "de": "evaluada",
+      "a": "revisada"
+    },
+    {
+      "fecha": "2026-12-22T15:42:08Z",
+      "tipo": "preverificacion",
+      "tarea_id": "2026-12-equipo-seguimiento-contactos",
+      "aprobado": true,
+      "criticos": 0,
+      "pendientes": 0,
+      "localizadores_corregidos": 0
+    },
+    {
+      "fecha": "2026-12-22T15:44:11Z",
+      "tipo": "agente",
+      "agente": "simulador",
+      "tareas": [
+        "2026-12-equipo-seguimiento-contactos"
+      ],
+      "llamadas": 85,
+      "usd": 0.711706
+    },
+    {
+      "fecha": "2026-12-22T15:44:11Z",
+      "tipo": "transicion",
+      "tarea_id": "2026-12-equipo-seguimiento-contactos",
+      "de": "revisada",
+      "a": "simulada"
+    },
+    {
+      "fecha": "2026-12-22T15:46:27Z",
+      "tipo": "agente",
+      "agente": "redactor",
+      "tareas": [
+        "2026-12-equipo-seguimiento-contactos"
+      ],
+      "llamadas": 3,
+      "usd": 0.328836
+    },
+    {
+      "fecha": "2026-12-22T15:46:27Z",
+      "tipo": "transicion",
+      "tarea_id": "2026-12-equipo-seguimiento-contactos",
+      "de": "simulada",
+      "a": "con_guia"
+    },
+    {
+      "fecha": "2026-12-22T15:46:33Z",
+      "tipo": "agente",
+      "agente": "ilustrador",
+      "tareas": [
+        "2026-12-equipo-seguimiento-contactos"
+      ],
+      "llamadas": 1,
+      "usd": 0.010092
+    },
+    {
+      "fecha": "2026-12-22T15:46:56Z",
+      "tipo": "agente",
+      "agente": "verificador",
+      "tareas": [
+        "2026-12-equipo-seguimiento-contactos"
+      ],
+      "llamadas": 1,
+      "usd": 0.114692
+    },
+    {
+      "fecha": "2026-12-22T15:46:56Z",
+      "tipo": "transicion",
+      "tarea_id": "2026-12-equipo-seguimiento-contactos",
+      "de": "con_guia",
+      "a": "verificada"
+    },
+    {
+      "fecha": "2026-12-22T15:46:57Z",
+      "tipo": "bibliotecario_dry_run",
+      "tarea_id": "2026-12-equipo-seguimiento-contactos",
+      "ok": true,
+      "ruta": "tareas/2026-12/equipo-seguimiento-contactos/",
+      "rama": "tareas/semana-2026-W52"
+    }
+  ],
+  "expedientes": {
+    "2026-12-co2-pasajeros-tren-avion": "verificada",
+    "2026-12-equipo-seguimiento-contactos": "verificada"
+  },
+  "noticias": [],
+  "pendientes_humanos": [
+    {
+      "tarea_id": "2026-12-co2-pasajeros-tren-avion",
+      "pendiente": "revision_humana_2",
+      "estado": "verificada"
+    },
+    {
+      "tarea_id": "2026-12-equipo-seguimiento-contactos",
+      "pendiente": "revision_humana_2",
+      "estado": "verificada"
+    }
+  ],
+  "errores": [],
+  "orden": "tramo_b",
+  "gasto": {
+    "ciclo_usd": 2.299584,
+    "semana_usd": 4.566821,
+    "limite_usd": 31.5,
+    "llamadas": 170
+  }
+}

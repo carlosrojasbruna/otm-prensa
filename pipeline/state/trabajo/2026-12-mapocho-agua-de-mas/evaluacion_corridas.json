@@ -1,0 +1,324 @@
+{
+  "tarea_id": "2026-12-mapocho-agua-de-mas",
+  "evaluaciones": [
+    {
+      "iteracion": 1,
+      "version_tarea": 1,
+      "fecha": "2026-12-22T16:05:27Z",
+      "modelo": "claude-opus-5-5",
+      "version_prompt": "1.3",
+      "version_rubrica": "4.0",
+      "corridas": [
+        {
+          "n": 1,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad real: informar a la comunidad. No entrega regla ni modelo para calcular el volumen extra ni para definir el margen de seguridad.",
+                "cita": "Ustedes forman un equipo ciudadano que debe explicar a su comunidad cuánta agua extra hubo que tratar y qué tan holgado estaba el sistema"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe el procedimiento. Admite varios modelos defendibles: patrones temporales del caudal y distintas capacidades de referencia para el margen.",
+                "cita": "¿Cuánta agua de más manejó la planta y qué margen de seguridad tenía en condición normal? Expliquen qué suponen en cada paso."
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige elegir el patrón temporal, interpretar respecto de qué se mide el 22% y decidir qué capacidad usar. Son supuestos de modelación sustantivos.",
+                "cita": "el caudal alto pudo mantenerse todos los días de la crisis o solo en parte de ellos, y el grupo debe elegir un patrón y …"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Es una situación real, con actores identificables y cifras declaradas por la empresa y la autoridad.",
+                "cita": "El río Mapocho vive una crisis por descargas de la minera Los Bronces, de Anglo American, que ya lleva 26 días."
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos provienen de declaraciones de Anglo American y del expediente de la SMA. Son el núcleo de la tarea y no fueron creados para enseñar.",
+                "cita": "Sobrecarga mínima del sistema que señala el geólogo consultado, según el expediente de la SMA: 22% del agua circulante."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona las decisiones: duración, patrón y lectura del porcentaje. También es necesario para interpretar el margen y contrastarlo con la capacidad citada por la SMA.",
+                "cita": "no se precisa respecto de qué capacidad se mide el porcentaje de sobrecarga; el grupo puede elegir una lectura razonable y justificarla"
+              },
+              "ciclo": {
+                "puntaje": 1,
+                "justificacion": "Comprender, simplificar e interpretar se exigen de forma no trivial. Sin embargo, una vez elegido el patrón, el trabajo matemático se reduce a diferencias, productos y porcentajes: esa fase es casi trivial. Dudé entre 1 y 2 y asigné el menor.",
+                "cita": "procesó 2.200 m³/h de refino, y en condición normal procesa 1.300 m³/h"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "R4 es evidencia independiente, no usada en la construcción del modelo. Permite contrastar la capacidad inferida del 22% y el margen calculado.",
+                "cita": "La SMA cita una capacidad de recirculación hacia el embalse Los Bronces de 880 L/s, equivalente a 3.168 m³/h, y afirma que los caudales no …"
+              },
+              "nivel": {
+                "puntaje": 1,
+                "justificacion": "El contexto y el lenguaje son pertinentes para S2. La matemática requerida (tasas, productos y porcentajes) corresponde más a S1 o P que a las herramientas de S2, por lo que el nivel requiere un ajuste menor.",
+                "cita": "¿Cuánta agua de más manejó la planta y qué margen de seguridad tenía en condición normal?"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es bajo: basta restar caudales y multiplicar por el tiempo. Admite soluciones más sofisticadas: escenarios de patrón temporal, rangos según la lectura del 22% y conciliación con la capacidad de la SMA.",
+                "cita": "Pueden pedir información adicional."
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "La tensión entre la sobrecarga del 22% y la capacidad de 3.168 m³/h abre preguntas sobre qué capacidad es la relevante. También permite comparar soluciones según los supuestos elegidos.",
+                "cita": "afirma que los caudales no la superaron"
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "La información necesaria está dada o se obtiene a solicitud. Las aclaraciones R2 y R3 abren decisiones sin revelar el modelo ni la regla de solución.",
+                "cita": "disponible a solicitud del grupo: Supuesto del escenario: no hay un registro diario del caudal"
+              }
+            },
+            "total": 22,
+            "mejoras": [
+              {
+                "criterio": "ciclo",
+                "mejora_minima": "Reemplazar R2 por una indicación de que el caudal subió y bajó gradualmente durante los 26 días, sin registro diario. Así el grupo debe proponer una función del caudal en el tiempo y estimar el volumen acumulado, y el trabajo matemático deja de ser una multiplicación directa."
+              },
+              {
+                "criterio": "nivel",
+                "mejora_minima": "Pedir que el grupo compare al menos dos perfiles temporales del caudal (constante, rampa lineal o crecimiento y decaimiento no lineal) y analice cuánto cambia el volumen extra. La demanda quedaría alineada con S2: varios supuestos en competencia y análisis de qué pasa si."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiH3gtTYH3oQKaJZi2R5Z",
+            "fecha": "2026-12-22T16:04:08+00:00",
+            "intentos": 1,
+            "costo_usd": 0.085358,
+            "avisos": [
+              "cita_recortada_25:decisiones",
+              "cita_recortada_25:validacion"
+            ]
+          }
+        },
+        {
+          "n": 2,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad (informar a la comunidad) sin entregar una regla ni un modelo. Falta decidir cómo se distribuyó el caudal y cómo leer la sobrecarga para estimar la capacidad.",
+                "cita": "Ustedes forman un equipo ciudadano que debe explicar a su comunidad cuánta agua extra hubo que tratar y qué tan holgado estaba el sistema"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe el procedimiento y admite varios modelos defendibles: distintos patrones temporales (R2) y distintas lecturas del 22% (R3). La petición de explicitar supuestos no encauza hacia una ruta única.",
+                "cita": "¿Cuánta agua de más manejó la planta y qué margen de seguridad tenía en condición normal? Expliquen qué suponen en cada paso."
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige formular supuestos sobre la duración efectiva del caudal alto y sobre la base del porcentaje de sobrecarga. También exige inferir una capacidad que no está dada.",
+                "cita": "el caudal alto pudo mantenerse todos los días de la crisis o solo en parte de ellos, y el grupo debe elegir un patrón y …"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Es una situación real y pública fuera de la escuela.",
+                "cita": "El río Mapocho vive una crisis por descargas de la minera Los Bronces, de Anglo American, que ya lleva 26 días."
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos declarados (la empresa, el expediente de la SMA y la capacidad que cita la SMA) son el núcleo de la tarea y no fueron creados para enseñar.",
+                "cita": "Sobrecarga mínima del sistema que señala el geólogo consultado, según el expediente de la SMA: 22% del agua circulante."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona las decisiones de modelación (patrón temporal, lectura del 22%). También es necesario para interpretar el margen y contrastarlo con la afirmación de la SMA.",
+                "cita": "no se precisa respecto de qué capacidad se mide el porcentaje de sobrecarga; el grupo puede elegir una lectura razonable y justificarla"
+              },
+              "ciclo": {
+                "puntaje": 1,
+                "justificacion": "Comprender, suponer e interpretar se exigen. Sin embargo, con los caudales y la duración ya dados, matematizar y trabajar matemáticamente se reducen a restar, multiplicar por horas y calcular porcentajes, una fase casi trivial. Dudé entre 1 y 2 y elegí el menor.",
+                "cita": "en condición normal procesa 1.300 m³/h"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "R4 es evidencia independiente, no usada en la construcción del modelo. Permite contrastar la capacidad y el margen inferidos a partir del 22%.",
+                "cita": "La SMA cita una capacidad de recirculación hacia el embalse Los Bronces de 880 L/s, equivalente a 3.168 m³/h, y afirma que los caudales no …"
+              },
+              "nivel": {
+                "puntaje": 1,
+                "justificacion": "El contexto es comprensible y pertinente para estudiantes chilenos. Pero la matemática requerida (tasas, conversión de unidades, porcentajes) corresponde a P/S1 y no exige herramientas de S2, el sub-tramo declarado. Requiere ajustes menores.",
+                "cita": "procesó 2.200 m³/h de refino, y en condición normal procesa 1.300 m³/h"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es bajo: basta multiplicar la diferencia de caudales por el tiempo. La tarea misma admite soluciones más sofisticadas: patrones parciales o variables, rangos según la lectura del 22% y contraste con la capacidad de la SMA.",
+                "cita": "el grupo debe elegir un patrón y justificarlo"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Las distintas lecturas y patrones permiten comparar soluciones entre grupos. La tensión entre la sobrecarga del 22% y la capacidad citada por la SMA abre nuevas preguntas sobre los límites del modelo.",
+                "cita": "Capacidad de recirculación que cita la SMA, dato independiente para contrastar"
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "Los datos necesarios están dados o disponibles a solicitud. Las aclaraciones R2 y R3 dejan la elección al grupo sin revelar el modelo, y R4 aporta un dato de contraste.",
+                "cita": "Pueden pedir información adicional."
+              }
+            },
+            "total": 22,
+            "mejoras": [
+              {
+                "criterio": "ciclo",
+                "mejora_minima": "Reemplazar en R2 la elección binaria (todos los días o parte de ellos) por la indicación de que el caudal subió y luego bajó durante la crisis, de modo que el grupo deba construir un perfil temporal del caudal y estimar el volumen extra a partir de él, haciendo no trivial la matematización."
+              },
+              {
+                "criterio": "nivel",
+                "mejora_minima": "Pedir que comparen al menos dos perfiles de caudal (por ejemplo, constante frente a un descenso lineal o exponencial) y analicen cómo cambian el volumen extra y el margen según el perfil y la lectura del 22%. Así la demanda se ajusta a S2 (supuestos en competencia, funciones no lineales, análisis de qué pasa si)."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiH3jUAsrmPQ79bgwwYSL",
+            "fecha": "2026-12-22T16:04:46+00:00",
+            "intentos": 1,
+            "costo_usd": 0.090638,
+            "avisos": [
+              "cita_recortada_25:decisiones",
+              "cita_recortada_25:validacion"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad real: informar a la comunidad. No entrega ninguna regla ni modelo. Los estudiantes deben construir cómo cuantificar el exceso y cómo definir el margen.",
+                "cita": "Ustedes forman un equipo ciudadano que debe explicar a su comunidad cuánta agua extra hubo que tratar y qué tan holgado estaba el sistema antes …"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe procedimiento. El patrón temporal del caudal, la base de la sobrecarga y la definición del margen admiten varios modelos defendibles.",
+                "cita": "¿Cuánta agua de más manejó la planta y qué margen de seguridad tenía en condición normal? Expliquen qué suponen en cada paso."
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige varias decisiones de modelación: suponer cómo se distribuyó el caudal en los 26 días, elegir respecto de qué capacidad se lee el 22%, estimar la capacidad para el margen y solicitar información.",
+                "cita": "el caudal alto pudo mantenerse todos los días de la crisis o solo en parte de ellos, y el grupo debe elegir un patrón y …"
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Es una situación real de contaminación minera con actores identificables y existe fuera de la escuela.",
+                "cita": "El río Mapocho vive una crisis por descargas de la minera Los Bronces, de Anglo American, que ya lleva 26 días."
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos forman el núcleo de la tarea y provienen de fuentes extraescolares declaradas: la empresa, el expediente de la SMA y un geólogo. Ninguno fue creado para enseñar el contenido.",
+                "cita": "Sobrecarga mínima del sistema que señala el geólogo consultado, según el expediente de la SMA: 22% del agua circulante."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona las decisiones (patrón del caudal, qué significa capacidad y sobrecarga). También es necesario para interpretar el margen y para contrastarlo con la cifra de la SMA.",
+                "cita": "La SMA cita una capacidad de recirculación hacia el embalse Los Bronces de 880 L/s, equivalente a 3.168 m³/h, y afirma que los caudales no …"
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a comprender términos técnicos, simplificar el patrón temporal y la capacidad, matematizar, calcular, interpretar para la comunidad y juzgar la respuesta. Hubo duda porque el cálculo es aritmético, pero ninguna fase viene hecha por el enunciado.",
+                "cita": "Ustedes forman un equipo ciudadano que debe explicar a su comunidad cuánta agua extra hubo que tratar y qué tan holgado estaba el sistema antes …"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "Existe evidencia independiente accesible, no usada en la construcción, para contrastar la capacidad y el margen estimados: la capacidad de 3.168 m³/h y la afirmación de la SMA.",
+                "cita": "R4 (Capacidad de recirculación que cita la SMA, dato independiente para contrastar), disponible a solicitud del grupo"
+              },
+              "nivel": {
+                "puntaje": 1,
+                "justificacion": "El contexto es pertinente y comprensible, aunque «refino» y «agua circulante» no se explican. La matemática requerida (tasas, productos, porcentajes) corresponde a S1 y no justifica declarar el sub-tramo S2. Por eso el nivel requiere un ajuste menor.",
+                "cita": "Caudal de refino durante la contingencia, según Anglo American: 2.200 m³/h. Caudal de refino en condición normal, según Anglo American: 1.300 m³/h."
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es bajo: la diferencia de caudales por el tiempo es una entrada elemental. El techo es alto: escenarios temporales, lecturas alternativas del 22%, contraste con la SMA y sensibilidad del margen.",
+                "cita": "no se precisa respecto de qué capacidad se mide el porcentaje de sobrecarga; el grupo puede elegir una lectura razonable y justificarla."
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "La tensión entre la sobrecarga del 22% y la afirmación de la SMA abre preguntas sobre qué capacidad es relevante. También permite comparar soluciones según el patrón temporal elegido.",
+                "cita": "afirma que los caudales no la superaron."
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "Los datos necesarios están en el enunciado o pueden solicitarse. Las aclaraciones dejan la decisión al grupo sin revelar el modelo ni la regla de solución.",
+                "cita": "Supuesto del escenario: no hay un registro diario del caudal; el caudal alto pudo mantenerse todos los días de la crisis o solo en parte …"
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "nivel",
+                "mejora_minima": "Cualquiera de estas dos opciones basta: declarar el nivel S (o S1), que corresponde a la matemática de tasas y porcentajes que exige la tarea; o mantener S2 pidiendo modelar el caudal como función del tiempo en al menos dos escenarios y analizar cómo cambia el margen según la capacidad supuesta. En ambos casos, agregar una breve glosa de «refino» y «agua circulante»."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiH3nGPHsviw5jtdWQeeQ",
+            "fecha": "2026-12-22T16:05:27+00:00",
+            "intentos": 1,
+            "costo_usd": 0.097118,
+            "avisos": [
+              "cita_recortada_25:genuino",
+              "cita_recortada_25:decisiones",
+              "cita_recortada_25:contexto",
+              "cita_recortada_25:ciclo",
+              "cita_recortada_25:recursos"
+            ]
+          }
+        }
+      ],
+      "totales": [
+        22,
+        22,
+        23
+      ],
+      "rango_total": 1,
+      "rango_inestable": 4,
+      "evaluacion_inestable": false,
+      "mediana": {
+        "regla": "mediana por criterio (n par: mediana inferior)",
+        "total": 22,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 1,
+          "validacion": 2,
+          "nivel": 1,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 2
+        },
+        "corrida_fuente": {
+          "genuino": 1,
+          "abierta": 1,
+          "decisiones": 1,
+          "realismo": 1,
+          "autenticidad": 1,
+          "contexto": 1,
+          "ciclo": 1,
+          "validacion": 1,
+          "nivel": 1,
+          "autodiferenciacion": 1,
+          "fecundidad": 1,
+          "recursos": 1
+        }
+      }
+    }
+  ]
+}
