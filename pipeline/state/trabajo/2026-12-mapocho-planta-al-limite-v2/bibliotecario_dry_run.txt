@@ -1,0 +1,29 @@
+# DRY-RUN: no se escribe ningún archivo ni se ejecuta ningún comando
+# tarea 2026-12-mapocho-planta-al-limite-v2 v2 -> tareas/2026-12/mapocho-planta-al-limite/
+#   escribiría tareas/2026-12/mapocho-planta-al-limite/tarea_v2.0_2026-12-22.json
+#   escribiría tareas/2026-12/mapocho-planta-al-limite/tarea_v2.0_2026-12-22.md
+#   escribiría tareas/2026-12/mapocho-planta-al-limite/guia_v2.0_2026-12-22.json
+#   escribiría tareas/2026-12/mapocho-planta-al-limite/guia_v2.0_2026-12-22.md
+#   escribiría tareas/2026-12/mapocho-planta-al-limite/evaluacion_v2.0_2026-12-22.json
+#   escribiría tareas/2026-12/mapocho-planta-al-limite/trazas_v2.0_2026-12-22.json
+#   actualizaría tareas/catalogo.json (24 tarea(s); valida contra `catalogo`)
+#   el commit del catálogo es el real tras el primer commit (aquí 0000000)
+$ git switch -c tareas/semana-2026-W52
+$ git add -- tareas/2026-12/mapocho-planta-al-limite/
+$ git commit -m 'tareas: publica 2026-12-mapocho-planta-al-limite-v2 v2'
+$ git add -- tareas/catalogo.json
+$ git commit -m 'tareas: catálogo: 2026-12-mapocho-planta-al-limite-v2 v2'
+$ git push -u origin tareas/semana-2026-W52
+$ gh pr create --base main --head tareas/semana-2026-W52 --title 'Tareas de la semana 2026-W52' --body '<cuerpo del PR, ver abajo>'
+# cuerpo del PR:
+#   ## Tareas incluidas
+#   
+#   - `2026-12-mapocho-planta-al-limite` v2 · nivel S · RUB01 23/24
+#     - Noticia: CIPER Chile, «Descargas al río Mapocho: Anglo American no reportó a la SMA falla en su planta de tratamiento de aguas que agudizó la crisis», 2026-12-22, https://www.ciperchile.cl/2026/12/22/descargas-al-rio-mapocho-anglo-american-no-reporto-a-la-sma-falla-en-su-planta-de-tratamiento-de-aguas-que-agudizo-la-crisis/
+#   
+#   ## Revisión (GOB01 §2)
+#   - [ ] Quien revisó la guía aprueba el merge.
+#   - [ ] Cifras con localizador; ningún texto literal de noticia > 25 palabras.
+#   - [ ] Productos bajo CC BY-NC-SA 4.0.
+#   
+#   Generado por el agente bibliotecario (script determinista).

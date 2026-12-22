@@ -1,0 +1,128 @@
+{
+  "run": {
+    "id": "N1_VV_r1",
+    "nivel": "N1",
+    "composicion": "VV",
+    "rep": 1,
+    "estilos": [
+      "V",
+      "V"
+    ],
+    "empieza": 0
+  },
+  "modelo": "claude-opus-5-5",
+  "costo_usd": 0.064744,
+  "codificacion": {
+    "turnos": [
+      {
+        "n": 1,
+        "fase": "P1-MRS",
+        "fase_secundaria": null,
+        "eventos": []
+      },
+      {
+        "n": 2,
+        "fase": "P2-RM",
+        "fase_secundaria": "P3-MM",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 3,
+        "fase": "P3-MM",
+        "fase_secundaria": "P4-WM",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 4,
+        "fase": "P4-WM",
+        "fase_secundaria": null,
+        "eventos": []
+      },
+      {
+        "n": 5,
+        "fase": "P5-INT",
+        "fase_secundaria": "P6-VAL",
+        "eventos": []
+      },
+      {
+        "n": 6,
+        "fase": "P5-INT",
+        "fase_secundaria": "P4-WM",
+        "eventos": []
+      },
+      {
+        "n": 7,
+        "fase": "P6-VAL",
+        "fase_secundaria": "P2-RM",
+        "eventos": [
+          "ASSUME",
+          "STRAT"
+        ]
+      },
+      {
+        "n": 8,
+        "fase": "P6-VAL",
+        "fase_secundaria": null,
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 9,
+        "fase": "P6-VAL",
+        "fase_secundaria": "EMK",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 10,
+        "fase": "P7-EXP",
+        "fase_secundaria": "P5-INT",
+        "eventos": []
+      },
+      {
+        "n": 11,
+        "fase": "P7-EXP",
+        "fase_secundaria": null,
+        "eventos": []
+      },
+      {
+        "n": 12,
+        "fase": "P7-EXP",
+        "fase_secundaria": "P5-INT",
+        "eventos": []
+      }
+    ],
+    "bloqueos": [
+      {
+        "codigo": "B23",
+        "turnos": [
+          1,
+          2
+        ],
+        "resolucion": "peer",
+        "descripcion": "Dudan explícitamente si pueden comparar L/s con m³/h y B no recuerda cómo convertir la hora; A lo destraba en el turno 3 con la idea de los baldes de 1.000 L y la división por 3.600 s."
+      }
+    ],
+    "supuestos": [
+      "1 m³ = 1.000 L y 1 h = 3.600 s para convertir",
+      "El 880 L/s corresponde solo a la rama que vuelve al embalse, no a todo el caudal de la planta",
+      "El refino se reparte entre recirculación al embalse y descarga al río en proporción desconocida",
+      "Con una sola línea de cal la neutralización podría no alcanzar"
+    ],
+    "modelo": "conversión de unidades",
+    "validacion": true,
+    "respuesta_final": {
+      "texto": "Con los números que hay, 2.200 m³/h son unos 611 L/s, menos que los 880 L/s, así que por caudal total no se pasó del límite citado. Pero eso no prueba que todo estuviera bien: están poco seguros hasta saber cuánto refino se descargó al río y si la cal de una sola línea alcanzaba para neutralizar. Además, 611 L/s es casi el doble de lo normal (361 L/s), así que igual hubo más carga que de costumbre."
+    },
+    "ruta_principal": "R1",
+    "rutas": [
+      "R1"
+    ]
+  }
+}

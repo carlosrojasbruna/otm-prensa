@@ -1,0 +1,95 @@
+{
+  "run": {
+    "id": "N3_AA_r1",
+    "nivel": "N3",
+    "composicion": "AA",
+    "rep": 1,
+    "estilos": [
+      "A",
+      "A"
+    ],
+    "empieza": 0
+  },
+  "modelo": "claude-opus-5-5",
+  "costo_usd": 0.055272,
+  "codificacion": {
+    "turnos": [
+      {
+        "n": 1,
+        "fase": "P4-WM",
+        "fase_secundaria": "P3-MM",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 2,
+        "fase": "P4-WM",
+        "fase_secundaria": "P1-MRS",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 3,
+        "fase": "P5-INT",
+        "fase_secundaria": "P2-RM",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 4,
+        "fase": "P4-WM",
+        "fase_secundaria": "P5-INT",
+        "eventos": []
+      },
+      {
+        "n": 5,
+        "fase": "P2-RM",
+        "fase_secundaria": "P7-EXP",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 6,
+        "fase": "P7-EXP",
+        "fase_secundaria": "P4-WM",
+        "eventos": [
+          "DIST"
+        ]
+      },
+      {
+        "n": 7,
+        "fase": "P7-EXP",
+        "fase_secundaria": "P6-VAL",
+        "eventos": [
+          "STRAT",
+          "DIST"
+        ]
+      },
+      {
+        "n": 8,
+        "fase": "P6-VAL",
+        "fase_secundaria": "P7-EXP",
+        "eventos": []
+      }
+    ],
+    "bloqueos": [],
+    "supuestos": [
+      "880 L/s es solo la capacidad de recirculación hacia el embalse, no el límite de la planta",
+      "No se sabe qué parte de los 2.200 m³/h se recirculó y qué parte se descargó",
+      "El dato de 880 L/s citado por la SMA podría no estar verificado"
+    ],
+    "modelo": "proporcional (razones)",
+    "validacion": true,
+    "respuesta_final": {
+      "texto": "Con estos datos no se puede concluir si la planta superó sus límites; solo es firme que el refino fue ~69% sobre lo normal (2.200 frente a 1.300 m³/h; 2.200 m³/h ≈ 611 L/s). El 880 L/s (3.168 m³/h) es solo la capacidad de recirculación citada por la SMA, no necesariamente verificada. Faltan la capacidad de diseño de la planta, la de cada línea de cal y el caudal descargado, por eso la seguridad es baja."
+    },
+    "ruta_principal": "R1",
+    "rutas": [
+      "R1"
+    ]
+  }
+}
