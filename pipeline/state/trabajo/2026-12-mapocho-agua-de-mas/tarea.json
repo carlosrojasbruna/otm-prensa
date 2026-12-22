@@ -1,0 +1,261 @@
+{
+  "id": "2026-12-mapocho-agua-de-mas",
+  "titulo": "¿Cuánta agua de más tuvo que manejar la planta?",
+  "estado": "archivada",
+  "version": 1,
+  "fecha": "2026-12-22",
+  "noticia": {
+    "noticia_id": "2026-12-22-ciper-descargas-al-rio-mapocho",
+    "medio": "CIPER Chile",
+    "titulo": "Descargas al río Mapocho: Anglo American no reportó a la SMA falla en su planta de tratamiento de aguas que agudizó la crisis",
+    "fecha": "2026-12-22",
+    "url": "https://www.ciperchile.cl/2026/12/22/descargas-al-rio-mapocho-anglo-american-no-reporto-a-la-sma-falla-en-su-planta-de-tratamiento-de-aguas-que-agudizo-la-crisis/",
+    "resumen_propio": "Según CIPER, la planta que neutraliza las aguas ácidas de Los Bronces trabajaba con una sola línea de cal desde dos semanas antes de la primera descarga al Mapocho, y la minera no informó esa falla a la SMA. Anglo American sostiene que la planta igual procesó más agua de lo habitual; la SMA afirma que los caudales no superaron la capacidad de recirculación, y un geólogo consultado habla de una sobrecarga del sistema.",
+    "cifras_usadas": [
+      {
+        "valor": "2.200 m³/h",
+        "unidad": "metros cúbicos por hora de refino",
+        "que_es": "Caudal de refino que, según Anglo American, procesó la planta durante la contingencia",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 20"
+        }
+      },
+      {
+        "valor": "1.300 m³/h",
+        "unidad": "metros cúbicos por hora de refino",
+        "que_es": "Caudal de refino en condición normal, según Anglo American",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 20"
+        }
+      },
+      {
+        "valor": "880 L/s",
+        "unidad": "litros por segundo",
+        "que_es": "Capacidad de recirculación hacia el embalse Los Bronces que cita la SMA",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 22"
+        }
+      },
+      {
+        "valor": "3.168 m³/h",
+        "unidad": "metros cúbicos por hora",
+        "que_es": "La misma capacidad de recirculación expresada por hora, según la SMA",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 22"
+        }
+      },
+      {
+        "valor": "22%",
+        "unidad": "por ciento de agua circulante",
+        "que_es": "Sobrecarga mínima del sistema que señala el geólogo consultado, según el expediente de la SMA",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 28"
+        }
+      },
+      {
+        "valor": "26 días",
+        "unidad": "días",
+        "que_es": "Duración de la crisis al lunes 21 de diciembre",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 15"
+        }
+      }
+    ]
+  },
+  "nivel_principal": "S",
+  "variantes": {
+    "abajo": "S",
+    "arriba": "U"
+  },
+  "area": "medio_ambiente",
+  "contenidos_matematicos": [
+    "tasa y volumen acumulado",
+    "porcentaje y razón inversa",
+    "análisis de sensibilidad",
+    "función lineal"
+  ],
+  "tiempo_estimado": "2 sesiones de 90 min",
+  "estudiante": {
+    "enunciado_es": "El río Mapocho vive una crisis por descargas de la minera Los Bronces, de Anglo American, que ya lleva 26 días. Según la empresa, durante la contingencia su planta de tratamiento de aguas ácidas procesó 2.200 m³/h de refino, y en condición normal procesa 1.300 m³/h. Un geólogo consultado por la autoridad estima que el sistema tuvo una sobrecarga mínima de 22% del agua circulante. Ustedes forman un equipo ciudadano que debe explicar a su comunidad cuánta agua extra hubo que tratar y qué tan holgado estaba el sistema antes de la crisis. ¿Cuánta agua de más manejó la planta y qué margen de seguridad tenía en condición normal? Expliquen qué suponen en cada paso. Pueden pedir información adicional.",
+    "foto_descripcion": "Ícono sencillo: un estanque con una escala de nivel y dos flechas de entrada de distinto grosor rotuladas normal y contingencia, junto a un calendario marcado.",
+    "recursos_a_solicitud": [
+      {
+        "id": "R2",
+        "que_es": "Aclaración sobre cómo se distribuyó el caudal alto en el tiempo",
+        "contenido": "Supuesto del escenario: no hay un registro diario del caudal; el caudal alto pudo mantenerse todos los días de la crisis o solo en parte de ellos, y el grupo debe elegir un patrón y justificarlo.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P2-RM",
+        "fuente": "supuesto del escenario"
+      },
+      {
+        "id": "R3",
+        "que_es": "Aclaración sobre el porcentaje de sobrecarga",
+        "contenido": "Supuesto del escenario: no se precisa respecto de qué capacidad se mide el porcentaje de sobrecarga; el grupo puede elegir una lectura razonable y justificarla.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P2-RM",
+        "fuente": "supuesto del escenario"
+      },
+      {
+        "id": "R4",
+        "que_es": "Capacidad de recirculación que cita la SMA, dato independiente para contrastar",
+        "contenido": "La SMA cita una capacidad de recirculación hacia el embalse Los Bronces de 880 L/s, equivalente a 3.168 m³/h, y afirma que los caudales no la superaron.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P6-VAL",
+        "fuente": "noticia, párrafo 22"
+      }
+    ]
+  },
+  "variantes_detalle": {
+    "abajo": {
+      "tramo": "S1",
+      "cambios": "El enunciado indica que el caudal alto se mantuvo todos los días de la crisis y que el 22% se mide sobre la capacidad de tratamiento de la planta. La pregunta se limita al agua de más acumulada, y la holgura se trabaja solo al final con una razón simple."
+    },
+    "arriba": {
+      "tramo": "U",
+      "cambios": "Se pide un modelo de balance con caudal variable en el tiempo e incertidumbre sobre la capacidad (rango o distribución), estimando la probabilidad de sobrecarga, discutiendo la sensibilidad de las conclusiones y los límites del modelo."
+    }
+  },
+  "recursos_de_entrada": [
+    {
+      "id": "R1",
+      "que_es": "Datos de partida: caudales de refino, sobrecarga estimada y duración de la crisis",
+      "contenido": "Caudal de refino durante la contingencia, según Anglo American: 2.200 m³/h. Caudal de refino en condición normal, según Anglo American: 1.300 m³/h. Sobrecarga mínima del sistema que señala el geólogo consultado, según el expediente de la SMA: 22% del agua circulante. Duración de la crisis: 26 días.",
+      "disponibilidad": "de_entrada",
+      "fase": "P1-MRS",
+      "fuente": "noticia, párrafo 20; noticia, párrafo 28; noticia, párrafo 15"
+    }
+  ],
+  "mapa_ciclo": {
+    "P1-MRS": {
+      "decision": "Entender qué es un caudal, qué significa la sobrecarga y qué se pide exactamente: agua extra acumulada y margen previo.",
+      "evidencia": "Reformulación escrita de las dos preguntas con las magnitudes y unidades identificadas.",
+      "bloqueo_probable": "B12"
+    },
+    "P2-RM": {
+      "decision": "Decidir cuántos días se sostuvo el caudal alto y respecto de qué se mide el 22%.",
+      "evidencia": "Lista de supuestos con patrón de duración elegido y lectura del porcentaje, y pedido de información adicional.",
+      "bloqueo_probable": "B23"
+    },
+    "P3-MM": {
+      "decision": "Plantear el volumen extra como función de los días de caudal alto y la capacidad implícita a partir de la razón con el 22%.",
+      "evidencia": "Expresiones como V(d) = 900 por 24 por d y 2.200 = 1,22 por C.",
+      "bloqueo_probable": "B34"
+    },
+    "P4-WM": {
+      "decision": "Calcular el volumen extra para varios escenarios de duración y despejar la capacidad para distintos porcentajes de sobrecarga.",
+      "evidencia": "Tabla con volúmenes (por ejemplo 561.600 m³ en 26 días) y capacidades implícitas (≈ 1.803 m³/h para 22%).",
+      "bloqueo_probable": "B45"
+    },
+    "P5-INT": {
+      "decision": "Interpretar el volumen en el contexto de la crisis y el margen previo (cuánto más holgado o ajustado estaba el sistema).",
+      "evidencia": "Afirmaciones como el caudal normal usaba ≈ 72% de la capacidad implícita, con el rango de supuestos.",
+      "bloqueo_probable": "B56"
+    },
+    "P6-VAL": {
+      "decision": "Contrastar la capacidad implícita con la capacidad de recirculación de la SMA y decidir qué lectura del 22% es coherente.",
+      "evidencia": "Comparación escrita entre ≈ 1.803 m³/h y 3.168 m³/h con una explicación de la diferencia y de la lectura del porcentaje.",
+      "bloqueo_probable": "B67"
+    },
+    "P7-EXP": {
+      "decision": "Comunicar un rango de resultados y sus supuestos a la comunidad.",
+      "evidencia": "Un gráfico del volumen extra según días de caudal alto y un párrafo con el rango y las salvedades.",
+      "bloqueo_probable": null
+    }
+  },
+  "task_space": {
+    "required_assumptions": [
+      "Número de días durante los cuales se mantuvo el caudal alto (entre algunos días y todos los de la crisis).",
+      "El caudal alto fue constante en esos días.",
+      "El 22% se mide como exceso del caudal procesado sobre una capacidad de tratamiento, o sobre otra capacidad que se declare.",
+      "La capacidad de tratamiento era al menos igual al caudal normal, porque la planta operaba sin problemas en esa condición."
+    ],
+    "reference_solution": {
+      "steps": "1) Exceso de caudal: 2.200 − 1.300 = 900 m³/h (≈ 69% más). 2) Volumen extra por día de caudal alto: 900 por 24 = 21.600 m³. Para d días: V(d) = 21.600 por d; con 26 días: 561.600 m³ (cota superior); con la mitad de los días: 280.800 m³. Referencia: a 2.200 m³/h durante 26 días se tratan 1.372.800 m³ frente a 811.200 m³ en condición normal. 3) Lectura 1 del 22% (sobre la capacidad de tratamiento C): 2.200 = 1,22 por C, entonces C ≈ 1.803 m³/h. Con el caudal normal de 1.300 m³/h, el uso previo ≈ 72% y el margen ≈ 503 m³/h (≈ 39% sobre lo normal). 4) Sensibilidad: C = 2.200/(1 + p); p = 22% da ≈ 1.803; p = 30% da ≈ 1.692; p = 40% da ≈ 1.571. Como la sobrecarga es mínima y la planta operaba normalmente, C está entre 1.300 y ≈ 1.803 m³/h. 5) Contraste: la capacidad de recirculación de la SMA (3.168 m³/h) es mayor; o son capacidades distintas (tratamiento vs. recirculación), o el 22% se refiere al agua total circulante (≈ 1,22 por 3.168 ≈ 3.865 m³/h, es decir ≈ 1.665 m³/h más que el refino). Se revisa la lectura y se comunica un rango.",
+      "result": "Agua extra: 21.600 m³ por cada día de caudal alto, hasta ≈ 561.600 m³ si se mantuvo los 26 días. Capacidad de tratamiento implícita ≤ ≈ 1.803 m³/h, por lo que el margen previo habría sido de entre 0% y ≈ 39% sobre el caudal normal; esto solo es coherente con la SMA si las capacidades comparadas son distintas o si el 22% se mide sobre el agua total circulante.",
+      "acceptable_range": "Volumen extra: desde 21.600 m³ por día hasta ≈ 561.600 m³ en 26 días, según los días de caudal alto supuestos. Capacidad implícita entre 1.300 y ≈ 1.803 m³/h para p = 22%. Se acepta cualquier resultado con supuestos explícitos, coherentes y contrastados."
+    },
+    "routes": [
+      {
+        "id": "R1",
+        "nombre": "Caudal por tiempo con diferencia",
+        "nivel": "S1",
+        "modelo": "Volumen extra = (2.200 − 1.300) por 24 por d, con escenarios de d.",
+        "resultado": "21.600 m³ por día; 561.600 m³ en 26 días."
+      },
+      {
+        "id": "R2",
+        "nombre": "Tabla día a día",
+        "nivel": "P",
+        "modelo": "Calcular el exceso de un día y repetirlo por multiplicación o suma en una tabla para distintos números de días.",
+        "resultado": "Rango de ≈ 280.800 m³ (mitad de los días) a ≈ 561.600 m³ (todos los días)."
+      },
+      {
+        "id": "R3",
+        "nombre": "Capacidad implícita con sensibilidad al porcentaje",
+        "nivel": "S2",
+        "modelo": "C(p) = 2.200/(1 + p) y comparación con el caudal normal de 1.300 m³/h; gráfico de C según p.",
+        "resultado": "C ≈ 1.803 m³/h para p = 22%; margen previo entre 0% y ≈ 39%."
+      },
+      {
+        "id": "R4",
+        "nombre": "Balance con caudal variable",
+        "nivel": "U",
+        "modelo": "Modelar el caudal como función del tiempo Q(t) (por ejemplo una rampa) e integrar el exceso sobre 1.300 m³/h; incertidumbre sobre C.",
+        "resultado": "Volumen extra menor que 561.600 m³ si el caudal subió gradualmente; probabilidad de sobrecarga según el rango de C."
+      }
+    ],
+    "modelo_inadecuado": {
+      "id": "RX",
+      "por_que_falla": "Calcular el caudal de la contingencia como 1.300 por 1,22 ≈ 1.586 m³/h (o restar el 22% a 2.200), tratando el 22% como un aumento respecto de lo normal. El aumento real es ≈ 69% (900 m³/h) y el 22% no se mide respecto de lo normal, por lo que se ignora el dato directo de la empresa."
+    },
+    "validation_evidence": "Una vez obtenida su capacidad implícita (≤ ≈ 1.803 m³/h), el grupo pide la capacidad de recirculación que cita la SMA (880 L/s, equivalente a 3.168 m³/h) y la compara. Que no coincidan los obliga a decidir si son capacidades distintas o si el 22% se mide sobre el agua total circulante, y a ajustar la lectura de su modelo.",
+    "agent_visibility": {
+      "students": [
+        "enunciado_es",
+        "foto_descripcion",
+        "recursos_a_solicitud"
+      ],
+      "coder": [
+        "enunciado_es",
+        "task_space"
+      ],
+      "guide": [
+        "all"
+      ]
+    }
+  },
+  "rubrica_rub01": {
+    "total": 22,
+    "por_criterio": {
+      "genuino": 2,
+      "abierta": 2,
+      "decisiones": 2,
+      "realismo": 2,
+      "autenticidad": 2,
+      "contexto": 2,
+      "ciclo": 1,
+      "validacion": 2,
+      "nivel": 1,
+      "autodiferenciacion": 2,
+      "fecundidad": 2,
+      "recursos": 2
+    }
+  },
+  "rubrica_rub02": {
+    "P": null,
+    "S": null,
+    "U": null
+  },
+  "modelo_y_prompt": {
+    "diseñador": "claude-sonnet-5-5",
+    "version_prompt": "1.1",
+    "version_rubrica": "4.0"
+  },
+  "sub_tramo": "S2"
+}

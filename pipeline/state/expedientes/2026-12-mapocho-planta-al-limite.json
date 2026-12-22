@@ -1,0 +1,481 @@
+{
+  "tarea_id": "2026-12-mapocho-planta-al-limite",
+  "estado": "evaluada",
+  "iteraciones": 1,
+  "artefactos": {
+    "tarea": {
+      "id": "2026-12-mapocho-planta-al-limite",
+      "titulo": "¿Llegó la planta de Los Bronces a su límite?",
+      "estado": "evaluada",
+      "version": 1,
+      "fecha": "2026-12-22",
+      "noticia": {
+        "noticia_id": "2026-12-22-ciper-descargas-al-rio-mapocho",
+        "medio": "CIPER Chile",
+        "titulo": "Descargas al río Mapocho: Anglo American no reportó a la SMA falla en su planta de tratamiento de aguas que agudizó la crisis",
+        "fecha": "2026-12-22",
+        "url": "https://www.ciperchile.cl/2026/12/22/descargas-al-rio-mapocho-anglo-american-no-reporto-a-la-sma-falla-en-su-planta-de-tratamiento-de-aguas-que-agudizo-la-crisis/",
+        "resumen_propio": "Según CIPER, la planta que neutraliza las aguas ácidas de Los Bronces trabajaba con una sola línea de cal desde dos semanas antes de la primera descarga al Mapocho, y la minera no informó esa falla a la SMA. Anglo American sostiene que la planta igual procesó más agua de lo habitual; la SMA afirma que los caudales no superaron la capacidad de recirculación, y un geólogo consultado habla de una sobrecarga del sistema.",
+        "cifras_usadas": [
+          {
+            "valor": "2.200 m³/h",
+            "unidad": "metros cúbicos por hora de refino",
+            "que_es": "Caudal de refino que, según Anglo American, procesó la planta durante la contingencia",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 20"
+            }
+          },
+          {
+            "valor": "1.300 m³/h",
+            "unidad": "metros cúbicos por hora de refino",
+            "que_es": "Caudal de refino en condición normal, según Anglo American",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 20"
+            }
+          },
+          {
+            "valor": "880 L/s",
+            "unidad": "litros por segundo",
+            "que_es": "Capacidad de recirculación hacia el embalse Los Bronces que cita la SMA",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 22"
+            }
+          },
+          {
+            "valor": "3.168 m³/h",
+            "unidad": "metros cúbicos por hora",
+            "que_es": "La misma capacidad de recirculación expresada por hora, según la SMA",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 22"
+            }
+          },
+          {
+            "valor": "22%",
+            "unidad": "por ciento de agua circulante",
+            "que_es": "Sobrecarga mínima del sistema que señala el geólogo consultado, según el expediente de la SMA",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 28"
+            }
+          }
+        ]
+      },
+      "nivel_principal": "S",
+      "variantes": {
+        "abajo": "P",
+        "arriba": "S"
+      },
+      "area": "medio_ambiente",
+      "contenidos_matematicos": [
+        "razones y tasas",
+        "conversión de unidades",
+        "porcentaje de variación",
+        "comparación de escenarios"
+      ],
+      "tiempo_estimado": "2 sesiones de 90 min",
+      "estudiante": {
+        "enunciado_es": "El río Mapocho recibió descargas desde la minera Los Bronces, de Anglo American. La planta de la mina neutraliza aguas ácidas con cal y, según un reportaje de CIPER, trabajaba con una sola línea de cal cuando empezó el problema. La empresa dice que la planta procesó 2.200 m³/h de refino (la solución residual del proceso minero), mientras que en condición normal procesa 1.300 m³/h. La Superintendencia del Medio Ambiente (SMA) afirma que los caudales no superaron la capacidad de recirculación hacia el embalse, que cita como 880 L/s. Otras personas consultadas hablan de una sobrecarga del sistema. Ustedes asesoran a un equipo de periodistas que quiere explicar con números si la planta estuvo dentro de sus límites o los superó. ¿Qué conclusión pueden defender y qué tan segura es? Pueden pedir información adicional.",
+        "foto_descripcion": "Ícono sencillo: corte lateral del río Mapocho con una tubería que sale de una planta y un medidor de caudal con dos agujas rotuladas normal y contingencia.",
+        "recursos_a_solicitud": [
+          {
+            "id": "R2",
+            "que_es": "Aclaración sobre qué agua circula por el sistema",
+            "contenido": "Supuesto del escenario: además del refino, durante la contingencia circuló por el sistema agua de otras corrientes de la operación; su caudal no se conoce y el grupo debe estimarlo o decidir si lo considera.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P2-RM",
+            "fuente": "supuesto del escenario"
+          },
+          {
+            "id": "R3",
+            "que_es": "Capacidad de recirculación expresada por hora, según la SMA",
+            "contenido": "La SMA expresa su capacidad de recirculación hacia el embalse Los Bronces como 3.168 m³/h.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P6-VAL",
+            "fuente": "noticia, párrafo 22"
+          },
+          {
+            "id": "R4",
+            "que_es": "Estimación del geólogo consultado, dato independiente para contrastar",
+            "contenido": "Según el expediente de la SMA, un geólogo consultado señala una sobrecarga mínima del sistema de 22% del agua circulante.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P6-VAL",
+            "fuente": "noticia, párrafo 28"
+          }
+        ]
+      },
+      "variantes_detalle": {
+        "abajo": {
+          "tramo": "P",
+          "cambios": "El enunciado entrega además la capacidad de recirculación ya expresada por hora (3.168 m³/h) y la pregunta se centra en cuánto más que lo normal trabajó la planta y si el caudal de la contingencia supera esa capacidad. Se valida solo comparando con las cifras de la noticia, sin tratar la sobrecarga del geólogo."
+        },
+        "arriba": {
+          "tramo": "S2",
+          "cambios": "Se pide además explorar qué caudal adicional o qué capacidad efectiva reducida haría compatible la afirmación de sobrecarga, con sensibilidad sobre un rango de supuestos y comparando al menos dos interpretaciones del porcentaje de sobrecarga."
+        }
+      },
+      "recursos_de_entrada": [
+        {
+          "id": "R1",
+          "que_es": "Datos de partida: caudales de refino y capacidad de recirculación citada por la SMA",
+          "contenido": "Caudal de refino durante la contingencia, según Anglo American: 2.200 m³/h. Caudal de refino en condición normal, según Anglo American: 1.300 m³/h. Capacidad de recirculación hacia el embalse Los Bronces que cita la SMA: 880 L/s.",
+          "disponibilidad": "de_entrada",
+          "fase": "P1-MRS",
+          "fuente": "noticia, párrafo 20; noticia, párrafo 22"
+        }
+      ],
+      "mapa_ciclo": {
+        "P1-MRS": {
+          "decision": "Distinguir qué magnitud mide cada actor (refino procesado, capacidad de recirculación, sobrecarga) y en qué unidades.",
+          "evidencia": "Lista rotulada de magnitudes con sus unidades y la pregunta reformulada con palabras propias.",
+          "bloqueo_probable": "B12"
+        },
+        "P2-RM": {
+          "decision": "Decidir qué agua cuenta (solo refino u otras corrientes) y si la capacidad se toma completa o reducida por trabajar con una sola línea de cal.",
+          "evidencia": "Lista escrita de supuestos y solicitud de información sobre otras corrientes.",
+          "bloqueo_probable": "B23"
+        },
+        "P3-MM": {
+          "decision": "Elegir una unidad común y expresar la comparación como razón o diferencia; plantear un caudal desconocido adicional.",
+          "evidencia": "Expresiones como 2.200 dividido por la capacidad en m³/h o 2.200 más x comparado con la capacidad.",
+          "bloqueo_probable": "B34"
+        },
+        "P4-WM": {
+          "decision": "Convertir litros por segundo a metros cúbicos por hora y calcular razones, porcentajes y el umbral de caudal adicional.",
+          "evidencia": "Cálculos con la conversión 880 por 3.600 y resultados como 69% de uso y 968 m³/h de margen.",
+          "bloqueo_probable": "B45"
+        },
+        "P5-INT": {
+          "decision": "Traducir los resultados a una respuesta periodística: dentro o fuera de capacidad, con qué margen y bajo qué supuesto.",
+          "evidencia": "Frase de conclusión condicionada a los supuestos elegidos.",
+          "bloqueo_probable": "B56"
+        },
+        "P6-VAL": {
+          "decision": "Contrastar el modelo con la equivalencia de la SMA y con la sobrecarga del geólogo, y revisar los supuestos si no concuerdan.",
+          "evidencia": "Comparación escrita entre el resultado del modelo y el 22%, con supuestos corregidos.",
+          "bloqueo_probable": "B67"
+        },
+        "P7-EXP": {
+          "decision": "Preparar una explicación breve para periodistas con un gráfico que muestre los tres caudales en la misma unidad.",
+          "evidencia": "Gráfico de barras con caudal normal, caudal de la contingencia y capacidad en m³/h, más una conclusión de dos oraciones.",
+          "bloqueo_probable": null
+        }
+      },
+      "task_space": {
+        "required_assumptions": [
+          "El refino es todo el agua que circula por el sistema de recirculación, o bien hay otras corrientes cuyo caudal debe estimarse.",
+          "El caudal alto se mantuvo constante durante la contingencia.",
+          "Los caudales de Anglo American y la capacidad citada por la SMA se miden en puntos comparables del sistema.",
+          "Trabajar con una sola línea de cal pudo reducir la capacidad efectiva en una fracción desconocida."
+        ],
+        "reference_solution": {
+          "steps": "1) Convertir la capacidad: 880 L/s por 3.600 s/h = 3.168.000 L/h = 3.168 m³/h. 2) Comparar contingencia con normal: 2.200 dividido por 1.300 ≈ 1,69, es decir ≈ 69% más (diferencia de 900 m³/h). 3) Comparar con la capacidad usando solo el refino: 2.200 dividido por 3.168 ≈ 0,69, o sea ≈ 69% de uso y un margen de 968 m³/h (≈ 31%); en condición normal el uso era ≈ 41%. 4) Con solo el refino, la afirmación de la SMA sería coherente. 5) Explorar supuestos: si circuló un caudal adicional x de otras corrientes, se supera la capacidad cuando 2.200 + x > 3.168, es decir x > 968 m³/h; o si la capacidad efectiva es una fracción f de 3.168, hay sobrecarga cuando f < 0,69. 6) Validar con el 22%: una sobrecarga de 22% sobre la capacidad implica un caudal circulante total ≈ 1,22 por 3.168 ≈ 3.865 m³/h, o sea ≈ 1.665 m³/h además del refino; o bien, una capacidad efectiva ≈ 2.200 dividido por 1,22 ≈ 1.803 m³/h (≈ 57% de 3.168). 7) Concluir con la salvedad de qué agua y qué capacidad se cuentan.",
+          "result": "Con solo el refino, el caudal de la contingencia es ≈ 69% mayor que el normal y equivale a ≈ 69% de la capacidad de 3.168 m³/h: dentro de la capacidad. La sobrecarga mínima de 22% solo es compatible si circuló ≈ 1.665 m³/h adicionales o si la capacidad efectiva era ≤ ≈ 1.803 m³/h. La conclusión defendible: lo que diga la SMA o el geólogo depende de qué agua y qué capacidad se estén contando.",
+          "acceptable_range": "Aumento respecto de lo normal: 65% a 70%. Uso de la capacidad con solo refino: 68% a 70%. Caudal adicional necesario para superar la capacidad: ≈ 950 a 1.000 m³/h. Se acepta cualquier conclusión que declare qué agua y capacidad compara y con qué supuestos, y que revise su modelo tras contrastar con el 22%."
+        },
+        "routes": [
+          {
+            "id": "R1",
+            "nombre": "Conversión de unidades y razones",
+            "nivel": "S1",
+            "modelo": "Convertir 880 L/s a m³/h y calcular las razones 2.200/1.300 y 2.200/3.168 como porcentajes.",
+            "resultado": "69% más que lo normal; 69% de la capacidad con solo refino; margen de ≈ 968 m³/h."
+          },
+          {
+            "id": "R2",
+            "nombre": "Comparación aditiva en una misma unidad",
+            "nivel": "P",
+            "modelo": "Expresar todo en m³/h y trabajar con diferencias: 2.200 − 1.300 y 3.168 − 2.200.",
+            "resultado": "900 m³/h más que lo normal; faltaban 968 m³/h para llegar a la capacidad."
+          },
+          {
+            "id": "R3",
+            "nombre": "Caudal adicional desconocido con umbral",
+            "nivel": "S2",
+            "modelo": "Plantear 2.200 + x frente a 3.168 y despejar el umbral x*, graficando el porcentaje de uso en función de x.",
+            "resultado": "x* ≈ 968 m³/h; con el 22% se infiere x ≈ 1.665 m³/h."
+          },
+          {
+            "id": "R4",
+            "nombre": "Capacidad efectiva reducida",
+            "nivel": "S2",
+            "modelo": "Tomar la capacidad efectiva como f por 3.168 y estudiar la razón 2.200/(f por 3.168) para distintos valores de f.",
+            "resultado": "Hay sobrecarga si f < 0,69; el 22% corresponde a f ≈ 0,57."
+          }
+        ],
+        "modelo_inadecuado": {
+          "id": "RX",
+          "por_que_falla": "Dividir 2.200 por 880 sin convertir unidades y concluir que el caudal fue 2,5 veces la capacidad. Mezcla m³/h con L/s: 880 L/s equivalen a 3.168 m³/h y la razón real con solo refino es ≈ 0,69."
+        },
+        "validation_evidence": "Después de construir su modelo con el refino y la capacidad de recirculación (resultado inicial: ≈ 69% de uso, sin sobrecarga), el grupo pide la equivalencia por hora de la SMA y la estimación del geólogo (sobrecarga mínima de 22%). Contrasta: su primer modelo no reproduce la sobrecarga, lo que obliga a revisar supuestos (otras corrientes de agua o capacidad efectiva reducida) y a ver qué valores los vuelven compatibles.",
+        "agent_visibility": {
+          "students": [
+            "enunciado_es",
+            "foto_descripcion",
+            "recursos_a_solicitud"
+          ],
+          "coder": [
+            "enunciado_es",
+            "task_space"
+          ],
+          "guide": [
+            "all"
+          ]
+        }
+      },
+      "rubrica_rub01": {
+        "total": 23,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 2,
+          "nivel": 2,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 1
+        }
+      },
+      "rubrica_rub02": {
+        "P": null,
+        "S": null,
+        "U": null
+      },
+      "modelo_y_prompt": {
+        "diseñador": "claude-sonnet-5-5",
+        "version_prompt": "1.1",
+        "version_rubrica": "4.0"
+      },
+      "sub_tramo": "S1"
+    },
+    "noticia": {
+      "id": "2026-12-22-ciper-descargas-al-rio-mapocho",
+      "medio_id": "ciper",
+      "medio": "CIPER Chile",
+      "idioma": "es",
+      "titulo": "Descargas al río Mapocho: Anglo American no reportó a la SMA falla en su planta de tratamiento de aguas que agudizó la crisis",
+      "fecha": "2026-12-22",
+      "url": "https://www.ciperchile.cl/2026/12/22/descargas-al-rio-mapocho-anglo-american-no-reporto-a-la-sma-falla-en-su-planta-de-tratamiento-de-aguas-que-agudizo-la-crisis/",
+      "area": "medio_ambiente",
+      "resumen_propio": "Según CIPER, la planta que neutraliza las aguas ácidas de Los Bronces trabajaba con una sola línea de cal desde dos semanas antes de la primera descarga al Mapocho, y la minera no informó esa falla a la SMA. Anglo American sostiene que la planta igual procesó más agua de lo habitual; la SMA afirma que los caudales no superaron la capacidad de recirculación, y un geólogo consultado habla de una sobrecarga del sistema.",
+      "cifras": [
+        {
+          "valor": "2.200 m³/h",
+          "unidad": "metros cúbicos por hora de refino",
+          "que_es": "Caudal de refino que, según Anglo American, procesó la planta durante la contingencia",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 20"
+          }
+        },
+        {
+          "valor": "1.300 m³/h",
+          "unidad": "metros cúbicos por hora de refino",
+          "que_es": "Caudal de refino en condición normal, según Anglo American",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 20"
+          }
+        },
+        {
+          "valor": "880 L/s",
+          "unidad": "litros por segundo",
+          "que_es": "Capacidad de recirculación hacia el embalse Los Bronces que cita la SMA",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 22"
+          }
+        },
+        {
+          "valor": "3.168 m³/h",
+          "unidad": "metros cúbicos por hora",
+          "que_es": "La misma capacidad de recirculación expresada por hora, según la SMA",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 22"
+          }
+        },
+        {
+          "valor": "22%",
+          "unidad": "por ciento de agua circulante",
+          "que_es": "Sobrecarga mínima del sistema que señala el geólogo consultado, según el expediente de la SMA",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 28"
+          }
+        },
+        {
+          "valor": "26 días",
+          "unidad": "días",
+          "que_es": "Duración de la crisis al lunes 21 de diciembre",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 15"
+          }
+        }
+      ],
+      "recuperada_en": "2026-12-22T15:57:15Z"
+    },
+    "evaluacion": {
+      "tarea_id": "2026-12-mapocho-planta-al-limite",
+      "fecha": "2026-12-22T16:03:33Z",
+      "rub01": {
+        "version_rubrica": "4.0",
+        "criterios": {
+          "genuino": {
+            "puntaje": 2,
+            "justificacion": "La tarea plantea una necesidad real: resolver una controversia entre fuentes. No entrega una regla ni un modelo; quien resuelve debe definir qué significa «límite» y cómo compararlo.",
+            "cita": "Ustedes asesoran a un equipo de periodistas que quiere explicar con números si la planta estuvo dentro de sus límites o los superó."
+          },
+          "abierta": {
+            "puntaje": 2,
+            "justificacion": "La pregunta no prescribe procedimiento. Admite conclusiones y modelos defendibles distintos, según qué límite y qué caudales se consideren.",
+            "cita": "¿Qué conclusión pueden defender y qué tan segura es? Pueden pedir información adicional."
+          },
+          "decisiones": {
+            "puntaje": 2,
+            "justificacion": "Resolver exige varias decisiones: elegir qué límite es pertinente (neutralización con una línea de cal o recirculación), compatibilizar unidades, decidir qué caudales cuentan, estimar lo desconocido y solicitar información.",
+            "cita": "trabajaba con una sola línea de cal cuando empezó el problema"
+          },
+          "realismo": {
+            "puntaje": 2,
+            "justificacion": "Es un hecho real, con actores identificables. El rol de asesorar a periodistas es plausible fuera de la escuela.",
+            "cita": "El río Mapocho recibió descargas desde la minera Los Bronces, de Anglo American."
+          },
+          "autenticidad": {
+            "puntaje": 2,
+            "justificacion": "El reportaje de CIPER y las cifras de la empresa y de la SMA son el núcleo de la tarea. Constituyen componentes auténticos integrados de manera sustantiva.",
+            "cita": "según un reportaje de CIPER, trabajaba con una sola línea de cal"
+          },
+          "contexto": {
+            "puntaje": 2,
+            "justificacion": "El contexto condiciona las decisiones: qué agua circula, qué capacidad limita y cómo se pondera la confiabilidad de cada fuente. También es necesario para interpretar qué tan segura es la conclusión.",
+            "cita": "Otras personas consultadas hablan de una sobrecarga del sistema."
+          },
+          "ciclo": {
+            "puntaje": 2,
+            "justificacion": "Responder obliga a recorrer el ciclo completo: comprender la controversia, simplificar los caudales, matematizar la comparación con la capacidad, calcular, interpretar para los periodistas y juzgar la seguridad. Ninguna fase queda hecha por el enunciado.",
+            "cita": "¿Qué conclusión pueden defender y qué tan segura es?"
+          },
+          "validacion": {
+            "puntaje": 2,
+            "justificacion": "Existe evidencia independiente, no usada en la construcción del modelo, con la cual contrastar la conclusión. Además hay restricciones del contexto, como la capacidad citada por la SMA.",
+            "cita": "un geólogo consultado señala una sobrecarga mínima del sistema de 22% del agua circulante"
+          },
+          "nivel": {
+            "puntaje": 2,
+            "justificacion": "Los términos técnicos se explican en el enunciado. La matemática requerida (tasas, conversión de unidades, porcentajes y comparación de escenarios) está al alcance de S1.",
+            "cita": "La empresa dice que la planta procesó 2.200 m³/h de refino (la solución residual del proceso minero)"
+          },
+          "autodiferenciacion": {
+            "puntaje": 2,
+            "justificacion": "El piso es razonable: basta convertir unidades y comparar caudales. El techo es alto: la tarea admite estimar otras corrientes, calcular márgenes y umbrales de sobrecarga y analizar la sensibilidad de la conclusión.",
+            "cita": "que cita como 880 L/s"
+          },
+          "fecundidad": {
+            "puntaje": 2,
+            "justificacion": "Las versiones en conflicto permiten comparar conclusiones según los supuestos adoptados. También abren preguntas sobre qué capacidad es la relevante y sobre los límites del modelo.",
+            "cita": "Otras personas consultadas hablan de una sobrecarga del sistema."
+          },
+          "recursos": {
+            "puntaje": 1,
+            "justificacion": "Hay sobreorientación parcial: R2 anuncia la clave estructural (sumar otras corrientes) y R3 entrega la conversión ya hecha. Además, el caudal de las otras corrientes es difícil de estimar para S1, y la tarea no ofrece ninguna referencia ni indica cómo obtenerlo.",
+            "cita": "su caudal no se conoce y el grupo debe estimarlo o decidir si lo considera"
+          }
+        },
+        "total": 23,
+        "mejoras": [
+          {
+            "criterio": "recursos",
+            "mejora_minima": "Reescribir R2 para que entregue solo un dato observable (por ejemplo, un rango reportado del caudal de otras corrientes de la operación o dónde consultarlo), sin indicar al grupo que debe considerarlo. Eliminar la conversión ya hecha de R3 para que el grupo la realice."
+          }
+        ]
+      },
+      "reproducibilidad": {
+        "agentes": {
+          "disenador": {
+            "modelo": "claude-sonnet-5-5",
+            "version_modelo": "claude-sonnet-5-5",
+            "costo_usd": 0.27871,
+            "version_prompt": "1.1"
+          },
+          "evaluador": {
+            "modelo": "claude-opus-5-5",
+            "version_modelo": "claude-opus-5-5",
+            "costo_usd": 0.329932,
+            "version_prompt": "1.3"
+          }
+        },
+        "version_prompt": {
+          "disenador": "1.1",
+          "evaluador": "1.3"
+        },
+        "version_rubrica": "4.0",
+        "version_MAR03": "1.0",
+        "version_MED01": "1.8",
+        "diseno_simulador": null,
+        "fecha": "2026-12-22T16:03:33Z",
+        "costo_usd": 0.608642
+      }
+    }
+  },
+  "historial": [
+    {
+      "fecha": "2026-12-22T16:01:32+00:00",
+      "de": null,
+      "a": "borrador"
+    },
+    {
+      "fecha": "2026-12-22T16:03:33+00:00",
+      "de": "borrador",
+      "a": "evaluada",
+      "iteracion": 1,
+      "rub01_total": 23
+    }
+  ],
+  "marcas": {
+    "ciclo_id": "ciclo_20261222T155839613991Z",
+    "noticia_id": "2026-12-22-ciper-descargas-al-rio-mapocho",
+    "nivel_objetivo": "S",
+    "agentes": {
+      "disenador": {
+        "modelo": "claude-sonnet-5-5",
+        "versiones_modelo": [
+          "claude-sonnet-5-5"
+        ],
+        "costo_usd": 0.27871,
+        "llamadas": 1
+      },
+      "evaluador": {
+        "modelo": "claude-opus-5-5",
+        "versiones_modelo": [
+          "claude-opus-5-5"
+        ],
+        "costo_usd": 0.329932,
+        "llamadas": 3
+      }
+    },
+    "costos_compartidos": [
+      "disenador"
+    ],
+    "version_MAR03": "1.0",
+    "evaluacion_inestable": false,
+    "evaluacion_rango_total": 0,
+    "evaluacion_corridas": "pipeline/state/trabajo/2026-12-mapocho-planta-al-limite/evaluacion_corridas.json",
+    "preverificacion": {
+      "fecha": "2026-12-22T16:05:28Z",
+      "version_tarea": 1,
+      "aprobado": true,
+      "criticos": [],
+      "texto_noticia": true
+    },
+    "pendiente": "revision_humana_1"
+  }
+}
