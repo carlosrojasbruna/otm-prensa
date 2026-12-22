@@ -1,0 +1,146 @@
+{
+  "tarea_id": "2026-12-co2-pasajeros-tren-avion",
+  "fecha": "2026-12-21T19:24:03Z",
+  "rub01": {
+    "version_rubrica": "4.0",
+    "criterios": {
+      "genuino": {
+        "puntaje": 2,
+        "justificacion": "La tarea plantea una necesidad real de asesoría y no entrega factor de emisión, fórmula ni procedimiento. El grupo debe construir el modelo que vincule pasajeros con toneladas de CO2.",
+        "cita": "una autoridad de transporte quiere saber cuánto pesa este cambio para el clima. Su grupo asesora a esa autoridad."
+      },
+      "abierta": {
+        "puntaje": 2,
+        "justificacion": "La pregunta no prescribe el método. Admite modelos defendibles distintos, por ejemplo emisión por pasajero-km según distancias por ruta o emisión por vuelo según ocupación, y no hay instrucciones posteriores que encaucen una ruta.",
+        "cita": "¿cuántas toneladas de CO2 adicionales creen que produjo este aumento de pasajeros en avión? ¿Qué tan segura es su estimación y de qué depende?"
+      },
+      "decisiones": {
+        "puntaje": 2,
+        "justificacion": "Para resolver hay que estimar distancias, emisiones por pasajero o por vuelo y ocupación, y decidir cómo repartir los pasajeros entre rutas. También hay que solicitar u obtener información pertinente, lo que corresponde al descriptor de 2.",
+        "cita": "Cada vuelo gasta combustible y emite CO2"
+      },
+      "realismo": {
+        "puntaje": 2,
+        "justificacion": "La situación es real y actual: los problemas ferroviarios y el aumento de pasajeros aéreos tienen un impacto climático. El encuadre de asesoría es plausible y no forzado.",
+        "cita": "Un informe de Greenpeace dice que, en las conexiones aéreas de Madrid con Barcelona, Valencia, Sevilla y Málaga, los pasajeros aumentaron un 18,5 por ciento"
+      },
+      "autenticidad": {
+        "puntaje": 2,
+        "justificacion": "Los datos provienen de un informe de Greenpeace citado en la noticia y son el núcleo de la tarea. La estimación publicada (R4) también es un componente auténtico, por lo que lo auténtico está integrado de forma sustantiva.",
+        "cita": "son 531.397 pasajeros más que el año anterior"
+      },
+      "contexto": {
+        "puntaje": 2,
+        "justificacion": "Las rutas concretas condicionan las distancias y el reparto de pasajeros. El contexto es necesario además para interpretar la incertidumbre y contrastar con la estimación de Greenpeace.",
+        "cita": "en las conexiones aéreas de Madrid con Barcelona, Valencia, Sevilla y Málaga"
+      },
+      "ciclo": {
+        "puntaje": 2,
+        "justificacion": "La tarea obliga a comprender la situación, simplificar con supuestos, matematizar con tasas, calcular, interpretar el resultado y juzgar su confiabilidad. El enunciado no deja ninguna fase hecha.",
+        "cita": "¿Qué tan segura es su estimación y de qué depende? Pueden pedir información adicional."
+      },
+      "validacion": {
+        "puntaje": 2,
+        "justificacion": "R4 es evidencia independiente, no usada en la construcción del modelo, que permite contrastar la estimación después de modelar.",
+        "cita": "Greenpeace estima 42.718 toneladas de CO2 equivalente adicionales en las conexiones aéreas analizadas."
+      },
+      "nivel": {
+        "puntaje": 2,
+        "justificacion": "El contexto y el lenguaje son comprensibles para estudiantes de 13 a 15 años. La matemática requerida (razones, tasas, porcentajes y un modelo lineal) corresponde a las herramientas esperables de S1.",
+        "cita": "los pasajeros aumentaron un 18,5 por ciento: son 531.397 pasajeros más que el año anterior"
+      },
+      "autodiferenciacion": {
+        "puntaje": 2,
+        "justificacion": "El piso es razonable: basta multiplicar los pasajeros por una emisión estimada por pasajero. La propia tarea admite soluciones más sofisticadas, con distancias por ruta, ocupación de vuelos, rangos de incertidumbre y fracción de pasajeros desviados del tren.",
+        "cita": "¿Qué tan segura es su estimación y de qué depende?"
+      },
+      "fecundidad": {
+        "puntaje": 2,
+        "justificacion": "La tarea abre preguntas sobre qué parte del aumento se atribuye al tren, la sensibilidad a supuestos y la comparación con la cifra de Greenpeace. También permite comparar modelos y examinar sus límites.",
+        "cita": "Supuesto del escenario: cada pasajero se cuenta una vez por viaje de un solo sentido, y una parte de los pasajeros adicionales habría viajado en …"
+      },
+      "recursos": {
+        "puntaje": 2,
+        "justificacion": "Los datos faltantes (distancias y emisión por pasajero-km) pueden solicitarse o encontrarse con una búsqueda simple al alcance de S1. Las tarjetas aportan datos y supuestos sin revelar el modelo, y la cifra de contraste se reserva para después.",
+        "cita": "Pueden pedir información adicional."
+      }
+    },
+    "total": 24,
+    "mejoras": []
+  },
+  "reproducibilidad": {
+    "agentes": {
+      "disenador": {
+        "modelo": "claude-sonnet-5-5",
+        "version_modelo": "claude-sonnet-5-5",
+        "costo_usd": 0.232456,
+        "version_prompt": "1.1"
+      },
+      "evaluador": {
+        "modelo": "claude-opus-5-5",
+        "version_modelo": "claude-opus-5-5",
+        "costo_usd": 0.253904,
+        "version_prompt": "1.3"
+      },
+      "filtro": {
+        "modelo": "claude-haiku-5-5",
+        "version_modelo": "claude-haiku-5-5",
+        "costo_usd": 0.000473,
+        "version_prompt": "1.0"
+      },
+      "ilustrador": {
+        "modelo": "claude-sonnet-5-5",
+        "version_modelo": "claude-sonnet-5-5",
+        "costo_usd": 0.01495,
+        "version_prompt": "1.0"
+      },
+      "redactor": {
+        "modelo": "claude-sonnet-5-5",
+        "version_modelo": "claude-sonnet-5-5",
+        "costo_usd": 0.143187,
+        "version_prompt": "1.0"
+      },
+      "redactor_escenarios": {
+        "modelo": "claude-opus-5-5",
+        "version_modelo": "claude-opus-5-5",
+        "costo_usd": 0.19034,
+        "version_prompt": "1.0"
+      },
+      "simulador": {
+        "modelo": "claude-sonnet-5-5",
+        "version_modelo": "claude-sonnet-5-5",
+        "costo_usd": 0.347457,
+        "version_prompt": "PROMPTS.md"
+      },
+      "simulador_codificador": {
+        "modelo": "claude-opus-5-5",
+        "version_modelo": "claude-opus-5-5",
+        "costo_usd": 0.318204,
+        "version_prompt": "PROMPTS.md"
+      },
+      "verificador": {
+        "modelo": "claude-opus-5-5",
+        "version_modelo": "claude-opus-5-5",
+        "costo_usd": 0.12012,
+        "version_prompt": "1.1"
+      }
+    },
+    "version_prompt": {
+      "disenador": "1.1",
+      "evaluador": "1.3",
+      "filtro": "1.0",
+      "ilustrador": "1.0",
+      "redactor": "1.0",
+      "redactor_escenarios": "1.0",
+      "simulador": "PROMPTS.md",
+      "simulador_codificador": "PROMPTS.md",
+      "verificador": "1.1"
+    },
+    "version_rubrica": "4.0",
+    "version_MAR03": "1.0",
+    "version_MED01": "1.8",
+    "diseno_simulador": "diseno_otm",
+    "fecha": "2026-12-22T15:42:06Z",
+    "costo_usd": 1.621091
+  }
+}

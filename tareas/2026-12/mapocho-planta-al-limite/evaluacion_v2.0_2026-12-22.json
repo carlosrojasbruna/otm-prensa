@@ -1,0 +1,144 @@
+{
+  "tarea_id": "2026-12-mapocho-planta-al-limite-v2",
+  "fecha": "2026-12-22T16:26:57Z",
+  "rub01": {
+    "version_rubrica": "4.0",
+    "criterios": {
+      "genuino": {
+        "puntaje": 2,
+        "justificacion": "Plantea una necesidad real: arbitrar entre afirmaciones en conflicto. No entrega una regla ni un modelo; quien resuelve debe decidir qué límite comparar y con qué cifras.",
+        "cita": "Ustedes asesoran a un equipo de periodistas que quiere explicar con números si la planta estuvo dentro de sus límites o los superó."
+      },
+      "abierta": {
+        "puntaje": 2,
+        "justificacion": "La pregunta no prescribe el procedimiento y admite varias conclusiones defendibles según el límite que se considere: recirculación, capacidad de neutralización con una línea o agua circulante total.",
+        "cita": "¿Qué conclusión pueden defender y qué tan segura es? Pueden pedir información adicional."
+      },
+      "decisiones": {
+        "puntaje": 2,
+        "justificacion": "Hay que seleccionar qué cifras son comparables (refino frente a recirculación), suponer qué significa «límite» y cómo afecta operar con una sola línea, y decidir si pedir más información. Son decisiones de modelación sustantivas.",
+        "cita": "trabajaba con una sola línea de cal cuando empezó el problema"
+      },
+      "realismo": {
+        "puntaje": 2,
+        "justificacion": "Es un hecho real y actual con actores identificables, y la pregunta tiene sentido fuera de la escuela.",
+        "cita": "El río Mapocho recibió descargas desde la minera Los Bronces, de Anglo American."
+      },
+      "autenticidad": {
+        "puntaje": 2,
+        "justificacion": "El tema, las cifras de la empresa y de la SMA y el reportaje de CIPER son el núcleo de la tarea. Son componentes auténticos integrados de manera sustantiva.",
+        "cita": "según un reportaje de CIPER, trabajaba con una sola línea de cal"
+      },
+      "contexto": {
+        "puntaje": 2,
+        "justificacion": "El contexto define qué capacidades son comparables y qué se entiende por sobrecarga. También es necesario para interpretar la conclusión y juzgar su seguridad ante versiones en conflicto.",
+        "cita": "La SMA afirma que los caudales no superaron la capacidad de recirculación hacia el embalse, que cita como 880 L/s."
+      },
+      "ciclo": {
+        "puntaje": 2,
+        "justificacion": "Responder obliga a recorrer el ciclo: comprender las versiones, estructurar qué límite comparar, matematizar con tasas y conversión de unidades, calcular, interpretar para los periodistas y juzgar la seguridad de la conclusión. Ninguna fase queda hecha por el enunciado.",
+        "cita": "quiere explicar con números si la planta estuvo dentro de sus límites o los superó"
+      },
+      "validacion": {
+        "puntaje": 2,
+        "justificacion": "R4 es un dato independiente, no usado en la construcción del modelo, con el cual contrastar la conclusión.",
+        "cita": "un geólogo consultado señala una sobrecarga mínima del sistema de 22% del agua circulante"
+      },
+      "nivel": {
+        "puntaje": 2,
+        "justificacion": "El enunciado explica los términos técnicos y el tema es pertinente para estudiantes chilenos. La matemática requerida (tasas, conversión L/s a m³/h, porcentajes) está en las herramientas de S1.",
+        "cita": "La empresa dice que la planta procesó 2.200 m³/h de refino (la solución ácida que circula por la planta)"
+      },
+      "autodiferenciacion": {
+        "puntaje": 2,
+        "justificacion": "Hay piso accesible: comparar caudales o calcular el aumento porcentual. El techo es alto: integrar la operación con una línea, los deshielos y el 22% de sobrecarga, construir escenarios y analizar la incertidumbre.",
+        "cita": "mientras que en condición normal procesa 1.300 m³/h"
+      },
+      "fecundidad": {
+        "puntaje": 2,
+        "justificacion": "Las conclusiones dependen del límite elegido, lo que permite comparar soluciones y discutir los límites de cada versión. Abre preguntas sobre capacidad de diseño y deshielos.",
+        "cita": "Otras personas consultadas hablan de una sobrecarga del sistema."
+      },
+      "recursos": {
+        "puntaje": 1,
+        "justificacion": "Los materiales no revelan el modelo. Pero la capacidad de neutralización de una línea de cal, imprescindible para juzgar ese límite, no se entrega ni es obtenible para S1. Tampoco se da el agua circulante total que da sentido al 22%. Dudé entre 1 y 2 porque la pregunta pide estimar la seguridad de la conclusión; elegí el menor.",
+        "cita": "trabajaba con una sola línea de cal cuando empezó el problema"
+      }
+    },
+    "total": 23,
+    "mejoras": [
+      {
+        "criterio": "recursos",
+        "mejora_minima": "Agregar un recurso a solicitud con la capacidad nominal de cada línea de cal (o el número de líneas de diseño) y el caudal total de agua circulante citado en el expediente de la SMA. Alternativamente, indicar dónde puede consultarse."
+      }
+    ]
+  },
+  "reproducibilidad": {
+    "agentes": {
+      "disenador": {
+        "modelo": "claude-sonnet-5-5",
+        "version_modelo": "claude-sonnet-5-5",
+        "costo_usd": 0.116783,
+        "version_prompt": "1.1"
+      },
+      "evaluador": {
+        "modelo": "claude-opus-5-5",
+        "version_modelo": "claude-opus-5-5",
+        "costo_usd": 0.373794,
+        "version_prompt": "1.3"
+      },
+      "ilustrador": {
+        "modelo": "claude-sonnet-5-5",
+        "version_modelo": "claude-sonnet-5-5",
+        "costo_usd": 0.010044,
+        "version_prompt": "1.0"
+      },
+      "redactor": {
+        "modelo": "claude-sonnet-5-5",
+        "version_modelo": "claude-sonnet-5-5",
+        "costo_usd": 0.162947,
+        "version_prompt": "1.0"
+      },
+      "redactor_escenarios": {
+        "modelo": "claude-opus-5-5",
+        "version_modelo": "claude-opus-5-5",
+        "costo_usd": 0.192004,
+        "version_prompt": "1.0"
+      },
+      "simulador": {
+        "modelo": "claude-sonnet-5-5",
+        "version_modelo": "claude-sonnet-5-5",
+        "costo_usd": 0.304742,
+        "version_prompt": "PROMPTS.md"
+      },
+      "simulador_codificador": {
+        "modelo": "claude-opus-5-5",
+        "version_modelo": "claude-opus-5-5",
+        "costo_usd": 0.334188,
+        "version_prompt": "PROMPTS.md"
+      },
+      "verificador": {
+        "modelo": "claude-opus-5-5",
+        "version_modelo": "claude-opus-5-5",
+        "costo_usd": 0.153264,
+        "version_prompt": "1.1"
+      }
+    },
+    "version_prompt": {
+      "disenador": "1.1",
+      "evaluador": "1.3",
+      "ilustrador": "1.0",
+      "redactor": "1.0",
+      "redactor_escenarios": "1.0",
+      "simulador": "PROMPTS.md",
+      "simulador_codificador": "PROMPTS.md",
+      "verificador": "1.1"
+    },
+    "version_rubrica": "4.0",
+    "version_MAR03": "1.0",
+    "version_MED01": "1.8",
+    "diseno_simulador": "diseno_otm",
+    "fecha": "2026-12-22T16:35:23Z",
+    "costo_usd": 1.647766
+  }
+}
