@@ -1,12 +1,12 @@
 {
   "tarea_id": "2026-12-co2-pasajeros-tren-avion",
-  "estado": "evaluada",
+  "estado": "verificada",
   "iteraciones": 1,
   "artefactos": {
     "tarea": {
       "id": "2026-12-co2-pasajeros-tren-avion",
       "titulo": "¿Cuánto CO2 suman los pasajeros que cambiaron el tren por el avión?",
-      "estado": "evaluada",
+      "estado": "verificada",
       "version": 1,
       "fecha": "2026-12-21",
       "noticia": {
@@ -488,19 +488,729 @@
             "version_modelo": "claude-haiku-5-5",
             "costo_usd": 0.000473,
             "version_prompt": "1.0"
+          },
+          "ilustrador": {
+            "modelo": "claude-sonnet-5-5",
+            "version_modelo": "claude-sonnet-5-5",
+            "costo_usd": 0.01495,
+            "version_prompt": "1.0"
+          },
+          "redactor": {
+            "modelo": "claude-sonnet-5-5",
+            "version_modelo": "claude-sonnet-5-5",
+            "costo_usd": 0.143187,
+            "version_prompt": "1.0"
+          },
+          "redactor_escenarios": {
+            "modelo": "claude-opus-5-5",
+            "version_modelo": "claude-opus-5-5",
+            "costo_usd": 0.19034,
+            "version_prompt": "1.0"
+          },
+          "simulador": {
+            "modelo": "claude-sonnet-5-5",
+            "version_modelo": "claude-sonnet-5-5",
+            "costo_usd": 0.347457,
+            "version_prompt": "PROMPTS.md"
+          },
+          "simulador_codificador": {
+            "modelo": "claude-opus-5-5",
+            "version_modelo": "claude-opus-5-5",
+            "costo_usd": 0.318204,
+            "version_prompt": "PROMPTS.md"
+          },
+          "verificador": {
+            "modelo": "claude-opus-5-5",
+            "version_modelo": "claude-opus-5-5",
+            "costo_usd": 0.12012,
+            "version_prompt": "1.1"
           }
         },
         "version_prompt": {
           "disenador": "1.1",
           "evaluador": "1.3",
-          "filtro": "1.0"
+          "filtro": "1.0",
+          "ilustrador": "1.0",
+          "redactor": "1.0",
+          "redactor_escenarios": "1.0",
+          "simulador": "PROMPTS.md",
+          "simulador_codificador": "PROMPTS.md",
+          "verificador": "1.1"
         },
         "version_rubrica": "4.0",
         "version_MAR03": "1.0",
         "version_MED01": "1.8",
-        "diseno_simulador": null,
-        "fecha": "2026-12-21T19:24:03Z",
-        "costo_usd": 0.486833
+        "diseno_simulador": "diseno_otm",
+        "fecha": "2026-12-22T15:42:06Z",
+        "costo_usd": 1.621091
+      }
+    },
+    "trazas_resumen": {
+      "tarea_id": "2026-12-co2-pasajeros-tren-avion",
+      "diseno": "diseno_otm",
+      "corridas": 6,
+      "modelo": "claude-sonnet-5-5",
+      "costo_usd": 0.6656,
+      "por_corrida": [
+        {
+          "id": "N1_VV_r1",
+          "perfil": {
+            "nivel_edad": "S1",
+            "nivel": "N1",
+            "estilo": "VV"
+          },
+          "ruta": [
+            "P1-MRS",
+            "P2-RM",
+            "P4-WM",
+            "P2-RM",
+            "P4-WM",
+            "P5-INT",
+            "P7-EXP"
+          ],
+          "bloqueos": [
+            {
+              "transicion": "B23",
+              "turnos": [
+                5,
+                6
+              ],
+              "resolucion": "peer"
+            }
+          ],
+          "supuestos": [
+            "aviones de 150 asientos",
+            "ocupación del 80% (120 pasajeros por vuelo)",
+            "entre 5 y 15 toneladas de CO2 por vuelo (central 10)",
+            "la emisión depende de la distancia del vuelo"
+          ],
+          "modelo": "proporcional",
+          "respuesta_final": "Entre 22.000 y 66.000 toneladas adicionales de CO2 (valor central 44.000), suponiendo aviones de 150 asientos al 80% de ocupación (unos 4.400 vuelos más) y entre 5 y 15 toneladas por vuelo; depende de la emisión por vuelo, de la ocupación y de la distancia.",
+          "validacion": true,
+          "archivo": "N1_VV_r1.json",
+          "costo_usd": 0.10412
+        },
+        {
+          "id": "N1_AA_r1",
+          "perfil": {
+            "nivel_edad": "S1",
+            "nivel": "N1",
+            "estilo": "AA"
+          },
+          "ruta": [
+            "P1-MRS",
+            "P3-MM",
+            "P2-RM",
+            "P3-MM",
+            "P4-WM",
+            "P6-VAL",
+            "P4-WM",
+            "P7-EXP",
+            "P6-VAL"
+          ],
+          "bloqueos": [],
+          "supuestos": [
+            "distancia media de 400 km para las cuatro rutas",
+            "promedio de km por desconocer pasajeros por ciudad",
+            "factor k de emisión por pasajero-km de 0,1 kg",
+            "rango de k entre 0,08 y 0,15 kg por pasajero-km"
+          ],
+          "modelo": "proporcional",
+          "respuesta_final": "CO2 (t) = 531.397 × 400 × k ÷ 1000; con k entre 0,08 y 0,15 kg por pasajero-km son unas 17.000 a 32.000 toneladas (unas 21.000 con k = 0,1). Depende de confirmar k y la distancia media de 400 km.",
+          "validacion": true,
+          "archivo": "N1_AA_r1.json",
+          "costo_usd": 0.118448
+        },
+        {
+          "id": "N2_VV_r1",
+          "perfil": {
+            "nivel_edad": "S1",
+            "nivel": "N2",
+            "estilo": "VV"
+          },
+          "ruta": [
+            "P1-MRS",
+            "P2-RM",
+            "P4-WM",
+            "P2-RM",
+            "P6-VAL",
+            "P4-WM",
+            "P6-VAL",
+            "P7-EXP"
+          ],
+          "bloqueos": [
+            {
+              "transicion": "B23",
+              "turnos": [
+                5,
+                6
+              ],
+              "resolucion": "peer"
+            },
+            {
+              "transicion": "B56",
+              "turnos": [
+                11,
+                12
+              ],
+              "resolucion": "sin_resolver"
+            }
+          ],
+          "supuestos": [
+            "unos 150 pasajeros por vuelo (aviones de 150-180 asientos no llenos)",
+            "10 toneladas de CO2 por vuelo (variado entre 5 y 15)",
+            "misma emisión para todos los vuelos",
+            "viajes de ida"
+          ],
+          "modelo": "proporcional",
+          "respuesta_final": "Entre 17.500 y 52.500 toneladas de CO2 (unas 35.000 con 10 t por vuelo), a partir de unos 3.500 vuelos adicionales (531.397 / 150 pasajeros por vuelo). La estimación es poco segura: depende del CO2 por vuelo o por km, de los kilómetros y pasajeros de cada ruta, de cuán llenos van los aviones, del tipo de avión y de si los viajes son solo de ida.",
+          "validacion": true,
+          "archivo": "N2_VV_r1.json",
+          "costo_usd": 0.142724
+        },
+        {
+          "id": "N3_AA_r1",
+          "perfil": {
+            "nivel_edad": "S1",
+            "nivel": "N3",
+            "estilo": "AA"
+          },
+          "ruta": [
+            "P3-MM",
+            "P2-RM",
+            "P4-WM",
+            "P6-VAL",
+            "P4-WM",
+            "P7-EXP",
+            "P6-VAL"
+          ],
+          "bloqueos": [],
+          "supuestos": [
+            "emisión por pasajero proporcional a la distancia (e = d × k)",
+            "distancia media de unos 400 km (inicialmente 500 km)",
+            "distancias por ruta: Barcelona 500, Valencia 300, Sevilla 390, Málaga 430 km",
+            "k entre 0,1 y 0,2 kg CO2 por pasajero-km (valor central 0,15)",
+            "promedio simple supone igual número de pasajeros por ruta",
+            "el factor k ya incluye que el avión no va lleno"
+          ],
+          "modelo": "proporcional",
+          "respuesta_final": "T = 531.397 × d × k, con d ≈ 400 km y k entre 0,1 y 0,2 kg CO2 por pasajero-km: entre unas 21.000 y 42.000 toneladas de CO2 adicionales, con una mejor estimación de unas 32.000 toneladas. La estimación depende sobre todo de k y del reparto de pasajeros por ruta; los valores de k y las distancias son supuestos del grupo, y recalcularían con datos reales.",
+          "validacion": true,
+          "archivo": "N3_AA_r1.json",
+          "costo_usd": 0.098808
+        },
+        {
+          "id": "N4_VV_r1",
+          "perfil": {
+            "nivel_edad": "S1",
+            "nivel": "N4",
+            "estilo": "VV"
+          },
+          "ruta": [
+            "P2-RM",
+            "P4-WM",
+            "P2-RM",
+            "P4-WM",
+            "P6-VAL",
+            "P7-EXP"
+          ],
+          "bloqueos": [],
+          "supuestos": [
+            "aviones de unos 180 asientos",
+            "ocupación del 80% (rango 70% a 90%)",
+            "unas 2,5 t de combustible por vuelo (rango 2 a 3 t)",
+            "3 t de CO2 por tonelada de combustible",
+            "vuelos extra = pasajeros adicionales / pasajeros por vuelo"
+          ],
+          "modelo": "proporcional",
+          "respuesta_final": "Unas 28.000 t de CO2 adicionales, con un rango de 20.000 a 38.000 t. Depende de la ocupación, del combustible por vuelo, del CO2 por tonelada quemada (3 es un supuesto propio), de si se cuentan ida y vuelta por separado y de cuántos vuelos extra hubo realmente.",
+          "validacion": true,
+          "archivo": "N4_VV_r1.json",
+          "costo_usd": 0.099484
+        },
+        {
+          "id": "N4_AA_r1",
+          "perfil": {
+            "nivel_edad": "S1",
+            "nivel": "N4",
+            "estilo": "AA"
+          },
+          "ruta": [
+            "P3-MM",
+            "P2-RM",
+            "P3-MM",
+            "P4-WM",
+            "P7-EXP",
+            "P6-VAL"
+          ],
+          "bloqueos": [],
+          "supuestos": [
+            "emisión por pasajero e depende de la distancia",
+            "e ≈ 0,1 t por pasajero (rango 0,05 a 0,15 t)",
+            "0,15 kg de CO2 por pasajero-km",
+            "distancia media de unos 500 km",
+            "la ocupación del avión influye en e"
+          ],
+          "modelo": "proporcional",
+          "respuesta_final": "Unas 40.000 t de CO2 (rango 27.000 a 80.000 t); depende de la emisión por pasajero, la distancia, la ocupación y de si son pasajeros o viajes de ida y vuelta.",
+          "validacion": true,
+          "archivo": "N4_AA_r1.json",
+          "costo_usd": 0.10202
+        }
+      ],
+      "agregado": {
+        "pct_bloqueo_por_transicion": {
+          "B23": 0.33,
+          "B56": 0.17
+        },
+        "modelos_observados": {
+          "proporcional": 6
+        },
+        "pct_validan": 1.0
+      },
+      "fecha": "2026-12-22T15:39:21Z"
+    },
+    "guia": {
+      "tarea_id": "2026-12-co2-pasajeros-tren-avion",
+      "version": 1,
+      "fecha": "2026-12-22",
+      "ficha": {
+        "titulo": "¿Cuánto CO2 suman los pasajeros que cambiaron el tren por el avión?",
+        "noticia": {
+          "medio": "EFE Verde",
+          "titulo": "Greenpeace: la crisis del tren impulsa los viajes en avión y agrava las emisiones",
+          "fecha": "2026-12-21",
+          "url": "https://efeverde.com/greenpeace-la-crisis-del-tren-impulsa-los-viajes-en-avion-y-agrava-las-emisiones/"
+        },
+        "nivel_principal": "S",
+        "variantes": [
+          "P",
+          "S"
+        ],
+        "contenidos": [
+          "estimación y órdenes de magnitud",
+          "razones y tasas",
+          "modelo lineal multiplicativo",
+          "análisis de sensibilidad informal"
+        ],
+        "tiempo": "2 sesiones de 90 min",
+        "puntaje_rub01": 24,
+        "version": 1,
+        "fecha": "2026-12-22",
+        "cambios": "",
+        "sub_tramo": "S1"
+      },
+      "meta": {
+        "que_observar": "Cómo un grupo convierte una cifra de prensa (pasajeros aéreos adicionales entre Madrid y cuatro ciudades) en una estimación de CO2 adicional: qué supuestos explicita, cómo los justifica, cómo expresa el cálculo y cuánta confianza declara en el resultado. Interesa ver si el grupo reconoce de qué depende su estimación y si compara con una referencia externa solo después de tener la propia.",
+        "contenido": "Estimación y órdenes de magnitud, razones y tasas (emisión por pasajero-kilómetro), modelo lineal multiplicativo (pasajeros × distancia × emisión por pasajero-kilómetro), conversión de unidades (kilogramos a toneladas) y análisis de sensibilidad informal.",
+        "subcompetencias": [
+          "Comprender la situación y distinguir pasajero de vuelo, y emisión bruta de neta (P1-MRS)",
+          "Simplificar: decidir qué se incluye, si se usa una ruta tipo o varias, y estimar distancia y emisión por pasajero-kilómetro (P2-RM)",
+          "Matematizar: expresar la emisión total como producto de variables nombradas (P3-MM)",
+          "Trabajar el modelo con unidades coherentes y probar valores extremos de cada parámetro (P4-WM)",
+          "Interpretar el resultado como una afirmación con rango para una autoridad de transporte (P5-INT)",
+          "Validar contrastando con la estimación publicada y revisar el supuesto que más separa ambas cifras (P6-VAL)",
+          "Comunicar método, supuestos y limitaciones en un informe breve (P7-EXP)"
+        ],
+        "meta_social": "Trabajo cooperativo en grupos que asesoran a una autoridad de transporte: cada integrante verbaliza y defiende un supuesto, y el grupo acuerda uno por consenso antes de calcular.",
+        "evidencia": [
+          "Reformulación escrita de la pregunta con las palabras del grupo y lista de datos que faltan (P1-MRS)",
+          "Hoja de supuestos con valores estimados y justificados, y registro de las tarjetas pedidas (P2-RM)",
+          "Expresión o esquema de cálculo con variables nombradas (P3-MM)",
+          "Cálculos con unidades coherentes, valor central y rango (P4-WM)",
+          "Frase para la autoridad con resultado, rango y parte del aumento atribuida al tren (P5-INT)",
+          "Comparación explícita entre la estimación propia y la publicada, con el ajuste razonado de un parámetro (P6-VAL)",
+          "Informe breve o presentación con método, supuestos, rango y limitaciones (P7-EXP)"
+        ]
+      },
+      "analisis_a_priori": {
+        "rutas": [
+          {
+            "id": "R1",
+            "nombre": "Ruta tipo con distancia media",
+            "nivel": "S1",
+            "modelo": "E = pasajeros × distancia media × emisión por pasajero-km, con una distancia y un factor estimados."
+          },
+          {
+            "id": "R2",
+            "nombre": "Ponderación por ruta",
+            "nivel": "S2",
+            "modelo": "Suma por ruta: pasajeros de Sevilla (183.750) y Málaga (205.896) con su propia distancia estimada, y el resto (141.751) con una distancia media; luego se multiplica por el factor."
+          },
+          {
+            "id": "R3",
+            "nombre": "Emisión por viaje directa",
+            "nivel": "P",
+            "modelo": "Se supone que un pasajero en un vuelo corto emite unos 80 kg de CO2 y se multiplica por los pasajeros adicionales."
+          },
+          {
+            "id": "R4",
+            "nombre": "Efecto neto descontando el tren",
+            "nivel": "U",
+            "modelo": "E neta = E bruta × (1 − razón entre la emisión por pasajero del tren y la del avión), con una fracción de pasajeros que venía del tren como parámetro."
+          }
+        ],
+        "modelo_inadecuado": {
+          "id": "RX",
+          "por_que_falla": "Multiplicar los pasajeros adicionales por las emisiones de un avión completo atribuye a cada persona lo que emite todo el vuelo. Un avión lleva a cientos de pasajeros, así que el resultado se dispara por un factor del orden de cientos y queda lejos de cualquier valor verificable."
+        },
+        "solucion_referencia": "1) Tomar los 531.397 pasajeros adicionales como viajes de un solo sentido. 2) Estimar una distancia media d de unos 400 km (rango 350 a 450 km). 3) Estimar una emisión f de unos 0,2 kg de CO2 equivalente por pasajero-km (rango 0,15 a 0,25). 4) Emisión E = pasajeros × d × f = 531.397 × 400 × 0,2 kg = 42.511.760 kg, es decir, unas 42.500 toneladas. 5) Variar d y f para obtener un rango. 6) Validar pidiendo la estimación de la organización (42.718 toneladas) y calcular que equivale a unos 80,4 kg por pasajero adicional. Resultado: Del orden de 40.000 toneladas de CO2 equivalente adicionales (valor central cerca de 42.500 toneladas, bruto, solo del vuelo).",
+        "rango_aceptable": "Entre unas 28.000 y 60.000 toneladas con distancias de 350 a 450 km y emisiones de 0,15 a 0,25 kg por pasajero-km. En términos netos, descontando el tren, puede bajar a unas 35.000 toneladas.",
+        "barreras_por_fase": [
+          {
+            "fase": "P1-MRS",
+            "barrera": "Confundir pasajero adicional con vuelo adicional, o tratar la pregunta como si ya tuviera los datos completos. Cuesta ver que faltan la distancia y la emisión por persona, y que la cifra de 18,5 por ciento no basta para calcular toneladas. Bloqueo probable: B12."
+          },
+          {
+            "fase": "P2-RM",
+            "barrera": "No saber qué incluir: solo el vuelo o también el tren que se deja de usar, una ruta tipo o varias. Además, estimar una distancia y una emisión por pasajero-kilómetro sin un dato a mano genera inseguridad, y algunos grupos esperan que alguien les entregue los valores. Un riesgo frecuente es atribuir a cada persona lo que emite todo el avión, lo que dispara el resultado. Bloqueo probable: B23."
+          },
+          {
+            "fase": "P3-MM",
+            "barrera": "Pasar de una lista de supuestos a una expresión que los combine. Puede aparecer una suma en lugar de un producto, o variables sin nombrar ni unidades, de modo que no queda claro qué representa cada factor. Bloqueo probable: B34."
+          },
+          {
+            "fase": "P4-WM",
+            "barrera": "Mezclar unidades (kilogramos y toneladas) y no probar valores extremos de los parámetros, de modo que el resultado queda como una cifra única sin rango. Bloqueo probable: B45."
+          },
+          {
+            "fase": "P5-INT",
+            "barrera": "Entregar un número sin decir si es mucho o poco, ni qué parte del aumento se atribuye al tren, ni cuán segura es la estimación. Cuesta traducir el cálculo a una afirmación útil para una autoridad. Bloqueo probable: B56."
+          },
+          {
+            "fase": "P6-VAL",
+            "barrera": "Tratar la estimación publicada como la respuesta correcta y corregir el modelo para que coincida, en vez de comparar y buscar qué supuesto explica la diferencia. También puede no haber criterio propio para decidir si dos cifras son compatibles. Bloqueo probable: B67."
+          },
+          {
+            "fase": "P7-EXP",
+            "barrera": "Redactar el informe con el resultado pero sin método, supuestos ni limitaciones, de modo que la autoridad no pueda reconstruir de dónde sale la cifra."
+          }
+        ]
+      },
+      "organizacion": {
+        "momentos": [
+          {
+            "momento": "Comprensión y trabajo grupal (sesión 1, parte A: comprender y simplificar)",
+            "tiempo": "40 min",
+            "estudiantes": "Leen el enunciado, reformulan la pregunta con sus palabras, listan qué datos faltan y deciden qué incluir. Estiman distancia y emisión por pasajero-kilómetro y los registran en la hoja de supuestos. Pueden pedir las tarjetas R2 y R3 cuando las necesiten.",
+            "docente": "Circula y diagnostica sin intervenir aún: pregunta qué han hecho y qué dato les falta. Entrega una tarjeta solo si el grupo la pide. No entrega valores, fórmula ni resultado. Anota quién propone y quién justifica cada supuesto."
+          },
+          {
+            "momento": "Comprensión y trabajo grupal (sesión 1, parte B: matematizar y trabajar)",
+            "tiempo": "40 min",
+            "estudiantes": "Escriben la expresión o esquema de cálculo con variables nombradas, calculan un valor central con unidades coherentes y prueban valores extremos de cada parámetro para obtener un rango.",
+            "docente": "Sigue observando y registrando las rutas que aparecen (ruta tipo, ponderación por ruta, emisión por viaje). Si un grupo está bloqueado, la ayuda mínima es una pregunta: qué representa cada número que escribieron y en qué unidad está. Solo después, y con preguntas, ayuda más específica."
+          },
+          {
+            "momento": "Comprensión y trabajo grupal (cierre de la sesión 1)",
+            "tiempo": "10 min",
+            "estudiantes": "Guardan hoja de supuestos, esquema de cálculo y cálculos. Anotan qué parámetro les genera más duda.",
+            "docente": "Recoge o fotografía las producciones para retomarlas en la sesión 2. No revela la estimación publicada ni evalúa los resultados."
+          },
+          {
+            "momento": "Comprensión y trabajo grupal (sesión 2: interpretar)",
+            "tiempo": "25 min",
+            "estudiantes": "Retoman su trabajo y redactan una frase para la autoridad con el resultado, su rango y la parte del aumento que atribuyen al tren. Deciden si el resultado es mucho o poco y por qué.",
+            "docente": "Circula y pregunta de qué depende la estimación y qué cambiaría si un supuesto fuera distinto. No indica cuál es el supuesto que más pesa."
+          },
+          {
+            "momento": "Puesta en común",
+            "tiempo": "25 min",
+            "estudiantes": "Algunos grupos con rutas distintas presentan sus supuestos, su expresión de cálculo y su rango. El resto compara qué decisiones hizo cada uno y por qué los resultados difieren o coinciden.",
+            "docente": "Modera y selecciona los grupos para que se vean al menos dos rutas distintas, y el tratamiento de la emisión bruta o neta. Pide justificar cada decisión. No declara qué modelo es correcto: eso se discute en la validación."
+          },
+          {
+            "momento": "Validación y cierre (contraste con la estimación publicada)",
+            "tiempo": "25 min",
+            "estudiantes": "Piden la tarjeta R4, comparan la estimación publicada con la propia, tanto en el total como por pasajero, y deciden qué supuesto explica la diferencia. Ajustan razonadamente un parámetro y dejan constancia del cambio.",
+            "docente": "Entrega R4 solo cuando el grupo tiene su estimación escrita. Pregunta qué supuesto creen que los separa más y por qué. No dice qué parámetro corregir ni qué valor usar."
+          },
+          {
+            "momento": "Validación y cierre (informe)",
+            "tiempo": "15 min",
+            "estudiantes": "Redactan o presentan un informe breve para la autoridad con método, supuestos, rango, comparación y limitaciones.",
+            "docente": "Recoge los informes. Cierra destacando qué decisiones de modelación fueron claves (supuestos, bruto o neto, rango), sin calificar a los grupos."
+          }
+        ],
+        "agrupamiento": "Grupos pequeños y estables durante las dos sesiones, de modo que cada integrante pueda proponer y defender un supuesto. En la puesta en común se pasa a plenario.",
+        "roles": "Dentro de cada grupo, roles rotativos para sostener la verbalización: quien lee y reformula la pregunta, quien registra los supuestos y el cálculo, quien pide tarjetas al docente y quien presenta al curso. El grupo decide en conjunto cada supuesto antes de calcular.",
+        "producciones": [
+          "Hoja de supuestos con valores estimados y su justificación",
+          "Registro de las tarjetas pedidas (R2, R3, R4) y del momento en que se pidieron",
+          "Expresión o esquema de cálculo con variables nombradas",
+          "Cálculos con unidades y un rango",
+          "Frase para la autoridad con resultado, rango y parte atribuida al tren",
+          "Comparación escrita con la estimación publicada y ajuste razonado de un parámetro",
+          "Informe breve o presentación final con método, supuestos y limitaciones"
+        ],
+        "tecnologia": "Se permite calculadora o planilla para P4-WM (calcular y probar valores extremos) y un buscador para apoyar la estimación de distancia y de emisión por pasajero-kilómetro en P2-RM. La herramienta no decide qué incluir, cómo expresar el cálculo ni cómo interpretar el resultado. No se busca la estimación publicada por Greenpeace antes de la fase de validación: esa cifra llega con la tarjeta R4."
+      },
+      "escenarios": [
+        {
+          "id": "E1",
+          "nombre": "ruta esperada",
+          "corridas": [
+            "N3_AA_r1"
+          ],
+          "perfil": "Tramo S1, nivel N3, estilo AA.",
+          "ruta": [
+            "P3-MM",
+            "P2-RM",
+            "P4-WM",
+            "P6-VAL",
+            "P4-WM",
+            "P7-EXP",
+            "P6-VAL"
+          ],
+          "supuestos": [
+            "emisión por pasajero proporcional a la distancia (e = d × k)",
+            "distancia media de unos 400 km (inicialmente 500 km)",
+            "distancias por ruta: Barcelona 500, Valencia 300, Sevilla 390, Málaga 430 km",
+            "k entre 0,1 y 0,2 kg CO2 por pasajero-km (valor central 0,15)",
+            "promedio simple supone igual número de pasajeros por ruta",
+            "el factor k ya incluye que el avión no va lleno"
+          ],
+          "modelo": "proporcional",
+          "bloqueos": [],
+          "que_aprende": "El grupo parte de la expresión (pasajeros × emisión por pasajero) y luego descompone esa emisión en distancia × factor por pasajero-km. Revisa su propia distancia media: baja el valor inicial al recordar que Valencia está más cerca y advierte que el promedio simple supone el mismo número de pasajeros por ruta. Al compararlo con E2, el curso ve que el factor por pasajero-km ya absorbe la ocupación del avión, mientras que la ruta por vuelos la debe estimar aparte. En la transcripción el grupo no pide la estimación publicada: su validación es interna (revisar supuestos y variar k), lo que deja abierta la fase P6-VAL con la cifra externa.",
+          "extracto_dialogo": [
+            {
+              "hablante": "Cami",
+              "texto": "Sí, tienes razón: Valencia como 300, Sevilla 390 y Málaga 430, así que el promedio sería unos 400 km. Entonces e = 400 × 0,15 = 60 kg y T = 531.397 × 60 = 31.883.820 kg, unas 31.900 toneladas."
+            },
+            {
+              "hablante": "Fran",
+              "texto": "Ojo que ese promedio de 400 km supone que cada ruta aportó igual de pasajeros, y Barcelona seguro aportó más, así que quizás e sea algo mayor que 60 kg. Y la estimación depende sobre todo de k, porque si k fuera 0,1 o 0,2 el resultado cambia mucho, ¿pedimos ese dato?"
+            },
+            {
+              "hablante": "Cami",
+              "texto": "DE ACUERDO, pero agreguemos que los valores de k y las distancias son supuestos nuestros y no datos, y que d × k ya incluye que el avión no va lleno. Si nos dan la información de verdad, recalculamos."
+            }
+          ]
+        },
+        {
+          "id": "E2",
+          "nombre": "ruta por vuelos extra",
+          "corridas": [
+            "N4_VV_r1"
+          ],
+          "perfil": "Tramo S1, nivel N4, estilo VV.",
+          "ruta": [
+            "P2-RM",
+            "P4-WM",
+            "P2-RM",
+            "P4-WM",
+            "P6-VAL",
+            "P7-EXP"
+          ],
+          "supuestos": [
+            "aviones de unos 180 asientos",
+            "ocupación del 80% (rango 70% a 90%)",
+            "unas 2,5 t de combustible por vuelo (rango 2 a 3 t)",
+            "3 t de CO2 por tonelada de combustible",
+            "vuelos extra = pasajeros adicionales / pasajeros por vuelo"
+          ],
+          "modelo": "proporcional",
+          "bloqueos": [],
+          "que_aprende": "Este grupo no usa emisión por pasajero-km: convierte pasajeros adicionales en vuelos extra dividiendo por los pasajeros por vuelo y multiplica por el CO2 de cada vuelo, que construye desde el combustible. Al dividir por la ocupación evita atribuir a cada persona la emisión de un avión completo (el modelo inadecuado de la tarea), y eso conviene hacerlo visible al curso. Además cuestiona el propio supuesto de que más pasajeros implican más vuelos, si los aviones ya iban con asientos vacíos. Comparado con E1, el curso ve que la ruta por vuelos necesita más supuestos encadenados (asientos, ocupación, combustible, CO2 por tonelada) y que cada uno ensancha el rango.",
+          "extracto_dialogo": [
+            {
+              "hablante": "Fran",
+              "texto": "Pidámoslo, pero ojo que los trayectos no miden lo mismo: Madrid-Valencia es bastante más corto que Madrid-Barcelona. Mientras llega el dato, supongamos unas 2,5 toneladas de combustible por vuelo y pidamos también cuánto CO2 sale por cada tonelada quemada."
+            },
+            {
+              "hablante": "Cami",
+              "texto": "Si fueran unas 3 toneladas de CO2 por tonelada de combustible, serían 2,5 × 3 = 7,5 t por vuelo, y 3.690 × 7,5 ≈ 27.700 toneladas. Pero ese 3 es un supuesto mío, así que pidamos el dato y dejemos un rango según la ocupación."
+            },
+            {
+              "hablante": "Cami",
+              "texto": "Buena, anotemos lo de ida y vuelta. Otra cosa: si los aviones ya iban con asientos vacíos, quizás no hicieron tantos vuelos extra, así que pidamos también cuántos vuelos más hubo, y mientras tanto digamos \"entre 20.000 y 38.000 t, más o menos 28.000\"."
+            }
+          ]
+        },
+        {
+          "id": "E3",
+          "nombre": "bloqueo al matematizar",
+          "corridas": [
+            "N1_VV_r1"
+          ],
+          "perfil": "Tramo S1, nivel N1, estilo VV.",
+          "ruta": [
+            "P1-MRS",
+            "P2-RM",
+            "P4-WM",
+            "P2-RM",
+            "P4-WM",
+            "P5-INT",
+            "P7-EXP"
+          ],
+          "supuestos": [
+            "aviones de 150 asientos",
+            "ocupación del 80% (120 pasajeros por vuelo)",
+            "entre 5 y 15 toneladas de CO2 por vuelo (central 10)",
+            "la emisión depende de la distancia del vuelo"
+          ],
+          "modelo": "proporcional",
+          "bloqueos": [
+            {
+              "transicion": "B23",
+              "como_se_destrabo": "Resolución entre pares (peer). Cami ya tiene la cantidad de vuelos extra, pero no sabe cómo seguir sin el CO2 por vuelo y pregunta si pedirlo o probar un número. Fran propone pedirlo y señala que depende del largo del viaje; con eso Cami decide probar con un valor inventado por vuelo y el grupo arma después un rango probando un valor menor y otro mayor."
+            }
+          ],
+          "que_aprende": "El grupo detecta que la emisión depende de la distancia, pero no la incorpora al modelo: termina usando una emisión por vuelo inventada y la distancia queda solo como comentario. Al compararlo con E1, el curso ve la diferencia entre mencionar una variable y meterla en la expresión. Su ruta no pasa por P3-MM ni por P6-VAL en la transcripción: calcula y entrega sin contrastar si las toneladas por vuelo supuestas son razonables.",
+          "extracto_dialogo": [
+            {
+              "hablante": "Cami",
+              "texto": "Sí, si van al 80% de llenos, serían 150 × 0,8 = 120 personas por vuelo, y ahí saldrían más vuelos, como 4.400. Pero igual no sabemos cuánto CO2 echa cada vuelo, ¿lo pedimos o probamos con algún número?"
+            },
+            {
+              "hablante": "Fran",
+              "texto": "Pidámoslo, pero me imagino que depende de qué tan largo es el viaje, porque Madrid-Barcelona se ve más lejos que Madrid-Valencia en el mapa. ¿Pedimos cuánto CO2 echa un vuelo de esos y probamos con ese número × 4.400 vuelos?"
+            },
+            {
+              "hablante": "Cami",
+              "texto": "Dale, pidámoslo, y que sea por vuelo y por distancia, tipo Madrid-Barcelona. Si no nos lo dan, probamos con un número inventado, como 10 toneladas por vuelo, y lo multiplicamos por 4.400. ¿Cuánto saldría?"
+            },
+            {
+              "hablante": "Fran",
+              "texto": "[cálculo: 10 × 4.400 = 44.000] ¡Saldrían 44.000 toneladas! Pero no sé si 10 toneladas por vuelo es mucho o poco, me imagino el avión gastando un montón de combustible, ¿y si son más?"
+            }
+          ]
+        },
+        {
+          "id": "E4",
+          "nombre": "bloqueo en validar",
+          "corridas": [
+            "N2_VV_r1"
+          ],
+          "perfil": "Tramo S1, nivel N2, estilo VV.",
+          "ruta": [
+            "P1-MRS",
+            "P2-RM",
+            "P4-WM",
+            "P2-RM",
+            "P6-VAL",
+            "P4-WM",
+            "P6-VAL",
+            "P7-EXP"
+          ],
+          "supuestos": [
+            "unos 150 pasajeros por vuelo (aviones de 150-180 asientos no llenos)",
+            "10 toneladas de CO2 por vuelo (variado entre 5 y 15)",
+            "misma emisión para todos los vuelos",
+            "viajes de ida"
+          ],
+          "modelo": "proporcional",
+          "bloqueos": [
+            {
+              "transicion": "B23",
+              "como_se_destrabo": "Resolución entre pares (peer). Cami duda de cómo combinar kilómetros por ruta y CO2 por kilómetro con el total de vuelos. Fran le hace ver que esos vuelos son de las cuatro ciudades juntas y ofrece dos salidas: pedir los pasajeros por ruta o usar un promedio de kilómetros. El grupo sigue adelante, aunque luego calcula con una emisión fija por vuelo."
+            },
+            {
+              "transicion": "B56",
+              "como_se_destrabo": "Sin resolver. Ninguna de las dos sabe si la emisión supuesta por vuelo es mucha o poca; en lugar de contrastarla, la dejan como dato a pedir y entregan el rango sin haberlo comparado con ninguna referencia."
+            }
+          ],
+          "que_aprende": "El grupo identifica bien de qué depende la estimación (ocupación, kilómetros, pasajeros por ruta, ida o vuelta), pero no logra juzgar si su supuesto central es razonable. Comparado con E1 y E2, el curso ve que listar fuentes de incertidumbre no equivale a validar: falta un referente con el cual contrastar, por ejemplo la emisión por pasajero que se desprende del propio supuesto o la estimación publicada, que la tarea permite pedir después de tener la propia.",
+          "extracto_dialogo": [
+            {
+              "hablante": "Cami",
+              "texto": "Ah, cierto, en el dibujo Valencia queda más cerca que Barcelona o Sevilla. Entonces pediríamos los kilómetros de cada ruta y el CO2 por kilómetro de un avión, y lo multiplicaríamos por los 3.500 vuelos, ¿o me estoy enredando?"
+            },
+            {
+              "hablante": "Fran",
+              "texto": "No creo que te enredes, pero los 3.500 vuelos son de las cuatro ciudades juntas, así que no sé cómo repartirlos. Podemos pedir cuántos pasajeros más hubo en cada ruta, o si no, sacar un promedio de kilómetros entre las cuatro."
+            },
+            {
+              "hablante": "Cami",
+              "texto": "Ya, así se ve mejor cuánto cambia, entre 17.500 y 52.500 toneladas. Pero no sé si 10 toneladas por vuelo es mucho o poco, ¿lo ponemos como dato a pedir junto con los kilómetros y los pasajeros de cada ruta?"
+            },
+            {
+              "hablante": "Fran",
+              "texto": "Sí, pidámoslo, porque yo tampoco sé si 10 toneladas por vuelo es mucho o poco, y me cuesta imaginarme cuánto gasta un avión. ¿Armamos la respuesta con el rango de 17.500 a 52.500 toneladas y los datos que pedimos: CO2 por vuelo o por km, kilómetros y pasajeros de cada ruta, y cuán llenos van los aviones?"
+            }
+          ]
+        }
+      ],
+      "tabla_bloqueos": {
+        "B23": 0.33,
+        "B56": 0.17
+      },
+      "intervenciones": [
+        {
+          "bloqueo": "B12",
+          "z1_z2": "Pregunten: ¿cómo dirían la pregunta de la autoridad con sus propias palabras? ¿Qué han entendido hasta ahora por pasajero adicional?",
+          "z3": "Pídanles que subrayen en el enunciado lo que ya se sabe y que anoten aparte lo que falta para llegar a toneladas de CO2.",
+          "z4": "Pregunten: ¿es lo mismo un pasajero adicional que un vuelo adicional? ¿Qué datos necesitarían para pasar de personas a toneladas de CO2?",
+          "z5": "Recuerden que pueden pedir información adicional. Si dudan de cómo se cuenta a cada pasajero y del papel del tren, ofrezcan la tarjeta R3 de recursos a solicitud, sin sugerir cómo combinar los datos."
+        },
+        {
+          "bloqueo": "B23",
+          "z1_z2": "Pregunten primero: ¿qué han decidido hasta ahora y qué datos tienen o les faltan para armar el cálculo? Escuchen antes de sugerir nada.",
+          "z3": "Propongan que hagan un dibujo o esquema de la situación (ciudades, trayectos, pasajeros) y una lista de datos conocidos y desconocidos.",
+          "z4": "Pregunten: ¿de qué depende lo que emite una persona en un vuelo? ¿Cómo entraría eso dentro de su expresión y no solo como comentario? Si usan vuelos, ¿esos vuelos son de una ruta o de varias juntas? ¿Cómo los repartirían o promediarían?",
+          "z5": "Si necesitan saber cómo se reparten los pasajeros entre rutas, ofrezcan la tarjeta R2 de recursos a solicitud. Si dudan de qué se cuenta, ofrezcan la tarjeta R3. No escriban la expresión por ellos ni den valores de distancia o emisión."
+        },
+        {
+          "bloqueo": "B56",
+          "z1_z2": "Pregunten: ¿qué resultado tienen y cómo saben si es mucho o poco? ¿Qué han comparado hasta ahora?",
+          "z3": "Pídanles que escriban en una frase lo que dirían a la autoridad y que marquen qué parte de esa frase no han podido comprobar.",
+          "z4": "Pregunten: ¿podrían expresar su supuesto central por persona para imaginarlo mejor? ¿Qué referente externo les permitiría contrastar su cifra, y cuándo conviene pedirlo?",
+          "z5": "Cuando el grupo ya tenga su propia estimación y su rango, ofrezcan la tarjeta R4 de recursos a solicitud. Pídanles comparar el total y el valor por pasajero, y decidir cuál de sus supuestos explicaría la diferencia, sin decirles cuál es."
+        }
+      ],
+      "puesta_en_comun": {
+        "seleccion_y_orden": [
+          "Primero E3: muestra un cálculo con una emisión por vuelo inventada, donde la distancia se menciona pero no entra en la expresión. Sirve para anticipar el bloqueo B23 más frecuente y partir de una producción que muchos grupos reconocerán como propia.",
+          "Segundo E4: el grupo lista bien las fuentes de incertidumbre, pero no sabe si su supuesto central es razonable. Permite monitorear el bloqueo B56 y mostrar que listar incertidumbres no es validar.",
+          "Tercero E1: pasa de pasajeros por emisión por pasajero a una expresión con distancia y factor por pasajero-km, y revisa su propia distancia media y el promedio simple. Se selecciona para conectar con E3 (variable mencionada frente a variable dentro del modelo) y con E4.",
+          "Cuarto E2: construye la emisión desde vuelos extra, ocupación y combustible, y cuestiona si más pasajeros implican más vuelos. Se deja al final para secuenciar de menos a más supuestos encadenados y conectar con E1: ambas rutas llegan a un orden de magnitud parecido por caminos distintos.",
+          "Cierre: el docente no impone su propia ruta. Pide a un grupo real que diga a cuál escenario se parece su trabajo y por qué."
+        ],
+        "preguntas": [
+          "¿Qué parte de su cálculo es un dato y cuál es un supuesto suyo? ¿Cómo lo dirían en el informe?",
+          "¿Qué pasaría con el resultado si cambia el factor por pasajero-km o la emisión por vuelo? ¿Qué supuesto pesa más?",
+          "En E1, ¿qué supone un promedio simple de distancias sobre los pasajeros de cada ruta?",
+          "En E2, ¿por qué dividir por los pasajeros por vuelo evita atribuir a una persona lo que emite todo el avión?",
+          "¿Es seguro que más pasajeros impliquen más vuelos si los aviones ya iban con asientos vacíos?",
+          "¿Qué cambia si cada pasajero es un viaje de ida o de ida y vuelta, y si se cuenta solo el vuelo o también el tren que se dejó de usar?",
+          "¿Cómo sabrían si una emisión por vuelo es mucha o poca sin un referente externo?"
+        ],
+        "contraste_validacion": "Cada grupo fija primero su estimación y su rango, sin consultar nada. Después se entrega la tarjeta R4: la estimación publicada por Greenpeace (42.718 toneladas de CO2 equivalente), que no se usó para construir ningún modelo. Se compara con el total de cada escenario tal como aparece en sus transcripciones (E1: unas 31.900 toneladas; E2: unas 27.700 toneladas, con rango de 20.000 a 38.000; E3: 44.000; E4: de 17.500 a 52.500). Luego se compara el valor por pasajero, unos 80,4 kg, con el que se desprende del supuesto de cada grupo. Se pregunta qué supuesto explica la diferencia (distancia, factor por pasajero-km, ocupación, emisión por vuelo, ida y vuelta, bruto o neto) y se ajusta ese parámetro con una razón escrita. Se cierra con las limitaciones que irían en el informe para la autoridad."
+      },
+      "variantes_y_continuidad": {
+        "uso_variantes": "Variante hacia abajo (nivel P): úsela si, tras diagnosticar en P2-RM, el grupo no logra decidir supuestos ni estimar valores con varias rutas a la vez. Se trabaja una sola ruta, Sevilla-Madrid, con sus pasajeros adicionales entregados como tarjeta. El docente acuerda con el grupo un único supuesto de emisión por pasajero, y la validación se limita a comparar órdenes de magnitud con la estimación de la organización, sin análisis de rangos. Variante hacia arriba (nivel S2): úsela con grupos que ya llegaron a un resultado y un rango con facilidad, o en la segunda sesión para ampliar. Se pide además separar el efecto bruto del neto, descontando lo que habría emitido el tren, con un rango de valores plausibles para cada parámetro y una discusión de cuál supuesto pesa más en el resultado. Ninguna de las dos variantes es null. En ambas, las tarjetas siguen a solicitud y la estimación publicada solo se entrega en la validación.",
+        "acostumbramiento": "Si el grupo nunca ha modelado, conviene una actividad breve previa de estimación con datos incompletos, por ejemplo calcular un total multiplicando una cantidad por una tasa, donde cada grupo escriba y justifique sus supuestos y compare rangos con otros. Así se practica explicitar supuestos y expresar el cálculo con variables nombradas antes de abordar esta tarea. Esta tarea funciona mejor como parte de una secuencia de modelación (iniciación al ciclo completo con validación contra una referencia externa), más que como diagnóstico aislado, porque exige decidir supuestos, trabajar con rangos y comparar con una cifra publicada.",
+        "tarea_siguiente": null
+      },
+      "materiales": {
+        "tarea_pdf": "tarea.pdf",
+        "recursos_tarjetas": "recursos.pdf",
+        "notebook": "escenarios.ipynb",
+        "icono": "icono.svg"
+      },
+      "trazabilidad": {
+        "noticia_url": "https://efeverde.com/greenpeace-la-crisis-del-tren-impulsa-los-viajes-en-avion-y-agrava-las-emisiones/",
+        "diseno": {
+          "modelo": "claude-sonnet-5-5",
+          "version_prompt": "1.1"
+        },
+        "rub01_total": 24,
+        "revision_humana_1": {
+          "revisor": "Carlos Rojas Bruna",
+          "fecha": "2026-12-22"
+        },
+        "simulacion": {
+          "n_grupos": 6,
+          "diseno": "diseno_otm"
+        },
+        "revision_humana_2": null,
+        "commit": null
+      },
+      "modelo_y_prompt": {
+        "redactor": "claude-sonnet-5-5",
+        "redactor_escenarios": "claude-opus-5-5",
+        "version_prompt": "1.0"
       }
     }
   },
@@ -516,6 +1226,27 @@
       "a": "evaluada",
       "iteracion": 1,
       "rub01_total": 24
+    },
+    {
+      "fecha": "2026-12-22T15:37:34+00:00",
+      "de": "evaluada",
+      "a": "revisada",
+      "revisor": "Carlos Rojas Bruna"
+    },
+    {
+      "fecha": "2026-12-22T15:39:22+00:00",
+      "de": "revisada",
+      "a": "simulada"
+    },
+    {
+      "fecha": "2026-12-22T15:41:40+00:00",
+      "de": "simulada",
+      "a": "con_guia"
+    },
+    {
+      "fecha": "2026-12-22T15:42:06+00:00",
+      "de": "con_guia",
+      "a": "verificada"
     }
   ],
   "marcas": {
@@ -546,6 +1277,54 @@
         ],
         "costo_usd": 0.253904,
         "llamadas": 3
+      },
+      "simulador": {
+        "modelo": "claude-sonnet-5-5",
+        "versiones_modelo": [
+          "claude-sonnet-5-5"
+        ],
+        "costo_usd": 0.347457,
+        "llamadas": 69
+      },
+      "simulador_codificador": {
+        "modelo": "claude-opus-5-5",
+        "versiones_modelo": [
+          "claude-opus-5-5"
+        ],
+        "costo_usd": 0.318204,
+        "llamadas": 6
+      },
+      "redactor": {
+        "modelo": "claude-sonnet-5-5",
+        "versiones_modelo": [
+          "claude-sonnet-5-5"
+        ],
+        "costo_usd": 0.143187,
+        "llamadas": 2
+      },
+      "redactor_escenarios": {
+        "modelo": "claude-opus-5-5",
+        "versiones_modelo": [
+          "claude-opus-5-5"
+        ],
+        "costo_usd": 0.19034,
+        "llamadas": 1
+      },
+      "ilustrador": {
+        "modelo": "claude-sonnet-5-5",
+        "versiones_modelo": [
+          "claude-sonnet-5-5"
+        ],
+        "costo_usd": 0.01495,
+        "llamadas": 1
+      },
+      "verificador": {
+        "modelo": "claude-opus-5-5",
+        "versiones_modelo": [
+          "claude-opus-5-5"
+        ],
+        "costo_usd": 0.12012,
+        "llamadas": 1
       }
     },
     "costos_compartidos": [
@@ -557,12 +1336,35 @@
     "evaluacion_rango_total": 0,
     "evaluacion_corridas": "pipeline/state/trabajo/2026-12-co2-pasajeros-tren-avion/evaluacion_corridas.json",
     "preverificacion": {
-      "fecha": "2026-12-21T19:25:31Z",
+      "fecha": "2026-12-22T15:37:34Z",
       "version_tarea": 1,
       "aprobado": true,
       "criticos": [],
       "texto_noticia": true
     },
-    "pendiente": "revision_humana_1"
+    "simulador_manifiesto": {
+      "tarea_id": "2026-12-co2-pasajeros-tren-avion",
+      "version_tarea": 1,
+      "tramo": "S1",
+      "backend": "api",
+      "diseno": "diseno_otm",
+      "corridas": 6,
+      "modelo_estudiantes": "claude-sonnet-5-5",
+      "modelo_codificador": "claude-opus-5-5",
+      "insumos_simulador": {
+        "INS08": "PERFILES.md",
+        "INS09": "PROMPTS.md"
+      },
+      "marco_niveles": "MAR03 v1.0 §3",
+      "fecha": "2026-12-22T15:37:34Z"
+    },
+    "dir_transcripciones": "pipeline/state/trabajo/2026-12-co2-pasajeros-tren-avion/sim/corridas",
+    "icono": "pipeline/state/trabajo/2026-12-co2-pasajeros-tren-avion/icono.svg",
+    "bibliotecario_dry_run": {
+      "ok": true,
+      "ruta": "tareas/2026-12/co2-pasajeros-tren-avion/",
+      "rama": "tareas/semana-2026-W52"
+    },
+    "pendiente": "revision_humana_2"
   }
 }

@@ -1,0 +1,77 @@
+{
+  "tarea_id": "2026-12-equipo-seguimiento-contactos",
+  "aprobado": true,
+  "estado_destino": "verificada",
+  "hallazgos": [
+    {
+      "invariante": "notebook",
+      "severidad": "advertencia",
+      "ubicacion": "guia.materiales.notebook",
+      "descripcion": "notebook escenarios.ipynb no encontrado: ",
+      "origen": "codigo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "guia.escenarios[E2].ruta",
+      "descripcion": "Ruta P1-MRS, P2-RM, P4-WM, P6-VAL, P2-RM, P7-EXP, P5-INT, P4-WM, P7-EXP, P6-VAL atribuida a las corridas N2_VV_r1 y N1_VV_r1 — La ruta coincide solo con N2_VV_r1. N1_VV_r1 siguió otra secuencia: incluye P5-INT temprano, varios P2-RM y P6-VAL, y termina en P7-EXP. El escenario agrupa ambas corridas sin aclarar la diferencia.",
+      "origen": "modelo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "guia.escenarios[E3].que_aprende",
+      "descripcion": "Su comprobación se limita a verificar que el reparto suma los contactos. — La traza de N1_AA_r1 marca validacion: false. El relato atribuye una comprobación (aunque limitada) a un grupo que, según la corrida, no validó. Sobreinterpreta sin cambiar cifras.",
+      "origen": "modelo"
+    }
+  ],
+  "cifras_contrastadas": [
+    {
+      "indice": 0,
+      "que_es": "periodo previo a los síntomas sin viajes fuera de Urumqi",
+      "valor_tarea": "14 días",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 5"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "14 días",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 5 de la noticia; modelo: El párrafo 5 indica que ninguno de los tres pacientes salió de Urumqi en los 14 días previos a los síntomas. Mismo valor y significado."
+    },
+    {
+      "indice": 1,
+      "que_es": "contactos estrechos rastreados hasta el momento",
+      "valor_tarea": 367,
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 11"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": 367,
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 11 de la noticia; modelo: El párrafo 11 informa de 367 contactos estrechos rastreados hasta el momento. Coincide."
+    }
+  ],
+  "notebook": {
+    "estado": "no_encontrado",
+    "ruta": "escenarios.ipynb",
+    "salida_resumen": ""
+  },
+  "meta": {
+    "agente": "verificador",
+    "version_prompt": "1.1",
+    "modelo": "claude-opus-5-5",
+    "request_id": "req_011CiH2Pjmos8iizwd8m7E2e",
+    "fecha": "2026-12-22T15:46:56+00:00",
+    "costo_usd": 0.114692,
+    "modelo_llamado": true,
+    "texto_noticia_recibido": true,
+    "uso": {
+      "input_tokens": 16217,
+      "output_tokens": 2468,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2320
+    }
+  }
+}
