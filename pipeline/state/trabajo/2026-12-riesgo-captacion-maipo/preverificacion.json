@@ -1,0 +1,77 @@
+{
+  "tarea_id": "2026-12-riesgo-captacion-maipo",
+  "aprobado": false,
+  "alcance": "tarea",
+  "hallazgos": [
+    {
+      "invariante": "4",
+      "severidad": "critico",
+      "ubicacion": "tarea.noticia.cifras_usadas[3]",
+      "descripcion": "localizador erróneo: '12 horas' no está en «párrafo 43» (ni a ±1 párrafo) sino en el párrafo 52",
+      "origen": "codigo"
+    }
+  ],
+  "cifras_contrastadas": [
+    {
+      "indice": 0,
+      "que_es": "Última concentración de manganeso informada por Esval en el agua potable",
+      "valor_tarea": "0,06 ppm",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 42"
+      },
+      "metodo": "codigo",
+      "valor_fuente": "0,06 ppm",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 42 de la noticia"
+    },
+    {
+      "indice": 1,
+      "que_es": "Límite de manganeso establecido por la normativa vigente para el agua potable",
+      "valor_tarea": "0,1 ppm",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 42"
+      },
+      "metodo": "codigo",
+      "valor_fuente": "0,1 ppm",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 42 de la noticia"
+    },
+    {
+      "indice": 2,
+      "que_es": "Número de hogares del litoral central a los que Esval presta servicio y que dependen del río Maipo",
+      "valor_tarea": "90 mil",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 41"
+      },
+      "metodo": "codigo",
+      "valor_fuente": "90 mil",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 41 de la noticia"
+    },
+    {
+      "indice": 3,
+      "que_es": "Tiempo de anticipación que le da el control en Melipilla para ajustar el tratamiento",
+      "valor_tarea": "12 horas",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 43"
+      },
+      "metodo": "codigo",
+      "valor_fuente": null,
+      "resultado": "distinto",
+      "nota": "valor en el párrafo 52, lejos del localizador"
+    }
+  ],
+  "meta": {
+    "agente": "verificador",
+    "version_prompt": "1.1",
+    "modelo_llamado": false,
+    "costo_usd": 0.0,
+    "texto_noticia_recibido": true,
+    "fecha": "2026-12-21T19:36:52+00:00"
+  },
+  "localizadores_corregidos": {}
+}

@@ -1,0 +1,230 @@
+{
+  "id": "2026-12-equipo-seguimiento-contactos",
+  "titulo": "Un equipo para vigilar a los contactos",
+  "estado": "evaluada",
+  "version": 1,
+  "fecha": "2026-12-21",
+  "noticia": {
+    "noticia_id": "2026-12-21-dw-detectan-en-china-tres-casos-de",
+    "medio": "Deutsche Welle (español)",
+    "titulo": "Detectan en China tres casos de coronavirus MERS, incluido uno mortal",
+    "fecha": "2026-12-21",
+    "url": "https://www.dw.com/es/detectan-en-china-tres-casos-de-coronavirus-mers-incluido-uno-mortal/a-80270466?maca=spa-rss-sp-cyt-1012-rdf",
+    "resumen_propio": "Tres personas en Urumqi, China, dieron positivo por MERS, y una de ellas murió; la OMS informó del hallazgo, que por ahora no tiene origen claro ni contagios secundarios. Los camellos, reservorio conocido, siguen bajo sospecha, y la agencia pidió datos sobre dromedarios y bactrianos.",
+    "cifras_usadas": [
+      {
+        "valor": "14 días",
+        "unidad": "días",
+        "que_es": "periodo previo a los síntomas sin viajes fuera de Urumqi",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 5"
+        }
+      },
+      {
+        "valor": 367,
+        "unidad": "contactos estrechos",
+        "que_es": "contactos estrechos rastreados hasta el momento",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 11"
+        }
+      }
+    ]
+  },
+  "nivel_principal": "P",
+  "variantes": {
+    "abajo": null,
+    "arriba": "S"
+  },
+  "area": "salud",
+  "contenidos_matematicos": [
+    "multiplicación y división",
+    "proporcionalidad directa",
+    "estimación",
+    "unidades de tiempo"
+  ],
+  "tiempo_estimado": "2 sesiones de 90 min",
+  "estudiante": {
+    "enunciado_es": "En Urumqi, una ciudad de China, se detectaron casos de MERS. Los equipos de salud buscan a las personas que estuvieron cerca de los enfermos para vigilar si se contagiaron. Hasta ahora han rastreado 367 contactos estrechos. Imaginen que ustedes organizan el equipo que llamará por teléfono a cada contacto todos los días para preguntar cómo se siente. La noticia cuenta que, antes de enfermar, los pacientes pasaron 14 días sin viajar fuera de Urumqi; ustedes deciden si ese dato les sirve para su plan. Su jefa les pide una propuesta: ¿cuántas personas necesita el equipo de llamadas y cómo conviene organizarlo para que nadie quede sin control? Expliquen qué decidieron suponer y por qué. Pueden pedir información adicional.",
+    "foto_descripcion": "Ícono de un teléfono con auricular junto a una lista de nombres, sin números.",
+    "recursos_a_solicitud": [
+      {
+        "id": "R3",
+        "que_es": "Cómo es una llamada de control",
+        "contenido": "Supuesto del escenario: cada llamada consiste en preguntar por fiebre, tos y dificultad para respirar y anotar las respuestas; si alguien no contesta, se vuelve a intentar más tarde.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P2-RM",
+        "fuente": "supuesto del escenario"
+      },
+      {
+        "id": "R4",
+        "que_es": "Condiciones de trabajo del equipo",
+        "contenido": "Supuesto del escenario: cada integrante trabaja una jornada normal de oficina, con pausas, y en ese tiempo solo atiende llamadas de control.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P2-RM",
+        "fuente": "supuesto del escenario"
+      },
+      {
+        "id": "R5",
+        "que_es": "Posibilidad de practicar",
+        "contenido": "Supuesto del escenario: el equipo puede practicar una llamada simulada entre compañeros y medir cuánto dura.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P6-VAL",
+        "fuente": "supuesto del escenario"
+      }
+    ]
+  },
+  "variantes_detalle": {
+    "abajo": null,
+    "arriba": {
+      "tramo": "S1",
+      "cambios": "Se pide comparar dos escenarios (llamadas cortas frente a llamadas largas, con reintentos para quienes no contestan), expresar el número de personas como función del tiempo por llamada y analizar qué pasa si se agregan más contactos nuevos cada día."
+    }
+  },
+  "recursos_de_entrada": [
+    {
+      "id": "R1",
+      "que_es": "Contactos rastreados",
+      "contenido": "Hasta el momento se han rastreado 367 contactos estrechos.",
+      "disponibilidad": "de_entrada",
+      "fase": "P1-MRS",
+      "fuente": "noticia, párrafo 11"
+    },
+    {
+      "id": "R2",
+      "que_es": "Periodo previo sin viajes",
+      "contenido": "Los pacientes pasaron 14 días sin viajar fuera de Urumqi antes de sus síntomas.",
+      "disponibilidad": "de_entrada",
+      "fase": "P1-MRS",
+      "fuente": "noticia, párrafo 5"
+    }
+  ],
+  "mapa_ciclo": {
+    "P1-MRS": {
+      "decision": "Entender que hay que contactar a todos cada día y que el periodo de vigilancia es una decisión por justificar; decidir si el dato de los días sin viajar sirve para elegirlo.",
+      "evidencia": "El grupo explica con sus palabras qué debe hacer el equipo cada día y por cuánto tiempo.",
+      "bloqueo_probable": "B12"
+    },
+    "P2-RM": {
+      "decision": "Estimar cuánto dura una llamada y cuántas horas útiles tiene una jornada; decidir cuántos días se vigila y cómo se tratan los reintentos.",
+      "evidencia": "Lista escrita de supuestos con valores elegidos y justificados; solicitud de las tarjetas de condiciones de trabajo.",
+      "bloqueo_probable": "B23"
+    },
+    "P3-MM": {
+      "decision": "Convertir el tiempo por llamada y la jornada en llamadas por persona al día, y relacionar con los contactos para obtener personas necesarias.",
+      "evidencia": "Expresión o esquema del tipo 'llamadas por día divididas por llamadas por persona'.",
+      "bloqueo_probable": "B34"
+    },
+    "P4-WM": {
+      "decision": "Calcular llamadas por persona, personas por día y, si corresponde, llamadas totales y jornadas-persona del periodo.",
+      "evidencia": "Tabla o cuenta con redondeo hacia arriba del número de personas.",
+      "bloqueo_probable": "B45"
+    },
+    "P5-INT": {
+      "decision": "Interpretar el resultado como una propuesta de dotación y decidir cómo redondear (no se puede contratar media persona) y cómo repartir contactos.",
+      "evidencia": "Frase con el número de personas y el reparto de contactos por persona.",
+      "bloqueo_probable": "B56"
+    },
+    "P6-VAL": {
+      "decision": "Probar la estimación con una llamada simulada cronometrada y revisar si el total de llamadas cabe en la jornada; ver cómo cambia el resultado con otros tiempos.",
+      "evidencia": "Comparación entre el tiempo estimado y el medido; segundo cálculo con otro valor.",
+      "bloqueo_probable": "B67"
+    },
+    "P7-EXP": {
+      "decision": "Presentar a la jefa un plan con el número de personas, los supuestos y un rango según el tiempo por llamada.",
+      "evidencia": "Informe breve con tabla de escenarios y recomendación.",
+      "bloqueo_probable": null
+    }
+  },
+  "task_space": {
+    "required_assumptions": [
+      "Cada contacto recibe una llamada de control cada día.",
+      "El tiempo promedio por llamada se estima (por ejemplo entre cinco y quince minutos).",
+      "La jornada tiene un número de horas efectivas para llamar, menor que el horario total.",
+      "El periodo de vigilancia lo elige el grupo (por ejemplo catorce días, apoyándose en el dato de la noticia).",
+      "Todos los contactos tienen teléfono y los reintentos agregan una parte pequeña de trabajo."
+    ],
+    "reference_solution": {
+      "steps": "1) Elegir tiempo por llamada, por ejemplo diez minutos. 2) Elegir horas efectivas de llamadas por jornada, por ejemplo seis. 3) Llamadas por persona al día: seis por hora por seis horas, treinta y seis. 4) Personas necesarias: 367 dividido por 36, cerca de 10,2, se redondea hacia arriba a 11. 5) Llamadas totales en 14 días: 367 por 14, es decir 5.138; jornadas-persona: 11 por 14, es decir 154. 6) Repetir con tiempos distintos y con reintentos. 7) Extensiones: ¿qué pasa si aparecen más contactos cada día? ¿Y si algunos dejan de ser vigilados tras el periodo? ¿Y en otra ciudad?",
+      "result": "Con diez minutos por llamada y seis horas efectivas de llamadas, se necesitan 11 personas por día (cerca de 5.138 llamadas en catorce días).",
+      "acceptable_range": "Entre 6 personas (llamadas de cinco minutos) y 16 personas (llamadas de quince minutos); con reintentos pueden subir una o dos personas. Cualquier valor es válido si sus supuestos están explícitos y la cuenta es coherente."
+    },
+    "routes": [
+      {
+        "id": "R1",
+        "nombre": "Llamadas por persona y división",
+        "nivel": "P",
+        "modelo": "Contactos divididos por llamadas que hace una persona en una jornada, con redondeo hacia arriba.",
+        "resultado": "11 personas con diez minutos por llamada y seis horas efectivas."
+      },
+      {
+        "id": "R2",
+        "nombre": "Ensayo y error con tabla",
+        "nivel": "P",
+        "modelo": "Tabla que suma personas hasta cubrir los contactos, usando las llamadas por persona al día.",
+        "resultado": "Con diez personas cubren 360 llamadas y no alcanza; con once cubren 396 y sí alcanza."
+      },
+      {
+        "id": "R3",
+        "nombre": "Tres escenarios de tiempo por llamada",
+        "nivel": "P",
+        "modelo": "Repetir el cálculo con llamadas cortas, medianas y largas para dar un rango.",
+        "resultado": "Cerca de 6, 11 y 16 personas respectivamente (cinco, diez y quince minutos)."
+      },
+      {
+        "id": "R4",
+        "nombre": "Fórmula con reintentos",
+        "nivel": "S1",
+        "modelo": "N igual al redondeo hacia arriba de contactos por tiempo por llamada dividido entre minutos de jornada, con un porcentaje de reintentos y análisis de sensibilidad.",
+        "resultado": "Con veinte por ciento de reintentos, cerca de 13 personas para diez minutos por llamada."
+      }
+    ],
+    "modelo_inadecuado": {
+      "id": "RX: dividir los 367 contactos entre los 14 días para saber cuántos contactos llamar cada día, y calcular el equipo con ese número (cerca de 26 llamadas diarias).",
+      "por_que_falla": "Reparte los contactos entre los días como si cada uno se llamara una sola vez, pero el seguimiento exige llamar a todos los contactos cada día; subestima enormemente las llamadas diarias y deja a la mayoría sin control."
+    },
+    "validation_evidence": "El grupo realiza una llamada simulada entre compañeros y la cronometra (medición independiente del modelo), y compara el tiempo real con el tiempo por llamada que había supuesto; además comprueba que las llamadas diarias de su plan caben en la jornada de cada persona. Si el tiempo medido difiere, recalcula y discute el cambio.",
+    "agent_visibility": {
+      "students": [
+        "enunciado_es",
+        "foto_descripcion",
+        "recursos_a_solicitud"
+      ],
+      "coder": [
+        "enunciado_es",
+        "task_space"
+      ],
+      "guide": [
+        "all"
+      ]
+    }
+  },
+  "rubrica_rub01": {
+    "total": 24,
+    "por_criterio": {
+      "genuino": 2,
+      "abierta": 2,
+      "decisiones": 2,
+      "realismo": 2,
+      "autenticidad": 2,
+      "contexto": 2,
+      "ciclo": 2,
+      "validacion": 2,
+      "nivel": 2,
+      "autodiferenciacion": 2,
+      "fecundidad": 2,
+      "recursos": 2
+    }
+  },
+  "rubrica_rub02": {
+    "P": null,
+    "S": null,
+    "U": null
+  },
+  "modelo_y_prompt": {
+    "diseñador": "claude-sonnet-5-5",
+    "version_prompt": "1.1",
+    "version_rubrica": "4.0"
+  }
+}
