@@ -1,0 +1,234 @@
+{
+  "tarea_id": "2026-12-equipo-seguimiento-contactos",
+  "diseno": "diseno_otm",
+  "corridas": 6,
+  "modelo": "claude-sonnet-5-5",
+  "costo_usd": 0.7118,
+  "por_corrida": [
+    {
+      "id": "N1_VV_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N1",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P1-MRS",
+        "P2-RM",
+        "P4-WM",
+        "P5-INT",
+        "P2-RM",
+        "P6-VAL",
+        "P2-RM",
+        "P4-WM",
+        "P6-VAL",
+        "P5-INT",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "20 llamadas por persona al día",
+        "quien no contesta requiere una llamada extra",
+        "cada contacto se llama todos los días",
+        "vigilancia de 14 días seguidos",
+        "40 personas no contestan por día",
+        "redondear hacia arriba: no hay media persona",
+        "personas de reserva para reintentos"
+      ],
+      "modelo": "proporcional (división)",
+      "respuesta_final": "21 personas: 19 con una lista fija de unos 20 nombres y 2 de reserva para volver a llamar a quienes no contestan, llamando todos los días durante 14 días seguidos. Suponen 20 llamadas por persona al día y 40 contactos por día que no contestan (407 ÷ 20 = 20,35, se sube a 21); piden ambos datos a la jefa y recalculan si cambian.",
+      "validacion": true,
+      "archivo": "N1_VV_r1.json",
+      "costo_usd": 0.140892
+    },
+    {
+      "id": "N1_AA_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N1",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P1-MRS",
+        "P2-RM",
+        "P4-WM",
+        "P5-INT",
+        "P4-WM",
+        "P2-RM",
+        "P4-WM",
+        "P2-RM",
+        "P6-VAL",
+        "P4-WM",
+        "P7-EXP",
+        "P6-VAL"
+      ],
+      "bloqueos": [
+        {
+          "transicion": "B12",
+          "turnos": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "resolucion": "peer"
+        }
+      ],
+      "supuestos": [
+        "se llama a cada contacto todos los días",
+        "20 llamadas por persona al día",
+        "14 días de vigilancia",
+        "reparto equitativo de llamadas entre las personas"
+      ],
+      "modelo": "división con redondeo",
+      "respuesta_final": "Suponiendo 20 llamadas por persona al día y 14 días de vigilancia (a confirmar con la jefa), hacen falta 19 personas: 6 hacen 20 llamadas y 13 hacen 19, cubriendo los 367 contactos cada día.",
+      "validacion": false,
+      "archivo": "N1_AA_r1.json",
+      "costo_usd": 0.128028
+    },
+    {
+      "id": "N2_VV_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N2",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P1-MRS",
+        "P2-RM",
+        "P4-WM",
+        "P6-VAL",
+        "P2-RM",
+        "P7-EXP",
+        "P5-INT",
+        "P4-WM",
+        "P7-EXP",
+        "P6-VAL"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "30 llamadas por persona al día",
+        "llamadas cortas de unos 5 minutos",
+        "vigilancia de 14 días salvo que la jefa indique otra cosa",
+        "listas fijas: cada persona llama a los mismos contactos todos los días",
+        "una persona extra de reemplazo",
+        "el dato de los 14 días sin viajar no se usa"
+      ],
+      "modelo": "división con redondeo",
+      "respuesta_final": "14 personas: de la 1 a la 12 con 30 contactos fijos cada una, la 13 con los 7 restantes y espacio para 23 contactos nuevos, y la 14 como reemplazo si alguien falta (367 ÷ 30 = 12,23, redondeado a 13, más 1). Supuestos: 30 llamadas por persona al día y 14 días de vigilancia salvo indicación de la jefa; el dato de los que no viajaron no se usa.",
+      "validacion": true,
+      "archivo": "N2_VV_r1.json",
+      "costo_usd": 0.142056
+    },
+    {
+      "id": "N3_AA_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N3",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P1-MRS",
+        "P2-RM",
+        "P4-WM",
+        "P6-VAL",
+        "P2-RM",
+        "P5-INT",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "llamada diaria a cada contacto",
+        "5 minutos por llamada",
+        "4 horas de llamadas por persona al día",
+        "14 días de seguimiento (supuesto propio)",
+        "1 persona de reemplazo por ausencias o nuevos contactos"
+      ],
+      "modelo": "proporcional",
+      "respuesta_final": "Suponiendo llamadas de 5 minutos, 4 horas de llamadas por persona y 14 días de seguimiento: 367 × 5 = 1.835 min ≈ 30,6 h diarias; 30,6 ÷ 4 ≈ 7,6 → 8 personas (7 llaman a 46 contactos y 1 a 45), más 1 de reemplazo: 9 personas en total.",
+      "validacion": true,
+      "archivo": "N3_AA_r1.json",
+      "costo_usd": 0.086616
+    },
+    {
+      "id": "N4_VV_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N4",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P1-MRS",
+        "P2-RM",
+        "P4-WM",
+        "P5-INT",
+        "P2-RM",
+        "P4-WM",
+        "P7-EXP",
+        "P6-VAL",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "llamar a los 367 contactos todos los días",
+        "5 minutos por llamada",
+        "6 horas de llamadas por persona al día",
+        "el sobrante de llamadas se usa para reintentos",
+        "vigilancia de 14 días seguidos (a confirmar con la jefa)",
+        "cada persona llama siempre a los mismos contactos",
+        "si llegan contactos nuevos se suma otra persona"
+      ],
+      "modelo": "proporcional (división)",
+      "respuesta_final": "Proponemos 6 personas, cada una con unos 61 o 62 contactos fijos, suponiendo 5 min por llamada y 6 horas al día, con casi 1 hora para reintentos. Los 14 días no los usamos, le preguntamos a la jefa cuánto dura la vigilancia, y si llegan más contactos sumamos otra persona.",
+      "validacion": true,
+      "archivo": "N4_VV_r1.json",
+      "costo_usd": 0.092636
+    },
+    {
+      "id": "N4_AA_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N4",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P2-RM",
+        "P4-WM",
+        "P2-RM",
+        "P6-VAL",
+        "P4-WM",
+        "P6-VAL",
+        "P2-RM",
+        "P6-VAL",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "llamar a cada contacto todos los días",
+        "5 minutos por llamada",
+        "4 horas diarias de llamadas por persona",
+        "20% de contactos requiere reintento (dos llamadas)",
+        "14 días de seguimiento provisional, a confirmar con la jefa",
+        "lista fija de contactos por persona",
+        "margen por nuevos contactos o ausencias"
+      ],
+      "modelo": "proporcional",
+      "respuesta_final": "10 personas, cada una con 4 horas de llamadas al día y una lista fija de unos 37 contactos. Suponen 5 minutos por llamada y que el 20% de los contactos necesita un reintento. El plan alcanza hasta 400 contactos; si se superan, se suma una persona. Preguntarán a la jefa cuántos días dura la vigilancia, porque los 14 días se refieren a los enfermos.",
+      "validacion": true,
+      "archivo": "N4_AA_r1.json",
+      "costo_usd": 0.121592
+    }
+  ],
+  "agregado": {
+    "pct_bloqueo_por_transicion": {
+      "B12": 0.17
+    },
+    "modelos_observados": {
+      "proporcional (división)": 2,
+      "división con redondeo": 2,
+      "proporcional": 2
+    },
+    "pct_validan": 0.83
+  },
+  "fecha": "2026-12-22T15:44:11Z"
+}
