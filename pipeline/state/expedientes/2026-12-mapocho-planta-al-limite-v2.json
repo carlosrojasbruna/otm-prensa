@@ -69,7 +69,7 @@
       ],
       "tiempo_estimado": "2 sesiones de 90 min",
       "estudiante": {
-        "enunciado_es": "El río Mapocho recibió descargas desde la minera Los Bronces, de Anglo American. La planta de la mina neutraliza aguas ácidas con cal y, según un reportaje de CIPER, trabajaba con una sola línea de cal cuando empezó el problema. La empresa dice que la planta procesó 2.200 m³/h de refino (la solución residual del proceso minero), mientras que en condición normal procesa 1.300 m³/h. La Superintendencia del Medio Ambiente (SMA) afirma que los caudales no superaron la capacidad de recirculación hacia el embalse, que cita como 880 L/s. Otras personas consultadas hablan de una sobrecarga del sistema. Ustedes asesoran a un equipo de periodistas que quiere explicar con números si la planta estuvo dentro de sus límites o los superó. ¿Qué conclusión pueden defender y qué tan segura es? Pueden pedir información adicional.",
+        "enunciado_es": "El río Mapocho recibió descargas desde la minera Los Bronces, de Anglo American. La planta de la mina neutraliza aguas ácidas con cal y, según un reportaje de CIPER, trabajaba con una sola línea de cal cuando empezó el problema. La empresa dice que la planta procesó 2.200 m³/h de refino (la solución ácida que circula por la planta), mientras que en condición normal procesa 1.300 m³/h. La Superintendencia del Medio Ambiente (SMA) afirma que los caudales no superaron la capacidad de recirculación hacia el embalse, que cita como 880 L/s. Otras personas consultadas hablan de una sobrecarga del sistema. Ustedes asesoran a un equipo de periodistas que quiere explicar con números si la planta estuvo dentro de sus límites o los superó. ¿Qué conclusión pueden defender y qué tan segura es? Pueden pedir información adicional.",
         "foto_descripcion": "Ícono sencillo: corte lateral del río Mapocho con una tubería que sale de una planta y un medidor de caudal con dos agujas rotuladas normal y contingencia.",
         "recursos_a_solicitud": [
           {
@@ -155,9 +155,9 @@
           "Trabajar con una sola línea de cal pudo reducir la capacidad efectiva en una fracción desconocida, que el grupo puede explorar como parámetro."
         ],
         "reference_solution": {
-          "steps": "1) Convertir la capacidad: 880 L/s por 3.600 s/h = 3.168.000 L/h = 3.168 m³/h. 2) Comparar contingencia con normal: 2.200 dividido por 1.300 ≈ 1,69, es decir ≈ 69% más (diferencia de 900 m³/h). 3) Comparar con la capacidad usando solo el refino: 2.200 dividido por 3.168 ≈ 0,69, o sea ≈ 69% de uso y un margen de 968 m³/h (≈ 31%); en condición normal el uso era ≈ 41%. 4) Con solo el refino, la afirmación de la SMA sería coherente. 5) Explorar supuestos: con la información de que los deshielos aumentaron el agua contaminada, plantear un caudal adicional x de otras aguas; se supera la capacidad cuando 2.200 + x > 3.168, es decir x > 968 m³/h. Alternativamente, si la capacidad efectiva es una fracción f de 3.168, hay sobrecarga cuando f < 0,69. 6) Validar con el 22%: una sobrecarga de 22% sobre la capacidad implica un caudal circulante total ≈ 1,22 por 3.168 ≈ 3.865 m³/h, o sea ≈ 1.665 m³/h además del refino; o bien una capacidad efectiva ≈ 2.200 dividido por 1,22 ≈ 1.803 m³/h (≈ 57% de 3.168). 7) Concluir con la salvedad de qué agua y qué capacidad se cuentan.",
-          "result": "Con solo el refino, el caudal de la contingencia es ≈ 69% mayor que el normal y equivale a ≈ 69% de la capacidad de 3.168 m³/h: dentro de la capacidad. La sobrecarga mínima de 22% solo es compatible si circuló ≈ 1.665 m³/h adicionales al refino o si la capacidad efectiva era ≤ ≈ 1.803 m³/h. La conclusión defendible: lo que diga la SMA o el geólogo depende de qué agua y qué capacidad se estén contando.",
-          "acceptable_range": "Aumento respecto de lo normal: 65% a 70%. Uso de la capacidad con solo refino: 68% a 70%. Caudal adicional necesario para superar la capacidad: ≈ 950 a 1.000 m³/h. Caudal adicional compatible con el 22%: ≈ 1.600 a 1.700 m³/h. Se acepta cualquier conclusión que declare qué agua y capacidad compara y con qué supuestos, y que revise su modelo tras contrastar con el 22%."
+          "steps": "1) Convertir la capacidad: 880 L/s por 3.600 s/h = 3.168.000 L/h = 3.168 m³/h. 2) Comparar contingencia con normal: 2.200 dividido por 1.300 ≈ 1,69, es decir ≈ 69% más (diferencia de 900 m³/h). 3) Comparar con la capacidad usando solo el refino: 2.200 dividido por 3.168 ≈ 0,69, o sea ≈ 69% de uso y un margen de 968 m³/h (≈ 31%); en condición normal el uso era ≈ 41%. 4) Con solo el refino, la afirmación de la SMA sería coherente. 5) Explorar supuestos: con la información de que los deshielos aumentaron el agua contaminada, plantear un caudal adicional x de otras aguas; se supera la capacidad cuando 2.200 + x > 3.168, es decir x > 968 m³/h. Alternativamente, si la capacidad efectiva es una fracción f de 3.168, hay sobrecarga cuando f < 0,69. 6) Validar con el 22%, que la nota expresa como porcentaje del agua circulante y admite más de una lectura. Si se lee como exceso sobre la capacidad: caudal total ≈ 1,22 por 3.168 ≈ 3.865 m³/h, o sea ≈ 1.665 m³/h además del refino, o una capacidad efectiva ≈ 2.200 dividido por 1,22 ≈ 1.803 m³/h (≈ 57% de 3.168). Si se lee como la fracción del agua circulante que excede la capacidad: caudal total ≈ 3.168 dividido por 0,78 ≈ 4.062 m³/h, o sea ≈ 1.862 m³/h además del refino, o una capacidad efectiva ≈ 0,78 por 2.200 ≈ 1.716 m³/h. 7) Concluir con la salvedad de qué agua y qué capacidad se cuentan.",
+          "result": "Con solo el refino, el caudal de la contingencia es ≈ 69% mayor que el normal y equivale a ≈ 69% de la capacidad de 3.168 m³/h: dentro de la capacidad. Según cómo se lea el porcentaje, la sobrecarga mínima de 22% requiere entre ≈ 1.665 y ≈ 1.862 m³/h adicionales al refino, o una capacidad efectiva de a lo más ≈ 1.716 a 1.803 m³/h. La conclusión defendible: lo que diga la SMA o el geólogo depende de qué agua y qué capacidad se estén contando.",
+          "acceptable_range": "Aumento respecto de lo normal: 65% a 70%. Uso de la capacidad con solo refino: 68% a 70%. Caudal adicional necesario para superar la capacidad: ≈ 950 a 1.000 m³/h. Caudal adicional compatible con el 22%: ≈ 1.600 a 1.900 m³/h, según la lectura del porcentaje. Se acepta cualquier conclusión que declare qué agua y capacidad compara y con qué supuestos, y que revise su modelo tras contrastar con el 22%."
         },
         "routes": [
           {
@@ -355,7 +355,7 @@
           "nivel": {
             "puntaje": 2,
             "justificacion": "El enunciado explica los términos técnicos y el tema es pertinente para estudiantes chilenos. La matemática requerida (tasas, conversión L/s a m³/h, porcentajes) está en las herramientas de S1.",
-            "cita": "La empresa dice que la planta procesó 2.200 m³/h de refino (la solución residual del proceso minero)"
+            "cita": "La empresa dice que la planta procesó 2.200 m³/h de refino (la solución ácida que circula por la planta)"
           },
           "autodiferenciacion": {
             "puntaje": 2,
@@ -675,7 +675,7 @@
         "puntaje_rub01": 23,
         "version": 2,
         "fecha": "2026-12-22",
-        "cambios": "",
+        "cambios": "rev. de la guía: correcciones de la revisión humana 2 (Carlos Rojas Bruna): definición de refino según la nota, las dos lecturas del 22 %, E2 y E4 según sus trazas.",
         "sub_tramo": "S1"
       },
       "meta": {
@@ -732,8 +732,8 @@
           "id": "RX",
           "por_que_falla": "Dividir 2.200 por 880 sin convertir unidades y concluir que el caudal fue 2,5 veces la capacidad. Mezcla m³/h con L/s: 880 L/s equivalen a 3.168 m³/h y la razón real con solo refino es ≈ 0,69."
         },
-        "solucion_referencia": "1) Convertir la capacidad: 880 L/s por 3.600 s/h = 3.168.000 L/h = 3.168 m³/h. 2) Comparar contingencia con normal: 2.200 dividido por 1.300 ≈ 1,69, es decir ≈ 69% más (diferencia de 900 m³/h). 3) Comparar con la capacidad usando solo el refino: 2.200 dividido por 3.168 ≈ 0,69, o sea ≈ 69% de uso y un margen de 968 m³/h (≈ 31%); en condición normal el uso era ≈ 41%. 4) Con solo el refino, la afirmación de la SMA sería coherente. 5) Explorar supuestos: con la información de que los deshielos aumentaron el agua contaminada, plantear un caudal adicional x de otras aguas; se supera la capacidad cuando 2.200 + x > 3.168, es decir x > 968 m³/h. Alternativamente, si la capacidad efectiva es una fracción f de 3.168, hay sobrecarga cuando f < 0,69. 6) Validar con el 22%: una sobrecarga de 22% sobre la capacidad implica un caudal circulante total ≈ 1,22 por 3.168 ≈ 3.865 m³/h, o sea ≈ 1.665 m³/h además del refino; o bien una capacidad efectiva ≈ 2.200 dividido por 1,22 ≈ 1.803 m³/h (≈ 57% de 3.168). 7) Concluir con la salvedad de qué agua y qué capacidad se cuentan. Resultado: Con solo el refino, el caudal de la contingencia es ≈ 69% mayor que el normal y equivale a ≈ 69% de la capacidad de 3.168 m³/h: dentro de la capacidad. La sobrecarga mínima de 22% solo es compatible si circuló ≈ 1.665 m³/h adicionales al refino o si la capacidad efectiva era ≤ ≈ 1.803 m³/h. La conclusión defendible: lo que diga la SMA o el geólogo depende de qué agua y qué capacidad se estén contando.",
-        "rango_aceptable": "Aumento respecto de lo normal: 65% a 70%. Uso de la capacidad con solo refino: 68% a 70%. Caudal adicional necesario para superar la capacidad: ≈ 950 a 1.000 m³/h. Caudal adicional compatible con el 22%: ≈ 1.600 a 1.700 m³/h. Se acepta cualquier conclusión que declare qué agua y capacidad compara y con qué supuestos, y que revise su modelo tras contrastar con el 22%.",
+        "solucion_referencia": "1) Convertir la capacidad: 880 L/s por 3.600 s/h = 3.168.000 L/h = 3.168 m³/h. 2) Comparar contingencia con normal: 2.200 dividido por 1.300 ≈ 1,69, es decir ≈ 69% más (diferencia de 900 m³/h). 3) Comparar con la capacidad usando solo el refino: 2.200 dividido por 3.168 ≈ 0,69, o sea ≈ 69% de uso y un margen de 968 m³/h (≈ 31%); en condición normal el uso era ≈ 41%. 4) Con solo el refino, la afirmación de la SMA sería coherente. 5) Explorar supuestos: con la información de que los deshielos aumentaron el agua contaminada, plantear un caudal adicional x de otras aguas; se supera la capacidad cuando 2.200 + x > 3.168, es decir x > 968 m³/h. Alternativamente, si la capacidad efectiva es una fracción f de 3.168, hay sobrecarga cuando f < 0,69. 6) Validar con el 22%, que la nota expresa como porcentaje del agua circulante y admite más de una lectura. Si se lee como exceso sobre la capacidad: caudal total ≈ 1,22 por 3.168 ≈ 3.865 m³/h, o sea ≈ 1.665 m³/h además del refino, o una capacidad efectiva ≈ 2.200 dividido por 1,22 ≈ 1.803 m³/h (≈ 57% de 3.168). Si se lee como la fracción del agua circulante que excede la capacidad: caudal total ≈ 3.168 dividido por 0,78 ≈ 4.062 m³/h, o sea ≈ 1.862 m³/h además del refino, o una capacidad efectiva ≈ 0,78 por 2.200 ≈ 1.716 m³/h. 7) Concluir con la salvedad de qué agua y qué capacidad se cuentan. Resultado: Con solo el refino, el caudal de la contingencia es ≈ 69% mayor que el normal y equivale a ≈ 69% de la capacidad de 3.168 m³/h: dentro de la capacidad. Según cómo se lea el porcentaje, la sobrecarga mínima de 22% requiere entre ≈ 1.665 y ≈ 1.862 m³/h adicionales al refino, o una capacidad efectiva de a lo más ≈ 1.716 a 1.803 m³/h. La conclusión defendible: lo que diga la SMA o el geólogo depende de qué agua y qué capacidad se estén contando.",
+        "rango_aceptable": "Aumento respecto de lo normal: 65% a 70%. Uso de la capacidad con solo refino: 68% a 70%. Caudal adicional necesario para superar la capacidad: ≈ 950 a 1.000 m³/h. Caudal adicional compatible con el 22%: ≈ 1.600 a 1.900 m³/h, según la lectura del porcentaje. Se acepta cualquier conclusión que declare qué agua y capacidad compara y con qué supuestos, y que revise su modelo tras contrastar con el 22%.",
         "barreras_por_fase": [
           {
             "fase": "P1-MRS",
@@ -879,7 +879,7 @@
               "como_se_destrabo": "Resolución entre pares (peer). En los turnos 1 y 2 el grupo duda de si puede comparar L/s con m³/h, y Fran no recuerda cómo tratar la hora. En el turno 3 Cami imagina baldes de mil litros que salen en una hora y propone dividir por los segundos de la hora. Con esa imagen el grupo plantea la conversión y avanza a calcular."
             }
           ],
-          "que_aprende": "El grupo detecta a tiempo el riesgo del modelo inadecuado RX, que es comparar cifras en unidades distintas. Lo resuelve con una imagen concreta y no con una regla recordada. Además modela el reparto del refino entre embalse y río como una proporción desconocida. Comparado con E1, el curso ve que el mismo dato puede llevarse a L/s o a m³/h. También ve que el supuesto de la llave en T convierte la pregunta en un dato que hay que pedir.",
+          "que_aprende": "El grupo detecta a tiempo el riesgo del modelo inadecuado RX, que es comparar cifras en unidades distintas. Lo resuelve con una imagen concreta y no con una regla recordada. Además deja anotado como supuesto que el refino se reparte entre embalse y río en una proporción desconocida, aunque su modelo se queda en la conversión de unidades. Comparado con E1, el curso ve que el mismo dato puede llevarse a L/s o a m³/h. También ve que ese supuesto convierte la pregunta en un dato que hay que pedir.",
           "extracto_dialogo": [
             {
               "hablante": "Cami",
@@ -934,7 +934,7 @@
         },
         {
           "id": "E4",
-          "nombre": "flujos separados sin fase de validación",
+          "nombre": "flujos separados y validación por las fuentes",
           "corridas": [
             "N4_VV_r1"
           ],
@@ -949,11 +949,12 @@
           "supuestos": [
             "2.200 m³/h es el caudal que entra a la planta",
             "880 L/s es la capacidad de devolución al embalse, un flujo distinto del procesado",
-            "parte del caudal podría ir al río y no al embalse"
+            "parte del caudal podría ir al río y no al embalse",
+            "los datos de la empresa y la SMA son confiables solo en forma parcial"
           ],
           "modelo": "razones proporcionales",
           "bloqueos": [],
-          "que_aprende": "El grupo matematiza antes de simplificar y separa con un dibujo el caudal que entra a la planta del que vuelve al embalse. Su ruta registrada no pasa por P6-VAL. La seguridad de la conclusión la apoya en la confiabilidad de las fuentes y no en contrastar su modelo con otro dato. Comparado con E1 y E3, el curso discute qué significa validar en esta tarea: revisar el modelo frente a una evidencia externa, no solo calificar a quien entrega los datos.",
+          "que_aprende": "El grupo matematiza antes de simplificar y separa con un dibujo el caudal que entra a la planta del que vuelve al embalse. Su ruta registrada no tiene una fase P6-VAL, aunque la corrida quedó marcada como validada: la seguridad de la conclusión la apoya en que los datos de la empresa y la SMA son confiables solo en parte, y no en contrastar su modelo con otro dato. Comparado con E1 y E3, el curso discute qué significa validar en esta tarea: revisar el modelo frente a una evidencia externa, no solo calificar a quien entrega los datos.",
           "extracto_dialogo": [
             {
               "hablante": "Fran",
@@ -1022,7 +1023,7 @@
           "Primero E2 (bloqueo al matematizar): anticipa el riesgo de comparar litros por segundo con metros cúbicos por hora y muestra cómo se destrabó con una imagen concreta. El docente monitorea qué grupos pasaron por esa traba y no parte de su propia ruta.",
           "Segundo E1 (capacidad convertida a m³/h): permite seleccionar una solución cercana a la ruta R1 y mostrar el refino como razón de la capacidad. Luego contrasta con E2, que llevó el mismo dato a otra unidad, para conectar la elección de unidad común con la razón que queda a la vista.",
           "Tercero E3 (calcular primero y suspender la conclusión): secuencia un grupo que dejó explícito el supuesto de que solo cuenta el refino, pero que concluyó que no se puede afirmar nada. Sirve para discutir que declarar el supuesto no basta, hay que explorarlo.",
-          "Cuarto E4 (flujos separados sin fase de validación): cierra con un grupo que separó con un dibujo lo que entra a la planta de lo que vuelve al embalse, pero apoyó su seguridad en la confiabilidad de las fuentes. Conecta con el contraste con la evidencia independiente y con la pregunta de qué significa validar aquí."
+          "Cuarto E4 (flujos separados y validación por las fuentes): cierra con un grupo que separó con un dibujo lo que entra a la planta de lo que vuelve al embalse, pero apoyó su seguridad en la confiabilidad de las fuentes. Conecta con el contraste con la evidencia independiente y con la pregunta de qué significa validar aquí."
         ],
         "preguntas": [
           "¿Qué agua está contando cada grupo: solo el refino o también otras aguas que circularon, por ejemplo por deshielo? ¿Dónde quedó escrito ese supuesto?",
@@ -1032,7 +1033,7 @@
           "¿Qué significa validar en esta tarea? ¿Es lo mismo confiar en la fuente que contrastar el modelo con un dato independiente?",
           "¿Qué valores de agua adicional o de capacidad efectiva harían compatible la sobrecarga, y hasta dónde llega un modelo que supone el caudal alto constante?"
         ],
-        "contraste_validacion": "Pidan a cada grupo que escriba el resultado de su modelo con solo el refino: la afirmación de la SMA sería coherente, con alrededor de 69% de uso y sin sobrecarga. Después entreguen o pidan el recurso R4, la estimación del geólogo, que señala una sobrecarga mínima de 22% del agua circulante según el expediente de la SMA. Con ese dato independiente, el grupo compara su resultado con el 22% y comprueba que el modelo inicial no reproduce la sobrecarga. Eso obliga a revisar supuestos, ya sea un caudal adicional de otras aguas, con el recurso R2 sobre los deshielos como apoyo, o una capacidad efectiva reducida por trabajar con una sola línea de cal. Después buscan qué valores los vuelven compatibles con el 22%. Como referencia para el docente, el caudal adicional compatible está entre ≈ 1.600 y 1.700 m³/h, pero no se entrega antes de que los grupos lo calculen. Se cierra con una conclusión que diga qué agua y qué capacidad se cuentan, y que muestre que ningún escenario de los presentados había pedido este dato."
+        "contraste_validacion": "Pidan a cada grupo que escriba el resultado de su modelo con solo el refino: la afirmación de la SMA sería coherente, con alrededor de 69% de uso y sin sobrecarga. Después entreguen o pidan el recurso R4, la estimación del geólogo, que señala una sobrecarga mínima de 22% del agua circulante según el expediente de la SMA. Con ese dato independiente, el grupo compara su resultado con el 22% y comprueba que el modelo inicial no reproduce la sobrecarga. Eso obliga a revisar supuestos, ya sea un caudal adicional de otras aguas, con el recurso R2 sobre los deshielos como apoyo, o una capacidad efectiva reducida por trabajar con una sola línea de cal. Después buscan qué valores los vuelven compatibles con el 22%. Como referencia para el docente, el caudal adicional compatible está entre ≈ 1.600 y 1.900 m³/h, según cómo se lea el porcentaje, pero no se entrega antes de que los grupos lo calculen. Se cierra con una conclusión que diga qué agua y qué capacidad se cuentan, y que muestre que ningún escenario de los presentados había pedido este dato."
       },
       "variantes_y_continuidad": {
         "uso_variantes": "Variante hacia abajo (tramo P): úsala si el grupo es de primaria o si la conversión entre L/s y m³/h sería un obstáculo que impediría llegar a modelar. El enunciado entrega además la capacidad ya expresada por hora (3.168 m³/h, cifra de la noticia, párrafo 22) y la pregunta se centra en cuánto más que lo normal trabajó la planta y si el caudal de la contingencia supera esa capacidad. La validación se hace solo comparando con las cifras de la noticia y no se trata la sobrecarga del geólogo; por eso se pierde la revisión de supuestos de P6-VAL y la decisión de convertir unidades de P1-MRS y P4-WM. Variante hacia arriba (tramo S2): úsala con grupos que ya dominan la conversión y las razones, o con grupos que terminan antes y necesitan ampliar. Se pide además explorar qué caudal adicional o qué capacidad efectiva reducida haría compatible la afirmación de sobrecarga, con sensibilidad sobre un rango de supuestos y comparando al menos dos interpretaciones del porcentaje de sobrecarga. Ninguna de las dos variantes es null. La versión base está pensada para el tramo S1; con la variante hacia arriba se deben reservar los tiempos de la sesión 2 para el análisis de sensibilidad.",
@@ -1219,6 +1220,19 @@
       "ruta": "tareas/2026-12/mapocho-planta-al-limite/",
       "rama": "tareas/semana-2026-W52"
     },
-    "pendiente": "revision_humana_2"
+    "pendiente": "revision_humana_2",
+    "correccion_manual_guia": {
+      "revisor": "Carlos Rojas Bruna",
+      "fecha": "2026-12-22T16:37:33Z",
+      "etapa": "revision_humana_2",
+      "version_guia": 3,
+      "cambios": [
+        "Enunciado: «refino (la solución residual del proceso minero)» pasa a «refino (la solución ácida que circula por la planta)», como lo describe la nota (párrafo 19); la definición anterior no venía de las fuentes. Mismo cambio en todas sus apariciones. Las cifras no cambian.",
+        "Solución de referencia (task_space y guía), paso 6, resultado y rango aceptable: el 22 % se presenta con sus dos lecturas (exceso sobre la capacidad, ≈ 1.665 m³/h adicionales o capacidad efectiva ≈ 1.803 m³/h; fracción del agua circulante que excede la capacidad, ≈ 1.862 m³/h o ≈ 1.716 m³/h) y deja de ser «la única compatibilidad posible». Rango del caudal adicional: ≈ 1.600 a 1.900 m³/h, también en la organización.",
+        "E2, qué aprende el curso: el reparto entre embalse y río queda como supuesto anotado (el modelo de N1_VV_r1 es una conversión de unidades) y se quita la «llave en T», que no está en la traza.",
+        "E4: nombre «flujos separados y validación por las fuentes»; qué aprende dice que la ruta no tiene P6-VAL aunque la corrida N4_VV_r1 quedó marcada como validada; se agrega a los supuestos el cuarto de la corrida (confiabilidad parcial de los datos)."
+      ],
+      "verificacion_codigo": "verificacion_codigo_correccion_guia.json"
+    }
   }
 }
