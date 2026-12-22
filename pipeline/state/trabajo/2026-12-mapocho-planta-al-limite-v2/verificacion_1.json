@@ -1,0 +1,117 @@
+{
+  "tarea_id": "2026-12-mapocho-planta-al-limite-v2",
+  "aprobado": true,
+  "estado_destino": "verificada",
+  "hallazgos": [
+    {
+      "invariante": "notebook",
+      "severidad": "advertencia",
+      "ubicacion": "guia.materiales.notebook",
+      "descripcion": "notebook escenarios.ipynb no encontrado: ",
+      "origen": "codigo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "tarea.estudiante.enunciado_es",
+      "descripcion": "refino (la solución residual del proceso minero) — Las fuentes no definen qué es el refino. La aclaración es conocimiento externo. Es menor y no altera cifras.",
+      "origen": "modelo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "task_space.reference_solution / guia.solucion_referencia (pasos 6 y resultado)",
+      "descripcion": "Una sobrecarga de 22% sobre la capacidad implica ≈3.865 m³/h; el 22% solo es compatible si circularon ≈1.665 m³/h adicionales o la capacidad efectiva era ≤≈1.803 m³/h — La fuente expresa el 22% como porcentaje del agua circulante, no de la capacidad de recirculación. Aplicarlo sobre 3.168 m³/h es un supuesto de modelación, pero el resultado lo presenta como la única compatibilidad posible. Los cálculos son correctos con ese supuesto.",
+      "origen": "modelo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "guia.escenarios[E2].que_aprende",
+      "descripcion": "Modela el reparto del refino entre embalse y río como una proporción desconocida; el supuesto de la llave en T convierte la pregunta en un dato que hay que pedir — La corrida N1_VV_r1 solo lista ese reparto como supuesto: su modelo es una conversión de unidades y no aparece ninguna llave en T. La redacción sobreinterpreta la traza.",
+      "origen": "modelo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "guia.escenarios[E4]",
+      "descripcion": "Flujos separados sin fase de validación — La ruta de N4_VV_r1 efectivamente no incluye P6-VAL, pero la traza marca validacion: true. Además, la lista de supuestos del escenario omite el cuarto supuesto de la corrida, sobre la confiabilidad parcial de los datos. La diferencia es de detalle.",
+      "origen": "modelo"
+    }
+  ],
+  "cifras_contrastadas": [
+    {
+      "indice": 0,
+      "que_es": "Caudal de refino que, según Anglo American, procesó la planta durante la contingencia",
+      "valor_tarea": "2.200 m³/h",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 20"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "2.200 m³/h",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 20 de la noticia; modelo: En el párrafo 20 la empresa da ese caudal de refino procesado durante la contingencia. Coinciden valor, unidad y significado."
+    },
+    {
+      "indice": 1,
+      "que_es": "Caudal de refino en condición normal, según Anglo American",
+      "valor_tarea": "1.300 m³/h",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 20"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "1.300 m³/h",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 20 de la noticia; modelo: En el párrafo 20 la empresa da ese caudal de refino para la condición normal. Coincide."
+    },
+    {
+      "indice": 2,
+      "que_es": "Capacidad de recirculación hacia el embalse Los Bronces que cita la SMA",
+      "valor_tarea": "880 L/s",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 22"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "880 L/s",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 22 de la noticia; modelo: En el párrafo 22 la SMA da esa capacidad de recirculación hacia el embalse. También la expresa como 3.168 m³/h, lo que es coherente con el valor."
+    },
+    {
+      "indice": 3,
+      "que_es": "Sobrecarga mínima del sistema que señala el geólogo consultado, según el expediente de la SMA",
+      "valor_tarea": "22%",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 28"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "22%",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 28 de la noticia; modelo: En el párrafo 28, Alam (identificado como geólogo en el resumen) atribuye al expediente de la SMA una sobrecarga mínima de ese porcentaje. Coincide."
+    }
+  ],
+  "notebook": {
+    "estado": "no_encontrado",
+    "ruta": "escenarios.ipynb",
+    "salida_resumen": ""
+  },
+  "meta": {
+    "agente": "verificador",
+    "version_prompt": "1.1",
+    "modelo": "claude-opus-5-5",
+    "request_id": "req_011CiH65Szy7rfpsgGttKcaZ",
+    "fecha": "2026-12-22T16:35:23+00:00",
+    "costo_usd": 0.153264,
+    "modelo_llamado": true,
+    "texto_noticia_recibido": true,
+    "uso": {
+      "input_tokens": 17836,
+      "output_tokens": 3516,
+      "cache_creation_input_tokens": 2320,
+      "cache_read_input_tokens": 0
+    }
+  }
+}

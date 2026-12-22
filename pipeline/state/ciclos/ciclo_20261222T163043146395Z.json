@@ -1,0 +1,137 @@
+{
+  "ciclo_id": "ciclo_20261222T163043146395Z",
+  "inicio": "2026-12-22T16:30:43Z",
+  "fin": "2026-12-22T16:35:24Z",
+  "semana": "2026-W52",
+  "parametros": {
+    "tope_semanal_usd": 35.0,
+    "fraccion_detencion": 0.9,
+    "presupuesto_ciclo_usd": null,
+    "limite_usd": 31.5,
+    "gasto_semana_previo_usd": 5.939154,
+    "corridas_evaluador": 3,
+    "rango_inestable": 4,
+    "corridas_simulador": 6,
+    "ids": [
+      "2026-12-mapocho-planta-al-limite-v2"
+    ],
+    "revisor": "Carlos Rojas Bruna",
+    "aceptar_hallazgos": false
+  },
+  "detenido_por_tope": false,
+  "eventos": [
+    {
+      "fecha": "2026-12-22T16:30:47Z",
+      "tipo": "preverificacion",
+      "tarea_id": "2026-12-mapocho-planta-al-limite-v2",
+      "aprobado": true,
+      "criticos": 0,
+      "pendientes": 0,
+      "localizadores_corregidos": 0
+    },
+    {
+      "fecha": "2026-12-22T16:30:47Z",
+      "tipo": "transicion",
+      "tarea_id": "2026-12-mapocho-planta-al-limite-v2",
+      "de": "evaluada",
+      "a": "revisada"
+    },
+    {
+      "fecha": "2026-12-22T16:30:47Z",
+      "tipo": "preverificacion",
+      "tarea_id": "2026-12-mapocho-planta-al-limite-v2",
+      "aprobado": true,
+      "criticos": 0,
+      "pendientes": 0,
+      "localizadores_corregidos": 0
+    },
+    {
+      "fecha": "2026-12-22T16:32:34Z",
+      "tipo": "agente",
+      "agente": "simulador",
+      "tareas": [
+        "2026-12-mapocho-planta-al-limite-v2"
+      ],
+      "llamadas": 69,
+      "usd": 0.63893
+    },
+    {
+      "fecha": "2026-12-22T16:32:34Z",
+      "tipo": "transicion",
+      "tarea_id": "2026-12-mapocho-planta-al-limite-v2",
+      "de": "revisada",
+      "a": "simulada"
+    },
+    {
+      "fecha": "2026-12-22T16:34:47Z",
+      "tipo": "agente",
+      "agente": "redactor",
+      "tareas": [
+        "2026-12-mapocho-planta-al-limite-v2"
+      ],
+      "llamadas": 3,
+      "usd": 0.354951
+    },
+    {
+      "fecha": "2026-12-22T16:34:48Z",
+      "tipo": "transicion",
+      "tarea_id": "2026-12-mapocho-planta-al-limite-v2",
+      "de": "simulada",
+      "a": "con_guia"
+    },
+    {
+      "fecha": "2026-12-22T16:34:52Z",
+      "tipo": "agente",
+      "agente": "ilustrador",
+      "tareas": [
+        "2026-12-mapocho-planta-al-limite-v2"
+      ],
+      "llamadas": 1,
+      "usd": 0.010044
+    },
+    {
+      "fecha": "2026-12-22T16:35:23Z",
+      "tipo": "agente",
+      "agente": "verificador",
+      "tareas": [
+        "2026-12-mapocho-planta-al-limite-v2"
+      ],
+      "llamadas": 1,
+      "usd": 0.153264
+    },
+    {
+      "fecha": "2026-12-22T16:35:23Z",
+      "tipo": "transicion",
+      "tarea_id": "2026-12-mapocho-planta-al-limite-v2",
+      "de": "con_guia",
+      "a": "verificada"
+    },
+    {
+      "fecha": "2026-12-22T16:35:24Z",
+      "tipo": "bibliotecario_dry_run",
+      "tarea_id": "2026-12-mapocho-planta-al-limite-v2",
+      "ok": true,
+      "ruta": "tareas/2026-12/mapocho-planta-al-limite/",
+      "rama": "tareas/semana-2026-W52"
+    }
+  ],
+  "expedientes": {
+    "2026-12-mapocho-planta-al-limite-v2": "verificada"
+  },
+  "noticias": [],
+  "pendientes_humanos": [
+    {
+      "tarea_id": "2026-12-mapocho-planta-al-limite-v2",
+      "pendiente": "revision_humana_2",
+      "estado": "verificada"
+    }
+  ],
+  "errores": [],
+  "orden": "tramo_b",
+  "gasto": {
+    "ciclo_usd": 1.157189,
+    "semana_usd": 7.096343,
+    "limite_usd": 31.5,
+    "llamadas": 74
+  }
+}

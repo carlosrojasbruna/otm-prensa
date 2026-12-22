@@ -1,0 +1,198 @@
+{
+  "tarea_id": "2026-12-mapocho-planta-al-limite-v2",
+  "diseno": "diseno_otm",
+  "corridas": 6,
+  "modelo": "claude-sonnet-5-5",
+  "costo_usd": 0.6389,
+  "por_corrida": [
+    {
+      "id": "N1_VV_r1",
+      "perfil": {
+        "nivel_edad": "S1",
+        "nivel": "N1",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P1-MRS",
+        "P2-RM",
+        "P3-MM",
+        "P4-WM",
+        "P5-INT",
+        "P6-VAL",
+        "P7-EXP"
+      ],
+      "bloqueos": [
+        {
+          "transicion": "B23",
+          "turnos": [
+            1,
+            2
+          ],
+          "resolucion": "peer"
+        }
+      ],
+      "supuestos": [
+        "1 m³ = 1.000 L y 1 h = 3.600 s para convertir",
+        "El 880 L/s corresponde solo a la rama que vuelve al embalse, no a todo el caudal de la planta",
+        "El refino se reparte entre recirculación al embalse y descarga al río en proporción desconocida",
+        "Con una sola línea de cal la neutralización podría no alcanzar"
+      ],
+      "modelo": "conversión de unidades",
+      "respuesta_final": "Con los números que hay, 2.200 m³/h son unos 611 L/s, menos que los 880 L/s, así que por caudal total no se pasó del límite citado. Pero eso no prueba que todo estuviera bien: están poco seguros hasta saber cuánto refino se descargó al río y si la cal de una sola línea alcanzaba para neutralizar. Además, 611 L/s es casi el doble de lo normal (361 L/s), así que igual hubo más carga que de costumbre.",
+      "validacion": true,
+      "archivo": "N1_VV_r1.json",
+      "costo_usd": 0.126744
+    },
+    {
+      "id": "N1_AA_r1",
+      "perfil": {
+        "nivel_edad": "S1",
+        "nivel": "N1",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P2-RM",
+        "P3-MM",
+        "P4-WM",
+        "P6-VAL",
+        "P5-INT",
+        "P2-RM",
+        "P7-EXP",
+        "P6-VAL",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "880 L/s es solo la capacidad de recirculación al embalse, no el límite de la planta",
+        "se compara solo el caudal de 2.200 m³/h con los 880 L/s",
+        "no se sabe si 880 L/s y 2.200 m³/h se miden sobre el mismo flujo"
+      ],
+      "modelo": "conversión proporcional",
+      "respuesta_final": "2.200 m³/h son 611 L/s, menos que los 880 L/s de recirculación (lo normal, 1.300 m³/h, son 361 L/s; la contingencia fue ≈69% más que lo normal), pero no sabemos si superó la capacidad de la planta, así que la conclusión es poco segura. Piden la capacidad máxima con una línea de cal, si el caudal fue promedio o peak y cuánto duró.",
+      "validacion": true,
+      "archivo": "N1_AA_r1.json",
+      "costo_usd": 0.123512
+    },
+    {
+      "id": "N2_VV_r1",
+      "perfil": {
+        "nivel_edad": "S1",
+        "nivel": "N2",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P1-MRS",
+        "P4-WM",
+        "P5-INT",
+        "P6-VAL",
+        "P2-RM",
+        "P5-INT",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "1 m³ = 1.000 L y 1 h = 3.600 s",
+        "la capacidad de recirculación al embalse no es necesariamente la capacidad de procesamiento de la planta",
+        "importa si el caudal de 2.200 m³/h fue un peak o un promedio sostenido"
+      ],
+      "modelo": "proporcional (razones)",
+      "respuesta_final": "2.200 m³/h es el 69% de los 3.168 m³/h (880 L/s), así que no se prueba que superara ese límite, pero es 1,7 veces lo normal. Falta la capacidad de la línea de cal y si el 2.200 fue peak o promedio.",
+      "validacion": true,
+      "archivo": "N2_VV_r1.json",
+      "costo_usd": 0.096912
+    },
+    {
+      "id": "N3_AA_r1",
+      "perfil": {
+        "nivel_edad": "S1",
+        "nivel": "N3",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P4-WM",
+        "P5-INT",
+        "P4-WM",
+        "P2-RM",
+        "P7-EXP",
+        "P6-VAL"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "880 L/s es solo la capacidad de recirculación hacia el embalse, no el límite de la planta",
+        "No se sabe qué parte de los 2.200 m³/h se recirculó y qué parte se descargó",
+        "El dato de 880 L/s citado por la SMA podría no estar verificado"
+      ],
+      "modelo": "proporcional (razones)",
+      "respuesta_final": "Con estos datos no se puede concluir si la planta superó sus límites; solo es firme que el refino fue ~69% sobre lo normal (2.200 frente a 1.300 m³/h; 2.200 m³/h ≈ 611 L/s). El 880 L/s (3.168 m³/h) es solo la capacidad de recirculación citada por la SMA, no necesariamente verificada. Faltan la capacidad de diseño de la planta, la de cada línea de cal y el caudal descargado, por eso la seguridad es baja.",
+      "validacion": true,
+      "archivo": "N3_AA_r1.json",
+      "costo_usd": 0.090372
+    },
+    {
+      "id": "N4_VV_r1",
+      "perfil": {
+        "nivel_edad": "S1",
+        "nivel": "N4",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P3-MM",
+        "P2-RM",
+        "P4-WM",
+        "P5-INT",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "2.200 m³/h es el caudal que entra a la planta",
+        "880 L/s es la capacidad de devolución al embalse, un flujo distinto del procesado",
+        "parte del caudal podría ir al río y no al embalse",
+        "los datos de la empresa y la SMA son confiables solo en forma parcial"
+      ],
+      "modelo": "razones proporcionales",
+      "respuesta_final": "El caudal fue ~70% sobre lo normal (2.200 vs 1.300 m³/h) y, en L/s (~611), quedó bajo los 880 de recirculación; pero sin la capacidad de la cal ni cuánto fue al embalse, no se puede decir si estuvo dentro o fuera de sus límites. Seguridad media-baja, porque son datos de la empresa y la SMA.",
+      "validacion": true,
+      "archivo": "N4_VV_r1.json",
+      "costo_usd": 0.101228
+    },
+    {
+      "id": "N4_AA_r1",
+      "perfil": {
+        "nivel_edad": "S1",
+        "nivel": "N4",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P4-WM",
+        "P6-VAL",
+        "P4-WM",
+        "P5-INT",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "se compara solo el caudal de refino con la capacidad de recirculación",
+        "los 880 L/s son capacidad de recirculación al embalse, no capacidad de la planta de cal",
+        "la capacidad de la planta con una sola línea de cal es desconocida"
+      ],
+      "modelo": "proporcional (razones)",
+      "respuesta_final": "Con estos datos no se puede afirmar ni que la planta estuvo dentro ni que superó sus límites; confianza baja. El refino (2.200 m³/h ≈ 611 L/s) queda bajo los 880 L/s de recirculación, y procesó un 69% más que lo normal (1.300 m³/h ≈ 361 L/s) con una sola línea de cal, lo que es una alerta. Faltan la capacidad de diseño de la planta (con una y dos líneas de cal) y la fuente del 880.",
+      "validacion": true,
+      "archivo": "N4_AA_r1.json",
+      "costo_usd": 0.10012
+    }
+  ],
+  "agregado": {
+    "pct_bloqueo_por_transicion": {
+      "B23": 0.17
+    },
+    "modelos_observados": {
+      "conversión de unidades": 1,
+      "conversión proporcional": 1,
+      "proporcional (razones)": 3,
+      "razones proporcionales": 1
+    },
+    "pct_validan": 1.0
+  },
+  "fecha": "2026-12-22T16:32:34Z"
+}
