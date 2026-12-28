@@ -1,0 +1,109 @@
+{
+  "tarea_id": "2026-12-evacuar-alberdi-o-esperar",
+  "fecha": "2026-12-28T20:34:38Z",
+  "rub01": {
+    "version_rubrica": "4.0",
+    "criterios": {
+      "genuino": {
+        "puntaje": 2,
+        "justificacion": "Plantea una necesidad real de decisión para la autoridad local y no entrega ninguna regla, criterio ni modelo listo para aplicar.",
+        "cita": "¿Cómo decidirían, con la información que haya, si la evacuación de toda la ciudad se justifica"
+      },
+      "abierta": {
+        "puntaje": 2,
+        "justificacion": "La pregunta admite varios enfoques defendibles: reglas de umbral, costo esperado o evacuación por zonas. No prescribe procedimiento y no hay instrucciones posteriores que encaucen la ruta.",
+        "cita": "y en qué condiciones convendría evacuar solo una parte o esperar antes de decidir? Pueden pedir información adicional."
+      },
+      "decisiones": {
+        "puntaje": 2,
+        "justificacion": "Resolver exige suponer cómo evoluciona el río, estimar costos y probabilidades, decidir cómo valorar las vidas frente a los costos y seleccionar qué información solicitar.",
+        "cita": "nadie sabe con certeza cuánto más ni cuándo se detendrá. Las subidas diarias no son siempre iguales."
+      },
+      "realismo": {
+        "puntaje": 2,
+        "justificacion": "Es una situación real de gestión de emergencias, tomada de un hecho noticioso.",
+        "cita": "En Alberdi, una ciudad de 7.536 habitantes, el río marca 10,55 metros y las autoridades ordenaron una evacuación preventiva"
+      },
+      "autenticidad": {
+        "puntaje": 2,
+        "justificacion": "El tema y los datos de la noticia (la evacuación real de Alberdi, su población y el nivel del río) son el núcleo de la tarea. Los recursos R2 a R5 son supuestos de escenario construidos, pero no desplazan el componente auténtico central.",
+        "cita": "En Paraguay, las lluvias intensas y la crecida del río Paraguay ya dejan al menos 30 personas fallecidas."
+      },
+      "contexto": {
+        "puntaje": 2,
+        "justificacion": "La geografía, los costos sociales y la confianza de la población condicionan el modelo, en particular la evacuación parcial. El contexto también es indispensable para interpretar y juzgar la recomendación.",
+        "cita": "Las zonas altas no se inundarían con una crecida algo mayor, pero podrían quedar sin acceso si los caminos se anegan."
+      },
+      "ciclo": {
+        "puntaje": 2,
+        "justificacion": "Recomendar a la autoridad obliga a comprender la situación, simplificar la incertidumbre, construir un modelo de decisión, trabajarlo e interpretarlo como recomendación, y luego validarlo. El enunciado no deja hecha ninguna de estas fases.",
+        "cita": "Ustedes asesoran a la autoridad local."
+      },
+      "validacion": {
+        "puntaje": 2,
+        "justificacion": "R5 aporta evidencia independiente y posterior, no usada en la construcción del modelo, con la cual contrastar la decisión recomendada.",
+        "cita": "pasados algunos días se informa hasta qué nivel llegó finalmente el río en la ciudad, si alcanzó las viviendas de las zonas bajas"
+      },
+      "nivel": {
+        "puntaje": 2,
+        "justificacion": "El contexto es comprensible y significativo. La demanda (decisión bajo incertidumbre, probabilidad, costo esperado, optimización por zonas) corresponde a las herramientas del nivel U.",
+        "cita": "evacuar a la gente implica costos de traslado y albergue, y una evacuación que resulta innecesaria reduce la disposición a obedecer una orden futura"
+      },
+      "autodiferenciacion": {
+        "puntaje": 2,
+        "justificacion": "Se puede entrar con un razonamiento cualitativo de umbrales y escalar hasta modelos probabilísticos de la crecida, costos esperados con penalización por pérdida de confianza o análisis de sensibilidad.",
+        "cita": "en qué condiciones convendría evacuar solo una parte o esperar antes de decidir?"
+      },
+      "fecundidad": {
+        "puntaje": 2,
+        "justificacion": "Abre preguntas sobre decisiones repetidas, el valor de esperar información y la comparación entre modelos de evacuación total y parcial y sus límites.",
+        "cita": "una evacuación que resulta innecesaria reduce la disposición a obedecer una orden futura"
+      },
+      "recursos": {
+        "puntaje": 1,
+        "justificacion": "Los recursos no revelan el modelo, pero son solo cualitativos: no dan la serie de niveles, la cota a la que se inundan las zonas bajas ni la población por zona, y esos datos no son fáciles de obtener. Dudo entre 1 y 2 porque una respuesta paramétrica es posible sin cifras, y por eso asigno el menor.",
+        "cita": "el río ha subido de manera sostenida en los últimos días y los pronósticos no descartan que siga subiendo"
+      }
+    },
+    "total": 23,
+    "mejoras": [
+      {
+        "criterio": "recursos",
+        "mejora_minima": "Ampliar R2 y R3, a solicitud, con la serie diaria de niveles del río en Alberdi de las últimas semanas, la cota aproximada a la que se anegan las calles bajas y la fracción de habitantes en zona baja, o indicar la fuente pública de lecturas hidrométricas donde consultarlas."
+      }
+    ]
+  },
+  "reproducibilidad": {
+    "agentes": {
+      "disenador": {
+        "modelo": "claude-sonnet-5-5",
+        "version_modelo": "claude-sonnet-5-5",
+        "costo_usd": 0.188896,
+        "version_prompt": "1.1"
+      },
+      "evaluador": {
+        "modelo": "claude-opus-5-5",
+        "version_modelo": "claude-opus-5-5",
+        "costo_usd": 0.24663,
+        "version_prompt": "1.3"
+      },
+      "filtro": {
+        "modelo": "claude-haiku-5-5",
+        "version_modelo": "claude-haiku-5-5",
+        "costo_usd": 0.00037,
+        "version_prompt": "1.0"
+      }
+    },
+    "version_prompt": {
+      "disenador": "1.1",
+      "evaluador": "1.3",
+      "filtro": "1.0"
+    },
+    "version_rubrica": "4.0",
+    "version_MAR03": "1.0",
+    "version_MED01": "1.8",
+    "diseno_simulador": null,
+    "fecha": "2026-12-28T20:34:38Z",
+    "costo_usd": 0.435896
+  }
+}

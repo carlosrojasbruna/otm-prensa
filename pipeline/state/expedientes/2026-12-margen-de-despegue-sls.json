@@ -1,0 +1,521 @@
+{
+  "tarea_id": "2026-12-margen-de-despegue-sls",
+  "estado": "evaluada",
+  "iteraciones": 1,
+  "artefactos": {
+    "tarea": {
+      "id": "2026-12-margen-de-despegue-sls",
+      "titulo": "¿Qué tan holgado es el despegue del cohete lunar?",
+      "estado": "evaluada",
+      "version": 1,
+      "fecha": "2026-12-28",
+      "noticia": {
+        "noticia_id": "2026-12-28-cbsnews-moon-rocket-moved-to-launch-pad",
+        "medio": "CBS News",
+        "titulo": "Moon rocket moved to launch pad for fueling test",
+        "fecha": "2026-12-28",
+        "url": "https://www.cbsnews.com/news/nasa-moon-rocket-fueling-test/",
+        "resumen_propio": "La NASA trasladó al complejo de lanzamiento 39B del Centro Espacial Kennedy el núcleo del cohete SLS para una prueba de carga de combustible prevista para la próxima semana. El objetivo es comprobar que no haya fugas antes de la misión Artemis III, que volaría en órbita terrestre con cuatro astronautas, mientras el primer alunizaje se planea para 2028.",
+        "cifras_usadas": [
+          {
+            "valor": "3.4-million-pound",
+            "unidad": "libras",
+            "que_es": "peso del núcleo del cohete SLS",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 93"
+            }
+          },
+          {
+            "valor": "196,000",
+            "unidad": "galones",
+            "que_es": "cantidad de oxígeno líquido que se cargará en el núcleo",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 97"
+            }
+          },
+          {
+            "valor": "537,000",
+            "unidad": "libras",
+            "que_es": "cantidad de hidrógeno líquido que se cargará en el núcleo",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 97"
+            }
+          },
+          {
+            "valor": "9 million pounds",
+            "unidad": "libras de empuje",
+            "que_es": "empuje generado en el despegue del SLS",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 102"
+            }
+          }
+        ]
+      },
+      "nivel_principal": "S",
+      "variantes": {
+        "abajo": "S",
+        "arriba": "U"
+      },
+      "area": "ciencia_tecnologia",
+      "contenidos_matematicos": [
+        "razones",
+        "ecuaciones",
+        "movimiento con aceleración constante",
+        "análisis de sensibilidad",
+        "unidades"
+      ],
+      "tiempo_estimado": "2 sesiones de 90 min",
+      "estudiante": {
+        "enunciado_es": "Para la misión Artemis III, la NASA probará en tierra la carga de combustible del núcleo de su cohete lunar SLS, que pesa 3,4 millones de libras. En esa prueba cargarán 196.000 galones de oxígeno líquido y 537.000 libras de hidrógeno líquido. En el despegue, el cohete completo generará un empuje de 9 millones de libras. Ustedes asesoran a un canal de televisión que transmitirá el lanzamiento y quiere explicar a la audiencia qué tan holgado es ese despegue: ¿con qué margen se levantaría el cohete y cuánto se alejaría de la plataforma durante los primeros segundos? Justifiquen qué datos usan, qué suponen y qué dejan fuera. Pueden pedir información adicional.",
+        "foto_descripcion": "Ícono de un cohete blanco y naranja sobre una torre de lanzamiento, con flechas hacia arriba (empuje) y hacia abajo (peso).",
+        "recursos_a_solicitud": [
+          {
+            "id": "R2",
+            "que_es": "Tarjeta sobre las partes del cohete en el despegue",
+            "contenido": "Supuesto del escenario: en el despegue el cohete incluye, además del núcleo, propulsores laterales, una etapa superior y la cápsula con los astronautas. El peso de esas partes no se informa en la noticia.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P2-RM",
+            "fuente": "supuesto del escenario"
+          },
+          {
+            "id": "R3",
+            "que_es": "Tarjeta sobre empuje y peso durante el ascenso",
+            "contenido": "Supuesto del escenario: durante los primeros segundos el empuje se mantiene casi parejo y el cohete va quemando combustible, de modo que pierde peso muy gradualmente.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P2-RM",
+            "fuente": "supuesto del escenario"
+          },
+          {
+            "id": "R4",
+            "que_es": "Documento para contrastar el peso total del cohete al despegue",
+            "contenido": "Supuesto del escenario: una vez que el grupo entregue su estimación, el docente le muestra el peso total del cohete al despegue según la documentación pública de la NASA, un dato que no se usó para construir el modelo.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P6-VAL",
+            "fuente": "supuesto del escenario"
+          }
+        ]
+      },
+      "variantes_detalle": {
+        "abajo": {
+          "tramo": "S1",
+          "cambios": "El docente fija un peso aproximado para el conjunto completo en lugar de pedir al grupo estimarlo, y la pregunta se limita a cuántas veces es mayor el empuje que el peso y cuánto sobra, sin estudiar la distancia recorrida."
+        },
+        "arriba": {
+          "tramo": "U",
+          "cambios": "Se pide un modelo dinámico donde la masa disminuye al consumirse el combustible, se compara con el modelo de masa constante y se analiza la sensibilidad del resultado frente a los supuestos de empuje y de peso del conjunto."
+        }
+      },
+      "recursos_de_entrada": [
+        {
+          "id": "R1",
+          "que_es": "Resumen de los datos de entrada del despegue",
+          "contenido": "Peso del núcleo: 3,4 millones de libras. Carga en el núcleo: 196.000 galones de oxígeno líquido y 537.000 libras de hidrógeno líquido. Empuje del despegue: 9 millones de libras.",
+          "disponibilidad": "de_entrada",
+          "fase": "P1-MRS",
+          "fuente": "noticia, párrafo 93; noticia, párrafo 97; noticia, párrafo 102"
+        }
+      ],
+      "mapa_ciclo": {
+        "P1-MRS": {
+          "decision": "Entender qué mide el empuje y qué mide el peso, y qué parte del cohete representa el peso informado.",
+          "evidencia": "El grupo explica con sus palabras qué debe superar el empuje para que el cohete se levante y qué le falta saber.",
+          "bloqueo_probable": "B12"
+        },
+        "P2-RM": {
+          "decision": "Decidir qué datos usar: peso del núcleo, combustible, partes que faltan; cómo estimar el peso del conjunto y qué ignorar, por ejemplo el aire.",
+          "evidencia": "Lista de supuestos y de datos descartados, con solicitud de información adicional para las partes que faltan.",
+          "bloqueo_probable": "B23"
+        },
+        "P3-MM": {
+          "decision": "Plantear la razón empuje/peso, la fuerza neta y la aceleración, y la distancia recorrida en función del tiempo.",
+          "evidencia": "Ecuaciones o tabla con los escenarios de peso y la relación entre fuerza neta, aceleración y distancia.",
+          "bloqueo_probable": "B34"
+        },
+        "P4-WM": {
+          "decision": "Calcular el margen y la distancia para varios pesos posibles del conjunto.",
+          "evidencia": "Tabla de escenarios con cálculos y unidades coherentes.",
+          "bloqueo_probable": "B45"
+        },
+        "P5-INT": {
+          "decision": "Interpretar el resultado como margen de despegue y desplazamiento, y decidir qué decir a la audiencia.",
+          "evidencia": "Frase para la transmisión con rango de valores y condiciones.",
+          "bloqueo_probable": "B56"
+        },
+        "P6-VAL": {
+          "decision": "Comparar el peso supuesto con el peso total real del cohete al despegue y revisar si el resultado cambia el mensaje.",
+          "evidencia": "Cálculo repetido con el dato nuevo y comparación con los escenarios anteriores.",
+          "bloqueo_probable": "B67"
+        },
+        "P7-EXP": {
+          "decision": "Preparar un guion breve con un gráfico del margen en función del peso del conjunto.",
+          "evidencia": "Guion de pocas líneas con gráfico, supuestos y límites del modelo.",
+          "bloqueo_probable": null
+        }
+      },
+      "task_space": {
+        "required_assumptions": [
+          "El empuje informado se mantiene constante durante los primeros segundos.",
+          "El peso total del cohete al despegue es mayor que el del núcleo y debe estimarse o pedirse.",
+          "Se ignoran la resistencia del aire y la variación de la gravedad en los primeros segundos.",
+          "El movimiento es vertical con aceleración constante en un intervalo corto.",
+          "Empuje y peso se comparan en las mismas unidades de fuerza (libras)."
+        ],
+        "reference_solution": {
+          "steps": "1) Con solo el núcleo: razón empuje/peso = 9 / 3,4 ≈ 2,6, por lo que la fuerza neta sería 5,6 millones de libras. 2) Esto no basta: el conjunto incluye otras partes; el grupo pide información y supone un peso total W mayor, por ejemplo entre 4 y 6 millones de libras. 3) La aceleración inicial es (9 − W) / W veces la gravedad: con W = 4 es 1,25 veces; con W = 5, 0,8 veces; con W = 6, 0,5 veces la gravedad. 4) Distancia en t segundos con aceleración constante: d = ½·a·t²; con la gravedad cercana a 9,8 metros por segundo al cuadrado y t = 5 segundos, resultan unos 150 metros con W = 4, unos 100 metros con W = 5 y unos 60 metros con W = 6. 5) Los galones y las libras de combustible no se suman directamente: son un dato para decidir si el peso del núcleo ya incluye carga o para estudiar la pérdida de peso.",
+          "result": "El empuje supera el peso total con un margen que depende del peso del conjunto: con un peso total entre 4 y 6 millones de libras, la aceleración inicial sería entre 0,5 y 1,25 veces la gravedad y el cohete se alejaría entre unos 60 y 150 metros en cinco segundos.",
+          "acceptable_range": "Razón empuje/peso entre 1,5 y 2,25; aceleración inicial entre 0,5 y 1,25 veces la gravedad; distancia a los cinco segundos entre unos 60 y 150 metros, según el peso del conjunto supuesto."
+        },
+        "routes": [
+          {
+            "id": "R1",
+            "nombre": "Comparación simple de empuje y peso",
+            "nivel": "S1",
+            "modelo": "Razón empuje/peso con un peso total supuesto, sin movimiento.",
+            "resultado": "Razón entre 1,5 y 2,25: el empuje supera el peso total supuesto."
+          },
+          {
+            "id": "R2",
+            "nombre": "Margen por resta",
+            "nivel": "S1",
+            "modelo": "Fuerza neta = empuje − peso total, con varios escenarios de peso.",
+            "resultado": "Entre 3 y 5 millones de libras de fuerza neta para pesos totales entre 6 y 4 millones de libras."
+          },
+          {
+            "id": "R3",
+            "nombre": "Aceleración constante y distancia",
+            "nivel": "S2",
+            "modelo": "a = (E − W)/W · g y d = ½·a·t²; tabla de sensibilidad respecto de W y t.",
+            "resultado": "Entre unos 60 y 150 metros en cinco segundos según W."
+          },
+          {
+            "id": "R4",
+            "nombre": "Masa variable por consumo de combustible",
+            "nivel": "U",
+            "modelo": "Ecuación dinámica con masa decreciente según el consumo de combustible, resuelta numéricamente por pasos.",
+            "resultado": "Aceleración creciente en el tiempo; el desplazamiento a cinco segundos es algo mayor que con masa constante."
+          }
+        ],
+        "modelo_inadecuado": {
+          "id": "RX: Comparar el empuje solo con el peso del núcleo y concluir que el despegue tiene un margen de 2,6 veces el peso, con una aceleración de unas 1,6 veces la gravedad.",
+          "por_que_falla": "Ignora que en el despegue el cohete incluye otras partes cuyo peso se suma al del núcleo; por eso sobreestima el margen y la distancia recorrida."
+        },
+        "validation_evidence": "Peso total del cohete al despegue según la documentación pública de la NASA, un dato independiente que el grupo recibe después de su estimación y que no se usó para construir el modelo; se recalcula el margen y se compara con los escenarios del grupo (dato a verificar).",
+        "agent_visibility": {
+          "students": [
+            "enunciado_es",
+            "foto_descripcion",
+            "recursos_a_solicitud"
+          ],
+          "coder": [
+            "enunciado_es",
+            "task_space"
+          ],
+          "guide": [
+            "all"
+          ]
+        }
+      },
+      "rubrica_rub01": {
+        "total": 23,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 2,
+          "nivel": 2,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 1
+        }
+      },
+      "rubrica_rub02": {
+        "P": null,
+        "S": null,
+        "U": null
+      },
+      "modelo_y_prompt": {
+        "diseñador": "claude-sonnet-5-5",
+        "version_prompt": "1.1",
+        "version_rubrica": "4.0"
+      },
+      "sub_tramo": "S2"
+    },
+    "noticia": {
+      "id": "2026-12-28-cbsnews-moon-rocket-moved-to-launch-pad",
+      "medio_id": "cbsnews",
+      "medio": "CBS News",
+      "idioma": "en",
+      "titulo": "Moon rocket moved to launch pad for fueling test",
+      "fecha": "2026-12-28",
+      "url": "https://www.cbsnews.com/news/nasa-moon-rocket-fueling-test/",
+      "area": "ciencia_tecnologia",
+      "resumen_propio": "La NASA trasladó al complejo de lanzamiento 39B del Centro Espacial Kennedy el núcleo del cohete SLS para una prueba de carga de combustible prevista para la próxima semana. El objetivo es comprobar que no haya fugas antes de la misión Artemis III, que volaría en órbita terrestre con cuatro astronautas, mientras el primer alunizaje se planea para 2028.",
+      "cifras": [
+        {
+          "valor": "3.4-million-pound",
+          "unidad": "libras",
+          "que_es": "peso del núcleo del cohete SLS",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 93"
+          }
+        },
+        {
+          "valor": "1 mph",
+          "unidad": "millas por hora",
+          "que_es": "velocidad máxima aproximada del traslado del cohete",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 93"
+          }
+        },
+        {
+          "valor": "4.2-mile",
+          "unidad": "millas",
+          "que_es": "distancia del trayecto hasta el pad 39B",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 94"
+          }
+        },
+        {
+          "valor": "12 hours",
+          "unidad": "horas",
+          "que_es": "tiempo estimado del traslado, con paradas incluidas",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 94"
+          }
+        },
+        {
+          "valor": 2028,
+          "unidad": "año",
+          "que_es": "año en que se planea el primer alunizaje",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 95"
+          }
+        },
+        {
+          "valor": "196,000",
+          "unidad": "galones",
+          "que_es": "cantidad de oxígeno líquido que se cargará en el núcleo",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 97"
+          }
+        },
+        {
+          "valor": "537,000",
+          "unidad": "libras",
+          "que_es": "cantidad de hidrógeno líquido que se cargará en el núcleo",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 97"
+          }
+        },
+        {
+          "valor": "9 million pounds",
+          "unidad": "libras de empuje",
+          "que_es": "empuje generado en el despegue del SLS",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 102"
+          }
+        }
+      ],
+      "recuperada_en": "2026-12-28T20:03:43Z",
+      "filtro": {
+        "version_rubrica": "4.0",
+        "puntajes": {
+          "genuino": 1,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "validacion": 2
+        },
+        "total": 9,
+        "pasa": true,
+        "justificacion": "La noticia aporta cifras reales y utilizables para modelar traslado o carga de combustible, con supuestos necesarios y posible contraste con reportes posteriores. Su problema central es más descriptivo que una necesidad abierta, lo que limita el criterio genuino."
+      }
+    },
+    "evaluacion": {
+      "tarea_id": "2026-12-margen-de-despegue-sls",
+      "fecha": "2026-12-28T20:25:20Z",
+      "rub01": {
+        "version_rubrica": "4.0",
+        "criterios": {
+          "genuino": {
+            "puntaje": 2,
+            "justificacion": "La situación plantea una necesidad real: explicar el margen del despegue. No entrega regla ni modelo; quien resuelve debe construir la relación entre empuje, peso y movimiento.",
+            "cita": "quiere explicar a la audiencia qué tan holgado es ese despegue: ¿con qué margen se levantaría el cohete y cuánto se alejaría de la plataforma"
+          },
+          "abierta": {
+            "puntaje": 2,
+            "justificacion": "El margen puede expresarse como diferencia o como razón, y el alejamiento puede modelarse de varias maneras defendibles. Ninguna instrucción posterior prescribe el procedimiento.",
+            "cita": "Justifiquen qué datos usan, qué suponen y qué dejan fuera."
+          },
+          "decisiones": {
+            "puntaje": 2,
+            "justificacion": "Hay que estimar u obtener el peso de los propulsores, la etapa superior y la cápsula, y convertir galones de oxígeno a peso. También hay que decidir si los 3,4 millones de libras incluyen el combustible y suponer cómo evoluciona el empuje.",
+            "cita": "El peso de esas partes no se informa en la noticia."
+          },
+          "realismo": {
+            "puntaje": 2,
+            "justificacion": "La situación es real: una misión y un cohete existentes. Que un canal busque explicar el despegue a la audiencia es claramente plausible.",
+            "cita": "Para la misión Artemis III, la NASA probará en tierra la carga de combustible del núcleo de su cohete lunar SLS"
+          },
+          "autenticidad": {
+            "puntaje": 2,
+            "justificacion": "Los datos de la noticia son el núcleo de la tarea. Además se contrastan con documentación pública de la NASA (R4), que no fue creada para enseñar.",
+            "cita": "que pesa 3,4 millones de libras. En esa prueba cargarán 196.000 galones de oxígeno líquido y 537.000 libras de hidrógeno líquido."
+          },
+          "contexto": {
+            "puntaje": 2,
+            "justificacion": "El contexto condiciona qué masas incluir y qué supuestos hacer sobre el empuje. También es necesario para interpretar el margen ante la audiencia y para validar con el peso real.",
+            "cita": "en el despegue el cohete incluye, además del núcleo, propulsores laterales, una etapa superior y la cápsula con los astronautas."
+          },
+          "ciclo": {
+            "puntaje": 2,
+            "justificacion": "Responder obliga a comprender qué pesa al despegar, simplificar (empuje constante, masa casi constante), matematizar fuerza neta y movimiento, calcular e interpretar. Luego se valida con R4; el enunciado no deja hecha ninguna fase.",
+            "cita": "¿con qué margen se levantaría el cohete y cuánto se alejaría de la plataforma durante los primeros segundos?"
+          },
+          "validacion": {
+            "puntaje": 2,
+            "justificacion": "Existe evidencia independiente, no usada en la construcción del modelo, para contrastar la estimación del peso total y, por tanto, el margen.",
+            "cita": "el docente le muestra el peso total del cohete al despegue según la documentación pública de la NASA, un dato que no se usó para …"
+          },
+          "nivel": {
+            "puntaje": 2,
+            "justificacion": "El contexto y el lenguaje son comprensibles para S2. La matemática requerida (razones, conversión de unidades, movimiento con aceleración constante y función cuadrática) está al alcance del tramo.",
+            "cita": "Ustedes asesoran a un canal de televisión que transmitirá el lanzamiento"
+          },
+          "autodiferenciacion": {
+            "puntaje": 2,
+            "justificacion": "El piso es accesible: basta comparar el empuje con un peso estimado. El techo es alto, pues admite modelar la aceleración, la distancia recorrida y la pérdida de masa por combustión con distinto refinamiento.",
+            "cita": "En el despegue, el cohete completo generará un empuje de 9 millones de libras."
+          },
+          "fecundidad": {
+            "puntaje": 2,
+            "justificacion": "Los distintos supuestos sobre las masas y el empuje producen márgenes comparables entre grupos. Además abren preguntas sobre la sensibilidad del margen y sobre los límites del modelo de masa constante.",
+            "cita": "Justifiquen qué datos usan, qué suponen y qué dejan fuera."
+          },
+          "recursos": {
+            "puntaje": 1,
+            "justificacion": "Hay una sobreorientación parcial: R3 entrega la simplificación clave (fuerza casi constante, por lo tanto aceleración casi constante), que debería decidir el grupo, y el ícono ya rotula las fuerzas. Además, el peso de las partes faltantes no se entrega ni se indica cómo obtenerlo. Dudo entre 1 y 2 porque R3 es a solicitud y el dato se halla con una búsqueda simple, y asigno el menor.",
+            "cita": "durante los primeros segundos el empuje se mantiene casi parejo y el cohete va quemando combustible, de modo que pierde peso muy gradualmente."
+          }
+        },
+        "total": 23,
+        "mejoras": [
+          {
+            "criterio": "recursos",
+            "mejora_minima": "Reemplazar R3 por datos crudos que el grupo deba interpretar (por ejemplo, el empuje y el consumo aproximado de combustible por segundo de motores y propulsores) en lugar del supuesto ya formulado. Añadir a R2 la indicación de que pueden buscar o solicitar el peso de cada parte, sin dar el total."
+          }
+        ]
+      },
+      "reproducibilidad": {
+        "agentes": {
+          "disenador": {
+            "modelo": "claude-sonnet-5-5",
+            "version_modelo": "claude-sonnet-5-5",
+            "costo_usd": 0.216024,
+            "version_prompt": "1.1"
+          },
+          "evaluador": {
+            "modelo": "claude-opus-5-5",
+            "version_modelo": "claude-opus-5-5",
+            "costo_usd": 0.215614,
+            "version_prompt": "1.3"
+          },
+          "filtro": {
+            "modelo": "claude-haiku-5-5",
+            "version_modelo": "claude-haiku-5-5",
+            "costo_usd": 0.000404,
+            "version_prompt": "1.0"
+          }
+        },
+        "version_prompt": {
+          "disenador": "1.1",
+          "evaluador": "1.3",
+          "filtro": "1.0"
+        },
+        "version_rubrica": "4.0",
+        "version_MAR03": "1.0",
+        "version_MED01": "1.8",
+        "diseno_simulador": null,
+        "fecha": "2026-12-28T20:25:20Z",
+        "costo_usd": 0.432042
+      }
+    }
+  },
+  "historial": [
+    {
+      "fecha": "2026-12-28T20:21:51+00:00",
+      "de": null,
+      "a": "borrador"
+    },
+    {
+      "fecha": "2026-12-28T20:25:20+00:00",
+      "de": "borrador",
+      "a": "evaluada",
+      "iteracion": 1,
+      "rub01_total": 23
+    }
+  ],
+  "marcas": {
+    "ciclo_id": "ciclo_20261228T200343107410Z",
+    "noticia_id": "2026-12-28-cbsnews-moon-rocket-moved-to-launch-pad",
+    "nivel_objetivo": "S",
+    "agentes": {
+      "disenador": {
+        "modelo": "claude-sonnet-5-5",
+        "versiones_modelo": [
+          "claude-sonnet-5-5"
+        ],
+        "costo_usd": 0.216024,
+        "llamadas": 1
+      },
+      "filtro": {
+        "modelo": "claude-haiku-5-5",
+        "versiones_modelo": [
+          "claude-haiku-5-5"
+        ],
+        "costo_usd": 0.000404,
+        "llamadas": 1
+      },
+      "evaluador": {
+        "modelo": "claude-opus-5-5",
+        "versiones_modelo": [
+          "claude-opus-5-5"
+        ],
+        "costo_usd": 0.215614,
+        "llamadas": 3
+      }
+    },
+    "costos_compartidos": [
+      "disenador",
+      "filtro"
+    ],
+    "version_MAR03": "1.0",
+    "evaluacion_inestable": false,
+    "evaluacion_rango_total": 1,
+    "evaluacion_corridas": "pipeline/state/trabajo/2026-12-margen-de-despegue-sls/evaluacion_corridas.json",
+    "preverificacion": {
+      "fecha": "2026-12-28T20:25:20Z",
+      "version_tarea": 1,
+      "aprobado": true,
+      "criticos": [],
+      "texto_noticia": true
+    },
+    "pendiente": "revision_humana_1"
+  }
+}

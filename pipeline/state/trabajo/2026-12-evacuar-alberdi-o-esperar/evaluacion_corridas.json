@@ -1,0 +1,306 @@
+{
+  "tarea_id": "2026-12-evacuar-alberdi-o-esperar",
+  "evaluaciones": [
+    {
+      "iteracion": 1,
+      "version_tarea": 1,
+      "fecha": "2026-12-28T20:34:38Z",
+      "modelo": "claude-opus-5-5",
+      "version_prompt": "1.3",
+      "version_rubrica": "4.0",
+      "corridas": [
+        {
+          "n": 1,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad real de decisión para la autoridad local y no entrega ninguna regla, criterio ni modelo listo para aplicar.",
+                "cita": "¿Cómo decidirían, con la información que haya, si la evacuación de toda la ciudad se justifica"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta admite varios enfoques defendibles: reglas de umbral, costo esperado o evacuación por zonas. No prescribe procedimiento y no hay instrucciones posteriores que encaucen la ruta.",
+                "cita": "y en qué condiciones convendría evacuar solo una parte o esperar antes de decidir? Pueden pedir información adicional."
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige suponer cómo evoluciona el río, estimar costos y probabilidades, decidir cómo valorar las vidas frente a los costos y seleccionar qué información solicitar.",
+                "cita": "nadie sabe con certeza cuánto más ni cuándo se detendrá. Las subidas diarias no son siempre iguales."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Es una situación real de gestión de emergencias, tomada de un hecho noticioso.",
+                "cita": "En Alberdi, una ciudad de 7.536 habitantes, el río marca 10,55 metros y las autoridades ordenaron una evacuación preventiva"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "El tema y los datos de la noticia (la evacuación real de Alberdi, su población y el nivel del río) son el núcleo de la tarea. Los recursos R2 a R5 son supuestos de escenario construidos, pero no desplazan el componente auténtico central.",
+                "cita": "En Paraguay, las lluvias intensas y la crecida del río Paraguay ya dejan al menos 30 personas fallecidas."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "La geografía, los costos sociales y la confianza de la población condicionan el modelo, en particular la evacuación parcial. El contexto también es indispensable para interpretar y juzgar la recomendación.",
+                "cita": "Las zonas altas no se inundarían con una crecida algo mayor, pero podrían quedar sin acceso si los caminos se anegan."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Recomendar a la autoridad obliga a comprender la situación, simplificar la incertidumbre, construir un modelo de decisión, trabajarlo e interpretarlo como recomendación, y luego validarlo. El enunciado no deja hecha ninguna de estas fases.",
+                "cita": "Ustedes asesoran a la autoridad local."
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "R5 aporta evidencia independiente y posterior, no usada en la construcción del modelo, con la cual contrastar la decisión recomendada.",
+                "cita": "pasados algunos días se informa hasta qué nivel llegó finalmente el río en la ciudad, si alcanzó las viviendas de las zonas bajas"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto es comprensible y significativo. La demanda (decisión bajo incertidumbre, probabilidad, costo esperado, optimización por zonas) corresponde a las herramientas del nivel U.",
+                "cita": "evacuar a la gente implica costos de traslado y albergue, y una evacuación que resulta innecesaria reduce la disposición a obedecer una orden futura"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Se puede entrar con un razonamiento cualitativo de umbrales y escalar hasta modelos probabilísticos de la crecida, costos esperados con penalización por pérdida de confianza o análisis de sensibilidad.",
+                "cita": "en qué condiciones convendría evacuar solo una parte o esperar antes de decidir?"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Abre preguntas sobre decisiones repetidas, el valor de esperar información y la comparación entre modelos de evacuación total y parcial y sus límites.",
+                "cita": "una evacuación que resulta innecesaria reduce la disposición a obedecer una orden futura"
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "Los recursos no revelan el modelo, pero son solo cualitativos: no dan la serie de niveles, la cota a la que se inundan las zonas bajas ni la población por zona, y esos datos no son fáciles de obtener. Dudo entre 1 y 2 porque una respuesta paramétrica es posible sin cifras, y por eso asigno el menor.",
+                "cita": "el río ha subido de manera sostenida en los últimos días y los pronósticos no descartan que siga subiendo"
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Ampliar R2 y R3, a solicitud, con la serie diaria de niveles del río en Alberdi de las últimas semanas, la cota aproximada a la que se anegan las calles bajas y la fracción de habitantes en zona baja, o indicar la fuente pública de lecturas hidrométricas donde consultarlas."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiUm5igdBo4bzKKToHTEe",
+            "fecha": "2026-12-28T20:33:22+00:00",
+            "intentos": 1,
+            "costo_usd": 0.06715,
+            "avisos": []
+          }
+        },
+        {
+          "n": 2,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La situación plantea una necesidad real de decidir, y no se entrega ninguna regla, criterio de decisión ni modelo listo para aplicar.",
+                "cita": "Ustedes asesoran a la autoridad local. ¿Cómo decidirían, con la información que haya, si la evacuación de toda la ciudad se justifica"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe un procedimiento. Admite varios modelos defendibles, como costo esperado, umbrales de nivel del río, árboles de decisión o evacuación por zonas.",
+                "cita": "¿Cómo decidirían, con la información que haya, si la evacuación de toda la ciudad se justifica, y en qué condiciones convendría evacuar solo una parte …"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige estimar probabilidades de crecida, valorar costos y vidas, y suponer ritmos de subida y distribución de la población. También exige decidir qué información solicitar.",
+                "cita": "Pueden pedir información adicional."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "La decisión de evacuar ante una crecida es una situación real del mundo extraescolar.",
+                "cita": "En Alberdi, una ciudad de 7.536 habitantes, el río marca 10,55 metros y las autoridades ordenaron una evacuación preventiva"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "El tema y los datos provienen de un hecho noticioso real, y la decisión de evacuación de Alberdi es el núcleo de la tarea. Los recursos R2 a R5 son supuestos construidos, pero el componente auténtico está integrado de manera sustantiva.",
+                "cita": "las lluvias intensas y la crecida del río Paraguay ya dejan al menos 30 personas fallecidas"
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "La geografía, el aislamiento y la confianza de la población condicionan las decisiones del modelo. Son necesarios también para interpretar qué significa evacuar solo una parte o esperar.",
+                "cita": "Las zonas altas no se inundarían con una crecida algo mayor, pero podrían quedar sin acceso si los caminos se anegan."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a comprender la situación, simplificarla en escenarios, matematizar la decisión bajo incertidumbre, calcular y volver a la situación para recomendar. Ninguna fase viene hecha por el enunciado.",
+                "cita": "¿Cómo decidirían, con la información que haya, si la evacuación de toda la ciudad se justifica"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "R5 ofrece evidencia posterior, independiente de la construcción del modelo, para contrastar la decisión y sus supuestos.",
+                "cita": "pasados algunos días se informa hasta qué nivel llegó finalmente el río en la ciudad, si alcanzó las viviendas de las zonas bajas"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto es comprensible y pertinente para universitarios. La toma de decisiones bajo incertidumbre con probabilidad, costo esperado y modelos dinámicos de crecida corresponde a las herramientas esperables del nivel U.",
+                "cita": "Evacuar tiene costos: traslados, albergues, días sin trabajar y la desconfianza de la gente si la crecida no llega a lo temido."
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Se puede entrar con una comparación cualitativa o una tabla de costos. La tarea admite soluciones mucho más sofisticadas, como modelos probabilísticos de la crecida, decisión secuencial con valor de esperar y análisis de sensibilidad.",
+                "cita": "en qué condiciones convendría evacuar solo una parte o esperar antes de decidir?"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "La tarea abre preguntas sobre umbrales, sobre decisiones repetidas y su efecto en la confianza, y sobre la comparación de soluciones totales y parciales. También permite discutir los límites del modelo.",
+                "cita": "una evacuación que resulta innecesaria reduce la disposición a obedecer una orden futura"
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "Los materiales no revelan el modelo, pero todos los recursos a solicitud son cualitativos. Datos clave como la cota a la que se inundan las zonas bajas, la proporción de habitantes en ellas y las lecturas diarias del río son difíciles de obtener y no se indica cómo conseguirlos. Hay duda entre 1 y 2, porque se puede responder de forma condicional; se asigna el menor.",
+                "cita": "los pronósticos no descartan que siga subiendo, pero nadie sabe con certeza cuánto más ni cuándo se detendrá. Las subidas diarias no son siempre iguales."
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Agregar a R2 las lecturas diarias aproximadas del río en los últimos días. Agregar a R3 el nivel aproximado en que el agua alcanza las calles bajas y la fracción estimada de habitantes que vive en ellas, o indicar una fuente pública donde consultarlos."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiUm7mwtHypZkxKkuYy9V",
+            "fecha": "2026-12-28T20:33:57+00:00",
+            "intentos": 1,
+            "costo_usd": 0.08397,
+            "avisos": [
+              "cita_recortada_25:abierta"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La tarea plantea una necesidad real de decisión para la autoridad local. No entrega ninguna regla, criterio ni modelo de decisión listo para aplicar.",
+                "cita": "¿Cómo decidirían, con la información que haya, si la evacuación de toda la ciudad se justifica"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta admite varios modelos defendibles (comparación de costos esperados, umbrales de nivel, decisiones secuenciales) y no prescribe procedimiento. No hay instrucciones posteriores que encaucen la ruta.",
+                "cita": "y en qué condiciones convendría evacuar solo una parte o esperar antes de decidir? Pueden pedir información adicional."
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver obliga a estimar probabilidades de crecida, cuantificar costos heterogéneos, suponer la distribución de la población por zonas y decidir qué información pedir.",
+                "cita": "Evacuar tiene costos: traslados, albergues, días sin trabajar y la desconfianza de la gente si la crecida no llega a lo temido."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "La situación es un hecho real: una crecida y una orden de evacuación en una ciudad concreta. Además, asesorar una evacuación es una práctica extraescolar genuina.",
+                "cita": "En Alberdi, una ciudad de 7.536 habitantes, el río marca 10,55 metros y las autoridades ordenaron una evacuación preventiva"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "El tema, los datos de la noticia y la actividad de asesorar una evacuación son auténticos y forman el núcleo de la tarea. Los recursos R2–R5 son supuestos construidos, pero complementan ese núcleo real sin reemplazarlo.",
+                "cita": "En Paraguay, las lluvias intensas y la crecida del río Paraguay ya dejan al menos 30 personas fallecidas."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "La geografía, la confianza de la población y la irreversibilidad de las pérdidas condicionan el modelo. El contexto también es necesario para interpretar y validar la decisión.",
+                "cita": "Las zonas altas no se inundarían con una crecida algo mayor, pero podrían quedar sin acceso si los caminos se anegan."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Ninguna fase viene hecha. Hay que comprender la situación, simplificarla en escenarios, matematizarla como decisión bajo incertidumbre, resolver y volver a la situación para recomendar y juzgar.",
+                "cita": "¿Cómo decidirían, con la información que haya, si la evacuación de toda la ciudad se justifica"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "El nivel final del río y las familias afectadas son evidencia independiente, no usada al construir el modelo, para contrastar la decisión recomendada.",
+                "cita": "pasados algunos días se informa hasta qué nivel llegó finalmente el río en la ciudad, si alcanzó las viviendas de las zonas bajas"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto y el lenguaje son comprensibles para universitarios. La decisión bajo incertidumbre (probabilidad, valor esperado, optimización con restricciones) corresponde a las herramientas del nivel U.",
+                "cita": "Ustedes asesoran a la autoridad local."
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Admite un piso accesible, como una comparación cualitativa de costos por zona. También admite un techo alto: árboles de decisión, valor de la información de esperar y análisis de sensibilidad.",
+                "cita": "en qué condiciones convendría evacuar solo una parte o esperar antes de decidir?"
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Los modelos abren preguntas sobre decisiones repetidas, el costo de la confianza y la evacuación parcial frente a la total. También permiten comparar criterios y sus límites.",
+                "cita": "una evacuación que resulta innecesaria reduce la disposición a obedecer una orden futura."
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "Los recursos no revelan el modelo, pero son solo cualitativos: no dan niveles diarios, nivel de inundación de las zonas bajas, población ribereña ni el nivel final en R5, y la tarea no indica cómo obtenerlos. Hay duda frente al 2, porque una respuesta paramétrica es posible, pero estos datos son difíciles de conseguir.",
+                "cita": "el río ha subido de manera sostenida en los últimos días y los pronósticos no descartan que siga subiendo"
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Incluir en R2 los niveles del río de los últimos días y el nivel en que se anegan las calles bajas, en R3 la fracción aproximada de habitantes en la zona ribereña, y en R5 el valor concreto del nivel final alcanzado (o indicar la fuente pública donde consultarlo)."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiUmAMK8ky1yeEywk8EEK",
+            "fecha": "2026-12-28T20:34:38+00:00",
+            "intentos": 1,
+            "costo_usd": 0.09551,
+            "avisos": []
+          }
+        }
+      ],
+      "totales": [
+        23,
+        23,
+        23
+      ],
+      "rango_total": 0,
+      "rango_inestable": 4,
+      "evaluacion_inestable": false,
+      "mediana": {
+        "regla": "mediana por criterio (n par: mediana inferior)",
+        "total": 23,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 2,
+          "nivel": 2,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 1
+        },
+        "corrida_fuente": {
+          "genuino": 1,
+          "abierta": 1,
+          "decisiones": 1,
+          "realismo": 1,
+          "autenticidad": 1,
+          "contexto": 1,
+          "ciclo": 1,
+          "validacion": 1,
+          "nivel": 1,
+          "autodiferenciacion": 1,
+          "fecundidad": 1,
+          "recursos": 1
+        }
+      }
+    }
+  ]
+}

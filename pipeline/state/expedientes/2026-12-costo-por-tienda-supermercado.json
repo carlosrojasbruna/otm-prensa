@@ -1,0 +1,477 @@
+{
+  "tarea_id": "2026-12-costo-por-tienda-supermercado",
+  "estado": "archivada",
+  "iteraciones": 1,
+  "artefactos": {
+    "tarea": {
+      "id": "2026-12-costo-por-tienda-supermercado",
+      "titulo": "¿Cuánto cuesta renovar cada tienda que falta?",
+      "estado": "archivada",
+      "version": 1,
+      "fecha": "2026-12-28",
+      "noticia": {
+        "noticia_id": "2026-12-28-latercera-tottus-detalla-que-invertira-us-50",
+        "medio": "La Tercera",
+        "titulo": "Tottus detalla que invertirá US$50 millones\tpara la “transformación” de sus 71 locales",
+        "fecha": "2026-12-28",
+        "url": "https://www.latercera.com/pulso/noticia/tottus-detalla-que-invertira-us50-millones-para-la-transformacion-de-sus-71-tiendas/",
+        "resumen_propio": "Una cadena de supermercados anuncia un desembolso para renovar sus locales hasta 2028. Ya ha reformado 24 de sus 71 tiendas, con una distribución nueva, más productos frescos y un foco en el trato cercano al cliente. El plan también incorpora mejoras de menor impacto ambiental, como reemplazar gases refrigerantes y usar iluminación LED.",
+        "cifras_usadas": [
+          {
+            "valor": "US$50 millones",
+            "unidad": "dólares estadounidenses",
+            "que_es": "Monto que la cadena proyecta invertir en la renovación de sus tiendas hasta 2028",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 1"
+            }
+          },
+          {
+            "valor": 71,
+            "unidad": "locales",
+            "que_es": "Cantidad total de locales que forman parte del plan de transformación",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 2"
+            }
+          },
+          {
+            "valor": "24 tiendas",
+            "unidad": "tiendas remodeladas",
+            "que_es": "Número de tiendas ya remodeladas a la fecha del anuncio",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 3"
+            }
+          },
+          {
+            "valor": "US$7 millones",
+            "unidad": "dólares estadounidenses",
+            "que_es": "Inversión ya realizada en las tiendas remodeladas (superior a esta cifra)",
+            "localizador": {
+              "fuente": "noticia",
+              "ubicacion": "párrafo 3"
+            }
+          }
+        ]
+      },
+      "nivel_principal": "P",
+      "variantes": {
+        "abajo": null,
+        "arriba": "S"
+      },
+      "area": "economia",
+      "contenidos_matematicos": [
+        "división y razón entre cantidades",
+        "promedio por unidad (tasa)",
+        "operatoria con decimales",
+        "estimación y comparación de valores"
+      ],
+      "tiempo_estimado": "1 sesión de 90 min",
+      "estudiante": {
+        "enunciado_es": "Tottus, una cadena de supermercados, anunció que renovará sus locales: cambia la distribución, suma más productos frescos y busca un trato más cercano con los clientes. Son 71 locales en total y ya remodeló 24 tiendas, en las que gastó más de 7 millones de dólares. Para todo el plan proyecta invertir 50 millones de dólares. Imaginen que un diario económico les pide explicar a sus lectores si esas cuentas parecen razonables. ¿Cuánto podría costar, en promedio, remodelar cada una de las tiendas que faltan? ¿Les parece razonable el plan de gasto de la cadena? Expliquen cómo lo pensaron. Pueden pedir información adicional.",
+        "foto_descripcion": "Ícono sencillo de una fachada de supermercado con un carro de compras y un cartel de 'renovación'.",
+        "recursos_a_solicitud": [
+          {
+            "id": "R2",
+            "que_es": "Aclaración sobre qué incluye el monto total proyectado",
+            "contenido": "Supuesto del escenario: el monto total proyectado incluye lo que ya se gastó en las tiendas remodeladas.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P2-RM",
+            "fuente": "supuesto del escenario"
+          },
+          {
+            "id": "R3",
+            "que_es": "Información sobre las diferencias entre tiendas",
+            "contenido": "Supuesto del escenario: las tiendas no son todas del mismo tamaño ni cuestan lo mismo de remodelar, pero no se conoce el costo de cada una por separado.",
+            "disponibilidad": "a_solicitud",
+            "fase": "P2-RM",
+            "fuente": "supuesto del escenario"
+          }
+        ]
+      },
+      "variantes_detalle": {
+        "abajo": null,
+        "arriba": {
+          "tramo": "S1",
+          "cambios": "Se pide una regla general (costo total según el número de tiendas remodeladas) y comparar al menos dos escenarios de costo por tienda; se pide estudiar cómo cambia la conclusión si el gasto real ya hecho fuera bastante mayor que el piso informado. La pregunta se formula sin guiar la división por tienda."
+        }
+      },
+      "recursos_de_entrada": [
+        {
+          "id": "R1",
+          "que_es": "Datos de partida de la noticia, tal como están en el enunciado",
+          "contenido": "Locales en total: 71. Tiendas ya remodeladas: 24. Gasto ya hecho en ellas: más de 7 millones de dólares. Inversión proyectada para todo el plan: 50 millones de dólares.",
+          "disponibilidad": "de_entrada",
+          "fase": "P1-MRS",
+          "fuente": "noticia, párrafo 1; noticia, párrafo 2; noticia, párrafo 3"
+        }
+      ],
+      "mapa_ciclo": {
+        "P1-MRS": {
+          "decision": "Entender que se pregunta por el costo de las tiendas que faltan y distinguir tiendas hechas de tiendas pendientes.",
+          "evidencia": "Reescriben la pregunta con sus palabras y listan los datos que usarán.",
+          "bloqueo_probable": null
+        },
+        "P2-RM": {
+          "decision": "Decidir si los 50 millones incluyen lo ya gastado, tomar 'más de 7 millones' como 7 millones y suponer un costo parejo por tienda.",
+          "evidencia": "Lista escrita de supuestos acordados en el grupo; solicitud de información adicional.",
+          "bloqueo_probable": "B12"
+        },
+        "P3-MM": {
+          "decision": "Elegir qué dividir entre qué: gasto hecho entre tiendas hechas, y presupuesto restante entre tiendas restantes.",
+          "evidencia": "Operaciones planteadas con sus unidades (millones de dólares por tienda).",
+          "bloqueo_probable": "B23"
+        },
+        "P4-WM": {
+          "decision": "Calcular cuántas tiendas faltan y los promedios, manejando decimales.",
+          "evidencia": "Cálculos escritos, con resta para las tiendas que faltan y divisiones con resultado en decimales.",
+          "bloqueo_probable": "B34"
+        },
+        "P5-INT": {
+          "decision": "Interpretar qué dicen los promedios: lo que falta saldría varias veces más caro por tienda que lo ya hecho.",
+          "evidencia": "Frase que traduce el número a una conclusión sobre la cadena, no solo el resultado.",
+          "bloqueo_probable": "B45"
+        },
+        "P6-VAL": {
+          "decision": "Contrastar con el promedio de todo el plan (monto total entre locales) y revisar si el resultado es plausible y qué supuesto lo cambiaría.",
+          "evidencia": "Segundo cálculo comparado con el primero y comentario sobre diferencias de tamaño entre tiendas.",
+          "bloqueo_probable": "B56"
+        },
+        "P7-EXP": {
+          "decision": "Presentar la respuesta al diario con una tabla o gráfico de barras sencillo y una conclusión.",
+          "evidencia": "Afiche o texto breve con comparación de costos por tienda y los supuestos explicitados.",
+          "bloqueo_probable": "B67"
+        }
+      },
+      "task_space": {
+        "required_assumptions": [
+          "Tomar 'más de 7 millones de dólares' como aproximadamente 7 millones (valor mínimo del gasto ya hecho).",
+          "Decidir si el monto total proyectado incluye lo ya gastado.",
+          "Suponer un costo parecido entre las tiendas de un mismo grupo (hechas o pendientes).",
+          "Las 24 tiendas ya remodeladas son parte de los 71 locales."
+        ],
+        "reference_solution": {
+          "steps": "1) Tiendas que faltan: 71 − 24 = 47. 2) Costo promedio ya hecho: 7 ÷ 24 ≈ 0,29 millones de dólares por tienda (alrededor de 290 mil dólares, como mínimo). 3) Si el total incluye lo gastado: quedan 50 − 7 = 43 millones para 47 tiendas, es decir, 43 ÷ 47 ≈ 0,91 millones por tienda. 4) Comparar: 0,91 ÷ 0,29 ≈ 3, o sea cada tienda que falta costaría cerca de tres veces lo que costó en promedio una ya remodelada. 5) Si las pendientes costaran lo mismo que las hechas: 47 × 0,29 ≈ 13,7 millones, y el total sería cerca de 20,7 millones, menos de la mitad de lo proyectado. 6) Concluir con razones: la cadena espera tiendas más caras, tiene gastos adicionales, o el gasto ya hecho es bastante mayor que el piso informado.",
+          "result": "Costo promedio por tienda pendiente de unos 0,9 millones de dólares (si el total incluye lo gastado), cerca de tres veces el promedio de las ya remodeladas (unos 0,29 millones). El plan es razonable solo si las tiendas pendientes son más grandes o complejas, o si el presupuesto cubre más que tiendas.",
+          "acceptable_range": "Entre 0,6 y 1,0 millones de dólares por tienda pendiente según los supuestos (si el monto no incluye lo ya gastado, 50 ÷ 47 ≈ 1,06 millones; si el gasto ya hecho es mayor que 7 millones, el promedio de las hechas sube y el de las pendientes baja). Se aceptan respuestas con supuestos explícitos y conclusión coherente."
+        },
+        "routes": [
+          {
+            "id": "R1",
+            "nombre": "Proyectar el costo ya observado",
+            "nivel": "P",
+            "modelo": "Razón gasto por tienda hecha (7 ÷ 24) multiplicada por las tiendas que faltan (47).",
+            "resultado": "Unos 13,7 millones de dólares para las pendientes, cerca de 20,7 en total; mucho menos que lo proyectado, lo que pide explicar la diferencia."
+          },
+          {
+            "id": "R2",
+            "nombre": "Dividir el presupuesto que queda",
+            "nivel": "P",
+            "modelo": "Presupuesto restante (50 − 7) dividido entre tiendas restantes (71 − 24).",
+            "resultado": "Cerca de 0,91 millones por tienda pendiente, unas tres veces el promedio ya observado."
+          },
+          {
+            "id": "R3",
+            "nombre": "Promedio general del plan",
+            "nivel": "P",
+            "modelo": "Monto total proyectado dividido entre los locales: 50 ÷ 71, comparado con 7 ÷ 24.",
+            "resultado": "Cerca de 0,70 millones por local frente a 0,29 millones ya observados; unas 2,4 veces."
+          },
+          {
+            "id": "R4",
+            "nombre": "Función lineal y punto de equilibrio",
+            "nivel": "S1",
+            "modelo": "Costo = 0,29 × n (n = número de tiendas); resolver 0,29 × n = 50 para ver cuántas tiendas cubriría el presupuesto al costo ya observado.",
+            "resultado": "n ≈ 171 tiendas, unas 2,4 veces los 71 locales; el presupuesto es holgado si las tiendas pendientes cuestan lo mismo."
+          }
+        ],
+        "modelo_inadecuado": {
+          "id": "RX",
+          "por_que_falla": "Dividir los 50 millones de dólares entre las 24 tiendas ya remodeladas (≈ 2,1 millones por tienda) mezcla el monto de todo el plan con solo una parte de las tiendas; el numerador y el denominador no describen el mismo conjunto, por lo que el resultado no representa ningún costo por tienda."
+        },
+        "validation_evidence": "Dato independiente posterior: el siguiente informe público de avance de la cadena (cantidad de tiendas remodeladas y monto acumulado) permite calcular el nuevo costo promedio por tienda y compararlo con la estimación del grupo. Mientras tanto, el grupo puede contrastar con la medición simple del promedio de todo el plan (monto total entre locales), que no se usó para construir la estimación de las pendientes.",
+        "agent_visibility": {
+          "students": [
+            "enunciado_es",
+            "foto_descripcion",
+            "recursos_a_solicitud"
+          ],
+          "coder": [
+            "enunciado_es",
+            "task_space"
+          ],
+          "guide": [
+            "all"
+          ]
+        }
+      },
+      "rubrica_rub01": {
+        "total": 21,
+        "por_criterio": {
+          "genuino": 1,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 1,
+          "nivel": 2,
+          "autodiferenciacion": 1,
+          "fecundidad": 2,
+          "recursos": 2
+        }
+      },
+      "rubrica_rub02": {
+        "P": null,
+        "S": null,
+        "U": null
+      },
+      "modelo_y_prompt": {
+        "diseñador": "claude-sonnet-5-5",
+        "version_prompt": "1.1",
+        "version_rubrica": "4.0"
+      }
+    },
+    "noticia": {
+      "id": "2026-12-28-latercera-tottus-detalla-que-invertira-us-50",
+      "medio_id": "latercera",
+      "medio": "La Tercera",
+      "idioma": "es",
+      "titulo": "Tottus detalla que invertirá US$50 millones\tpara la “transformación” de sus 71 locales",
+      "fecha": "2026-12-28",
+      "url": "https://www.latercera.com/pulso/noticia/tottus-detalla-que-invertira-us50-millones-para-la-transformacion-de-sus-71-tiendas/",
+      "area": "economia",
+      "resumen_propio": "Una cadena de supermercados anuncia un desembolso para renovar sus locales hasta 2028. Ya ha reformado 24 de sus 71 tiendas, con una distribución nueva, más productos frescos y un foco en el trato cercano al cliente. El plan también incorpora mejoras de menor impacto ambiental, como reemplazar gases refrigerantes y usar iluminación LED.",
+      "cifras": [
+        {
+          "valor": "US$50 millones",
+          "unidad": "dólares estadounidenses",
+          "que_es": "Monto que la cadena proyecta invertir en la renovación de sus tiendas hasta 2028",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 1"
+          }
+        },
+        {
+          "valor": 71,
+          "unidad": "locales",
+          "que_es": "Cantidad total de locales que forman parte del plan de transformación",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 2"
+          }
+        },
+        {
+          "valor": "24 tiendas",
+          "unidad": "tiendas remodeladas",
+          "que_es": "Número de tiendas ya remodeladas a la fecha del anuncio",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 3"
+          }
+        },
+        {
+          "valor": "US$7 millones",
+          "unidad": "dólares estadounidenses",
+          "que_es": "Inversión ya realizada en las tiendas remodeladas (superior a esta cifra)",
+          "localizador": {
+            "fuente": "noticia",
+            "ubicacion": "párrafo 3"
+          }
+        }
+      ],
+      "recuperada_en": "2026-12-28T20:03:43Z",
+      "filtro": {
+        "version_rubrica": "4.0",
+        "puntajes": {
+          "genuino": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "validacion": 2
+        },
+        "total": 10,
+        "pasa": true,
+        "justificacion": "Noticia muy modelable: hay un problema de asignación de inversión con cifras reales y una pregunta abierta sobre costos por local. Datos posteriores de la cadena permitirán validar supuestos y estimaciones hasta 2028."
+      }
+    },
+    "evaluacion": {
+      "tarea_id": "2026-12-costo-por-tienda-supermercado",
+      "fecha": "2026-12-28T20:29:14Z",
+      "rub01": {
+        "version_rubrica": "4.0",
+        "criterios": {
+          "genuino": {
+            "puntaje": 1,
+            "justificacion": "Hay una necesidad real (juzgar si las cuentas son razonables) y no se entrega un modelo. Sin embargo, pedir el promedio por tienda que falta insinúa con fuerza el procedimiento: restar lo gastado y dividir por las tiendas restantes. Dudé entre 1 y 2 y asigno el menor.",
+            "cita": "¿Cuánto podría costar, en promedio, remodelar cada una de las tiendas que faltan?"
+          },
+          "abierta": {
+            "puntaje": 2,
+            "justificacion": "La pregunta no prescribe el método y admite modelos defendibles distintos: incluir o no los 7 millones en los 50, tratar el «más de 7» o considerar las diferencias entre tiendas.",
+            "cita": "¿Les parece razonable el plan de gasto de la cadena? Expliquen cómo lo pensaron."
+          },
+          "decisiones": {
+            "puntaje": 2,
+            "justificacion": "Resolver exige interpretar si el monto total incluye lo ya gastado, estimar a partir de «más de 7 millones», suponer costos iguales o distintos por tienda y solicitar información pertinente (R2, R3).",
+            "cita": "Pueden pedir información adicional."
+          },
+          "realismo": {
+            "puntaje": 2,
+            "justificacion": "Es una situación real de una empresa existente, con un plan de inversión anunciado públicamente.",
+            "cita": "Tottus, una cadena de supermercados, anunció que renovará sus locales"
+          },
+          "autenticidad": {
+            "puntaje": 2,
+            "justificacion": "Los datos provienen de una noticia y son el núcleo de la tarea, de modo que el componente auténtico está integrado de manera sustantiva.",
+            "cita": "Son 71 locales en total y ya remodeló 24 tiendas, en las que gastó más de 7 millones de dólares."
+          },
+          "contexto": {
+            "puntaje": 2,
+            "justificacion": "El contexto condiciona decisiones (qué incluye el monto, diferencias de tamaño entre tiendas). También es necesario para interpretar si el costo por tienda resultante es razonable.",
+            "cita": "Imaginen que un diario económico les pide explicar a sus lectores si esas cuentas parecen razonables."
+          },
+          "ciclo": {
+            "puntaje": 2,
+            "justificacion": "Resolver obliga a comprender el anuncio, simplificar (qué monto restar, costo medio), calcular y volver a la situación para juzgar la razonabilidad. La matematización está algo orientada por la pregunta, pero no queda hecha.",
+            "cita": "¿Les parece razonable el plan de gasto de la cadena? Expliquen cómo lo pensaron."
+          },
+          "validacion": {
+            "puntaje": 1,
+            "justificacion": "El contraste disponible es sobre todo interno: comparar el promedio de las tiendas remodeladas (≈0,3 millones) con el de las restantes (≈0,9 millones). No hay a la vista evidencia independiente accesible para el nivel P, como datos posteriores o costos de otras remodelaciones. Dudé entre 1 y 2.",
+            "cita": "Imaginen que un diario económico les pide explicar a sus lectores si esas cuentas parecen razonables."
+          },
+          "nivel": {
+            "puntaje": 2,
+            "justificacion": "El contexto de supermercado es familiar para estudiantes de 10 a 12 años. La matemática (resta, división, promedio, estimación) está dentro de las herramientas esperables del nivel P.",
+            "cita": "¿Cuánto podría costar, en promedio, remodelar cada una de las tiendas que faltan?"
+          },
+          "autodiferenciacion": {
+            "puntaje": 1,
+            "justificacion": "El piso es accesible con una división, pero el techo es limitado: sin datos de tamaños, las soluciones más sofisticadas quedan casi solo en comentarios cualitativos. Dudé entre 1 y 2 y asigno el menor.",
+            "cita": "las tiendas no son todas del mismo tamaño ni cuestan lo mismo de remodelar, pero no se conoce el costo de cada una por separado"
+          },
+          "fecundidad": {
+            "puntaje": 2,
+            "justificacion": "La discrepancia entre el costo por tienda de la primera fase y el de las restantes abre nuevas preguntas (tamaño de las tiendas, inflación, alcance de la remodelación). También permite comparar soluciones según cómo se interprete el monto total.",
+            "cita": "¿Les parece razonable el plan de gasto de la cadena?"
+          },
+          "recursos": {
+            "puntaje": 2,
+            "justificacion": "La información necesaria está en el enunciado o puede solicitarse. R2 y R3 aclaran el escenario sin entregar la regla de solución.",
+            "cita": "Supuesto del escenario: el monto total proyectado incluye lo que ya se gastó en las tiendas remodeladas."
+          }
+        },
+        "total": 21,
+        "mejoras": [
+          {
+            "criterio": "genuino",
+            "mejora_minima": "Eliminar la pregunta «¿Cuánto podría costar, en promedio, remodelar cada una de las tiendas que faltan?» y dejar solo «¿Les parece razonable el plan de gasto de la cadena? Expliquen cómo lo pensaron», para que los estudiantes decidan por sí mismos qué calcular."
+          },
+          {
+            "criterio": "validacion",
+            "mejora_minima": "Ofrecer, a solicitud, un dato independiente (por ejemplo, el costo informado de otra remodelación de supermercado o una noticia posterior sobre el avance del plan) para contrastar la estimación."
+          },
+          {
+            "criterio": "autodiferenciacion",
+            "mejora_minima": "Ofrecer a solicitud un recurso con los tamaños aproximados (por ejemplo, superficie o tipo) de las tiendas remodeladas y de las que faltan, y pedir un rango de costos. Así las soluciones más refinadas podrían ponderar por tamaño."
+          }
+        ]
+      },
+      "reproducibilidad": {
+        "agentes": {
+          "disenador": {
+            "modelo": "claude-sonnet-5-5",
+            "version_modelo": "claude-sonnet-5-5",
+            "costo_usd": 0.18582,
+            "version_prompt": "1.1"
+          },
+          "evaluador": {
+            "modelo": "claude-opus-5-5",
+            "version_modelo": "claude-opus-5-5",
+            "costo_usd": 0.285798,
+            "version_prompt": "1.3"
+          },
+          "filtro": {
+            "modelo": "claude-haiku-5-5",
+            "version_modelo": "claude-haiku-5-5",
+            "costo_usd": 0.000362,
+            "version_prompt": "1.0"
+          }
+        },
+        "version_prompt": {
+          "disenador": "1.1",
+          "evaluador": "1.3",
+          "filtro": "1.0"
+        },
+        "version_rubrica": "4.0",
+        "version_MAR03": "1.0",
+        "version_MED01": "1.8",
+        "diseno_simulador": null,
+        "fecha": "2026-12-28T20:29:14Z",
+        "costo_usd": 0.47198
+      }
+    }
+  },
+  "historial": [
+    {
+      "fecha": "2026-12-28T20:27:08+00:00",
+      "de": null,
+      "a": "borrador"
+    },
+    {
+      "fecha": "2026-12-28T20:29:14+00:00",
+      "de": "borrador",
+      "a": "evaluada",
+      "iteracion": 1,
+      "rub01_total": 21
+    },
+    {
+      "fecha": "2026-12-28T20:31:03+00:00",
+      "de": "evaluada",
+      "a": "archivada",
+      "motivo": "candidato no elegido: RUB01 21/24 frente a 23/24 de 2026-12-avance-remodelacion-tiendas (2 candidatos por noticia; se sigue con el mejor)"
+    }
+  ],
+  "marcas": {
+    "ciclo_id": "ciclo_20261228T200343107410Z",
+    "noticia_id": "2026-12-28-latercera-tottus-detalla-que-invertira-us-50",
+    "nivel_objetivo": "P",
+    "agentes": {
+      "disenador": {
+        "modelo": "claude-sonnet-5-5",
+        "versiones_modelo": [
+          "claude-sonnet-5-5"
+        ],
+        "costo_usd": 0.18582,
+        "llamadas": 1
+      },
+      "filtro": {
+        "modelo": "claude-haiku-5-5",
+        "versiones_modelo": [
+          "claude-haiku-5-5"
+        ],
+        "costo_usd": 0.000362,
+        "llamadas": 1
+      },
+      "evaluador": {
+        "modelo": "claude-opus-5-5",
+        "versiones_modelo": [
+          "claude-opus-5-5"
+        ],
+        "costo_usd": 0.285798,
+        "llamadas": 3
+      }
+    },
+    "costos_compartidos": [
+      "disenador",
+      "filtro"
+    ],
+    "version_MAR03": "1.0",
+    "evaluacion_inestable": true,
+    "evaluacion_rango_total": 4,
+    "evaluacion_corridas": "pipeline/state/trabajo/2026-12-costo-por-tienda-supermercado/evaluacion_corridas.json"
+  }
+}
