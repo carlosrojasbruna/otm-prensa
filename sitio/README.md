@@ -128,7 +128,7 @@ Códigos de salida: `0` todo bien; `1` falla una comprobación; `2` las migracio
 La regla está en `web/src/lib/semana.js`. Entre las tareas del catálogo (todas están publicadas):
 
 1. Si el moderador fijó una tarea en `web/src/config/tarea_semana.json` que existe y no está vencida, gana esa.
-2. Si no, la de mayor `rub01_total`.
+2. Si no, la de mayor `rub01_total` entre las publicadas en la semana ISO más reciente del catálogo (decisión de Carlos, 2026-12-29; antes competía todo el catálogo).
 3. Empate: la de `fecha_publicacion` más reciente.
 4. Empate: la de fecha de commit de publicación (campo `commit` de la entrada, leído de git en el build) más reciente.
 5. Empate, o si git no tiene el historial: el `id` en orden alfabético.
@@ -154,7 +154,7 @@ El build imprime qué tarea eligió y con qué criterio (`[tarea de la semana] <
 |---|---|
 | `catalogo.test.mjs` | cada tarea del catálogo real tiene página, cita completa, licencia, descargas existentes e idénticas a `tareas/`; el HTML de la tarea solo contiene texto que ya está en `tareas/` |
 | `versiones.test.mjs` | fixtures (no toca `tareas/`): `versiones_anteriores` con archivos, catálogo 1.0 sin `tarea_md` ni `guia_md`, dos tareas |
-| `semana.test.mjs` | regla de «Tarea de la semana» con fixtures sintéticos: mayor RUB01, desempates, fijación válida, inexistente y vencida |
+| `semana.test.mjs` | regla de «Tarea de la semana» con fixtures sintéticos: semana más reciente, mayor RUB01, desempates, fijación válida, inexistente y vencida |
 | `e2e.test.mjs` | Chrome headless: cuenta, valorar, comentar, invisible hasta moderar, moderar, visible; aviso de uso de datos en los formularios |
 | `api-local.test.mjs` | semántica del backend simulado |
 | `db-rls.test.mjs` | migraciones y RLS reales sobre PGlite (Postgres embebido, con el esquema `auth` simulado) |

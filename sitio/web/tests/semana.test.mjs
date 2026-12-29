@@ -11,15 +11,28 @@ const por = (...ids) => fx.filter((t) => ids.includes(t.id));
 const sinGit = { fechaCommit: () => null, hoy: '2026-10-20' };
 const id = (r) => r.tarea.id;
 
-test('mayor RUB01 gana aunque sea más antigua', () => {
+const T = (id, rub01_total, fecha_publicacion) => ({ id, rub01_total, fecha_publicacion, commit: null });
+
+test('la semana más reciente gana aunque una tarea antigua tenga más RUB01', () => {
   const r = elegirTareaSemana(por('a-22-nueva', 'b-24-vieja', 'c-23-media'), null, sinGit);
-  assert.equal(id(r), 'b-24-vieja');
-  assert.equal(r.criterio, 'mayor RUB01');
+  assert.equal(id(r), 'a-22-nueva');
 });
 
-test('empate de RUB01: gana la de fecha_publicacion más reciente', () => {
-  const r = elegirTareaSemana(por('b-24-vieja', 'd-24-reciente'), null, sinGit);
-  assert.equal(id(r), 'd-24-reciente');
+test('dentro de la semana más reciente gana el mayor RUB01, aunque no sea la última publicada', () => {
+  const r = elegirTareaSemana([T('x-24-anterior', 24, '2026-12-22'), T('y-24-lunes', 24, '2026-12-28'), T('z-23-miercoles', 23, '2026-12-30')], null, sinGit);
+  assert.equal(id(r), 'y-24-lunes');
+  assert.equal(r.criterio, 'mayor RUB01 de la semana más reciente');
+});
+
+test('la semana es ISO: cruza el cambio de año (2026-W53) y separa domingo de lunes', () => {
+  const t = [T('p-24-martes', 24, '2026-12-29'), T('q-23-viernes', 23, '2027-01-01')];
+  assert.equal(id(elegirTareaSemana(t, null, sinGit)), 'p-24-martes');
+  assert.equal(id(elegirTareaSemana([...t, T('r-20-lunes', 20, '2027-01-04')], null, sinGit)), 'r-20-lunes');
+});
+
+test('empate de RUB01 en la misma semana: gana la de fecha_publicacion más reciente', () => {
+  const r = elegirTareaSemana([T('m-24-lunes', 24, '2026-10-19'), T('n-24-martes', 24, '2026-10-20')], null, sinGit);
+  assert.equal(id(r), 'n-24-martes');
   assert.match(r.criterio, /fecha/);
 });
 
@@ -70,8 +83,8 @@ test('catálogo vacío no falla', () => {
   assert.equal(elegirTareaSemana([], { fijada: 'x' }, sinGit).tarea, null);
 });
 
-test('la home construida elige por mayor RUB01 (fixture v11, sin fijación)', () => {
+test('la home construida elige la de la semana más reciente (fixture v11, sin fijación)', () => {
   const dist = construir({ outDir: 'dist-test-semana', raiz: path.join(FIXTURES, 'v11') });
   const h1 = /<h1 id="hero-titulo">([\s\S]*?)<\/h1>/.exec(leerHtml(dist, ''))[1].replace(/<[^>]+>/g, '');
-  assert.match(h1, /Tarea de prueba uno/); // fixture v11: uno tiene RUB01 22 y dos tiene 21
+  assert.match(h1, /Tarea de prueba uno/); // fixture v11: uno es de 2026-W40 y dos de 2026-W39
 });
