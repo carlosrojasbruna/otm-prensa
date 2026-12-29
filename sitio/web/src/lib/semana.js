@@ -1,12 +1,14 @@
-// Regla de «Tarea de la semana» (decisión de Carlos, 2026-10-20), sin ids fijos.
+// Regla de «Tarea de la semana» (decisión de Carlos, 2026-10-20; cambiada por él el 2026-12-29), sin ids fijos.
 //   1. Si el moderador fijó una tarea (src/config/tarea_semana.json) que existe en el catálogo
 //      y no está vencida, gana esa.
-//   2. Si no: entre las tareas del catálogo (todas están publicadas), la de mayor rub01_total.
+//   2. Si no: entre las publicadas en la semana ISO más reciente del catálogo, la de mayor rub01_total.
+//      Así la portada cambia con cada ciclo publicado aunque una tarea antigua tenga más puntaje.
 //   3. Empate: mayor fecha_publicacion.
 //   4. Empate: fecha del commit de publicación (campo `commit` de la entrada, consultado en git
 //      en el build), la más reciente. Solo se usa si todas las empatadas la tienen.
 //   5. Empate (o git no disponible): id en orden alfabético ascendente. Siempre determinista.
 import { execFileSync } from 'node:child_process';
+import { semanaIso } from './catalogo.js';
 
 /** Fecha ISO del commit (cadena comparable) o null si git/historial no está disponible. */
 export function fechaCommitGit(commit, cwd = process.cwd()) {
@@ -38,7 +40,9 @@ export function elegirTareaSemana(tareas, config = null, opc = {}) {
     else return { tarea: t, criterio: 'fijada por el moderador', avisos };
   }
 
-  let c = tareas;
+  const semana = (t) => { const s = semanaIso(t.fecha_publicacion); return `${s.anio}-${s.semana}`; };
+  const ultima = [...tareas].filter((t) => t.fecha_publicacion).sort((a, b) => a.fecha_publicacion.localeCompare(b.fecha_publicacion)).at(-1);
+  let c = ultima ? tareas.filter((t) => t.fecha_publicacion && semana(t) === semana(ultima)) : tareas;
   const quedan = (clave, criterio, mejorEs) => {
     const vals = c.map(clave);
     if (vals.some((v) => v == null)) return false;
@@ -47,7 +51,7 @@ export function elegirTareaSemana(tareas, config = null, opc = {}) {
     return c.length === 1 ? criterio : false;
   };
   const pasos = [
-    [(t) => t.rub01_total, 'mayor RUB01', (b, a) => b > a],
+    [(t) => t.rub01_total, 'mayor RUB01 de la semana más reciente', (b, a) => b > a],
     [(t) => t.fecha_publicacion, 'publicada más recientemente (fecha)', (b, a) => b > a],
     [(t) => fechaCommit(t.commit), 'publicada más recientemente (commit en git)', (b, a) => b > a],
   ];
