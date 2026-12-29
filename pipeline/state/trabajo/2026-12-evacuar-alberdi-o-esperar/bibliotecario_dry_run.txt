@@ -1,0 +1,29 @@
+# DRY-RUN: no se escribe ningún archivo ni se ejecuta ningún comando
+# tarea 2026-12-evacuar-alberdi-o-esperar v1 -> tareas/2026-12/evacuar-alberdi-o-esperar/
+#   escribiría tareas/2026-12/evacuar-alberdi-o-esperar/tarea_v1.0_2026-12-29.json
+#   escribiría tareas/2026-12/evacuar-alberdi-o-esperar/tarea_v1.0_2026-12-29.md
+#   escribiría tareas/2026-12/evacuar-alberdi-o-esperar/guia_v1.0_2026-12-29.json
+#   escribiría tareas/2026-12/evacuar-alberdi-o-esperar/guia_v1.0_2026-12-29.md
+#   escribiría tareas/2026-12/evacuar-alberdi-o-esperar/evaluacion_v1.0_2026-12-29.json
+#   escribiría tareas/2026-12/evacuar-alberdi-o-esperar/trazas_v1.0_2026-12-29.json
+#   actualizaría tareas/catalogo.json (27 tarea(s); valida contra `catalogo`)
+#   el commit del catálogo es el real tras el primer commit (aquí 0000000)
+$ git switch -c tareas/semana-2026-W53
+$ git add -- tareas/2026-12/evacuar-alberdi-o-esperar/
+$ git commit -m 'tareas: publica 2026-12-evacuar-alberdi-o-esperar v1'
+$ git add -- tareas/catalogo.json
+$ git commit -m 'tareas: catálogo: 2026-12-evacuar-alberdi-o-esperar v1'
+$ git push -u origin tareas/semana-2026-W53
+$ gh pr create --base main --head tareas/semana-2026-W53 --title 'Tareas de la semana 2026-W53' --body '<cuerpo del PR, ver abajo>'
+# cuerpo del PR:
+#   ## Tareas incluidas
+#   
+#   - `2026-12-evacuar-alberdi-o-esperar` v1 · nivel U · RUB01 23/24
+#     - Noticia: Radio Cooperativa, «Muertos por inundaciones en Paraguay ya suman al menos 30», 2026-12-28, https://www.cooperativa.cl/noticias/mundo/paraguay/muertos-por-inundaciones-en-paraguay-ya-suman-al-menos-30/2026-12-28/162826.html
+#   
+#   ## Revisión (GOB01 §2)
+#   - [ ] Quien revisó la guía aprueba el merge.
+#   - [ ] Cifras con localizador; ningún texto literal de noticia > 25 palabras.
+#   - [ ] Productos bajo CC BY-NC-SA 4.0.
+#   
+#   Generado por el agente bibliotecario (script determinista).

@@ -1,0 +1,238 @@
+{
+  "ciclo_id": "ciclo_20261229T201306101744Z",
+  "inicio": "2026-12-29T20:13:06Z",
+  "fin": "2026-12-29T20:22:13Z",
+  "semana": "2026-W53",
+  "parametros": {
+    "tope_semanal_usd": 35.0,
+    "fraccion_detencion": 0.9,
+    "presupuesto_ciclo_usd": null,
+    "limite_usd": 31.5,
+    "gasto_semana_previo_usd": 2.267914,
+    "corridas_evaluador": 3,
+    "rango_inestable": 4,
+    "corridas_simulador": 6,
+    "ids": [
+      "2026-12-avance-remodelacion-tiendas",
+      "2026-12-evacuar-alberdi-o-esperar"
+    ],
+    "revisor": "Carlos Rojas Bruna",
+    "aceptar_hallazgos": false
+  },
+  "detenido_por_tope": false,
+  "eventos": [
+    {
+      "fecha": "2026-12-29T20:13:06Z",
+      "tipo": "preverificacion",
+      "tarea_id": "2026-12-avance-remodelacion-tiendas",
+      "aprobado": true,
+      "criticos": 0,
+      "pendientes": 0,
+      "localizadores_corregidos": 0
+    },
+    {
+      "fecha": "2026-12-29T20:13:06Z",
+      "tipo": "transicion",
+      "tarea_id": "2026-12-avance-remodelacion-tiendas",
+      "de": "evaluada",
+      "a": "revisada"
+    },
+    {
+      "fecha": "2026-12-29T20:13:06Z",
+      "tipo": "preverificacion",
+      "tarea_id": "2026-12-avance-remodelacion-tiendas",
+      "aprobado": true,
+      "criticos": 0,
+      "pendientes": 0,
+      "localizadores_corregidos": 0
+    },
+    {
+      "fecha": "2026-12-29T20:14:39Z",
+      "tipo": "agente",
+      "agente": "simulador",
+      "tareas": [
+        "2026-12-avance-remodelacion-tiendas"
+      ],
+      "llamadas": 66,
+      "usd": 0.567009
+    },
+    {
+      "fecha": "2026-12-29T20:14:39Z",
+      "tipo": "transicion",
+      "tarea_id": "2026-12-avance-remodelacion-tiendas",
+      "de": "revisada",
+      "a": "simulada"
+    },
+    {
+      "fecha": "2026-12-29T20:16:52Z",
+      "tipo": "agente",
+      "agente": "redactor",
+      "tareas": [
+        "2026-12-avance-remodelacion-tiendas"
+      ],
+      "llamadas": 3,
+      "usd": 0.300214
+    },
+    {
+      "fecha": "2026-12-29T20:16:52Z",
+      "tipo": "transicion",
+      "tarea_id": "2026-12-avance-remodelacion-tiendas",
+      "de": "simulada",
+      "a": "con_guia"
+    },
+    {
+      "fecha": "2026-12-29T20:16:57Z",
+      "tipo": "agente",
+      "agente": "ilustrador",
+      "tareas": [
+        "2026-12-avance-remodelacion-tiendas"
+      ],
+      "llamadas": 1,
+      "usd": 0.00976
+    },
+    {
+      "fecha": "2026-12-29T20:17:14Z",
+      "tipo": "agente",
+      "agente": "verificador",
+      "tareas": [
+        "2026-12-avance-remodelacion-tiendas"
+      ],
+      "llamadas": 1,
+      "usd": 0.109764
+    },
+    {
+      "fecha": "2026-12-29T20:17:14Z",
+      "tipo": "transicion",
+      "tarea_id": "2026-12-avance-remodelacion-tiendas",
+      "de": "con_guia",
+      "a": "verificada"
+    },
+    {
+      "fecha": "2026-12-29T20:17:15Z",
+      "tipo": "bibliotecario_dry_run",
+      "tarea_id": "2026-12-avance-remodelacion-tiendas",
+      "ok": true,
+      "ruta": "tareas/2026-12/avance-remodelacion-tiendas/",
+      "rama": "tareas/semana-2026-W53"
+    },
+    {
+      "fecha": "2026-12-29T20:17:17Z",
+      "tipo": "preverificacion",
+      "tarea_id": "2026-12-evacuar-alberdi-o-esperar",
+      "aprobado": true,
+      "criticos": 0,
+      "pendientes": 0,
+      "localizadores_corregidos": 0
+    },
+    {
+      "fecha": "2026-12-29T20:17:17Z",
+      "tipo": "transicion",
+      "tarea_id": "2026-12-evacuar-alberdi-o-esperar",
+      "de": "evaluada",
+      "a": "revisada"
+    },
+    {
+      "fecha": "2026-12-29T20:17:17Z",
+      "tipo": "preverificacion",
+      "tarea_id": "2026-12-evacuar-alberdi-o-esperar",
+      "aprobado": true,
+      "criticos": 0,
+      "pendientes": 0,
+      "localizadores_corregidos": 0
+    },
+    {
+      "fecha": "2026-12-29T20:19:56Z",
+      "tipo": "agente",
+      "agente": "simulador",
+      "tareas": [
+        "2026-12-evacuar-alberdi-o-esperar"
+      ],
+      "llamadas": 126,
+      "usd": 1.037392
+    },
+    {
+      "fecha": "2026-12-29T20:19:56Z",
+      "tipo": "transicion",
+      "tarea_id": "2026-12-evacuar-alberdi-o-esperar",
+      "de": "revisada",
+      "a": "simulada"
+    },
+    {
+      "fecha": "2026-12-29T20:21:52Z",
+      "tipo": "agente",
+      "agente": "redactor",
+      "tareas": [
+        "2026-12-evacuar-alberdi-o-esperar"
+      ],
+      "llamadas": 3,
+      "usd": 0.349921
+    },
+    {
+      "fecha": "2026-12-29T20:21:52Z",
+      "tipo": "transicion",
+      "tarea_id": "2026-12-evacuar-alberdi-o-esperar",
+      "de": "simulada",
+      "a": "con_guia"
+    },
+    {
+      "fecha": "2026-12-29T20:21:57Z",
+      "tipo": "agente",
+      "agente": "ilustrador",
+      "tareas": [
+        "2026-12-evacuar-alberdi-o-esperar"
+      ],
+      "llamadas": 1,
+      "usd": 0.00741
+    },
+    {
+      "fecha": "2026-12-29T20:22:12Z",
+      "tipo": "agente",
+      "agente": "verificador",
+      "tareas": [
+        "2026-12-evacuar-alberdi-o-esperar"
+      ],
+      "llamadas": 1,
+      "usd": 0.105232
+    },
+    {
+      "fecha": "2026-12-29T20:22:12Z",
+      "tipo": "transicion",
+      "tarea_id": "2026-12-evacuar-alberdi-o-esperar",
+      "de": "con_guia",
+      "a": "verificada"
+    },
+    {
+      "fecha": "2026-12-29T20:22:13Z",
+      "tipo": "bibliotecario_dry_run",
+      "tarea_id": "2026-12-evacuar-alberdi-o-esperar",
+      "ok": true,
+      "ruta": "tareas/2026-12/evacuar-alberdi-o-esperar/",
+      "rama": "tareas/semana-2026-W53"
+    }
+  ],
+  "expedientes": {
+    "2026-12-avance-remodelacion-tiendas": "verificada",
+    "2026-12-evacuar-alberdi-o-esperar": "verificada"
+  },
+  "noticias": [],
+  "pendientes_humanos": [
+    {
+      "tarea_id": "2026-12-avance-remodelacion-tiendas",
+      "pendiente": "revision_humana_2",
+      "estado": "verificada"
+    },
+    {
+      "tarea_id": "2026-12-evacuar-alberdi-o-esperar",
+      "pendiente": "revision_humana_2",
+      "estado": "verificada"
+    }
+  ],
+  "errores": [],
+  "orden": "tramo_b",
+  "gasto": {
+    "ciclo_usd": 2.486702,
+    "semana_usd": 4.754616,
+    "limite_usd": 31.5,
+    "llamadas": 202
+  }
+}

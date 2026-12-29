@@ -1,0 +1,96 @@
+{
+  "tarea_id": "2026-12-avance-remodelacion-tiendas",
+  "aprobado": true,
+  "estado_destino": "verificada",
+  "hallazgos": [
+    {
+      "invariante": "notebook",
+      "severidad": "advertencia",
+      "ubicacion": "guia.materiales.notebook",
+      "descripcion": "notebook escenarios.ipynb no encontrado: ",
+      "origen": "codigo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "guia.escenarios[E4].que_aprende (y puesta_en_comun, E4)",
+      "descripcion": "Estos grupos usan un supuesto que saben falso (todas las tiendas cuestan lo mismo) — Las corridas N1_VV_r1 y N4_VV_r1 lo tratan como supuesto hipotético para contrastar, no declaran que sea falso; es una sobreinterpretación menor.",
+      "origen": "modelo"
+    }
+  ],
+  "cifras_contrastadas": [
+    {
+      "indice": 0,
+      "que_es": "Monto que la cadena proyecta invertir en la renovación de sus tiendas hasta 2028",
+      "valor_tarea": "US$50 millones",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 1"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "US$50 millones",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 1 de la noticia; modelo: El párrafo 1 indica ese monto de inversión proyectada hasta 2028 para renovar las tiendas."
+    },
+    {
+      "indice": 1,
+      "que_es": "Cantidad total de locales que forman parte del plan de transformación",
+      "valor_tarea": 71,
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 2"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": 71,
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 2 de la noticia; modelo: El párrafo 2 sitúa el plan de transformación en sus 71 locales."
+    },
+    {
+      "indice": 2,
+      "que_es": "Número de tiendas ya remodeladas a la fecha del anuncio",
+      "valor_tarea": "24 tiendas",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 3"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "24 tiendas",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 3 de la noticia; modelo: El párrafo 3 señala 24 tiendas ya remodeladas a la fecha."
+    },
+    {
+      "indice": 3,
+      "que_es": "Inversión ya realizada en las tiendas remodeladas (superior a esta cifra)",
+      "valor_tarea": "US$7 millones",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 3"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "US$7 millones",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 3 de la noticia; modelo: El párrafo 3 habla de una inversión de más de esa cifra en las remodeladas; el significado (cota inferior) se conserva."
+    }
+  ],
+  "notebook": {
+    "estado": "no_encontrado",
+    "ruta": "escenarios.ipynb",
+    "salida_resumen": ""
+  },
+  "meta": {
+    "agente": "verificador",
+    "version_prompt": "1.1",
+    "modelo": "claude-opus-5-5",
+    "request_id": "req_011CiWdg55VSqXiuYEx9BWyh",
+    "fecha": "2026-12-29T20:17:14+00:00",
+    "costo_usd": 0.109764,
+    "modelo_llamado": true,
+    "texto_noticia_recibido": true,
+    "uso": {
+      "input_tokens": 14541,
+      "output_tokens": 2000,
+      "cache_creation_input_tokens": 2320,
+      "cache_read_input_tokens": 0
+    }
+  }
+}

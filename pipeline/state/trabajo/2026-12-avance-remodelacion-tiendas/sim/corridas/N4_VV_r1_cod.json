@@ -1,0 +1,95 @@
+{
+  "run": {
+    "id": "N4_VV_r1",
+    "nivel": "N4",
+    "composicion": "VV",
+    "rep": 1,
+    "estilos": [
+      "V",
+      "V"
+    ],
+    "empieza": 0
+  },
+  "modelo": "claude-opus-5-5",
+  "costo_usd": 0.049388,
+  "codificacion": {
+    "turnos": [
+      {
+        "n": 1,
+        "fase": "P3-MM",
+        "fase_secundaria": "P5-INT",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 2,
+        "fase": "P4-WM",
+        "fase_secundaria": "P2-RM",
+        "eventos": []
+      },
+      {
+        "n": 3,
+        "fase": "P6-VAL",
+        "fase_secundaria": "P2-RM",
+        "eventos": [
+          "ASSUME",
+          "STRAT"
+        ]
+      },
+      {
+        "n": 4,
+        "fase": "P5-INT",
+        "fase_secundaria": "P7-EXP",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 5,
+        "fase": "P7-EXP",
+        "fase_secundaria": "P6-VAL",
+        "eventos": [
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 6,
+        "fase": "P6-VAL",
+        "fase_secundaria": "P7-EXP",
+        "eventos": []
+      },
+      {
+        "n": 7,
+        "fase": "P7-EXP",
+        "fase_secundaria": null,
+        "eventos": []
+      },
+      {
+        "n": 8,
+        "fase": "P7-EXP",
+        "fase_secundaria": null,
+        "eventos": []
+      }
+    ],
+    "bloqueos": [],
+    "supuestos": [
+      "si cada tienda costara lo mismo (supuesto hipotético para contrastar el gasto)",
+      "los 50 millones podrían incluir otras cosas además de las tiendas",
+      "'más de 7 millones' puede no ser exacto (7 millones como mínimo)",
+      "se mide el avance con dos medidas: tiendas y dinero"
+    ],
+    "modelo": "proporcional",
+    "validacion": true,
+    "respuesta_final": {
+      "texto": "Dos barras, una sobre otra: tiendas 24 de 71 (un poco más de un tercio, cerca de 34 %) y dinero más de 7 de 50 millones (cerca de un séptimo, unos 14 %). El mensaje dice que en ambas medidas van a menos de la mitad del camino, y se pide el costo por tienda para entender por qué el dinero avanza más lento."
+    },
+    "ruta_principal": "R3",
+    "rutas": [
+      "R3",
+      "R1",
+      "R2",
+      "R4"
+    ]
+  }
+}
