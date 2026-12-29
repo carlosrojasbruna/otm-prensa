@@ -1,0 +1,193 @@
+{
+  "tarea_id": "2026-12-avance-remodelacion-tiendas",
+  "diseno": "diseno_otm",
+  "corridas": 6,
+  "modelo": "claude-sonnet-5-5",
+  "costo_usd": 0.5671,
+  "por_corrida": [
+    {
+      "id": "N1_VV_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N1",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P3-MM",
+        "P4-WM",
+        "P3-MM",
+        "P5-INT",
+        "P6-VAL",
+        "P7-EXP",
+        "P5-INT",
+        "P3-MM",
+        "P4-WM",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "la mitad de 71 es aproximadamente 35 o 36",
+        "el gasto puede ser más de 7 millones (por ejemplo 10) sin cambiar la conclusión",
+        "costo igual por tienda (hipotético, para comparar)",
+        "las primeras tiendas fueron más fáciles o baratas, o falta sumar gasto"
+      ],
+      "modelo": "proporcional (parte-todo)",
+      "respuesta_final": "Vamos a menos de la mitad: 24 de 71 tiendas (casi un tercio) y más de 7 de 50 millones (cerca de una séptima parte), mostrado con dos barras, una debajo de la otra, en que las tiendas aparecen más adelantadas que la plata. Piden el gasto exacto y el costo de cada tienda, porque si todas costaran igual (unos 700 mil dólares cada una) ya llevarían cerca de 17 millones.",
+      "validacion": true,
+      "archivo": "N1_VV_r1.json",
+      "costo_usd": 0.124472
+    },
+    {
+      "id": "N1_AA_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N1",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P3-MM",
+        "P4-WM",
+        "P2-RM",
+        "P5-INT",
+        "P4-WM",
+        "P5-INT",
+        "P4-WM",
+        "P6-VAL",
+        "P7-EXP",
+        "P6-VAL"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "'más de 7 millones' tomado como al menos 7 (14% como mínimo)",
+        "las 24 tiendas son parte de los 71 locales",
+        "los 50 millones incluyen lo ya gastado",
+        "avance principal medido en tiendas"
+      ],
+      "modelo": "proporcional",
+      "respuesta_final": "\"Ya renovamos 24 de 71 locales, como un tercio\". Van a menos de la mitad, porque 24 ÷ 71 ≈ 0,338 < 0,5 (cerca de 34% de las tiendas); barra de tiendas llena un tercio. La plata va como en 14% o un poco más, ya que se gastaron más de 7 millones de 50.",
+      "validacion": true,
+      "archivo": "N1_AA_r1.json",
+      "costo_usd": 0.124492
+    },
+    {
+      "id": "N2_VV_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N2",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P2-RM",
+        "P5-INT",
+        "P3-MM",
+        "P4-WM",
+        "P6-VAL",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "las 24 tiendas son parte de los 71 locales",
+        "el gasto real puede ser mayor que 7 millones (se prueba con 10 millones)",
+        "mostrar ambas medidas (tiendas y dinero)"
+      ],
+      "modelo": "proporcional",
+      "respuesta_final": "Van a menos de la mitad del camino. Se muestran dos barras, una abajo de la otra: tiendas 24 de 71 (cerca de un tercio) y dinero 'más de 7' de 50 millones (poquito). Piden el gasto exacto, porque aunque fueran 10 millones no llega a 25, que es la mitad.",
+      "validacion": true,
+      "archivo": "N2_VV_r1.json",
+      "costo_usd": 0.096924
+    },
+    {
+      "id": "N3_AA_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N3",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P3-MM",
+        "P4-WM",
+        "P6-VAL",
+        "P5-INT",
+        "P7-EXP",
+        "P6-VAL"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "Mostrar ambas medidas de avance (tiendas y dinero)",
+        "\"Más de 7 millones\" implica un avance en dinero algo mayor al 14 %",
+        "Las tiendas que faltan podrían costar más que las ya remodeladas",
+        "Los 50 millones podrían incluir otros gastos además de las tiendas"
+      ],
+      "modelo": "proporcional (porcentajes)",
+      "respuesta_final": "Llevamos 24 de 71 locales remodelados (≈34 %) y más de 7 de 50 millones invertidos (más del 14 %): vamos a menos de la mitad del camino. Se pide además saber qué incluye el gasto de 50 millones, porque si las tiendas que faltan cuestan más, el avance real en dinero puede ser distinto.",
+      "validacion": true,
+      "archivo": "N3_AA_r1.json",
+      "costo_usd": 0.07006
+    },
+    {
+      "id": "N4_VV_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N4",
+        "estilo": "VV"
+      },
+      "ruta": [
+        "P3-MM",
+        "P4-WM",
+        "P6-VAL",
+        "P5-INT",
+        "P7-EXP",
+        "P6-VAL",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "si cada tienda costara lo mismo (supuesto hipotético para contrastar el gasto)",
+        "los 50 millones podrían incluir otras cosas además de las tiendas",
+        "'más de 7 millones' puede no ser exacto (7 millones como mínimo)",
+        "se mide el avance con dos medidas: tiendas y dinero"
+      ],
+      "modelo": "proporcional",
+      "respuesta_final": "Dos barras, una sobre otra: tiendas 24 de 71 (un poco más de un tercio, cerca de 34 %) y dinero más de 7 de 50 millones (cerca de un séptimo, unos 14 %). El mensaje dice que en ambas medidas van a menos de la mitad del camino, y se pide el costo por tienda para entender por qué el dinero avanza más lento.",
+      "validacion": true,
+      "archivo": "N4_VV_r1.json",
+      "costo_usd": 0.091188
+    },
+    {
+      "id": "N4_AA_r1",
+      "perfil": {
+        "nivel_edad": "P",
+        "nivel": "N4",
+        "estilo": "AA"
+      },
+      "ruta": [
+        "P4-WM",
+        "P6-VAL",
+        "P5-INT",
+        "P6-VAL",
+        "P7-EXP"
+      ],
+      "bloqueos": [],
+      "supuestos": [
+        "'más de 7 millones' como mínimo de 7 millones (14% es un mínimo)",
+        "avance medido por tiendas y por dinero",
+        "costo por tienda constante para la proyección (0,29 millones por tienda)"
+      ],
+      "modelo": "proporcional",
+      "respuesta_final": "Dos barras: 24/71 tiendas (≈34%) y al menos 7 de 50 millones (al menos 14%); el plan va a menos de la mitad en ambas medidas. Piden el detalle de qué incluye la inversión, porque a 0,29 millones por tienda las 71 costarían unos 21 millones, no 50.",
+      "validacion": true,
+      "archivo": "N4_AA_r1.json",
+      "costo_usd": 0.059948
+    }
+  ],
+  "agregado": {
+    "pct_bloqueo_por_transicion": {},
+    "modelos_observados": {
+      "proporcional (parte-todo)": 1,
+      "proporcional": 4,
+      "proporcional (porcentajes)": 1
+    },
+    "pct_validan": 1.0
+  },
+  "fecha": "2026-12-29T20:14:39Z"
+}

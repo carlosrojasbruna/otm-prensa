@@ -1,0 +1,246 @@
+{
+  "id": "2026-12-evacuar-alberdi-o-esperar",
+  "titulo": "¿Evacuar toda la ciudad o esperar un día más?",
+  "estado": "verificada",
+  "version": 1,
+  "fecha": "2026-12-28",
+  "noticia": {
+    "noticia_id": "2026-12-28-cooperativa-muertos-por-inundaciones-en-paraguay-ya",
+    "medio": "Radio Cooperativa",
+    "titulo": "Muertos por inundaciones en Paraguay ya suman al menos 30",
+    "fecha": "2026-12-28",
+    "url": "https://www.cooperativa.cl/noticias/mundo/paraguay/muertos-por-inundaciones-en-paraguay-ya-suman-al-menos-30/2026-12-28/162826.html",
+    "resumen_propio": "Las lluvias intensas y la crecida del río Paraguay, asociadas a El Niño, ya dejan al menos 30 fallecidos en el país. En Asunción el río superó su marca histórica previa de 1983, anegando barrios ribereños y obligando a desplazar a decenas de miles de vecinos. Las autoridades también ordenaron una evacuación preventiva y voluntaria de Alberdi por el riesgo de quedar aislada.",
+    "cifras_usadas": [
+      {
+        "valor": 30,
+        "unidad": "personas fallecidas",
+        "que_es": "Muertos por las inundaciones y lluvias en Paraguay",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 78"
+        }
+      },
+      {
+        "valor": "10,55",
+        "unidad": "metros",
+        "que_es": "Nivel del río Paraguay en la ciudad de Alberdi",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 84"
+        }
+      },
+      {
+        "valor": "7.536",
+        "unidad": "habitantes",
+        "que_es": "Población de Alberdi, cuya evacuación preventiva y voluntaria se ordenó",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 85"
+        }
+      }
+    ]
+  },
+  "nivel_principal": "U",
+  "variantes": {
+    "abajo": "S",
+    "arriba": null
+  },
+  "area": "medio_ambiente",
+  "contenidos_matematicos": [
+    "probabilidad y distribución normal",
+    "esperanza y decisión bajo incertidumbre",
+    "modelos dinámicos discretos",
+    "sensibilidad de parámetros"
+  ],
+  "tiempo_estimado": "2 sesiones de 90 min",
+  "estudiante": {
+    "enunciado_es": "En Paraguay, las lluvias intensas y la crecida del río Paraguay ya dejan al menos 30 personas fallecidas. En Alberdi, una ciudad de 7.536 habitantes, el río marca 10,55 metros y las autoridades ordenaron una evacuación preventiva y voluntaria, porque la ciudad podría quedar aislada. Evacuar tiene costos: traslados, albergues, días sin trabajar y la desconfianza de la gente si la crecida no llega a lo temido. No evacuar, en cambio, puede costar vidas. Ustedes asesoran a la autoridad local. ¿Cómo decidirían, con la información que haya, si la evacuación de toda la ciudad se justifica, y en qué condiciones convendría evacuar solo una parte o esperar antes de decidir? Pueden pedir información adicional.",
+    "foto_descripcion": "Ícono de un río que sube junto a casas bajas de una ciudad, con una flecha que señala un camino de salida hacia terreno alto.",
+    "recursos_a_solicitud": [
+      {
+        "id": "R2",
+        "que_es": "Tendencia reciente del río y pronóstico",
+        "contenido": "Supuesto del escenario: el río ha subido de manera sostenida en los últimos días y los pronósticos no descartan que siga subiendo, pero nadie sabe con certeza cuánto más ni cuándo se detendrá. Las subidas diarias no son siempre iguales.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P2-RM",
+        "fuente": "supuesto del escenario"
+      },
+      {
+        "id": "R3",
+        "que_es": "Descripción de la geografía de Alberdi",
+        "contenido": "Supuesto del escenario: las calles y viviendas cercanas a la ribera son más bajas y concentran a una parte de los habitantes. Las zonas altas no se inundarían con una crecida algo mayor, pero podrían quedar sin acceso si los caminos se anegan.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P2-RM",
+        "fuente": "supuesto del escenario"
+      },
+      {
+        "id": "R4",
+        "que_es": "Consecuencias de cada decisión",
+        "contenido": "Supuesto del escenario: evacuar a la gente implica costos de traslado y albergue, y una evacuación que resulta innecesaria reduce la disposición a obedecer una orden futura. No evacuar y que el agua llegue a las viviendas bajas puede significar pérdidas humanas y materiales graves e irreversibles.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P3-MM",
+        "fuente": "supuesto del escenario"
+      },
+      {
+        "id": "R5",
+        "que_es": "Información posterior a la decisión",
+        "contenido": "Supuesto del escenario: pasados algunos días se informa hasta qué nivel llegó finalmente el río en la ciudad, si alcanzó las viviendas de las zonas bajas y cuántas familias resultaron afectadas.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P6-VAL",
+        "fuente": "supuesto del escenario"
+      }
+    ]
+  },
+  "variantes_detalle": {
+    "abajo": {
+      "tramo": "S",
+      "cambios": "Se entrega como dato que la decisión se toma entre dos escenarios (la crecida llega a las zonas bajas o no) y la pregunta pide comparar los costos de evacuar y de no evacuar en cada uno, sin modelar la evolución del nivel del río ni la probabilidad."
+    },
+    "arriba": null
+  },
+  "recursos_de_entrada": [
+    {
+      "id": "R1",
+      "que_es": "Datos de Alberdi y de la crecida que los estudiantes reciben de entrada",
+      "contenido": "Alberdi tiene 7.536 habitantes y el río Paraguay marca 10,55 metros en la ciudad. Hasta ahora hay al menos 30 personas fallecidas por las inundaciones en el país.",
+      "disponibilidad": "de_entrada",
+      "fase": "P1-MRS",
+      "fuente": "noticia, párrafo 78; noticia, párrafo 84; noticia, párrafo 85"
+    }
+  ],
+  "mapa_ciclo": {
+    "P1-MRS": {
+      "decision": "Identificar qué se decide (evacuar todo, parte o esperar), quién decide y qué está en riesgo; distinguir la situación de Alberdi de la de otras ciudades.",
+      "evidencia": "Reformulación del problema como decisión con costos y riesgos; lista de datos que faltan (cota crítica, evolución del nivel, costos).",
+      "bloqueo_probable": "B12"
+    },
+    "P2-RM": {
+      "decision": "Simplificar: elegir qué es incierto (el nivel máximo del río), definir un evento crítico, decidir si se evacúa a todos o por zonas y fijar un horizonte de tiempo.",
+      "evidencia": "Lista de supuestos escrita (cota crítica, fracción en zona baja, horizonte, costos relativos) y solicitud de tarjetas con información.",
+      "bloqueo_probable": "B23"
+    },
+    "P3-MM": {
+      "decision": "Matematizar el nivel del río como variable aleatoria o caminata con deriva y construir la función de costo esperado de cada decisión.",
+      "evidencia": "Expresiones de costo esperado, umbral de probabilidad o árbol de decisión con probabilidades y pérdidas simbólicas.",
+      "bloqueo_probable": "B34"
+    },
+    "P4-WM": {
+      "decision": "Calcular la probabilidad de superar la cota crítica, comparar costos esperados, hallar el umbral de decisión y explorar parámetros (deriva, dispersión, cociente de costos).",
+      "evidencia": "Cálculos o simulación, tabla de sensibilidad del umbral frente a los parámetros.",
+      "bloqueo_probable": "B45"
+    },
+    "P5-INT": {
+      "decision": "Traducir el resultado a una recomendación concreta (evacuar todo, solo zonas bajas, esperar un día) y explicitar bajo qué condiciones cambia.",
+      "evidencia": "Recomendación redactada con condiciones y con los valores de parámetros que la sostienen.",
+      "bloqueo_probable": "B56"
+    },
+    "P6-VAL": {
+      "decision": "Contrastar la recomendación con lo que ocurrió después, discutir si los costos y la distribución del nivel eran razonables y qué ajustar.",
+      "evidencia": "Comparación entre nivel y daños realmente ocurridos y la predicción del modelo; lista de límites (falta de datos históricos, costos subjetivos).",
+      "bloqueo_probable": "B67"
+    },
+    "P7-EXP": {
+      "decision": "Presentar a la autoridad una regla de decisión simple con sus condiciones y su incertidumbre, sin ocultar los supuestos.",
+      "evidencia": "Informe o exposición con regla de decisión, gráfico del umbral y advertencias.",
+      "bloqueo_probable": null
+    }
+  },
+  "task_space": {
+    "required_assumptions": [
+      "Cota crítica del nivel del río a partir de la cual se inundan las zonas pobladas, que los estudiantes deben estimar o pedir",
+      "Comportamiento del nivel del río en los próximos días (deriva y dispersión de las subidas diarias)",
+      "Fracción de la población de Alberdi que vive en la zona baja",
+      "Costo relativo por persona de evacuar innecesariamente frente a la pérdida por no evacuar cuando el agua llega",
+      "Los niveles de estaciones distintas no son comparables entre sí sin conocer su cero de referencia"
+    ],
+    "reference_solution": {
+      "steps": "1) Definir el evento A: el nivel máximo del río en el horizonte T supera la cota crítica hc de las zonas pobladas. 2) Modelar el nivel como h(T)=10,55+mu·T+sigma·raíz(T)·Z con Z normal estándar (o como caminata aleatoria con deriva simulada); probabilidad p=1−Φ((hc−10,55−mu·T)/(sigma·raíz(T))). 3) Sea N=7.536 la población, f la fracción en zona baja, c el costo por persona evacuada y L la pérdida esperada por persona no evacuada si ocurre A. Evacuar a todos cuesta N·c. No evacuar a nadie cuesta p·f·N·L. Evacuar solo la zona baja cuesta f·N·c más el costo del aislamiento de las zonas altas. 4) Regla de umbral: evacuar la zona baja si p>c/L. 5) Opción de esperar un día: comparar el costo de decidir hoy con el costo esperado de decidir mañana con información actualizada (valor de la información), considerando que la ventana de evacuación puede cerrarse. 6) Sensibilidad del umbral frente a mu, sigma, hc y c/L. 7) Recomendar con condiciones y contrastar con el resultado posterior.",
+      "result": "No hay un número único: la respuesta es una regla de decisión por umbral. Por ejemplo, si evacuar cuesta una veintena de veces menos que la pérdida evitada (c/L = 0,05), conviene evacuar la zona baja cuando p supere 0,05; evacuar a toda la ciudad solo se justifica si el aislamiento de la zona alta tiene un costo comparable. Con una deriva positiva sostenida y una cota crítica cercana al nivel actual, p resulta alta y la evacuación preventiva se justifica; si la deriva es nula o negativa, puede convenir esperar, si la cota crítica está lejos y la ventana de evacuación sigue abierta.",
+      "acceptable_range": "Umbral p* razonable entre 0,02 y 0,30 según el cociente costo/pérdida. Son defendibles: evacuar todo, evacuar la zona baja y esperar con monitoreo, siempre que se justifique con los supuestos y se muestre su sensibilidad."
+    },
+    "routes": [
+      {
+        "id": "R1",
+        "nombre": "Umbral de probabilidad por pérdida esperada",
+        "nivel": "U",
+        "modelo": "Variable aleatoria normal para el nivel máximo; evacuar si p·L>c; umbral p*=c/L con análisis de sensibilidad.",
+        "resultado": "Regla: evacuar la zona baja si p supera c/L; p estimado a partir de deriva y dispersión supuestas."
+      },
+      {
+        "id": "R2",
+        "nombre": "Árbol de decisión con espera",
+        "nivel": "U",
+        "modelo": "Árbol de dos etapas (hoy o mañana) con probabilidades condicionales y valor esperado de la información.",
+        "resultado": "Esperar solo conviene si la información de mañana cambia la decisión con probabilidad suficiente y la ventana de evacuación sigue abierta."
+      },
+      {
+        "id": "R3",
+        "nombre": "Simulación de caminata aleatoria con deriva",
+        "nivel": "U",
+        "modelo": "Modelo dinámico discreto h(t+1)=h(t)+mu+sigma·epsilon(t), simulado muchas veces para estimar p y el costo esperado de cada política.",
+        "resultado": "Distribución simulada del nivel máximo y costo medio de cada política; p aproximado con intervalo de variación."
+      },
+      {
+        "id": "R4",
+        "nombre": "Margen de seguridad con proyección lineal",
+        "nivel": "S2",
+        "modelo": "Proyección lineal del nivel con la tasa media de subida reciente y comparación con la cota crítica más un margen.",
+        "resultado": "Evacuar si el nivel proyectado más el margen supera la cota crítica; sin cuantificar la incertidumbre."
+      },
+      {
+        "id": "R5",
+        "nombre": "Comparación de escenarios sin probabilidad",
+        "nivel": "S1",
+        "modelo": "Dos escenarios (llega o no llega a la zona baja) con costos de cada decisión y regla del peor caso.",
+        "resultado": "Evacuar si la pérdida del peor caso es mucho mayor que el costo de evacuar; no distingue entre mucho o poco probable."
+      }
+    ],
+    "modelo_inadecuado": {
+      "id": "RX",
+      "por_que_falla": "Comparar directamente los 10,55 metros de Alberdi con el nivel récord de Asunción y concluir que Alberdi está en peor situación. Falla porque las lecturas de estaciones distintas tienen ceros de referencia diferentes y no miden la misma altura sobre el terreno; lo que importa es la distancia entre el nivel y la cota crítica local, no el valor absoluto."
+    },
+    "validation_evidence": "Después de decidir, se contrasta con la información posterior de la tarjeta R5: el nivel máximo que alcanzó realmente el río en la ciudad y si inundó las zonas bajas. El grupo revisa si la probabilidad estimada y la decisión recomendada habrían sido razonables, y qué parámetro (deriva, dispersión, cota crítica) conviene corregir. Estos datos no se usan para construir el modelo.",
+    "agent_visibility": {
+      "students": [
+        "enunciado_es",
+        "foto_descripcion",
+        "recursos_a_solicitud"
+      ],
+      "coder": [
+        "enunciado_es",
+        "task_space"
+      ],
+      "guide": [
+        "all"
+      ]
+    }
+  },
+  "rubrica_rub01": {
+    "total": 23,
+    "por_criterio": {
+      "genuino": 2,
+      "abierta": 2,
+      "decisiones": 2,
+      "realismo": 2,
+      "autenticidad": 2,
+      "contexto": 2,
+      "ciclo": 2,
+      "validacion": 2,
+      "nivel": 2,
+      "autodiferenciacion": 2,
+      "fecundidad": 2,
+      "recursos": 1
+    }
+  },
+  "rubrica_rub02": {
+    "P": null,
+    "S": null,
+    "U": null
+  },
+  "modelo_y_prompt": {
+    "diseñador": "claude-sonnet-5-5",
+    "version_prompt": "1.1",
+    "version_rubrica": "4.0"
+  }
+}
