@@ -1,0 +1,29 @@
+# DRY-RUN: no se escribe ningún archivo ni se ejecuta ningún comando
+# tarea 2026-12-avance-remodelacion-tiendas v1 -> tareas/2026-12/avance-remodelacion-tiendas/
+#   escribiría tareas/2026-12/avance-remodelacion-tiendas/tarea_v1.0_2026-12-29.json
+#   escribiría tareas/2026-12/avance-remodelacion-tiendas/tarea_v1.0_2026-12-29.md
+#   escribiría tareas/2026-12/avance-remodelacion-tiendas/guia_v1.0_2026-12-29.json
+#   escribiría tareas/2026-12/avance-remodelacion-tiendas/guia_v1.0_2026-12-29.md
+#   escribiría tareas/2026-12/avance-remodelacion-tiendas/evaluacion_v1.0_2026-12-29.json
+#   escribiría tareas/2026-12/avance-remodelacion-tiendas/trazas_v1.0_2026-12-29.json
+#   actualizaría tareas/catalogo.json (27 tarea(s); valida contra `catalogo`)
+#   el commit del catálogo es el real tras el primer commit (aquí 0000000)
+$ git switch -c tareas/semana-2026-W53
+$ git add -- tareas/2026-12/avance-remodelacion-tiendas/
+$ git commit -m 'tareas: publica 2026-12-avance-remodelacion-tiendas v1'
+$ git add -- tareas/catalogo.json
+$ git commit -m 'tareas: catálogo: 2026-12-avance-remodelacion-tiendas v1'
+$ git push -u origin tareas/semana-2026-W53
+$ gh pr create --base main --head tareas/semana-2026-W53 --title 'Tareas de la semana 2026-W53' --body '<cuerpo del PR, ver abajo>'
+# cuerpo del PR:
+#   ## Tareas incluidas
+#   
+#   - `2026-12-avance-remodelacion-tiendas` v1 · nivel P · RUB01 23/24
+#     - Noticia: La Tercera, «Tottus detalla que invertirá US$50 millones	para la “transformación” de sus 71 locales», 2026-12-28, https://www.latercera.com/pulso/noticia/tottus-detalla-que-invertira-us50-millones-para-la-transformacion-de-sus-71-tiendas/
+#   
+#   ## Revisión (GOB01 §2)
+#   - [ ] Quien revisó la guía aprueba el merge.
+#   - [ ] Cifras con localizador; ningún texto literal de noticia > 25 palabras.
+#   - [ ] Productos bajo CC BY-NC-SA 4.0.
+#   
+#   Generado por el agente bibliotecario (script determinista).

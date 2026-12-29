@@ -1,0 +1,174 @@
+{
+  "run": {
+    "id": "N1_VV_r1",
+    "nivel": "N1",
+    "composicion": "VV",
+    "rep": 1,
+    "estilos": [
+      "V",
+      "V"
+    ],
+    "empieza": 0
+  },
+  "modelo": "claude-opus-5-5",
+  "costo_usd": 0.067252,
+  "codificacion": {
+    "turnos": [
+      {
+        "n": 1,
+        "fase": "P1-MRS",
+        "fase_secundaria": null,
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 2,
+        "fase": "P1-MRS",
+        "fase_secundaria": "P2-RM",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 3,
+        "fase": "P2-RM",
+        "fase_secundaria": null,
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 4,
+        "fase": "P2-RM",
+        "fase_secundaria": "EMK",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 5,
+        "fase": "EMK",
+        "fase_secundaria": "P2-RM",
+        "eventos": [
+          "DIST",
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 6,
+        "fase": "P2-RM",
+        "fase_secundaria": "P1-MRS",
+        "eventos": [
+          "DIST"
+        ]
+      },
+      {
+        "n": 7,
+        "fase": "P2-RM",
+        "fase_secundaria": "P3-MM",
+        "eventos": []
+      },
+      {
+        "n": 8,
+        "fase": "P2-RM",
+        "fase_secundaria": null,
+        "eventos": []
+      },
+      {
+        "n": 9,
+        "fase": "P2-RM",
+        "fase_secundaria": "EMK",
+        "eventos": [
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 10,
+        "fase": "P2-RM",
+        "fase_secundaria": "EMK",
+        "eventos": [
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 11,
+        "fase": "P3-MM",
+        "fase_secundaria": "P2-RM",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 12,
+        "fase": "P6-VAL",
+        "fase_secundaria": "P2-RM",
+        "eventos": [
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 13,
+        "fase": "P7-EXP",
+        "fase_secundaria": "P5-INT",
+        "eventos": []
+      },
+      {
+        "n": 14,
+        "fase": "P6-VAL",
+        "fase_secundaria": "EMK",
+        "eventos": [
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 15,
+        "fase": "P5-INT",
+        "fase_secundaria": "P7-EXP",
+        "eventos": []
+      },
+      {
+        "n": 16,
+        "fase": "P7-EXP",
+        "fase_secundaria": null,
+        "eventos": []
+      },
+      {
+        "n": 17,
+        "fase": "P7-EXP",
+        "fase_secundaria": null,
+        "eventos": []
+      }
+    ],
+    "bloqueos": [
+      {
+        "codigo": "B23",
+        "turnos": [
+          6,
+          7,
+          8
+        ],
+        "resolucion": "peer",
+        "descripcion": "No saben cómo comparar el costo de evacuar con el riesgo de muertes cuando la probabilidad es chica (\"No sé cómo se decide eso\"); A lo destraba en el turno 9 con el argumento de que las muertes son irreversibles y propone evacuar solo la zona baja."
+      }
+    ],
+    "supuestos": [
+      "la zona baja se inunda primero",
+      "el camino de salida puede cortarse antes de que se mojen las casas",
+      "las muertes son irreversibles y los costos se recuperan",
+      "evacuar sin necesidad reduce la confianza de la gente",
+      "la crecida avanza por franjas desde el río",
+      "hay que dejar tiempo de evacuación antes de que se corte el camino"
+    ],
+    "modelo": "umbrales escalonados",
+    "validacion": true,
+    "respuesta_final": {
+      "texto": "Pedir 7 datos (subida por día, altura de cada barrio, habitantes, caminos, albergues, crecidas anteriores y tiempo de evacuar). Evacuar primero la zona baja y fijar una altura de alarma, anterior al corte del camino, para evacuar la siguiente franja. Sin datos: evacuar ya la zona baja, medir el río cada pocas horas y, si sigue subiendo, evacuar a todos."
+    },
+    "ruta_principal": "R5",
+    "rutas": [
+      "R5",
+      "R4"
+    ]
+  }
+}

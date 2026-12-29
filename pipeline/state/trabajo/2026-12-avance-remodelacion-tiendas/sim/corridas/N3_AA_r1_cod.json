@@ -1,0 +1,82 @@
+{
+  "run": {
+    "id": "N3_AA_r1",
+    "nivel": "N3",
+    "composicion": "AA",
+    "rep": 1,
+    "estilos": [
+      "A",
+      "A"
+    ],
+    "empieza": 0
+  },
+  "modelo": "claude-opus-5-5",
+  "costo_usd": 0.04406,
+  "codificacion": {
+    "turnos": [
+      {
+        "n": 1,
+        "fase": "P3-MM",
+        "fase_secundaria": "P5-INT",
+        "eventos": [
+          "STRAT"
+        ]
+      },
+      {
+        "n": 2,
+        "fase": "P4-WM",
+        "fase_secundaria": "P2-RM",
+        "eventos": []
+      },
+      {
+        "n": 3,
+        "fase": "P6-VAL",
+        "fase_secundaria": "P4-WM",
+        "eventos": [
+          "ASSUME",
+          "STRAT"
+        ]
+      },
+      {
+        "n": 4,
+        "fase": "P5-INT",
+        "fase_secundaria": "P7-EXP",
+        "eventos": [
+          "ASSUME"
+        ]
+      },
+      {
+        "n": 5,
+        "fase": "P7-EXP",
+        "fase_secundaria": null,
+        "eventos": []
+      },
+      {
+        "n": 6,
+        "fase": "P6-VAL",
+        "fase_secundaria": "P7-EXP",
+        "eventos": [
+          "ASSUME"
+        ]
+      }
+    ],
+    "bloqueos": [],
+    "supuestos": [
+      "Mostrar ambas medidas de avance (tiendas y dinero)",
+      "\"Más de 7 millones\" implica un avance en dinero algo mayor al 14 %",
+      "Las tiendas que faltan podrían costar más que las ya remodeladas",
+      "Los 50 millones podrían incluir otros gastos además de las tiendas"
+    ],
+    "modelo": "proporcional (porcentajes)",
+    "validacion": true,
+    "respuesta_final": {
+      "texto": "Llevamos 24 de 71 locales remodelados (≈34 %) y más de 7 de 50 millones invertidos (más del 14 %): vamos a menos de la mitad del camino. Se pide además saber qué incluye el gasto de 50 millones, porque si las tiendas que faltan cuestan más, el avance real en dinero puede ser distinto."
+    },
+    "ruta_principal": "R1",
+    "rutas": [
+      "R1",
+      "R2",
+      "R4"
+    ]
+  }
+}

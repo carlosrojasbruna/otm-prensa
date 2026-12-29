@@ -1,0 +1,83 @@
+{
+  "tarea_id": "2026-12-evacuar-alberdi-o-esperar",
+  "aprobado": true,
+  "estado_destino": "verificada",
+  "hallazgos": [
+    {
+      "invariante": "notebook",
+      "severidad": "advertencia",
+      "ubicacion": "guia.materiales.notebook",
+      "descripcion": "notebook escenarios.ipynb no encontrado: ",
+      "origen": "codigo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "guia.escenarios[E2].que_aprende",
+      "descripcion": "El grupo descubre que la fracción en zona baja se cancela en la regla por persona. — La traza N1_AA_r1 registra la regla por zona p × C ≥ c, pero no consigna que el grupo note la cancelación de f. Es compatible con la traza, aunque la sobreinterpreta.",
+      "origen": "modelo"
+    }
+  ],
+  "cifras_contrastadas": [
+    {
+      "indice": 0,
+      "que_es": "Muertos por las inundaciones y lluvias en Paraguay",
+      "valor_tarea": 30,
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 78"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": 30,
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 78 de la noticia; modelo: El párrafo 78 da 30 muertos por inundaciones y lluvias en el país."
+    },
+    {
+      "indice": 1,
+      "que_es": "Nivel del río Paraguay en la ciudad de Alberdi",
+      "valor_tarea": "10,55",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 84"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "10,55",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 84 de la noticia; modelo: El párrafo 84 da este nivel del río en Alberdi."
+    },
+    {
+      "indice": 2,
+      "que_es": "Población de Alberdi, cuya evacuación preventiva se ordenó",
+      "valor_tarea": "7.536",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 85"
+      },
+      "metodo": "codigo+modelo",
+      "valor_fuente": "7.536",
+      "resultado": "coincide",
+      "nota": "valor presente en el párrafo 85 de la noticia; modelo: El párrafo 85 da esta población para Alberdi, con evacuación preventiva ordenada."
+    }
+  ],
+  "notebook": {
+    "estado": "no_encontrado",
+    "ruta": "escenarios.ipynb",
+    "salida_resumen": ""
+  },
+  "meta": {
+    "agente": "verificador",
+    "version_prompt": "1.1",
+    "modelo": "claude-opus-5-5",
+    "request_id": "req_011CiWe4BNNb1p4tyuE1kN5a",
+    "fecha": "2026-12-29T20:22:12+00:00",
+    "costo_usd": 0.105232,
+    "modelo_llamado": true,
+    "texto_noticia_recibido": true,
+    "uso": {
+      "input_tokens": 18577,
+      "output_tokens": 1523,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2320
+    }
+  }
+}
