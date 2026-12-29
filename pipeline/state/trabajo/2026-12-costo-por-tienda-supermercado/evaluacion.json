@@ -1,0 +1,117 @@
+{
+  "tarea_id": "2026-12-costo-por-tienda-supermercado",
+  "fecha": "2026-12-28T20:29:14Z",
+  "rub01": {
+    "version_rubrica": "4.0",
+    "criterios": {
+      "genuino": {
+        "puntaje": 1,
+        "justificacion": "Hay una necesidad real (juzgar si las cuentas son razonables) y no se entrega un modelo. Sin embargo, pedir el promedio por tienda que falta insinúa con fuerza el procedimiento: restar lo gastado y dividir por las tiendas restantes. Dudé entre 1 y 2 y asigno el menor.",
+        "cita": "¿Cuánto podría costar, en promedio, remodelar cada una de las tiendas que faltan?"
+      },
+      "abierta": {
+        "puntaje": 2,
+        "justificacion": "La pregunta no prescribe el método y admite modelos defendibles distintos: incluir o no los 7 millones en los 50, tratar el «más de 7» o considerar las diferencias entre tiendas.",
+        "cita": "¿Les parece razonable el plan de gasto de la cadena? Expliquen cómo lo pensaron."
+      },
+      "decisiones": {
+        "puntaje": 2,
+        "justificacion": "Resolver exige interpretar si el monto total incluye lo ya gastado, estimar a partir de «más de 7 millones», suponer costos iguales o distintos por tienda y solicitar información pertinente (R2, R3).",
+        "cita": "Pueden pedir información adicional."
+      },
+      "realismo": {
+        "puntaje": 2,
+        "justificacion": "Es una situación real de una empresa existente, con un plan de inversión anunciado públicamente.",
+        "cita": "Tottus, una cadena de supermercados, anunció que renovará sus locales"
+      },
+      "autenticidad": {
+        "puntaje": 2,
+        "justificacion": "Los datos provienen de una noticia y son el núcleo de la tarea, de modo que el componente auténtico está integrado de manera sustantiva.",
+        "cita": "Son 71 locales en total y ya remodeló 24 tiendas, en las que gastó más de 7 millones de dólares."
+      },
+      "contexto": {
+        "puntaje": 2,
+        "justificacion": "El contexto condiciona decisiones (qué incluye el monto, diferencias de tamaño entre tiendas). También es necesario para interpretar si el costo por tienda resultante es razonable.",
+        "cita": "Imaginen que un diario económico les pide explicar a sus lectores si esas cuentas parecen razonables."
+      },
+      "ciclo": {
+        "puntaje": 2,
+        "justificacion": "Resolver obliga a comprender el anuncio, simplificar (qué monto restar, costo medio), calcular y volver a la situación para juzgar la razonabilidad. La matematización está algo orientada por la pregunta, pero no queda hecha.",
+        "cita": "¿Les parece razonable el plan de gasto de la cadena? Expliquen cómo lo pensaron."
+      },
+      "validacion": {
+        "puntaje": 1,
+        "justificacion": "El contraste disponible es sobre todo interno: comparar el promedio de las tiendas remodeladas (≈0,3 millones) con el de las restantes (≈0,9 millones). No hay a la vista evidencia independiente accesible para el nivel P, como datos posteriores o costos de otras remodelaciones. Dudé entre 1 y 2.",
+        "cita": "Imaginen que un diario económico les pide explicar a sus lectores si esas cuentas parecen razonables."
+      },
+      "nivel": {
+        "puntaje": 2,
+        "justificacion": "El contexto de supermercado es familiar para estudiantes de 10 a 12 años. La matemática (resta, división, promedio, estimación) está dentro de las herramientas esperables del nivel P.",
+        "cita": "¿Cuánto podría costar, en promedio, remodelar cada una de las tiendas que faltan?"
+      },
+      "autodiferenciacion": {
+        "puntaje": 1,
+        "justificacion": "El piso es accesible con una división, pero el techo es limitado: sin datos de tamaños, las soluciones más sofisticadas quedan casi solo en comentarios cualitativos. Dudé entre 1 y 2 y asigno el menor.",
+        "cita": "las tiendas no son todas del mismo tamaño ni cuestan lo mismo de remodelar, pero no se conoce el costo de cada una por separado"
+      },
+      "fecundidad": {
+        "puntaje": 2,
+        "justificacion": "La discrepancia entre el costo por tienda de la primera fase y el de las restantes abre nuevas preguntas (tamaño de las tiendas, inflación, alcance de la remodelación). También permite comparar soluciones según cómo se interprete el monto total.",
+        "cita": "¿Les parece razonable el plan de gasto de la cadena?"
+      },
+      "recursos": {
+        "puntaje": 2,
+        "justificacion": "La información necesaria está en el enunciado o puede solicitarse. R2 y R3 aclaran el escenario sin entregar la regla de solución.",
+        "cita": "Supuesto del escenario: el monto total proyectado incluye lo que ya se gastó en las tiendas remodeladas."
+      }
+    },
+    "total": 21,
+    "mejoras": [
+      {
+        "criterio": "genuino",
+        "mejora_minima": "Eliminar la pregunta «¿Cuánto podría costar, en promedio, remodelar cada una de las tiendas que faltan?» y dejar solo «¿Les parece razonable el plan de gasto de la cadena? Expliquen cómo lo pensaron», para que los estudiantes decidan por sí mismos qué calcular."
+      },
+      {
+        "criterio": "validacion",
+        "mejora_minima": "Ofrecer, a solicitud, un dato independiente (por ejemplo, el costo informado de otra remodelación de supermercado o una noticia posterior sobre el avance del plan) para contrastar la estimación."
+      },
+      {
+        "criterio": "autodiferenciacion",
+        "mejora_minima": "Ofrecer a solicitud un recurso con los tamaños aproximados (por ejemplo, superficie o tipo) de las tiendas remodeladas y de las que faltan, y pedir un rango de costos. Así las soluciones más refinadas podrían ponderar por tamaño."
+      }
+    ]
+  },
+  "reproducibilidad": {
+    "agentes": {
+      "disenador": {
+        "modelo": "claude-sonnet-5-5",
+        "version_modelo": "claude-sonnet-5-5",
+        "costo_usd": 0.18582,
+        "version_prompt": "1.1"
+      },
+      "evaluador": {
+        "modelo": "claude-opus-5-5",
+        "version_modelo": "claude-opus-5-5",
+        "costo_usd": 0.285798,
+        "version_prompt": "1.3"
+      },
+      "filtro": {
+        "modelo": "claude-haiku-5-5",
+        "version_modelo": "claude-haiku-5-5",
+        "costo_usd": 0.000362,
+        "version_prompt": "1.0"
+      }
+    },
+    "version_prompt": {
+      "disenador": "1.1",
+      "evaluador": "1.3",
+      "filtro": "1.0"
+    },
+    "version_rubrica": "4.0",
+    "version_MAR03": "1.0",
+    "version_MED01": "1.8",
+    "diseno_simulador": null,
+    "fecha": "2026-12-28T20:29:14Z",
+    "costo_usd": 0.47198
+  }
+}

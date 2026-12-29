@@ -1,0 +1,109 @@
+{
+  "tarea_id": "2026-12-margen-de-despegue-sls",
+  "fecha": "2026-12-28T20:25:20Z",
+  "rub01": {
+    "version_rubrica": "4.0",
+    "criterios": {
+      "genuino": {
+        "puntaje": 2,
+        "justificacion": "La situación plantea una necesidad real: explicar el margen del despegue. No entrega regla ni modelo; quien resuelve debe construir la relación entre empuje, peso y movimiento.",
+        "cita": "quiere explicar a la audiencia qué tan holgado es ese despegue: ¿con qué margen se levantaría el cohete y cuánto se alejaría de la plataforma"
+      },
+      "abierta": {
+        "puntaje": 2,
+        "justificacion": "El margen puede expresarse como diferencia o como razón, y el alejamiento puede modelarse de varias maneras defendibles. Ninguna instrucción posterior prescribe el procedimiento.",
+        "cita": "Justifiquen qué datos usan, qué suponen y qué dejan fuera."
+      },
+      "decisiones": {
+        "puntaje": 2,
+        "justificacion": "Hay que estimar u obtener el peso de los propulsores, la etapa superior y la cápsula, y convertir galones de oxígeno a peso. También hay que decidir si los 3,4 millones de libras incluyen el combustible y suponer cómo evoluciona el empuje.",
+        "cita": "El peso de esas partes no se informa en la noticia."
+      },
+      "realismo": {
+        "puntaje": 2,
+        "justificacion": "La situación es real: una misión y un cohete existentes. Que un canal busque explicar el despegue a la audiencia es claramente plausible.",
+        "cita": "Para la misión Artemis III, la NASA probará en tierra la carga de combustible del núcleo de su cohete lunar SLS"
+      },
+      "autenticidad": {
+        "puntaje": 2,
+        "justificacion": "Los datos de la noticia son el núcleo de la tarea. Además se contrastan con documentación pública de la NASA (R4), que no fue creada para enseñar.",
+        "cita": "que pesa 3,4 millones de libras. En esa prueba cargarán 196.000 galones de oxígeno líquido y 537.000 libras de hidrógeno líquido."
+      },
+      "contexto": {
+        "puntaje": 2,
+        "justificacion": "El contexto condiciona qué masas incluir y qué supuestos hacer sobre el empuje. También es necesario para interpretar el margen ante la audiencia y para validar con el peso real.",
+        "cita": "en el despegue el cohete incluye, además del núcleo, propulsores laterales, una etapa superior y la cápsula con los astronautas."
+      },
+      "ciclo": {
+        "puntaje": 2,
+        "justificacion": "Responder obliga a comprender qué pesa al despegar, simplificar (empuje constante, masa casi constante), matematizar fuerza neta y movimiento, calcular e interpretar. Luego se valida con R4; el enunciado no deja hecha ninguna fase.",
+        "cita": "¿con qué margen se levantaría el cohete y cuánto se alejaría de la plataforma durante los primeros segundos?"
+      },
+      "validacion": {
+        "puntaje": 2,
+        "justificacion": "Existe evidencia independiente, no usada en la construcción del modelo, para contrastar la estimación del peso total y, por tanto, el margen.",
+        "cita": "el docente le muestra el peso total del cohete al despegue según la documentación pública de la NASA, un dato que no se usó para …"
+      },
+      "nivel": {
+        "puntaje": 2,
+        "justificacion": "El contexto y el lenguaje son comprensibles para S2. La matemática requerida (razones, conversión de unidades, movimiento con aceleración constante y función cuadrática) está al alcance del tramo.",
+        "cita": "Ustedes asesoran a un canal de televisión que transmitirá el lanzamiento"
+      },
+      "autodiferenciacion": {
+        "puntaje": 2,
+        "justificacion": "El piso es accesible: basta comparar el empuje con un peso estimado. El techo es alto, pues admite modelar la aceleración, la distancia recorrida y la pérdida de masa por combustión con distinto refinamiento.",
+        "cita": "En el despegue, el cohete completo generará un empuje de 9 millones de libras."
+      },
+      "fecundidad": {
+        "puntaje": 2,
+        "justificacion": "Los distintos supuestos sobre las masas y el empuje producen márgenes comparables entre grupos. Además abren preguntas sobre la sensibilidad del margen y sobre los límites del modelo de masa constante.",
+        "cita": "Justifiquen qué datos usan, qué suponen y qué dejan fuera."
+      },
+      "recursos": {
+        "puntaje": 1,
+        "justificacion": "Hay una sobreorientación parcial: R3 entrega la simplificación clave (fuerza casi constante, por lo tanto aceleración casi constante), que debería decidir el grupo, y el ícono ya rotula las fuerzas. Además, el peso de las partes faltantes no se entrega ni se indica cómo obtenerlo. Dudo entre 1 y 2 porque R3 es a solicitud y el dato se halla con una búsqueda simple, y asigno el menor.",
+        "cita": "durante los primeros segundos el empuje se mantiene casi parejo y el cohete va quemando combustible, de modo que pierde peso muy gradualmente."
+      }
+    },
+    "total": 23,
+    "mejoras": [
+      {
+        "criterio": "recursos",
+        "mejora_minima": "Reemplazar R3 por datos crudos que el grupo deba interpretar (por ejemplo, el empuje y el consumo aproximado de combustible por segundo de motores y propulsores) en lugar del supuesto ya formulado. Añadir a R2 la indicación de que pueden buscar o solicitar el peso de cada parte, sin dar el total."
+      }
+    ]
+  },
+  "reproducibilidad": {
+    "agentes": {
+      "disenador": {
+        "modelo": "claude-sonnet-5-5",
+        "version_modelo": "claude-sonnet-5-5",
+        "costo_usd": 0.216024,
+        "version_prompt": "1.1"
+      },
+      "evaluador": {
+        "modelo": "claude-opus-5-5",
+        "version_modelo": "claude-opus-5-5",
+        "costo_usd": 0.215614,
+        "version_prompt": "1.3"
+      },
+      "filtro": {
+        "modelo": "claude-haiku-5-5",
+        "version_modelo": "claude-haiku-5-5",
+        "costo_usd": 0.000404,
+        "version_prompt": "1.0"
+      }
+    },
+    "version_prompt": {
+      "disenador": "1.1",
+      "evaluador": "1.3",
+      "filtro": "1.0"
+    },
+    "version_rubrica": "4.0",
+    "version_MAR03": "1.0",
+    "version_MED01": "1.8",
+    "diseno_simulador": null,
+    "fecha": "2026-12-28T20:25:20Z",
+    "costo_usd": 0.432042
+  }
+}

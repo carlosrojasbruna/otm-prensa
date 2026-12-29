@@ -1,0 +1,305 @@
+{
+  "tarea_id": "2026-12-margen-de-despegue-sls",
+  "evaluaciones": [
+    {
+      "iteracion": 1,
+      "version_tarea": 1,
+      "fecha": "2026-12-28T20:25:20Z",
+      "modelo": "claude-opus-5-5",
+      "version_prompt": "1.3",
+      "version_rubrica": "4.0",
+      "corridas": [
+        {
+          "n": 1,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La situación plantea una necesidad real: explicar el margen del despegue. No entrega regla ni modelo; quien resuelve debe construir la relación entre empuje, peso y movimiento.",
+                "cita": "quiere explicar a la audiencia qué tan holgado es ese despegue: ¿con qué margen se levantaría el cohete y cuánto se alejaría de la plataforma"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "El margen puede expresarse como diferencia o como razón, y el alejamiento puede modelarse de varias maneras defendibles. Ninguna instrucción posterior prescribe el procedimiento.",
+                "cita": "Justifiquen qué datos usan, qué suponen y qué dejan fuera."
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Hay que estimar u obtener el peso de los propulsores, la etapa superior y la cápsula, y convertir galones de oxígeno a peso. También hay que decidir si los 3,4 millones de libras incluyen el combustible y suponer cómo evoluciona el empuje.",
+                "cita": "El peso de esas partes no se informa en la noticia."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "La situación es real: una misión y un cohete existentes. Que un canal busque explicar el despegue a la audiencia es claramente plausible.",
+                "cita": "Para la misión Artemis III, la NASA probará en tierra la carga de combustible del núcleo de su cohete lunar SLS"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos de la noticia son el núcleo de la tarea. Además se contrastan con documentación pública de la NASA (R4), que no fue creada para enseñar.",
+                "cita": "que pesa 3,4 millones de libras. En esa prueba cargarán 196.000 galones de oxígeno líquido y 537.000 libras de hidrógeno líquido."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona qué masas incluir y qué supuestos hacer sobre el empuje. También es necesario para interpretar el margen ante la audiencia y para validar con el peso real.",
+                "cita": "en el despegue el cohete incluye, además del núcleo, propulsores laterales, una etapa superior y la cápsula con los astronautas."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a comprender qué pesa al despegar, simplificar (empuje constante, masa casi constante), matematizar fuerza neta y movimiento, calcular e interpretar. Luego se valida con R4; el enunciado no deja hecha ninguna fase.",
+                "cita": "¿con qué margen se levantaría el cohete y cuánto se alejaría de la plataforma durante los primeros segundos?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "Existe evidencia independiente, no usada en la construcción del modelo, para contrastar la estimación del peso total y, por tanto, el margen.",
+                "cita": "el docente le muestra el peso total del cohete al despegue según la documentación pública de la NASA, un dato que no se usó para …"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto y el lenguaje son comprensibles para S2. La matemática requerida (razones, conversión de unidades, movimiento con aceleración constante y función cuadrática) está al alcance del tramo.",
+                "cita": "Ustedes asesoran a un canal de televisión que transmitirá el lanzamiento"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es accesible: basta comparar el empuje con un peso estimado. El techo es alto, pues admite modelar la aceleración, la distancia recorrida y la pérdida de masa por combustión con distinto refinamiento.",
+                "cita": "En el despegue, el cohete completo generará un empuje de 9 millones de libras."
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Los distintos supuestos sobre las masas y el empuje producen márgenes comparables entre grupos. Además abren preguntas sobre la sensibilidad del margen y sobre los límites del modelo de masa constante.",
+                "cita": "Justifiquen qué datos usan, qué suponen y qué dejan fuera."
+              },
+              "recursos": {
+                "puntaje": 2,
+                "justificacion": "La información faltante (pesos de las partes, densidad del oxígeno líquido) se obtiene con búsqueda simple o a solicitud. R3 aporta un hecho contextual sobre el empuje sin revelar la relación fuerza-aceleración; hubo una duda leve sobre si orienta en exceso, pero no entrega el modelo.",
+                "cita": "Pueden pedir información adicional."
+              }
+            },
+            "total": 24,
+            "mejoras": []
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiUkPPwduKQALBwMH1Lbx",
+            "fecha": "2026-12-28T20:24:17+00:00",
+            "intentos": 1,
+            "costo_usd": 0.067938,
+            "avisos": [
+              "cita_recortada_25:validacion"
+            ]
+          }
+        },
+        {
+          "n": 2,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad comunicativa real y no entrega la relación entre empuje, peso y movimiento. La comparación de fuerzas y la cinemática quedan a cargo de los estudiantes.",
+                "cita": "quiere explicar a la audiencia qué tan holgado es ese despegue: ¿con qué margen se levantaría el cohete y cuánto se alejaría de la plataforma"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "El margen puede expresarse como diferencia o como razón empuje/peso, y la distancia puede modelarse con aceleración constante o con masa decreciente. No hay instrucciones que prescriban la ruta.",
+                "cita": "Justifiquen qué datos usan, qué suponen y qué dejan fuera."
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige varias decisiones: estimar u obtener el peso de propulsores, etapa superior y cápsula, convertir galones de oxígeno a libras y decidir qué incluye el peso del núcleo.",
+                "cita": "El peso de esas partes no se informa en la noticia."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "La situación es un hecho real. Explicar el despegue a una audiencia televisiva es claramente plausible fuera de la escuela.",
+                "cita": "Para la misión Artemis III, la NASA probará en tierra la carga de combustible del núcleo de su cohete lunar SLS"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos provienen de una noticia sobre la misión y constituyen el núcleo de la tarea, por lo que el componente auténtico está integrado de manera sustantiva.",
+                "cita": "que pesa 3,4 millones de libras. En esa prueba cargarán 196.000 galones de oxígeno líquido y 537.000 libras de hidrógeno líquido."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto condiciona qué partes se suman al peso y cómo se interpreta el margen para la audiencia. También es necesario para validar con el peso total documentado por la NASA.",
+                "cita": "en el despegue el cohete incluye, además del núcleo, propulsores laterales, una etapa superior y la cápsula con los astronautas."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a recorrer todas las fases: comprender, simplificar las partes y el empuje, matematizar con fuerza neta y movimiento acelerado, calcular, interpretar para la audiencia y validar. La simplificación de R3 solo se entrega si el grupo la solicita.",
+                "cita": "¿con qué margen se levantaría el cohete y cuánto se alejaría de la plataforma durante los primeros segundos?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "Existe evidencia independiente y accesible con la cual contrastar la estimación del peso y, con ello, el margen calculado.",
+                "cita": "el docente le muestra el peso total del cohete al despegue según la documentación pública de la NASA, un dato que no se usó para …"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto es comprensible y motivador para S2. La demanda principal (razones, fuerza neta y desplazamiento cuadrático en el tiempo) cabe en las funciones cuadráticas esperables del sub-tramo. Queda una duda menor por el uso de libras y galones, pero se trata de conversiones de unidades.",
+                "cita": "cuánto se alejaría de la plataforma durante los primeros segundos?"
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es razonable, porque se puede empezar comparando empuje y peso con operatoria simple. El techo es alto: admite modelos con aceleración constante, con pérdida de masa o con análisis de sensibilidad al peso estimado.",
+                "cita": "En el despegue, el cohete completo generará un empuje de 9 millones de libras."
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Las distintas estimaciones de las partes faltantes permiten comparar soluciones con el dato de la NASA. También abren preguntas sobre los límites del supuesto de empuje constante y sobre qué carga adicional anularía el margen.",
+                "cita": "Justifiquen qué datos usan, qué suponen y qué dejan fuera."
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "Hay una sobreorientación parcial: R3 entrega la simplificación clave (fuerza casi constante, por lo tanto aceleración casi constante), que debería decidir el grupo, y el ícono ya rotula las fuerzas. Además, el peso de las partes faltantes no se entrega ni se indica cómo obtenerlo. Dudo entre 1 y 2 porque R3 es a solicitud y el dato se halla con una búsqueda simple, y asigno el menor.",
+                "cita": "durante los primeros segundos el empuje se mantiene casi parejo y el cohete va quemando combustible, de modo que pierde peso muy gradualmente."
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Reemplazar R3 por datos crudos que el grupo deba interpretar (por ejemplo, el empuje y el consumo aproximado de combustible por segundo de motores y propulsores) en lugar del supuesto ya formulado. Añadir a R2 la indicación de que pueden buscar o solicitar el peso de cada parte, sin dar el total."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiUkRZ67VgyGGWozycZWh",
+            "fecha": "2026-12-28T20:24:52+00:00",
+            "intentos": 1,
+            "costo_usd": 0.082898,
+            "avisos": [
+              "cita_recortada_25:validacion"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad real, explicar el margen del despegue a una audiencia. No entrega fórmula ni modelo: relacionar empuje y peso total queda a cargo del grupo.",
+                "cita": "quiere explicar a la audiencia qué tan holgado es ese despegue: ¿con qué margen se levantaría el cohete"
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe procedimiento. Admite distintos modelos defendibles: cociente o diferencia empuje-peso, aceleración constante o con masa variable, y distintas estimaciones de las partes faltantes.",
+                "cita": "Justifiquen qué datos usan, qué suponen y qué dejan fuera."
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige estimar u obtener el peso de propulsores, etapa superior y cápsula, y convertir galones de oxígeno a libras. También exige suponer cómo varían empuje y peso y decidir qué dejar fuera.",
+                "cita": "Pueden pedir información adicional."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Es una situación real y actual. La asesoría a un canal de televisión que transmite un lanzamiento es plausible.",
+                "cita": "Para la misión Artemis III, la NASA probará en tierra la carga de combustible del núcleo de su cohete lunar SLS"
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos provienen de una noticia y son el núcleo de la tarea. El componente auténtico está integrado de manera sustantiva.",
+                "cita": "que pesa 3,4 millones de libras. En esa prueba cargarán 196.000 galones de oxígeno líquido y 537.000 libras de hidrógeno líquido"
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El contexto determina qué pesos sumar y cómo tratar el combustible y su consumo. También es necesario para interpretar el margen ante la audiencia y para contrastarlo con el peso real.",
+                "cita": "En el despegue el cohete incluye, además del núcleo, propulsores laterales, una etapa superior y la cápsula con los astronautas."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a comprender la situación, completar y simplificar el sistema, y modelar fuerzas y movimiento. Después hay que calcular, interpretar el margen y juzgar la estimación; el enunciado no deja hecha ninguna fase.",
+                "cita": "¿con qué margen se levantaría el cohete y cuánto se alejaría de la plataforma durante los primeros segundos?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "Existe evidencia independiente para contrastar el modelo. A R4 se suman videos públicos de lanzamientos con los que comparar el desplazamiento inicial.",
+                "cita": "el docente le muestra el peso total del cohete al despegue según la documentación pública de la NASA, un dato que no se usó para …"
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto es comprensible y atractivo para S2. Razones, conversión de unidades y un movimiento con distancia cuadrática en el tiempo están al alcance de las herramientas del sub-tramo y de la física de 2° medio.",
+                "cita": "En el despegue, el cohete completo generará un empuje de 9 millones de libras."
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es razonable: se puede empezar comparando el empuje con un peso estimado. El techo es alto: admite aceleración constante, masa variable por consumo de combustible o análisis de sensibilidad a los pesos estimados.",
+                "cita": "Justifiquen qué datos usan, qué suponen y qué dejan fuera."
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Las distintas estimaciones de peso y supuestos permiten comparar soluciones. Abren preguntas sobre los límites del modelo de aceleración constante, el consumo de combustible y la comunicación del margen.",
+                "cita": "Ustedes asesoran a un canal de televisión que transmitirá el lanzamiento"
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "La información faltante puede solicitarse o buscarse. Sin embargo, R3 entrega la simplificación clave (fuerza casi constante, masa casi constante) que conduce directamente al modelo de aceleración constante: es una sobreorientación parcial.",
+                "cita": "durante los primeros segundos el empuje se mantiene casi parejo y el cohete va quemando combustible, de modo que pierde peso muy gradualmente"
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Reemplazar R3 por una tarjeta con datos (por ejemplo, el caudal aproximado de consumo de combustible por segundo del núcleo y los propulsores). Así el grupo decide por sí mismo si puede tratar el peso y el empuje como constantes, en lugar de recibir ese supuesto ya formulado."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiUkUAuT2Eyh2o82oxWPT",
+            "fecha": "2026-12-28T20:25:20+00:00",
+            "intentos": 1,
+            "costo_usd": 0.064778,
+            "avisos": [
+              "cita_recortada_25:validacion"
+            ]
+          }
+        }
+      ],
+      "totales": [
+        24,
+        23,
+        23
+      ],
+      "rango_total": 1,
+      "rango_inestable": 4,
+      "evaluacion_inestable": false,
+      "mediana": {
+        "regla": "mediana por criterio (n par: mediana inferior)",
+        "total": 23,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 2,
+          "nivel": 2,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 1
+        },
+        "corrida_fuente": {
+          "genuino": 1,
+          "abierta": 1,
+          "decisiones": 1,
+          "realismo": 1,
+          "autenticidad": 1,
+          "contexto": 1,
+          "ciclo": 1,
+          "validacion": 1,
+          "nivel": 1,
+          "autodiferenciacion": 1,
+          "fecundidad": 1,
+          "recursos": 2
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "tarea_id": "2026-12-cuantos-mas-desplazados-asuncion",
+  "evaluaciones": [
+    {
+      "iteracion": 1,
+      "version_tarea": 1,
+      "fecha": "2026-12-28T20:36:18Z",
+      "modelo": "claude-opus-5-5",
+      "version_prompt": "1.3",
+      "version_rubrica": "4.0",
+      "corridas": [
+        {
+          "n": 1,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "Plantea una necesidad real de planificación. No entrega ninguna regla ni modelo que relacione nivel del río y desplazados.",
+                "cita": "La municipalidad se prepara por si la crecida continúa y necesita decidir cuántos albergues y cuánta ayuda alimentaria disponer."
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe procedimiento. Admite modelos defendibles distintos: proporcional, por franjas de altura, con retraso temporal o por escenarios.",
+                "cita": "¿Cuántas personas más podrían verse desplazadas si el río siguiera subiendo, y qué tan confiable es su estimación?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver obliga a suponer cuánto sube el río, cómo se distribuye la población según la altura y cómo tratar el retraso y la definición de desplazado, además de solicitar información.",
+                "cita": "Expliquen qué supuestos hacen y qué haría cambiar su respuesta. Pueden pedir información adicional."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Es una situación real de crecida, con una decisión municipal plausible fuera de la escuela.",
+                "cita": "En Asunción el río Paraguay llegó a 9,23 metros, por sobre la marca histórica anterior de 9,01 metros."
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos declarados como provenientes del portal municipal y de la crecida real son el núcleo de la tarea, de modo que están integrados de manera sustantiva.",
+                "cita": "Según el Portal Municipal de Emergencia, 40.978 vecinos están desplazados, en una ciudad de unas 500.000 personas."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El terreno, el retraso del conteo y la definición de desplazado condicionan el modelo. El contexto también es necesario para juzgar la confiabilidad de la estimación.",
+                "cita": "los barrios ribereños son los primeros en inundarse"
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder exige comprender la situación, simplificar con supuestos, matematizar, calcular, interpretar para la decisión de albergues y juzgar la confiabilidad. Ninguna fase viene hecha.",
+                "cita": "¿Cuántas personas más podrían verse desplazadas si el río siguiera subiendo, y qué tan confiable es su estimación?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "R6 ofrece evidencia independiente, un caso nuevo no usado en la construcción, para contrastar el modelo.",
+                "cita": "pasados unos días, el portal publica una nueva cifra de personas desplazadas junto con el nivel del río del mismo día."
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto es comprensible y pertinente para universitarios. La demanda de estimación bajo incertidumbre, sensibilidad y crítica del modelo corresponde a lo esperable en U según MAR03.",
+                "cita": "Expliquen qué supuestos hacen y qué haría cambiar su respuesta."
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Hay un piso accesible con una proporción simple desde el dato actual. La tarea admite soluciones mucho más refinadas: perfiles de altura, modelos con retraso, rangos de escenarios y análisis de sensibilidad.",
+                "cita": "Ustedes son el equipo técnico que debe orientar esa decisión."
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Los supuestos distintos producen estimaciones comparables. La tarea abre preguntas sobre los límites del modelo, la definición de desplazado y la planificación de recursos.",
+                "cita": "qué tan confiable es su estimación? Expliquen qué supuestos hacen y qué haría cambiar su respuesta."
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "Nada revela el modelo, pero la relación entre nivel del río y población afectada queda sin un segundo dato: se niegan el mapa de alturas y el registro de la crecida anterior, y R4 no da el valor del nivel de alerta ni cifras previas. Dudo entre 1 y 2 porque el nivel de alerta podría buscarse; asigno el menor.",
+                "cita": "No se dispone de un mapa de alturas del terreno por barrio."
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Incluir en R4, a solicitud, el valor del nivel de alerta del río y una o dos cifras anteriores de desplazados con el nivel del río de esas fechas. Así habría más de un punto para calibrar sin revelar la forma del modelo."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiUmDNfaVJmxnwGb6TuA8",
+            "fecha": "2026-12-28T20:35:13+00:00",
+            "intentos": 1,
+            "costo_usd": 0.078074,
+            "avisos": []
+          }
+        },
+        {
+          "n": 2,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La situación plantea una necesidad real de planificación. No entrega ninguna regla ni modelo que relacione el nivel del río con el número de desplazados.",
+                "cita": "La municipalidad se prepara por si la crecida continúa y necesita decidir cuántos albergues y cuánta ayuda alimentaria disponer."
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe procedimiento y admite varios modelos defendibles: proporcional, por zonas de altura o con retraso temporal. Además, cada grupo elige los escenarios de subida.",
+                "cita": "¿Cuántas personas más podrían verse desplazadas si el río siguiera subiendo, y qué tan confiable es su estimación?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver obliga a decidir cuánto sube el río y a suponer cómo se relaciona la altura del agua con la población afectada. También hay que interpretar qué cuenta como desplazado y solicitar información pertinente.",
+                "cita": "Expliquen qué supuestos hacen y qué haría cambiar su respuesta. Pueden pedir información adicional."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Se trata de una crecida real con una decisión municipal plausible fuera de la escuela.",
+                "cita": "En Asunción el río Paraguay llegó a 9,23 metros, por sobre la marca histórica anterior de 9,01 metros."
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos atribuidos a una fuente oficial y la cifra de nivel del río son el núcleo de la tarea, por lo que el componente auténtico está integrado de manera sustantiva.",
+                "cita": "Según el Portal Municipal de Emergencia, 40.978 vecinos están desplazados, en una ciudad de unas 500.000 personas."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El terreno, la definición de desplazado y el retraso del conteo condicionan el modelo. Esos mismos elementos son necesarios para interpretar y juzgar la confiabilidad de la estimación.",
+                "cita": "Supuesto del escenario: Asunción es más baja cerca de la ribera y más alta hacia el interior. Los barrios ribereños son los primeros en inundarse."
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder exige comprender la situación, simplificar mediante supuestos, matematizar la relación nivel-desplazados, calcular, interpretar para la decisión y validar la confiabilidad. Ninguna fase queda hecha por el enunciado.",
+                "cita": "¿Cuántas personas más podrían verse desplazadas si el río siguiera subiendo, y qué tan confiable es su estimación?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "Existe un dato posterior independiente, no usado en la construcción del modelo, contra el cual contrastar la predicción.",
+                "cita": "pasados unos días, el portal publica una nueva cifra de personas desplazadas junto con el nivel del río del mismo día."
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto y el lenguaje son comprensibles y pertinentes para nivel U. La demanda admite modelos dinámicos con retraso, análisis de sensibilidad y crítica del modelo, todos esperables en MAR03 U.",
+                "cita": "Ustedes son el equipo técnico que debe orientar esa decisión."
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "El piso es accesible: una proporción simple entre desplazados y altura ya permite empezar. El techo es alto, porque caben modelos por franjas de terreno, efectos de retraso temporal, escenarios múltiples y sensibilidad.",
+                "cita": "Expliquen qué supuestos hacen y qué haría cambiar su respuesta."
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "Los distintos supuestos y modelos permiten comparar soluciones y discutir límites. Abren preguntas sobre precaución versus anegamiento y sobre la incertidumbre en decisiones públicas.",
+                "cita": "qué tan confiable es su estimación? Expliquen qué supuestos hacen y qué haría cambiar su respuesta."
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "Ningún material revela el modelo, pero la tarea solo ofrece un punto de datos nivel-desplazados. R4 menciona el nivel de alerta sin entregarlo, y R2 y R5 declaran que no hay mapa de alturas ni registro previo, así que la relación imprescindible es difícil de obtener. Dudé con 2, porque la escasez puede ser intencional para forzar supuestos; aplico el menor.",
+                "cita": "Supuesto del escenario: no se dispone de un registro comparable del número de desplazados cuando el río alcanzó la marca histórica anterior."
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Ampliar R4, a solicitud, con el nivel de alerta del río y la cifra de desplazados en una o dos fechas intermedias, cada una con su nivel del río. Así habría más de un punto para relacionar altura y desplazamiento, sin indicar qué modelo usar."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiUmFu8hjHYgrTaJxpbFC",
+            "fecha": "2026-12-28T20:35:44+00:00",
+            "intentos": 1,
+            "costo_usd": 0.074974,
+            "avisos": []
+          }
+        },
+        {
+          "n": 3,
+          "rub01": {
+            "version_rubrica": "4.0",
+            "criterios": {
+              "genuino": {
+                "puntaje": 2,
+                "justificacion": "La situación plantea una necesidad real de planificación. No entrega ninguna regla ni modelo que relacione el nivel del río con los desplazados.",
+                "cita": "La municipalidad se prepara por si la crecida continúa y necesita decidir cuántos albergues y cuánta ayuda alimentaria disponer."
+              },
+              "abierta": {
+                "puntaje": 2,
+                "justificacion": "La pregunta no prescribe procedimiento. Admite varios modelos defendibles (proporcional al alza, por franjas de terreno, con retraso temporal) y escenarios de crecida elegidos por el grupo.",
+                "cita": "¿Cuántas personas más podrían verse desplazadas si el río siguiera subiendo, y qué tan confiable es su estimación?"
+              },
+              "decisiones": {
+                "puntaje": 2,
+                "justificacion": "Resolver exige varias decisiones: elegir cuánto sube el río, cómo se reparte la población según la altura y cómo tratar a los desplazados preventivos. También exige solicitar información.",
+                "cita": "Expliquen qué supuestos hacen y qué haría cambiar su respuesta. Pueden pedir información adicional."
+              },
+              "realismo": {
+                "puntaje": 2,
+                "justificacion": "Es una situación real de emergencia en la que la estimación de desplazados es una tarea técnica efectiva de los municipios.",
+                "cita": "En Asunción el río Paraguay llegó a 9,23 metros, por sobre la marca histórica anterior de 9,01 metros."
+              },
+              "autenticidad": {
+                "puntaje": 2,
+                "justificacion": "Los datos provienen de una fuente municipal real citada. Son el núcleo cuantitativo de la tarea, por lo que el componente auténtico está integrado de manera sustantiva.",
+                "cita": "Según el Portal Municipal de Emergencia, 40.978 vecinos están desplazados, en una ciudad de unas 500.000 personas."
+              },
+              "contexto": {
+                "puntaje": 2,
+                "justificacion": "El terreno, la definición de desplazado y el retraso del conteo condicionan el modelo. También son necesarios para interpretar la cifra y juzgar su confiabilidad.",
+                "cita": "el portal cuenta como desplazadas tanto a personas cuya vivienda está anegada como a quienes salieron antes por precaución"
+              },
+              "ciclo": {
+                "puntaje": 2,
+                "justificacion": "Responder obliga a recorrer todas las fases: comprender la situación, simplificarla con supuestos, matematizar la relación nivel-desplazados, calcular, interpretar para la municipalidad y evaluar la confiabilidad. El enunciado no deja ninguna fase hecha.",
+                "cita": "¿Cuántas personas más podrían verse desplazadas si el río siguiera subiendo, y qué tan confiable es su estimación?"
+              },
+              "validacion": {
+                "puntaje": 2,
+                "justificacion": "R6 ofrece un dato nuevo, independiente del usado para construir el modelo, que permite contrastar la predicción.",
+                "cita": "pasados unos días, el portal publica una nueva cifra de personas desplazadas junto con el nivel del río del mismo día."
+              },
+              "nivel": {
+                "puntaje": 2,
+                "justificacion": "El contexto es comprensible y pertinente para universitarios. La demanda de estimar la confiabilidad y analizar la sensibilidad a los supuestos corresponde a lo esperable en U según MAR03 (sensibilidad, crítica del modelo).",
+                "cita": "Expliquen qué supuestos hacen y qué haría cambiar su respuesta."
+              },
+              "autodiferenciacion": {
+                "puntaje": 2,
+                "justificacion": "Se puede empezar con una extrapolación proporcional simple. La tarea admite soluciones mucho más sofisticadas: perfiles de terreno, modelos con retraso temporal, intervalos o escenarios de incertidumbre.",
+                "cita": "Ustedes son el equipo técnico que debe orientar esa decisión."
+              },
+              "fecundidad": {
+                "puntaje": 2,
+                "justificacion": "La comparación de supuestos y escenarios, junto con el contraste con datos posteriores, abre preguntas sobre los límites del modelo y permite comparar soluciones entre grupos.",
+                "cita": "qué haría cambiar su respuesta"
+              },
+              "recursos": {
+                "puntaje": 1,
+                "justificacion": "Los materiales no revelan el modelo, pero la única anclaje cuantitativo es un punto (9,23 m; 40.978). R2 y R5 declaran no disponibles el mapa de alturas y los datos previos, y R4 menciona el nivel de alerta sin dar su valor. Hay duda entre 1 y 2 porque los supuestos podrían suplir parte de esa información; por la regla del menor, se asigna 1.",
+                "cita": "no se dispone de un registro comparable del número de desplazados cuando el río alcanzó la marca histórica anterior."
+              }
+            },
+            "total": 23,
+            "mejoras": [
+              {
+                "criterio": "recursos",
+                "mejora_minima": "Incluir en R4, a solicitud, el valor del nivel de alerta del río y una o dos cifras anteriores del portal (nivel del río y desplazados en esa fecha). Así el grupo dispone de un segundo punto para construir la relación sin que se le revele el modelo."
+              }
+            ]
+          },
+          "meta": {
+            "modelo_respuesta": "claude-opus-5-5",
+            "request_id": "req_011CiUmJCQpqyspXvbG1H96n",
+            "fecha": "2026-12-28T20:36:18+00:00",
+            "intentos": 1,
+            "costo_usd": 0.078054,
+            "avisos": []
+          }
+        }
+      ],
+      "totales": [
+        23,
+        23,
+        23
+      ],
+      "rango_total": 0,
+      "rango_inestable": 4,
+      "evaluacion_inestable": false,
+      "mediana": {
+        "regla": "mediana por criterio (n par: mediana inferior)",
+        "total": 23,
+        "por_criterio": {
+          "genuino": 2,
+          "abierta": 2,
+          "decisiones": 2,
+          "realismo": 2,
+          "autenticidad": 2,
+          "contexto": 2,
+          "ciclo": 2,
+          "validacion": 2,
+          "nivel": 2,
+          "autodiferenciacion": 2,
+          "fecundidad": 2,
+          "recursos": 1
+        },
+        "corrida_fuente": {
+          "genuino": 1,
+          "abierta": 1,
+          "decisiones": 1,
+          "realismo": 1,
+          "autenticidad": 1,
+          "contexto": 1,
+          "ciclo": 1,
+          "validacion": 1,
+          "nivel": 1,
+          "autodiferenciacion": 1,
+          "fecundidad": 1,
+          "recursos": 1
+        }
+      }
+    }
+  ]
+}

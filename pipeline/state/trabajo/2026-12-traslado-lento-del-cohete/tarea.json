@@ -1,0 +1,244 @@
+{
+  "id": "2026-12-traslado-lento-del-cohete",
+  "titulo": "¿Por qué tarda medio día un cohete en recorrer unas pocas millas?",
+  "estado": "archivada",
+  "version": 1,
+  "fecha": "2026-12-28",
+  "noticia": {
+    "noticia_id": "2026-12-28-cbsnews-moon-rocket-moved-to-launch-pad",
+    "medio": "CBS News",
+    "titulo": "Moon rocket moved to launch pad for fueling test",
+    "fecha": "2026-12-28",
+    "url": "https://www.cbsnews.com/news/nasa-moon-rocket-fueling-test/",
+    "resumen_propio": "La NASA trasladó al complejo de lanzamiento 39B del Centro Espacial Kennedy el núcleo del cohete SLS para una prueba de carga de combustible prevista para la próxima semana. El objetivo es comprobar que no haya fugas antes de la misión Artemis III, que volaría en órbita terrestre con cuatro astronautas, mientras el primer alunizaje se planea para 2028.",
+    "cifras_usadas": [
+      {
+        "valor": "3.4-million-pound",
+        "unidad": "libras",
+        "que_es": "peso del núcleo del cohete SLS",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 93"
+        }
+      },
+      {
+        "valor": "1 mph",
+        "unidad": "millas por hora",
+        "que_es": "velocidad máxima aproximada del traslado del cohete",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 93"
+        }
+      },
+      {
+        "valor": "4.2-mile",
+        "unidad": "millas",
+        "que_es": "distancia del trayecto hasta el pad 39B",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 94"
+        }
+      },
+      {
+        "valor": "12 hours",
+        "unidad": "horas",
+        "que_es": "tiempo estimado del traslado, con paradas incluidas",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 94"
+        }
+      }
+    ]
+  },
+  "nivel_principal": "S",
+  "variantes": {
+    "abajo": "P",
+    "arriba": "S"
+  },
+  "area": "ciencia_tecnologia",
+  "contenidos_matematicos": [
+    "razones y tasas",
+    "velocidad media",
+    "función lineal",
+    "comparación de escenarios"
+  ],
+  "tiempo_estimado": "2 sesiones de 90 min",
+  "estudiante": {
+    "enunciado_es": "La NASA movió el núcleo de su cohete lunar SLS, que pesa 3,4 millones de libras, hasta la plataforma de lanzamiento del Centro Espacial Kennedy, donde se hará una prueba de carga de combustible para detectar fugas antes de la misión Artemis III. El cohete viaja sobre un transportador que avanza a una velocidad máxima de 1 milla por hora. El camino hasta la plataforma mide 4,2 millas y la agencia calculó que el traslado tomaría 12 horas, con paradas incluidas. Ustedes forman el equipo de un diario escolar y quieren explicar si esa estimación de tiempo tiene sentido: ¿qué tan razonable es y cuánto tiempo estaría el cohete realmente en movimiento? Pueden pedir información adicional.",
+    "foto_descripcion": "Ícono de un cohete grande acostado sobre una plataforma con orugas que avanza por un camino recto hacia una torre de lanzamiento.",
+    "recursos_a_solicitud": [
+      {
+        "id": "R2",
+        "que_es": "Tarjeta sobre las paradas del traslado",
+        "contenido": "Supuesto del escenario: durante el traslado el transportador se detiene varias veces para revisar sus sistemas y para ajustar la posición del cohete. Esas paradas no tienen una duración fija.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P2-RM",
+        "fuente": "supuesto del escenario"
+      },
+      {
+        "id": "R3",
+        "que_es": "Tarjeta sobre cómo se mueve el transportador",
+        "contenido": "Supuesto del escenario: la velocidad máxima solo se alcanza en tramos rectos y despejados; en las curvas y cuando hay que corregir la posición el transportador va más lento.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P2-RM",
+        "fuente": "supuesto del escenario"
+      },
+      {
+        "id": "R4",
+        "que_es": "Registro posterior de salida y llegada del traslado",
+        "contenido": "Supuesto del escenario: una vez que el grupo entregue su estimación, el docente le muestra un registro con la hora real de salida y la hora real de llegada del cohete, que no se usó para construir el modelo.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P6-VAL",
+        "fuente": "supuesto del escenario"
+      }
+    ]
+  },
+  "variantes_detalle": {
+    "abajo": {
+      "tramo": "P",
+      "cambios": "Se entrega una pregunta más acotada: cuánto tiempo tardaría el cohete si avanzara siempre a la velocidad máxima y cuánto tiempo del total quedaría para paradas. Un solo supuesto acordado en el grupo y sin discusión sobre velocidad media."
+    },
+    "arriba": {
+      "tramo": "S2",
+      "cambios": "Se pide además estudiar cómo cambia el tiempo total según la velocidad real de avance y la duración de las paradas (sensibilidad), y proponer qué combinación permitiría acortar el traslado a la mitad, discutiendo si es razonable para una carga tan delicada."
+    }
+  },
+  "recursos_de_entrada": [
+    {
+      "id": "R1",
+      "que_es": "Resumen de los datos de entrada del traslado",
+      "contenido": "Peso del núcleo: 3,4 millones de libras. Velocidad máxima del transportador: 1 milla por hora. Distancia del trayecto: 4,2 millas. Tiempo estimado del traslado, con paradas incluidas: 12 horas.",
+      "disponibilidad": "de_entrada",
+      "fase": "P1-MRS",
+      "fuente": "noticia, párrafo 93; noticia, párrafo 94"
+    }
+  ],
+  "mapa_ciclo": {
+    "P1-MRS": {
+      "decision": "Distinguir que 1 milla por hora es una velocidad máxima y no promedio, y que las 12 horas incluyen paradas.",
+      "evidencia": "El grupo reformula la situación con sus palabras y clasifica cada dato como velocidad, distancia, tiempo o dato no relevante.",
+      "bloqueo_probable": "B12"
+    },
+    "P2-RM": {
+      "decision": "Decidir si el peso del cohete importa, cómo se reparte el tiempo entre movimiento y detención y si el transportador siempre va a la velocidad máxima.",
+      "evidencia": "Lista escrita de supuestos y de datos descartados, con justificación.",
+      "bloqueo_probable": "B23"
+    },
+    "P3-MM": {
+      "decision": "Expresar el tiempo total como tiempo en movimiento más tiempo detenido, o la velocidad media como distancia dividida por tiempo.",
+      "evidencia": "Ecuación, tabla de escenarios o esquema de tiempos escrito por el grupo.",
+      "bloqueo_probable": "B34"
+    },
+    "P4-WM": {
+      "decision": "Calcular tiempo en movimiento y tiempo detenido para distintas velocidades reales de avance.",
+      "evidencia": "Cálculos con unidades coherentes y tabla comparativa de escenarios.",
+      "bloqueo_probable": "B45"
+    },
+    "P5-INT": {
+      "decision": "Traducir los resultados a horas detenido y fracción del tiempo total, y concluir si la estimación es razonable.",
+      "evidencia": "Frase de conclusión que responde la pregunta del enunciado con una cifra y su rango.",
+      "bloqueo_probable": "B56"
+    },
+    "P6-VAL": {
+      "decision": "Contrastar el modelo con una medición propia de rapidez caminando a ritmo muy lento y con el registro posterior de llegada.",
+      "evidencia": "Medición con cronómetro sobre una distancia marcada y comparación con el registro de la tarjeta.",
+      "bloqueo_probable": "B67"
+    },
+    "P7-EXP": {
+      "decision": "Redactar una nota breve para el diario escolar con una tabla o gráfico simple que explique el tiempo del traslado.",
+      "evidencia": "Texto de pocas líneas con gráfico o tabla y los supuestos declarados.",
+      "bloqueo_probable": null
+    }
+  },
+  "task_space": {
+    "required_assumptions": [
+      "Las 12 horas incluyen todas las paradas del traslado.",
+      "El transportador se mueve en línea recta por el camino de 4,2 millas.",
+      "La velocidad máxima es un tope, no una velocidad constante.",
+      "El peso del cohete no cambia el cálculo de tiempo.",
+      "La duración de las paradas se estima a partir de la diferencia entre el tiempo total y el tiempo en movimiento."
+    ],
+    "reference_solution": {
+      "steps": "1) Tiempo mínimo en movimiento a velocidad máxima: 4,2 millas / 1 milla por hora = 4,2 horas. 2) Tiempo de paradas y de avance lento como máximo: 12 − 4,2 = 7,8 horas. 3) Velocidad media del traslado: 4,2 / 12 = 0,35 millas por hora, es decir, 35 % de la velocidad máxima. 4) Si la velocidad real promedio en movimiento fuese 0,5 millas por hora, el tiempo en movimiento sería 8,4 horas y las paradas serían 3,6 horas. 5) Discusión: la estimación es razonable si se acepta que hay muchas paradas o tramos lentos.",
+      "result": "La estimación de 12 horas es razonable: el cohete se movería al menos 4,2 horas a la máxima velocidad, con una velocidad media de 0,35 millas por hora y hasta 7,8 horas de paradas o avance más lento.",
+      "acceptable_range": "Tiempo en movimiento entre 4,2 y unas 8 horas; tiempo detenido entre unas 4 y 7,8 horas, según la velocidad real de avance supuesta; velocidad media 0,35 millas por hora."
+    },
+    "routes": [
+      {
+        "id": "R1",
+        "nombre": "Tiempo a velocidad máxima y resto",
+        "nivel": "P",
+        "modelo": "Tiempo = distancia dividida por velocidad, y luego resta con el tiempo total.",
+        "resultado": "4,2 horas en movimiento y 7,8 horas de paradas."
+      },
+      {
+        "id": "R2",
+        "nombre": "Velocidad media",
+        "nivel": "S1",
+        "modelo": "Velocidad media = distancia / tiempo total, comparada con la velocidad máxima.",
+        "resultado": "0,35 millas por hora, es decir 35 % de la velocidad máxima."
+      },
+      {
+        "id": "R3",
+        "nombre": "Función lineal del tiempo detenido",
+        "nivel": "S1",
+        "modelo": "Tiempo total = distancia / velocidad real + tiempo de paradas; tabla de escenarios variando la velocidad real.",
+        "resultado": "Con velocidad real de 0,5 millas por hora hay 3,6 horas de paradas; con velocidad máxima hay 7,8 horas."
+      },
+      {
+        "id": "R4",
+        "nombre": "Mezcla de tramos rápidos y lentos",
+        "nivel": "S2",
+        "modelo": "Dividir el recorrido en tramos a velocidad máxima y a la mitad de ella, con fracción de recorrido como parámetro y sensibilidad.",
+        "resultado": "Dependiendo de la fracción de recorrido lento, el tiempo en movimiento queda entre 4,2 y 8,4 horas."
+      }
+    ],
+    "modelo_inadecuado": {
+      "id": "RX: Suponer que el cohete avanza siempre a 1 milla por hora sin detenerse y concluir que el traslado debería durar 4,2 horas, por lo que la estimación de 12 horas es un error.",
+      "por_que_falla": "Trata la velocidad máxima como velocidad constante e ignora que el tiempo estimado incluye paradas, de modo que confunde un tope con un promedio y rechaza un dato que sí es coherente."
+    },
+    "validation_evidence": "Registro posterior con la hora real de salida y de llegada, no usado para construir el modelo, y medición propia: caminar una distancia marcada a un ritmo muy lento con cronómetro para ver cuánto tiempo toma recorrer una distancia a baja velocidad y verificar la razón entre tiempo en movimiento y tiempo total.",
+    "agent_visibility": {
+      "students": [
+        "enunciado_es",
+        "foto_descripcion",
+        "recursos_a_solicitud"
+      ],
+      "coder": [
+        "enunciado_es",
+        "task_space"
+      ],
+      "guide": [
+        "all"
+      ]
+    }
+  },
+  "rubrica_rub01": {
+    "total": 22,
+    "por_criterio": {
+      "genuino": 2,
+      "abierta": 2,
+      "decisiones": 2,
+      "realismo": 2,
+      "autenticidad": 2,
+      "contexto": 2,
+      "ciclo": 1,
+      "validacion": 2,
+      "nivel": 2,
+      "autodiferenciacion": 1,
+      "fecundidad": 2,
+      "recursos": 2
+    }
+  },
+  "rubrica_rub02": {
+    "P": null,
+    "S": null,
+    "U": null
+  },
+  "modelo_y_prompt": {
+    "diseñador": "claude-sonnet-5-5",
+    "version_prompt": "1.1",
+    "version_rubrica": "4.0"
+  },
+  "sub_tramo": "S1"
+}

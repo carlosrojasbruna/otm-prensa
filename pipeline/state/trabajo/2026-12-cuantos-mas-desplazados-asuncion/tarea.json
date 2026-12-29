@@ -1,0 +1,263 @@
+{
+  "id": "2026-12-cuantos-mas-desplazados-asuncion",
+  "titulo": "Si el río sigue subiendo, ¿cuántos vecinos más tendrán que irse?",
+  "estado": "archivada",
+  "version": 1,
+  "fecha": "2026-12-28",
+  "noticia": {
+    "noticia_id": "2026-12-28-cooperativa-muertos-por-inundaciones-en-paraguay-ya",
+    "medio": "Radio Cooperativa",
+    "titulo": "Muertos por inundaciones en Paraguay ya suman al menos 30",
+    "fecha": "2026-12-28",
+    "url": "https://www.cooperativa.cl/noticias/mundo/paraguay/muertos-por-inundaciones-en-paraguay-ya-suman-al-menos-30/2026-12-28/162826.html",
+    "resumen_propio": "Las lluvias intensas y la crecida del río Paraguay, asociadas a El Niño, ya dejan al menos 30 fallecidos en el país. En Asunción el río superó su marca histórica previa de 1983, anegando barrios ribereños y obligando a desplazar a decenas de miles de vecinos. Las autoridades también ordenaron evacuar preventivamente la ciudad de Alberdi por el riesgo de quedar aislada.",
+    "cifras_usadas": [
+      {
+        "valor": "9,23",
+        "unidad": "metros",
+        "que_es": "Nivel récord del río Paraguay a su paso por Asunción",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 82"
+        }
+      },
+      {
+        "valor": "9,01",
+        "unidad": "metros",
+        "que_es": "Marca histórica anterior del río Paraguay en Asunción, registrada en 1983",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 82"
+        }
+      },
+      {
+        "valor": "40.978",
+        "unidad": "personas desplazadas",
+        "que_es": "Vecinos desplazados en Asunción según el Portal Municipal de Emergencia",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 83"
+        }
+      },
+      {
+        "valor": "500.000",
+        "unidad": "personas",
+        "que_es": "Población aproximada que reside en Asunción",
+        "localizador": {
+          "fuente": "noticia",
+          "ubicacion": "párrafo 83"
+        }
+      }
+    ]
+  },
+  "nivel_principal": "U",
+  "variantes": {
+    "abajo": "S",
+    "arriba": null
+  },
+  "area": "medio_ambiente",
+  "contenidos_matematicos": [
+    "extrapolación y ajuste de modelos",
+    "distribución acumulada normal o logística",
+    "modelos dinámicos discretos con retraso",
+    "análisis de sensibilidad"
+  ],
+  "tiempo_estimado": "2 sesiones de 90 min",
+  "estudiante": {
+    "enunciado_es": "En Asunción el río Paraguay llegó a 9,23 metros, por sobre la marca histórica anterior de 9,01 metros. Según el Portal Municipal de Emergencia, 40.978 vecinos están desplazados, en una ciudad de unas 500.000 personas. La municipalidad se prepara por si la crecida continúa y necesita decidir cuántos albergues y cuánta ayuda alimentaria disponer. Ustedes son el equipo técnico que debe orientar esa decisión. ¿Cuántas personas más podrían verse desplazadas si el río siguiera subiendo, y qué tan confiable es su estimación? Expliquen qué supuestos hacen y qué haría cambiar su respuesta. Pueden pedir información adicional.",
+    "foto_descripcion": "Ícono de una regla de crecida junto a un río, con casas de distinta altura en la orilla y una flecha ascendente.",
+    "recursos_a_solicitud": [
+      {
+        "id": "R2",
+        "que_es": "Descripción del terreno de la ciudad",
+        "contenido": "Supuesto del escenario: Asunción es más baja cerca de la ribera y más alta hacia el interior. Los barrios ribereños son los primeros en inundarse. No se dispone de un mapa de alturas del terreno por barrio.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P2-RM",
+        "fuente": "supuesto del escenario"
+      },
+      {
+        "id": "R3",
+        "que_es": "Qué cuenta el portal como desplazado",
+        "contenido": "Supuesto del escenario: el portal cuenta como desplazadas tanto a personas cuya vivienda está anegada como a quienes salieron antes por precaución, y no distingue entre ambos grupos.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P1-MRS",
+        "fuente": "supuesto del escenario"
+      },
+      {
+        "id": "R4",
+        "que_es": "Evolución del desplazamiento en el tiempo",
+        "contenido": "Supuesto del escenario: la cifra de desplazados ha ido creciendo de forma continua desde que el río superó su nivel de alerta, y algunas familias tardan en salir después de que el agua sube, de modo que el conteo va con cierto retraso respecto del nivel del río.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P2-RM",
+        "fuente": "supuesto del escenario"
+      },
+      {
+        "id": "R5",
+        "que_es": "Información sobre la crecida anterior",
+        "contenido": "Supuesto del escenario: no se dispone de un registro comparable del número de desplazados cuando el río alcanzó la marca histórica anterior.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P3-MM",
+        "fuente": "supuesto del escenario"
+      },
+      {
+        "id": "R6",
+        "que_es": "Información posterior para contrastar",
+        "contenido": "Supuesto del escenario: pasados unos días, el portal publica una nueva cifra de personas desplazadas junto con el nivel del río del mismo día.",
+        "disponibilidad": "a_solicitud",
+        "fase": "P6-VAL",
+        "fuente": "supuesto del escenario"
+      }
+    ]
+  },
+  "variantes_detalle": {
+    "abajo": {
+      "tramo": "S",
+      "cambios": "Se pide estimar el desplazamiento adicional solo para una subida moderada del río y se entrega como supuesto que el desplazamiento aumenta de manera regular con cada metro sobre el nivel de alerta, para trabajar con un modelo lineal y compararlo con una segunda estimación. Se mantiene el mismo contexto."
+    },
+    "arriba": null
+  },
+  "recursos_de_entrada": [
+    {
+      "id": "R1",
+      "que_es": "Datos de la crecida y del desplazamiento que los estudiantes reciben de entrada",
+      "contenido": "El río llegó a 9,23 metros y la marca histórica anterior era de 9,01 metros. Hay 40.978 personas desplazadas en Asunción, ciudad con unas 500.000 personas.",
+      "disponibilidad": "de_entrada",
+      "fase": "P1-MRS",
+      "fuente": "noticia, párrafo 82; noticia, párrafo 83"
+    }
+  ],
+  "mapa_ciclo": {
+    "P1-MRS": {
+      "decision": "Entender qué mide la cifra de desplazados, qué relación puede haber con el nivel del río y qué se quiere predecir; averiguar qué incluye el conteo.",
+      "evidencia": "Reformulación del problema, preguntas al equipo de información y lista de lo que falta (nivel de alerta, relación nivel-desplazados).",
+      "bloqueo_probable": "B12"
+    },
+    "P2-RM": {
+      "decision": "Simplificar: tratar el desplazamiento como función del nivel del río, escoger si se modela con o sin retraso y decidir qué subidas del río explorar.",
+      "evidencia": "Supuestos escritos: nivel desde el que comienza el desplazamiento, tipo de relación, rango de subida considerado.",
+      "bloqueo_probable": "B23"
+    },
+    "P3-MM": {
+      "decision": "Matematizar con una función D(h): lineal por tramos, exponencial o acumulada de una distribución de alturas de las viviendas; opcionalmente una ecuación en diferencias con retraso.",
+      "evidencia": "Función D(h) o ecuación D(t+1) con parámetros definidos y su calibración con el punto de la noticia.",
+      "bloqueo_probable": "B34"
+    },
+    "P4-WM": {
+      "decision": "Calibrar con el dato disponible, calcular el desplazamiento adicional para distintas subidas y variar parámetros inciertos.",
+      "evidencia": "Tabla de estimaciones por modelo y por valor del parámetro; gráfico de D(h).",
+      "bloqueo_probable": "B45"
+    },
+    "P5-INT": {
+      "decision": "Traducir los resultados a necesidad de albergues y ayuda, y explicar cuánto diferen los modelos y por qué.",
+      "evidencia": "Intervalo de desplazados adicionales con la recomendación de capacidad a preparar.",
+      "bloqueo_probable": "B56"
+    },
+    "P6-VAL": {
+      "decision": "Contrastar con la nueva cifra del portal y el nivel del día, discutir qué modelo se acerca más y qué supuestos cambiar.",
+      "evidencia": "Comparación de la predicción con el dato posterior; tabla de errores por modelo; lista de límites.",
+      "bloqueo_probable": "B67"
+    },
+    "P7-EXP": {
+      "decision": "Comunicar a la municipalidad una estimación con rango, la sensibilidad principal y las condiciones que obligarían a revisarla.",
+      "evidencia": "Informe breve con gráfico, rango y supuestos explícitos.",
+      "bloqueo_probable": null
+    }
+  },
+  "task_space": {
+    "required_assumptions": [
+      "Nivel del río desde el cual empiezan los desplazamientos (nivel de alerta), que el grupo debe estimar o buscar",
+      "Forma de la relación entre el nivel del río y el número de desplazados (lineal, exponencial o acumulada de una distribución)",
+      "Rango de subida adicional del río que se considera plausible",
+      "La cifra de 40.978 desplazados corresponde al nivel actual de 9,23 metros, con o sin retraso",
+      "Los desplazados incluyen evacuaciones preventivas, de modo que el conteo puede sobreestimar a quienes tienen la vivienda anegada"
+    ],
+    "reference_solution": {
+      "steps": "1) Proporción actual desplazada: 40.978/500.000 ≈ 0,082 (8,2 %). El río está 0,22 metros sobre la marca anterior. 2) Elegir un nivel de alerta ha (supuesto). 3) Modelo lineal: D(h)=k·(h−ha) con k=40.978/(9,23−ha); por ejemplo con ha=8,0 es k≈33.300 personas por metro y 0,5 metros más implican unas 16.700 personas adicionales. 4) Modelo exponencial D(h)=A·e^(lambda·(h−ha)), que requiere un segundo punto o supuesto de lambda; crece más rápido que el lineal. 5) Modelo de distribución acumulada: fracción desplazada F(h)=Φ((h−mu)/sigma); calibrada con F(9,23)=0,082 queda mu=9,23+1,39·sigma; para 0,5 metros más con sigma=1 metro salen unas 52.700 personas adicionales y con sigma=0,5 metros unas 133.000. 6) Modelo dinámico con retraso: D(t+1)=D(t)+alfa·(N·F(h(t))−D(t)), con N=500.000. 7) Comparar los modelos, hacer sensibilidad y reportar un rango. 8) Contrastar con el dato posterior del portal.",
+      "result": "El desplazamiento adicional depende muchísimo del modelo y de los supuestos: para una subida adicional de medio metro los modelos razonables dan desde unas decenas de miles hasta más de cien mil personas adicionales. Lo defendible es un rango con sus supuestos y las condiciones que lo cambiarían, no una cifra única.",
+      "acceptable_range": "Para medio metro más de crecida, entre unas 15.000 y 140.000 personas adicionales según el modelo y los parámetros; cualquier estimación defendible debe explicitar el nivel de alerta, la forma de la relación y la sensibilidad."
+    },
+    "routes": [
+      {
+        "id": "R1",
+        "nombre": "Tasa lineal por metro",
+        "nivel": "S1",
+        "modelo": "D(h)=k·(h−ha) con k calibrada con el punto de la noticia y un nivel de alerta supuesto.",
+        "resultado": "Con ha=8,0 metros, unas 16.700 personas más por medio metro de subida."
+      },
+      {
+        "id": "R2",
+        "nombre": "Crecimiento exponencial",
+        "nivel": "S2",
+        "modelo": "D(h)=A·e^(lambda·(h−ha)) con lambda supuesto o ajustado con un segundo dato.",
+        "resultado": "Estimaciones mayores que la lineal, con fuerte dependencia de lambda."
+      },
+      {
+        "id": "R3",
+        "nombre": "Distribución acumulada de alturas de viviendas",
+        "nivel": "U",
+        "modelo": "F(h)=Φ((h−mu)/sigma) calibrada con F(9,23)=0,082; sensibilidad en sigma.",
+        "resultado": "Con sigma=1 metro, unas 52.700 personas más; con sigma=0,5 metros, unas 133.000."
+      },
+      {
+        "id": "R4",
+        "nombre": "Ecuación en diferencias con retraso",
+        "nivel": "U",
+        "modelo": "D(t+1)=D(t)+alfa·(N·F(h(t))−D(t)) con trayectoria supuesta del nivel h(t).",
+        "resultado": "Trayectoria temporal de desplazados que converge a N·F(h) con retraso gobernado por alfa."
+      },
+      {
+        "id": "R5",
+        "nombre": "Comparación con la marca anterior",
+        "nivel": "S",
+        "modelo": "Considerar el aumento de 0,22 metros sobre la marca histórica anterior y escalar con la proporción desplazada.",
+        "resultado": "Orden de magnitud de unas pocas decenas de miles adicionales para subidas pequeñas, sin sustento sobre la forma de la relación."
+      }
+    ],
+    "modelo_inadecuado": {
+      "id": "RX",
+      "por_que_falla": "Suponer que el desplazamiento es proporcional al nivel total del río (D=40.978·h/9,23): una subida de medio metro apenas aumentaría el desplazamiento en cerca de un 5 %. Falla porque el desplazamiento no depende de la altura absoluta sino de cuánto supera el agua el nivel al que empiezan las viviendas a inundarse; hay un umbral y la relación no pasa por el origen."
+    },
+    "validation_evidence": "Con la tarjeta R6, después de modelar, se recibe una nueva cifra de personas desplazadas junto con el nivel del río del mismo día. El grupo compara esa cifra con la predicha por cada modelo, determina cuál se acerca más y qué parámetro corregir. Estos datos no se usan para construir el modelo.",
+    "agent_visibility": {
+      "students": [
+        "enunciado_es",
+        "foto_descripcion",
+        "recursos_a_solicitud"
+      ],
+      "coder": [
+        "enunciado_es",
+        "task_space"
+      ],
+      "guide": [
+        "all"
+      ]
+    }
+  },
+  "rubrica_rub01": {
+    "total": 23,
+    "por_criterio": {
+      "genuino": 2,
+      "abierta": 2,
+      "decisiones": 2,
+      "realismo": 2,
+      "autenticidad": 2,
+      "contexto": 2,
+      "ciclo": 2,
+      "validacion": 2,
+      "nivel": 2,
+      "autodiferenciacion": 2,
+      "fecundidad": 2,
+      "recursos": 1
+    }
+  },
+  "rubrica_rub02": {
+    "P": null,
+    "S": null,
+    "U": null
+  },
+  "modelo_y_prompt": {
+    "diseñador": "claude-sonnet-5-5",
+    "version_prompt": "1.1",
+    "version_rubrica": "4.0"
+  }
+}

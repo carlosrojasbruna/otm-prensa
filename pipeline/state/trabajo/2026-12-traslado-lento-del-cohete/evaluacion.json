@@ -1,0 +1,113 @@
+{
+  "tarea_id": "2026-12-traslado-lento-del-cohete",
+  "fecha": "2026-12-28T20:23:47Z",
+  "rub01": {
+    "version_rubrica": "4.0",
+    "criterios": {
+      "genuino": {
+        "puntaje": 2,
+        "justificacion": "La tarea plantea una necesidad real: explicar al público si la estimación de NASA tiene sentido. No entrega ninguna regla ni modelo para separar el tiempo en movimiento del tiempo detenido.",
+        "cita": "quieren explicar si esa estimación de tiempo tiene sentido: ¿qué tan razonable es y cuánto tiempo estaría el cohete realmente en movimiento?"
+      },
+      "abierta": {
+        "puntaje": 2,
+        "justificacion": "La pregunta no prescribe el procedimiento. Admite varios modelos defendibles: velocidad media constante, tramos con velocidades distintas o distintos supuestos sobre las paradas.",
+        "cita": "¿qué tan razonable es y cuánto tiempo estaría el cohete realmente en movimiento? Pueden pedir información adicional."
+      },
+      "decisiones": {
+        "puntaje": 2,
+        "justificacion": "Para resolver hay que suponer una velocidad media menor que la máxima y estimar la duración de las paradas. También hay que descartar el peso como dato irrelevante, así que la tarea exige supuestos y selección de información.",
+        "cita": "Esas paradas no tienen una duración fija."
+      },
+      "realismo": {
+        "puntaje": 2,
+        "justificacion": "Se trata de un hecho real del programa Artemis, con una pregunta que cualquier lector de la noticia podría hacerse.",
+        "cita": "La NASA movió el núcleo de su cohete lunar SLS, que pesa 3,4 millones de libras, hasta la plataforma de lanzamiento del Centro Espacial Kennedy"
+      },
+      "autenticidad": {
+        "puntaje": 2,
+        "justificacion": "El evento y las cifras de la noticia (distancia, velocidad máxima y estimación oficial) son el núcleo de la tarea y no fueron creados para enseñar. Las tarjetas R2 a R4 son construidas, pero solo complementan esos datos.",
+        "cita": "la agencia calculó que el traslado tomaría 12 horas, con paradas incluidas"
+      },
+      "contexto": {
+        "puntaje": 2,
+        "justificacion": "El contexto (curvas, correcciones, revisiones) condiciona los supuestos sobre la velocidad media. También es necesario para juzgar si las 12 horas son razonables y para contrastar con el registro real.",
+        "cita": "la velocidad máxima solo se alcanza en tramos rectos y despejados; en las curvas y cuando hay que corregir la posición el transportador va más …"
+      },
+      "ciclo": {
+        "puntaje": 1,
+        "justificacion": "Comprender, suponer, interpretar y validar se exigen. Pero el trabajo matemático se reduce a una división distancia/velocidad y una resta, lo que lo vuelve casi trivial para S1. Dudo entre 1 y 2 y asigno el menor.",
+        "cita": "El cohete viaja sobre un transportador que avanza a una velocidad máxima de 1 milla por hora. El camino hasta la plataforma mide 4,2 millas"
+      },
+      "validacion": {
+        "puntaje": 2,
+        "justificacion": "Existe evidencia independiente, el registro real de salida y llegada, con la cual contrastar la estimación del grupo.",
+        "cita": "el docente le muestra un registro con la hora real de salida y la hora real de llegada del cohete, que no se usó para …"
+      },
+      "nivel": {
+        "puntaje": 2,
+        "justificacion": "El contexto y el lenguaje son comprensibles para estudiantes de 13 a 15 años. La matemática requerida (velocidad como tasa, tiempos) está dentro de las herramientas esperables de S1.",
+        "cita": "Ustedes forman el equipo de un diario escolar y quieren explicar si esa estimación de tiempo tiene sentido"
+      },
+      "autodiferenciacion": {
+        "puntaje": 1,
+        "justificacion": "El piso es bajo: con el tiempo mínimo de 4,2 h a velocidad máxima cualquiera puede empezar. En cambio, el techo es limitado, porque sin datos sobre tramos o paradas un modelo refinado tiende a reducirse a elegir un número. Dudo entre 1 y 2 y asigno el menor.",
+        "cita": "cuánto tiempo estaría el cohete realmente en movimiento?"
+      },
+      "fecundidad": {
+        "puntaje": 2,
+        "justificacion": "Los distintos supuestos de cada grupo sobre la velocidad media y las paradas producen estimaciones comparables entre sí y contra el registro real. Eso permite discutir los límites de cada modelo.",
+        "cita": "una vez que el grupo entregue su estimación, el docente le muestra un registro con la hora real de salida y la hora real de …"
+      },
+      "recursos": {
+        "puntaje": 2,
+        "justificacion": "Los datos necesarios están en el enunciado o se obtienen a solicitud. Las tarjetas describen el escenario sin cifras que revelen el modelo, y lo que falta se puede estimar razonablemente.",
+        "cita": "Pueden pedir información adicional."
+      }
+    },
+    "total": 22,
+    "mejoras": [
+      {
+        "criterio": "ciclo",
+        "mejora_minima": "Pedir que el grupo compare al menos dos escenarios de velocidad media y paradas (por ejemplo, con una tabla o una función lineal tiempo–velocidad media) y que decida cuál es compatible con las 12 horas. Así el trabajo matemático deja de ser una sola división."
+      },
+      {
+        "criterio": "autodiferenciacion",
+        "mejora_minima": "Agregar a R3, a solicitud del grupo, un esquema del trayecto con tramos rectos y curvas (con longitudes aproximadas). Así se habilitan modelos por tramos y análisis de qué pasa si la velocidad en curvas cambia."
+      }
+    ]
+  },
+  "reproducibilidad": {
+    "agentes": {
+      "disenador": {
+        "modelo": "claude-sonnet-5-5",
+        "version_modelo": "claude-sonnet-5-5",
+        "costo_usd": 0.216024,
+        "version_prompt": "1.1"
+      },
+      "evaluador": {
+        "modelo": "claude-opus-5-5",
+        "version_modelo": "claude-opus-5-5",
+        "costo_usd": 0.3205,
+        "version_prompt": "1.3"
+      },
+      "filtro": {
+        "modelo": "claude-haiku-5-5",
+        "version_modelo": "claude-haiku-5-5",
+        "costo_usd": 0.000404,
+        "version_prompt": "1.0"
+      }
+    },
+    "version_prompt": {
+      "disenador": "1.1",
+      "evaluador": "1.3",
+      "filtro": "1.0"
+    },
+    "version_rubrica": "4.0",
+    "version_MAR03": "1.0",
+    "version_MED01": "1.8",
+    "diseno_simulador": null,
+    "fecha": "2026-12-28T20:23:47Z",
+    "costo_usd": 0.536928
+  }
+}
