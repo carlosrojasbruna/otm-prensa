@@ -11,7 +11,7 @@ fecha: '2026-12-28'
 noticia:
   noticia_id: 2026-12-28-latercera-tottus-detalla-que-invertira-us-50
   medio: La Tercera
-  titulo: "Tottus detalla que invertirá US$50 millones\tpara la “transformación” de sus 71 locales"
+  titulo: "Tottus detalla que invertirá US$50 millones para la “transformación” de sus 71 locales"
   fecha: '2026-12-28'
   url: https://www.latercera.com/pulso/noticia/tottus-detalla-que-invertira-us50-millones-para-la-transformacion-de-sus-71-tiendas/
   resumen_propio: Una cadena de supermercados anuncia un desembolso para renovar sus locales hasta 2028. Ya ha reformado 24 de sus 71 tiendas, con una distribución nueva, más productos frescos y un foco en el trato cercano al cliente. El plan también incorpora mejoras de menor impacto ambiental, como reemplazar gases refrigerantes y usar iluminación LED.

@@ -7,7 +7,7 @@ Tarea `2026-12-avance-remodelacion-tiendas` · guía versión 1 · 2026-12-29. L
 | Campo | Valor |
 |---|---|
 | Título | ¿Cuánto camino lleva la renovación de Tottus? |
-| Noticia | La Tercera, «Tottus detalla que invertirá US$50 millones	para la “transformación” de sus 71 locales», 2026-12-28, https://www.latercera.com/pulso/noticia/tottus-detalla-que-invertira-us50-millones-para-la-transformacion-de-sus-71-tiendas/ |
+| Noticia | La Tercera, «Tottus detalla que invertirá US$50 millones para la “transformación” de sus 71 locales», 2026-12-28, https://www.latercera.com/pulso/noticia/tottus-detalla-que-invertira-us50-millones-para-la-transformacion-de-sus-71-tiendas/ |
 | Nivel principal | P |
 | Variantes | S |
 | Contenidos | fracciones y porcentajes simples; comparación de razones; gráfico de barras; estimación frente a la mitad |
