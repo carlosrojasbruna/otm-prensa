@@ -1,0 +1,91 @@
+{
+  "tarea_id": "2026-12-avance-remodelacion-tiendas",
+  "aprobado": true,
+  "estado_destino": "verificada",
+  "hallazgos": [
+    {
+      "invariante": "notebook",
+      "severidad": "advertencia",
+      "ubicacion": "guia.materiales.notebook",
+      "descripcion": "notebook escenarios.ipynb no encontrado: ",
+      "origen": "codigo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "tarea.recursos_de_entrada[R1]",
+      "descripcion": "no se pudo contrastar con el texto: el ciclo no entregó `texto_noticia`; la afirmación del recurso solo se juzgó contra título, resumen y cifras",
+      "origen": "codigo"
+    }
+  ],
+  "cifras_contrastadas": [
+    {
+      "indice": 0,
+      "que_es": "Monto que la cadena proyecta invertir en la renovación de sus tiendas hasta 2028",
+      "valor_tarea": "US$50 millones",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 1"
+      },
+      "metodo": "codigo",
+      "valor_fuente": "US$50 millones",
+      "resultado": "coincide",
+      "nota": "valor igual al de la noticia"
+    },
+    {
+      "indice": 1,
+      "que_es": "Cantidad total de locales que forman parte del plan de transformación",
+      "valor_tarea": 71,
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 2"
+      },
+      "metodo": "codigo",
+      "valor_fuente": 71,
+      "resultado": "coincide",
+      "nota": "valor igual al de la noticia"
+    },
+    {
+      "indice": 2,
+      "que_es": "Número de tiendas ya remodeladas a la fecha del anuncio",
+      "valor_tarea": "24 tiendas",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 3"
+      },
+      "metodo": "codigo",
+      "valor_fuente": "24 tiendas",
+      "resultado": "coincide",
+      "nota": "valor igual al de la noticia"
+    },
+    {
+      "indice": 3,
+      "que_es": "Inversión ya realizada en las tiendas remodeladas (superior a esta cifra)",
+      "valor_tarea": "US$7 millones",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 3"
+      },
+      "metodo": "codigo",
+      "valor_fuente": "US$7 millones",
+      "resultado": "coincide",
+      "nota": "valor igual al de la noticia"
+    }
+  ],
+  "notebook": {
+    "estado": "no_encontrado",
+    "ruta": "escenarios.ipynb",
+    "salida_resumen": ""
+  },
+  "meta": {
+    "agente": "verificador",
+    "version_prompt": "1.1",
+    "modelo": null,
+    "request_id": null,
+    "fecha": "2026-12-29T20:31:41+00:00",
+    "costo_usd": 0.0,
+    "modelo_llamado": false,
+    "texto_noticia_recibido": false,
+    "uso": null
+  }
+}

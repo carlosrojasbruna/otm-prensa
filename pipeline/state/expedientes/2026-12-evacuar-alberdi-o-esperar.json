@@ -15,7 +15,7 @@
         "titulo": "Muertos por inundaciones en Paraguay ya suman al menos 30",
         "fecha": "2026-12-28",
         "url": "https://www.cooperativa.cl/noticias/mundo/paraguay/muertos-por-inundaciones-en-paraguay-ya-suman-al-menos-30/2026-12-28/162826.html",
-        "resumen_propio": "Las lluvias intensas y la crecida del río Paraguay, asociadas a El Niño, ya dejan al menos 30 fallecidos en el país. En Asunción el río superó su marca histórica previa de 1983, anegando barrios ribereños y obligando a desplazar a decenas de miles de vecinos. Las autoridades también ordenaron evacuar preventivamente la ciudad de Alberdi por el riesgo de quedar aislada.",
+        "resumen_propio": "Las lluvias intensas y la crecida del río Paraguay, asociadas a El Niño, ya dejan al menos 30 fallecidos en el país. En Asunción el río superó su marca histórica previa de 1983, anegando barrios ribereños y obligando a desplazar a decenas de miles de vecinos. Las autoridades también ordenaron una evacuación preventiva y voluntaria de Alberdi por el riesgo de quedar aislada.",
         "cifras_usadas": [
           {
             "valor": 30,
@@ -38,7 +38,7 @@
           {
             "valor": "7.536",
             "unidad": "habitantes",
-            "que_es": "Población de Alberdi, cuya evacuación preventiva se ordenó",
+            "que_es": "Población de Alberdi, cuya evacuación preventiva y voluntaria se ordenó",
             "localizador": {
               "fuente": "noticia",
               "ubicacion": "párrafo 85"
@@ -60,7 +60,7 @@
       ],
       "tiempo_estimado": "2 sesiones de 90 min",
       "estudiante": {
-        "enunciado_es": "En Paraguay, las lluvias intensas y la crecida del río Paraguay ya dejan al menos 30 personas fallecidas. En Alberdi, una ciudad de 7.536 habitantes, el río marca 10,55 metros y las autoridades ordenaron una evacuación preventiva, porque la ciudad podría quedar aislada. Evacuar tiene costos: traslados, albergues, días sin trabajar y la desconfianza de la gente si la crecida no llega a lo temido. No evacuar, en cambio, puede costar vidas. Ustedes asesoran a la autoridad local. ¿Cómo decidirían, con la información que haya, si la evacuación de toda la ciudad se justifica, y en qué condiciones convendría evacuar solo una parte o esperar antes de decidir? Pueden pedir información adicional.",
+        "enunciado_es": "En Paraguay, las lluvias intensas y la crecida del río Paraguay ya dejan al menos 30 personas fallecidas. En Alberdi, una ciudad de 7.536 habitantes, el río marca 10,55 metros y las autoridades ordenaron una evacuación preventiva y voluntaria, porque la ciudad podría quedar aislada. Evacuar tiene costos: traslados, albergues, días sin trabajar y la desconfianza de la gente si la crecida no llega a lo temido. No evacuar, en cambio, puede costar vidas. Ustedes asesoran a la autoridad local. ¿Cómo decidirían, con la información que haya, si la evacuación de toda la ciudad se justifica, y en qué condiciones convendría evacuar solo una parte o esperar antes de decidir? Pueden pedir información adicional.",
         "foto_descripcion": "Ícono de un río que sube junto a casas bajas de una ciudad, con una flecha que señala un camino de salida hacia terreno alto.",
         "recursos_a_solicitud": [
           {
@@ -161,7 +161,7 @@
         ],
         "reference_solution": {
           "steps": "1) Definir el evento A: el nivel máximo del río en el horizonte T supera la cota crítica hc de las zonas pobladas. 2) Modelar el nivel como h(T)=10,55+mu·T+sigma·raíz(T)·Z con Z normal estándar (o como caminata aleatoria con deriva simulada); probabilidad p=1−Φ((hc−10,55−mu·T)/(sigma·raíz(T))). 3) Sea N=7.536 la población, f la fracción en zona baja, c el costo por persona evacuada y L la pérdida esperada por persona no evacuada si ocurre A. Evacuar a todos cuesta N·c. No evacuar a nadie cuesta p·f·N·L. Evacuar solo la zona baja cuesta f·N·c más el costo del aislamiento de las zonas altas. 4) Regla de umbral: evacuar la zona baja si p>c/L. 5) Opción de esperar un día: comparar el costo de decidir hoy con el costo esperado de decidir mañana con información actualizada (valor de la información), considerando que la ventana de evacuación puede cerrarse. 6) Sensibilidad del umbral frente a mu, sigma, hc y c/L. 7) Recomendar con condiciones y contrastar con el resultado posterior.",
-          "result": "No hay un número único: la respuesta es una regla de decisión por umbral. Por ejemplo, si evacuar cuesta una veintena de veces menos que la pérdida evitada (c/L = 0,05), conviene evacuar la zona baja cuando p supere 0,05; evacuar a toda la ciudad solo se justifica si el aislamiento de la zona alta tiene un costo comparable. Con una deriva positiva sostenida y una cota crítica cercana al nivel actual, p resulta alta y la evacuación preventiva se justifica; si la deriva es nula o negativa, conviene esperar.",
+          "result": "No hay un número único: la respuesta es una regla de decisión por umbral. Por ejemplo, si evacuar cuesta una veintena de veces menos que la pérdida evitada (c/L = 0,05), conviene evacuar la zona baja cuando p supere 0,05; evacuar a toda la ciudad solo se justifica si el aislamiento de la zona alta tiene un costo comparable. Con una deriva positiva sostenida y una cota crítica cercana al nivel actual, p resulta alta y la evacuación preventiva se justifica; si la deriva es nula o negativa, puede convenir esperar, si la cota crítica está lejos y la ventana de evacuación sigue abierta.",
           "acceptable_range": "Umbral p* razonable entre 0,02 y 0,30 según el cociente costo/pérdida. Son defendibles: evacuar todo, evacuar la zona baja y esperar con monitoreo, siempre que se justifique con los supuestos y se muestre su sensibilidad."
         },
         "routes": [
@@ -258,7 +258,7 @@
       "fecha": "2026-12-28",
       "url": "https://www.cooperativa.cl/noticias/mundo/paraguay/muertos-por-inundaciones-en-paraguay-ya-suman-al-menos-30/2026-12-28/162826.html",
       "area": "medio_ambiente",
-      "resumen_propio": "Las lluvias intensas y la crecida del río Paraguay, asociadas a El Niño, ya dejan al menos 30 fallecidos en el país. En Asunción el río superó su marca histórica previa de 1983, anegando barrios ribereños y obligando a desplazar a decenas de miles de vecinos. Las autoridades también ordenaron evacuar preventivamente la ciudad de Alberdi por el riesgo de quedar aislada.",
+      "resumen_propio": "Las lluvias intensas y la crecida del río Paraguay, asociadas a El Niño, ya dejan al menos 30 fallecidos en el país. En Asunción el río superó su marca histórica previa de 1983, anegando barrios ribereños y obligando a desplazar a decenas de miles de vecinos. Las autoridades también ordenaron una evacuación preventiva y voluntaria de Alberdi por el riesgo de quedar aislada.",
       "cifras": [
         {
           "valor": 30,
@@ -317,7 +317,7 @@
         {
           "valor": "7.536",
           "unidad": "habitantes",
-          "que_es": "Población de Alberdi, cuya evacuación preventiva se ordenó",
+          "que_es": "Población de Alberdi, cuya evacuación preventiva y voluntaria se ordenó",
           "localizador": {
             "fuente": "noticia",
             "ubicacion": "párrafo 85"
@@ -776,7 +776,7 @@
         "puntaje_rub01": 23,
         "version": 1,
         "fecha": "2026-12-29",
-        "cambios": ""
+        "cambios": "rev. de la guía: correcciones de la revisión humana 2 (Carlos Rojas Bruna): evacuación voluntaria, nota de cuidado, condición para esperar, uso de R5, E1 y E2."
       },
       "meta": {
         "que_observar": "Cómo los grupos convierten una decisión de evacuación en Alberdi en un problema con incertidumbre: qué deciden que es incierto (el nivel máximo del río), qué evento llaman crítico, qué supuestos fijan y cómo justifican evacuar todo, evacuar la zona baja o esperar. También se observa si distinguen los 10,55 metros de Alberdi de la situación de otras estaciones y si defienden una regla con sus condiciones, no un número único.",
@@ -838,7 +838,7 @@
           "id": "RX",
           "por_que_falla": "Comparar directamente los 10,55 metros de Alberdi con el nivel récord de Asunción y concluir que Alberdi está en peor situación. Falla porque las lecturas de estaciones distintas tienen ceros de referencia diferentes y no miden la misma altura sobre el terreno; lo que importa es la distancia entre el nivel y la cota crítica local, no el valor absoluto."
         },
-        "solucion_referencia": "1) Definir el evento A: el nivel máximo del río en el horizonte T supera la cota crítica hc de las zonas pobladas. 2) Modelar el nivel como h(T)=10,55+mu·T+sigma·raíz(T)·Z con Z normal estándar (o como caminata aleatoria con deriva simulada); probabilidad p=1−Φ((hc−10,55−mu·T)/(sigma·raíz(T))). 3) Sea N=7.536 la población, f la fracción en zona baja, c el costo por persona evacuada y L la pérdida esperada por persona no evacuada si ocurre A. Evacuar a todos cuesta N·c. No evacuar a nadie cuesta p·f·N·L. Evacuar solo la zona baja cuesta f·N·c más el costo del aislamiento de las zonas altas. 4) Regla de umbral: evacuar la zona baja si p>c/L. 5) Opción de esperar un día: comparar el costo de decidir hoy con el costo esperado de decidir mañana con información actualizada (valor de la información), considerando que la ventana de evacuación puede cerrarse. 6) Sensibilidad del umbral frente a mu, sigma, hc y c/L. 7) Recomendar con condiciones y contrastar con el resultado posterior. Resultado: No hay un número único: la respuesta es una regla de decisión por umbral. Por ejemplo, si evacuar cuesta una veintena de veces menos que la pérdida evitada (c/L = 0,05), conviene evacuar la zona baja cuando p supere 0,05; evacuar a toda la ciudad solo se justifica si el aislamiento de la zona alta tiene un costo comparable. Con una deriva positiva sostenida y una cota crítica cercana al nivel actual, p resulta alta y la evacuación preventiva se justifica; si la deriva es nula o negativa, conviene esperar.",
+        "solucion_referencia": "1) Definir el evento A: el nivel máximo del río en el horizonte T supera la cota crítica hc de las zonas pobladas. 2) Modelar el nivel como h(T)=10,55+mu·T+sigma·raíz(T)·Z con Z normal estándar (o como caminata aleatoria con deriva simulada); probabilidad p=1−Φ((hc−10,55−mu·T)/(sigma·raíz(T))). 3) Sea N=7.536 la población, f la fracción en zona baja, c el costo por persona evacuada y L la pérdida esperada por persona no evacuada si ocurre A. Evacuar a todos cuesta N·c. No evacuar a nadie cuesta p·f·N·L. Evacuar solo la zona baja cuesta f·N·c más el costo del aislamiento de las zonas altas. 4) Regla de umbral: evacuar la zona baja si p>c/L. 5) Opción de esperar un día: comparar el costo de decidir hoy con el costo esperado de decidir mañana con información actualizada (valor de la información), considerando que la ventana de evacuación puede cerrarse. 6) Sensibilidad del umbral frente a mu, sigma, hc y c/L. 7) Recomendar con condiciones y contrastar con el resultado posterior. Resultado: No hay un número único: la respuesta es una regla de decisión por umbral. Por ejemplo, si evacuar cuesta una veintena de veces menos que la pérdida evitada (c/L = 0,05), conviene evacuar la zona baja cuando p supere 0,05; evacuar a toda la ciudad solo se justifica si el aislamiento de la zona alta tiene un costo comparable. Con una deriva positiva sostenida y una cota crítica cercana al nivel actual, p resulta alta y la evacuación preventiva se justifica; si la deriva es nula o negativa, puede convenir esperar, si la cota crítica está lejos y la ventana de evacuación sigue abierta.",
         "rango_aceptable": "Umbral p* razonable entre 0,02 y 0,30 según el cociente costo/pérdida. Son defendibles: evacuar todo, evacuar la zona baja y esperar con monitoreo, siempre que se justifique con los supuestos y se muestre su sensibilidad.",
         "barreras_por_fase": [
           {
@@ -877,7 +877,7 @@
             "momento": "Comprensión y trabajo grupal (sesión 1, parte inicial: comprender y simplificar)",
             "tiempo": "40 min",
             "estudiantes": "Leen el enunciado y los datos de entrada, reformulan qué se decide, quién decide y qué está en riesgo, y listan lo que falta. Definen la variable incierta, el evento crítico, el horizonte y la división por zonas, y deciden qué tarjetas solicitar y para qué. Registran los supuestos en la hoja de supuestos.",
-            "docente": "Presenta la situación con palabras propias, sin leer la noticia, y entrega los datos de entrada. Circula y diagnostica con preguntas como qué han decidido hasta ahora, qué consideran incierto y qué les falta saber. No interviene aún con ayudas. Entrega las tarjetas R2, R3 y R4 solo cuando las piden y explican para qué."
+            "docente": "Nota de cuidado: esta tarea trata de una emergencia reciente con personas fallecidas y desplazadas. Antes de empezar, averigüe si alguien del curso tiene vínculos con la zona o ha vivido una inundación. Presente los costos como herramienta para decidir, no como el precio de una vida. Desarrollo: presenta la situación con palabras propias, sin leer la noticia, y entrega los datos de entrada. Circula y diagnostica con preguntas como qué han decidido hasta ahora, qué consideran incierto y qué les falta saber. No interviene aún con ayudas. Entrega las tarjetas R2, R3 y R4 solo cuando las piden y explican para qué."
           },
           {
             "momento": "Comprensión y trabajo grupal (sesión 1, parte final: matematizar y trabajar)",
@@ -901,7 +901,7 @@
             "momento": "Validación y cierre",
             "tiempo": "25 min",
             "estudiantes": "Con la tarjeta R5 contrastan su recomendación con el nivel y los daños ocurridos después. Discuten si la distribución del nivel y los costos eran razonables, qué parámetro corregirían y qué límites tiene el modelo (falta de datos históricos, costos subjetivos).",
-            "docente": "Entrega R5 solo después de que cada grupo haya dejado su recomendación por escrito, y aclara que esos datos no se usan para construir el modelo. Orienta el cierre hacia los límites y los ajustes, no hacia quién acertó. Cierra con la regla de decisión como producto central de la tarea."
+            "docente": "Antes de la sesión, completa R5 con el nivel publicado después por la Dirección de Meteorología e Hidrología de Paraguay, citando la fuente. Entrega R5 solo después de que cada grupo haya dejado su recomendación por escrito, y aclara que esos datos no se usan para construir el modelo. Orienta el cierre hacia los límites y los ajustes, no hacia quién acertó. Cierra con la regla de decisión como producto central de la tarea."
           }
         ],
         "agrupamiento": "Grupos pequeños y estables durante las dos sesiones, para que cada integrante pueda verbalizar y defender supuestos. Se recomienda mezclar a quienes se sienten más cómodos con la probabilidad con quienes lo están menos con la lectura del contexto.",
@@ -952,7 +952,7 @@
           ],
           "modelo": "umbral de valor esperado",
           "bloqueos": [],
-          "que_aprende": "Es el escenario más cercano a la ruta R1: el grupo no fija un valor a la vida, sino que despeja un umbral de probabilidad y lo recalcula con varios valores de los parámetros. Frente a E3 y E4, el curso ve que la sensibilidad es parte de la respuesta: el umbral depende casi todo de la mortalidad supuesta, y eso lleva a pedir el dato de muertes en crecidas pasadas. También muestra que la desconfianza solo pesa si la crecida no llega, lo que cambia la forma del umbral, y que un umbral en la indiferencia indica parámetros mal estimados y no una conclusión.",
+          "que_aprende": "Es el escenario más cercano a la ruta R1: el grupo no se queda con un solo valor para la vida, sino que despeja un umbral de probabilidad y lo recalcula con varios valores de los parámetros. Frente a E3 y E4, el curso ve que la sensibilidad es parte de la respuesta: el umbral depende casi todo de la mortalidad supuesta, y eso lleva a pedir el dato de muertes en crecidas pasadas. También muestra que la desconfianza solo pesa si la crecida no llega, lo que cambia la forma del umbral, y que un umbral en la indiferencia indica parámetros mal estimados y no una conclusión.",
           "extracto_dialogo": [
             {
               "hablante": "Fran",
@@ -1010,7 +1010,7 @@
               "como_se_destrabo": "Resolución entre pares (peer). Al pasar de los supuestos a la regla de espera, Cami no sabe cómo fijar el margen de seguridad y propone uno arbitrario. Fran sugiere no inventarlo y calcular el tiempo disponible con la velocidad de subida más alta, pidiendo el registro de las peores horas; Cami lo acepta y lo convierte en la condición de espera."
             }
           ],
-          "que_aprende": "El grupo llega a la regla por persona y descubre que la fracción en zona baja se cancela, por lo que lo que cambia entre zonas es la probabilidad. Luego, sin datos de probabilidad, agrega un criterio de peor caso con proyección lineal, cercano a R4, y lo distingue explícitamente del criterio probabilístico. Comparado con E1, el curso discute qué se pierde al reemplazar la probabilidad por un peor caso y cómo se elige un margen sin inventarlo.",
+          "que_aprende": "El grupo llega a una regla por zona, en la que lo que cambia entre zonas es la probabilidad. Luego, sin datos de probabilidad, agrega un criterio de peor caso con proyección lineal, cercano a R4, y lo distingue explícitamente del criterio probabilístico. Comparado con E1, el curso discute qué se pierde al reemplazar la probabilidad por un peor caso y cómo se elige un margen sin inventarlo.",
           "extracto_dialogo": [
             {
               "hablante": "Cami",
@@ -1179,7 +1179,7 @@
           "¿Es válido comparar el nivel de Alberdi con el de otra ciudad por el solo valor de la lectura? ¿Qué importa realmente para decidir?",
           "¿Bajo qué condiciones cambiaría su recomendación entre evacuar todo, evacuar solo la zona baja o esperar?"
         ],
-        "contraste_validacion": "Después de que cada grupo haya fijado su decisión, entreguen la tarjeta R5, que informa el nivel máximo que alcanzó realmente el río en la ciudad y si llegó a las zonas bajas. Pidan que cada grupo compare esa información con su probabilidad estimada y su recomendación, y que diga si habrían sido razonables. Luego deben indicar qué parámetro corregirían (deriva, dispersión, cota crítica) y qué límites tuvo su modelo. Aclaren que estos datos no se usan para construir el modelo, sino solo para contrastarlo. No agreguen cifras ni datos que no estén en la tarjeta."
+        "contraste_validacion": "Después de que cada grupo haya fijado su decisión, entreguen la tarjeta R5. La tarjeta no trae el dato: el docente la completa antes con el nivel que alcanzó el río en Alberdi, publicado después por la Dirección de Meteorología e Hidrología de Paraguay, y cita la fuente. Pidan que cada grupo compare esa información con su probabilidad estimada y su recomendación, y que diga si habrían sido razonables. Luego deben indicar qué parámetro corregirían (deriva, dispersión, cota crítica) y qué límites tuvo su modelo. Aclaren que estos datos no se usan para construir el modelo, sino solo para contrastarlo. No agreguen cifras ni datos sin fuente."
       },
       "variantes_y_continuidad": {
         "uso_variantes": "Variante hacia abajo (nivel S): usarla si el grupo no maneja probabilidad ni distribución normal, o si en la primera sesión no logra pasar de la lectura a un modelo (bloqueo B23 o B34). Se entrega como dato que la decisión es entre dos escenarios, que la crecida llegue a las zonas bajas o no, y la pregunta pide comparar los costos de evacuar y de no evacuar en cada uno, sin modelar la evolución del nivel ni la probabilidad. Corresponde a las rutas de comparación de escenarios y proyección lineal con margen, y se debe avisar al grupo de que no distingue entre un escenario muy probable y uno poco probable. Variante hacia arriba: no existe (es null), así que no hay una versión más exigente que entregar. Si un grupo avanza rápido, se le puede pedir, dentro de la misma tarea, más sensibilidad de parámetros, o que compare el árbol con espera y la simulación, sin cambiar el enunciado.",
@@ -1368,6 +1368,21 @@
       "ruta": "tareas/2026-12/evacuar-alberdi-o-esperar/",
       "rama": "tareas/semana-2026-W53"
     },
-    "pendiente": "revision_humana_2"
+    "pendiente": "revision_humana_2",
+    "correccion_manual_guia": {
+      "revisor": "Carlos Rojas Bruna",
+      "fecha": "2026-12-29T20:31:41Z",
+      "etapa": "revision_humana_2",
+      "version_guia": 2,
+      "cambios": [
+        "Enunciado, resumen propio y descripción de la cifra de población: la evacuación es preventiva y voluntaria, como dice la nota. No cambia ningún dato; la simulación se hizo con el enunciado anterior.",
+        "Nota de cuidado para el docente al inicio de la organización, por ser una emergencia reciente con fallecidos.",
+        "Solución de referencia (task_space y guía): con deriva nula o negativa puede convenir esperar solo si la cota crítica está lejos y la ventana de evacuación sigue abierta.",
+        "Validación: R5 no trae datos; el docente la completa con el nivel publicado después por la Dirección de Meteorología e Hidrología de Paraguay, citando la fuente.",
+        "E1: el grupo prueba con v = 1.000.000, así que «no se queda con un solo valor para la vida».",
+        "E2: se quita que el grupo descubre la cancelación de la fracción en zona baja, que la traza N1_AA_r1 no consigna (advertencia del verificador)."
+      ],
+      "verificacion_codigo": "verificacion_codigo_correccion_guia.json"
+    }
   }
 }

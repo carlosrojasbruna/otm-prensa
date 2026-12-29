@@ -1,0 +1,78 @@
+{
+  "tarea_id": "2026-12-evacuar-alberdi-o-esperar",
+  "aprobado": true,
+  "estado_destino": "verificada",
+  "hallazgos": [
+    {
+      "invariante": "notebook",
+      "severidad": "advertencia",
+      "ubicacion": "guia.materiales.notebook",
+      "descripcion": "notebook escenarios.ipynb no encontrado: ",
+      "origen": "codigo"
+    },
+    {
+      "invariante": "semantica",
+      "severidad": "advertencia",
+      "ubicacion": "tarea.recursos_de_entrada[R1]",
+      "descripcion": "no se pudo contrastar con el texto: el ciclo no entregó `texto_noticia`; la afirmación del recurso solo se juzgó contra título, resumen y cifras",
+      "origen": "codigo"
+    }
+  ],
+  "cifras_contrastadas": [
+    {
+      "indice": 0,
+      "que_es": "Muertos por las inundaciones y lluvias en Paraguay",
+      "valor_tarea": 30,
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 78"
+      },
+      "metodo": "codigo",
+      "valor_fuente": 30,
+      "resultado": "coincide",
+      "nota": "valor igual al de la noticia"
+    },
+    {
+      "indice": 1,
+      "que_es": "Nivel del río Paraguay en la ciudad de Alberdi",
+      "valor_tarea": "10,55",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 84"
+      },
+      "metodo": "codigo",
+      "valor_fuente": "10,55",
+      "resultado": "coincide",
+      "nota": "valor igual al de la noticia"
+    },
+    {
+      "indice": 2,
+      "que_es": "Población de Alberdi, cuya evacuación preventiva y voluntaria se ordenó",
+      "valor_tarea": "7.536",
+      "localizador": {
+        "fuente": "noticia",
+        "ubicacion": "párrafo 85"
+      },
+      "metodo": "codigo",
+      "valor_fuente": "7.536",
+      "resultado": "coincide",
+      "nota": "valor igual al de la noticia"
+    }
+  ],
+  "notebook": {
+    "estado": "no_encontrado",
+    "ruta": "escenarios.ipynb",
+    "salida_resumen": ""
+  },
+  "meta": {
+    "agente": "verificador",
+    "version_prompt": "1.1",
+    "modelo": null,
+    "request_id": null,
+    "fecha": "2026-12-29T20:31:41+00:00",
+    "costo_usd": 0.0,
+    "modelo_llamado": false,
+    "texto_noticia_recibido": false,
+    "uso": null
+  }
+}

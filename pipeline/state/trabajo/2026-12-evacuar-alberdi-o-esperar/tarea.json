@@ -10,7 +10,7 @@
     "titulo": "Muertos por inundaciones en Paraguay ya suman al menos 30",
     "fecha": "2026-12-28",
     "url": "https://www.cooperativa.cl/noticias/mundo/paraguay/muertos-por-inundaciones-en-paraguay-ya-suman-al-menos-30/2026-12-28/162826.html",
-    "resumen_propio": "Las lluvias intensas y la crecida del río Paraguay, asociadas a El Niño, ya dejan al menos 30 fallecidos en el país. En Asunción el río superó su marca histórica previa de 1983, anegando barrios ribereños y obligando a desplazar a decenas de miles de vecinos. Las autoridades también ordenaron evacuar preventivamente la ciudad de Alberdi por el riesgo de quedar aislada.",
+    "resumen_propio": "Las lluvias intensas y la crecida del río Paraguay, asociadas a El Niño, ya dejan al menos 30 fallecidos en el país. En Asunción el río superó su marca histórica previa de 1983, anegando barrios ribereños y obligando a desplazar a decenas de miles de vecinos. Las autoridades también ordenaron una evacuación preventiva y voluntaria de Alberdi por el riesgo de quedar aislada.",
     "cifras_usadas": [
       {
         "valor": 30,
@@ -33,7 +33,7 @@
       {
         "valor": "7.536",
         "unidad": "habitantes",
-        "que_es": "Población de Alberdi, cuya evacuación preventiva se ordenó",
+        "que_es": "Población de Alberdi, cuya evacuación preventiva y voluntaria se ordenó",
         "localizador": {
           "fuente": "noticia",
           "ubicacion": "párrafo 85"
@@ -55,7 +55,7 @@
   ],
   "tiempo_estimado": "2 sesiones de 90 min",
   "estudiante": {
-    "enunciado_es": "En Paraguay, las lluvias intensas y la crecida del río Paraguay ya dejan al menos 30 personas fallecidas. En Alberdi, una ciudad de 7.536 habitantes, el río marca 10,55 metros y las autoridades ordenaron una evacuación preventiva, porque la ciudad podría quedar aislada. Evacuar tiene costos: traslados, albergues, días sin trabajar y la desconfianza de la gente si la crecida no llega a lo temido. No evacuar, en cambio, puede costar vidas. Ustedes asesoran a la autoridad local. ¿Cómo decidirían, con la información que haya, si la evacuación de toda la ciudad se justifica, y en qué condiciones convendría evacuar solo una parte o esperar antes de decidir? Pueden pedir información adicional.",
+    "enunciado_es": "En Paraguay, las lluvias intensas y la crecida del río Paraguay ya dejan al menos 30 personas fallecidas. En Alberdi, una ciudad de 7.536 habitantes, el río marca 10,55 metros y las autoridades ordenaron una evacuación preventiva y voluntaria, porque la ciudad podría quedar aislada. Evacuar tiene costos: traslados, albergues, días sin trabajar y la desconfianza de la gente si la crecida no llega a lo temido. No evacuar, en cambio, puede costar vidas. Ustedes asesoran a la autoridad local. ¿Cómo decidirían, con la información que haya, si la evacuación de toda la ciudad se justifica, y en qué condiciones convendría evacuar solo una parte o esperar antes de decidir? Pueden pedir información adicional.",
     "foto_descripcion": "Ícono de un río que sube junto a casas bajas de una ciudad, con una flecha que señala un camino de salida hacia terreno alto.",
     "recursos_a_solicitud": [
       {
@@ -156,7 +156,7 @@
     ],
     "reference_solution": {
       "steps": "1) Definir el evento A: el nivel máximo del río en el horizonte T supera la cota crítica hc de las zonas pobladas. 2) Modelar el nivel como h(T)=10,55+mu·T+sigma·raíz(T)·Z con Z normal estándar (o como caminata aleatoria con deriva simulada); probabilidad p=1−Φ((hc−10,55−mu·T)/(sigma·raíz(T))). 3) Sea N=7.536 la población, f la fracción en zona baja, c el costo por persona evacuada y L la pérdida esperada por persona no evacuada si ocurre A. Evacuar a todos cuesta N·c. No evacuar a nadie cuesta p·f·N·L. Evacuar solo la zona baja cuesta f·N·c más el costo del aislamiento de las zonas altas. 4) Regla de umbral: evacuar la zona baja si p>c/L. 5) Opción de esperar un día: comparar el costo de decidir hoy con el costo esperado de decidir mañana con información actualizada (valor de la información), considerando que la ventana de evacuación puede cerrarse. 6) Sensibilidad del umbral frente a mu, sigma, hc y c/L. 7) Recomendar con condiciones y contrastar con el resultado posterior.",
-      "result": "No hay un número único: la respuesta es una regla de decisión por umbral. Por ejemplo, si evacuar cuesta una veintena de veces menos que la pérdida evitada (c/L = 0,05), conviene evacuar la zona baja cuando p supere 0,05; evacuar a toda la ciudad solo se justifica si el aislamiento de la zona alta tiene un costo comparable. Con una deriva positiva sostenida y una cota crítica cercana al nivel actual, p resulta alta y la evacuación preventiva se justifica; si la deriva es nula o negativa, conviene esperar.",
+      "result": "No hay un número único: la respuesta es una regla de decisión por umbral. Por ejemplo, si evacuar cuesta una veintena de veces menos que la pérdida evitada (c/L = 0,05), conviene evacuar la zona baja cuando p supere 0,05; evacuar a toda la ciudad solo se justifica si el aislamiento de la zona alta tiene un costo comparable. Con una deriva positiva sostenida y una cota crítica cercana al nivel actual, p resulta alta y la evacuación preventiva se justifica; si la deriva es nula o negativa, puede convenir esperar, si la cota crítica está lejos y la ventana de evacuación sigue abierta.",
       "acceptable_range": "Umbral p* razonable entre 0,02 y 0,30 según el cociente costo/pérdida. Son defendibles: evacuar todo, evacuar la zona baja y esperar con monitoreo, siempre que se justifique con los supuestos y se muestre su sensibilidad."
     },
     "routes": [
